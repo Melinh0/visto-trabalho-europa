@@ -520,6 +520,69 @@ A **dupla formação** (Ciência da Computação + Biotecnologia) abre caminho p
 
 - Rotas que permitem trabalho simultâneo: visto de trabalho para um + residência dependente para o outro; DN/D7; Startup Visa; Critical Skills. Verificar regras de cada Estado-membro.
 
+### 10.8 Tipos de Empregos e Oportunidades Adicionais
+
+Além dos perfis consolidados, o mercado europeu apresenta demanda por novos tipos de emprego em tecnologia e biotecnologia:
+
+| Área | Tipos de emprego | Nichos / Indústrias | Rota de visto sugerida |
+|---|---|---|---|
+| Dev/Engenharia | DevOps / SRE; DevSecOps / Cybersecurity; QA Automation; Data Engineer; Product Manager; Tech Lead; Engenheiro de Plataforma | SaaS, Fintech, Segurança, HealthTech | Blue Card / DN |
+| BioTech | Técnico de Biotecnologia / Bioanalista; Assistente de Pesquisa; Analista de Qualidade (QC); Bioinformático | Laboratórios, CROs, I&D farmacêutica | Blue Card / Work / Researcher |
+
+#### Oportunidades por nicho
+
+1. **Fintech / RegTech:** vagas de DevOps e DevSecOps (Bélgica, Países Baixos, Irlanda).
+2. **HealthTech:** vagas de Product Manager, QA e Dev para startups de saúde (Espanha, Portugal, Alemanha, Países Baixos).
+3. **Biomanufatura:** vagas de DevOps para bioprocessos e automação de laboratório (Alemanha, França, Bélgica, Países Baixos).
+4. **SaaS europeia:** vagas de Engenharia de Plataforma e DevOps (Países Baixos, Alemanha, França).
+
+### 10.9 Detalhes de Salários por Tipo de Vaga (Júnior/Sênior)
+
+| País | Dev (J–S) | DevOps (J–S) | Cybersecurity | QA | Data Engineer | Data Scientist/ML | Product Manager | BioTech (J–S) |
+|---|---|---|---|---|---|---|---|---|
+| Portugal 🇵🇹 | 1.200–3.500 | 1.500–3.000 | 1.500–3.500 | 1.200–2.500 | 1.500–3.000 | 1.500–3.000 | 1.800–3.500 | 1.200–2.500 |
+| Espanha 🇪🇸 | 1.500–3.500 | 1.800–3.500 | 1.800–3.500 | 1.500–2.800 | 1.800–3.500 | 1.800–3.500 | 2.000–3.800 | 1.500–2.800 |
+| Países Baixos 🇳🇱 | 2.500–5.000 | 3.000–5.000 | 3.000–5.000 | 2.500–4.000 | 3.000–5.000 | 3.000–5.000 | 3.500–6.000 | 2.500–4.500 |
+| Alemanha 🇩🇪 | 2.500–6.000 | 3.000–6.000 | 3.000–6.000 | 2.500–5.000 | 3.000–6.000 | 3.500–6.500 | 4.000–7.000 | 3.000–5.000 |
+| Irlanda 🇮🇪 | 2.500–5.500 | 3.000–5.500 | 3.000–5.500 | 2.500–4.500 | 3.000–5.500 | 3.500–6.000 | 3.500–6.000 | 2.500–4.500 |
+| França 🇫🇷 | 1.500–4.000 | 2.000–4.000 | 2.000–4.000 | 1.800–3.500 | 2.000–4.000 | 2.500–4.500 | 2.500–5.000 | 1.800–3.500 |
+| Áustria 🇦🇹 | 2.000–5.000 | 2.500–5.000 | 2.500–5.000 | 2.000–4.000 | 2.500–5.000 | 2.500–5.500 | 3.000–5.500 | 2.000–4.000 |
+| Bélgica 🇧🇪 | 2.000–4.500 | 2.500–4.500 | 2.500–4.500 | 2.000–3.800 | 2.500–4.500 | 2.500–4.500 | 3.000–5.500 | 2.500–4.000 |
+| Finlândia 🇫🇮 | 2.000–4.500 | 2.500–4.500 | 2.500–4.500 | 2.000–3.500 | 2.500–4.500 | 2.500–4.500 | 3.000–5.000 | 2.000–3.800 |
+
+### 10.10 Países e Nichos Complementares
+
+- **Bélgica 🇧🇪:** Work permit (lista CBE) / Blue Card; hubs Bruxelas (fintech/regtech) e Leuven (tecnologia/educação); renda Dev ~€2.000–4.500/mês; residência permanente ~5 anos.
+- **Finlândia 🇫🇮:** Work permit (via empregador); hub Helsinki; renda Dev ~€2.200/mês (ref.); residência permanente ~4 anos.
+- **Nicho — Empresas portuguesas com sede no Brasil:** vagas com patrocínio em Portugal para atuação europeia (via DN/D7); modelo de aceleração.
+
+### 10.11 Conduta Recomendada — Negociação, Entrevistas Técnicas, NIF/Benefício Fiscal
+
+1. **Negociação salarial:** base em Glassdoor, StepStone, EuroJobs, LinkedIn Salary; negociar benefícios (stock, home office, plano de saúde, bônus); cláusula de visto; pacote total (salário + benefícios).
+2. **Preparação para entrevista técnica:** LeetCode (Easy/Medium/Hard), system design, take-home; portfólio; inglês intermediário/avançado; para vagas BioTech: validação de experiência com dados biológicos/genômica.
+3. **Abrir NIF / benefício fiscal:**
+   - **Portugal:** NIF, NISS, definição de residência fiscal (residente/não residente), contratar fiscal representative se a empresa não tem presença em Portugal.
+   - **Espanha:** NIF/BEIN, padrón, residência fiscal.
+4. **Dupla tributação:** Brasil–Portugal e Brasil–Espanha (tratados; isenções para trabalho remoto/renda).
+
+### 10.12 Custos de Vida por Cidade e Residência Fiscal
+
+| Cidade | País | Custo de vida (ref., €/mês) |
+|---|---|---|
+| Lisboa 🇵🇹 | Portugal | 1.200–1.800 |
+| Porto 🇵🇹 | Portugal | 900–1.300 |
+| Madrid 🇪🇸 | Espanha | 1.200–1.600 |
+| Barcelona 🇪🇸 | Espanha | 1.400–1.900 |
+| Berlim 🇩🇪 | Alemanha | 1.300–1.900 |
+| Munique 🇩🇪 | Alemanha | 1.700–2.300 |
+| Amsterdão 🇳🇱 | Países Baixos | 1.800–2.500 |
+| Dublin 🇮🇪 | Irlanda | 1.800–2.400 |
+| Paris 🇫🇷 | França | 1.900–2.600 |
+| Bruxelas 🇧🇪 | Bélgica | 1.700–2.300 |
+| Helsínquia 🇫🇮 | Finlândia | 1.500–2.000 |
+
+Residência fiscal: Portugal (residente/não residente, regime NHR encerrado para novos), Espanha (residente fiscal).
+
 ---
 
 ## 11. Conclusão
