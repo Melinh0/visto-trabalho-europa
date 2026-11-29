@@ -477,6 +477,49 @@ A **Autorização Europeia de Viagem (ETIAS)** está prevista para entrar em vig
 5. Preparar documentos e aguardar aprovação.
 6. Chegar ao país, abrir NIF/benefício fiscal (PT), etc.
 
+### 10.5 Oportunidades Reais de Emprego com Visto — Perfil Ciência da Computação + Biotecnologia
+
+A **dupla formação** (Ciência da Computação + Biotecnologia) abre caminho para um dos nichos mais cobiçados da Europa: **Saúde Tech e Bioinformática**. Com esse tipo de perfil, o profissional une capacidade de engenharia de software/data com base biológica — um perfil raro e strategicamente valorizado.
+
+#### 10.5.1 Tipos de emprego disponíveis
+
+| Área de atuação | Tipos de emprego | Indústrias-alvo | Renda (ref., bruto/mês) |
+|---|---|---|---|
+| Bioinformática / Genômica | Desenvolvedor de software para pesquisa biológica; Data scientist (genômica/sequenciamento); Analista de dados biomédicos | Biotecnologia, farmacêutica, institutos de pesquisa | €2.500–5.000 |
+| HealthTech / IA em saúde | Engenheiro full-stack de software médico; Mobile health; IA diagnóstica; Engenharia de produto digital | Startups de saúde, hospitais, scale-ups | €2.500–6.500 |
+| Biomanufatura / Automação de laboratório | Engenheiro de automação robótica de laboratório; DevOps para bioprocessos | Indústrias farmacêuticas | €3.000–6.000 |
+| IA aplicada à biologia | ML Engineer (deep learning para biologia) | Fundações, Big Pharma | €4.000–7.000 |
+| Regulamentação / qualidade | QA de software / analista de dados regulatórios (IVDR/GCP) | CROs, farmacêuticas | €2.000–4.000 |
+
+#### 10.5.2 Onde se candidatar (canais com patrocínio)
+
+1. **Grandes grupos farmacêuticos europeus** com operações de I&D: Roche, Novartis, Siemens Healthineers, Thermo Fisher Scientific, Danaher (Cytiva), Merck (MSD), AbbVie, Janssen, Novo Nordisk, Biogen, Amgen, GSK, AstraZeneca, Sanofi, Pfizer. Vagas de engenharia/IA com processo interno sponsor (rota de visa correspondente).
+2. **Startups de bioconvergência** nos hubs Lisboa, Porto, Madrid, Barcelona, Amesterdão, Dublin, Cambridge, Oxford. Modelos: aceleração + subsídio de visto via incubadoras/Digital Nomad.
+3. **Institutos de pesquisa europeus** (EMBL — Heidelberg; Francis Crick Institute — Londres; Max Planck; European Molecular Biology Laboratory) — vagas de researcher com exigência técnica.
+4. **CROs e contratantes de ensaios clínicos** — necessidade de data scientists/desenvolvedores.
+
+#### 10.5.3 Rota de visto combinada para o perfil Ciência da Computação + Biotecnologia
+
+- **Saúde Tech / software de saúde:** EU Blue Card (profissões em escassez de TI, renda mínima ~€24.000–48.000/ano) ou rota nacional (PT via D7/DN; ES via DN; NL via HSM; IE via Critical Skills; FR via Passeport Talent).
+- **Biotecnologia:** Blue Card, Work permit ou Researcher; DN para startups.
+- **Casal:** residência de dependente + exercício de trabalho do cônjuge (verificar legislação de cada país).
+
+### 10.6 Roteiro Prático de Condução — Da Candidatura ao Visto
+
+1. Definir a especialidade (bioinformática, IA em saúde, automação de laboratório, dados clínicos).
+2. Fortalecer posicionamento técnico (inglês avançado, Python, cloud, ML/DevOps, bioinformática).
+3. Escolher o hub inicial (PT: Lisboa; ES: Madrid; NL: Amsterdão; DE: Berlim/Munique; IE: Dublin; FR: Paris).
+4. Abrir NIF/benefício fiscal e seguradora de saúde.
+5. Construir rede (LinkedIn, Web Summit, eventos de healthtech/biotecnologia, comunidades locais).
+6. Candidatura com sponsor: EURES, LinkedIn, Nature Jobs, Indeed, Glassdoor, portais das startups.
+7. Formalizar oferta + pedido de visto (Blue Card / Critical Skills / DN / Work).
+8. Documentação e aguardo (2–6 meses).
+9. Chegada, benefício fiscal, residência.
+
+### 10.7 Condições para Casal — Emprego Europeu com Visto Compartilhado
+
+- Rotas que permitem trabalho simultâneo: visto de trabalho para um + residência dependente para o outro; DN/D7; Startup Visa; Critical Skills. Verificar regras de cada Estado-membro.
+
 ---
 
 ## 11. Conclusão
@@ -499,6 +542,47 @@ A **Autorização Europeia de Viagem (ETIAS)** está prevista para entrar em vig
 - [ ] Antecedentes criminais + apostila
 - [ ] Seguro de saúde
 - [ ] Taxas pagas
+
+---
+
+## 13. Apêndice B — Perfil Personalizado da Dupla e Caminhos com Visto
+
+### 13.1 Identificação do perfil
+
+- **Profissional 1:** concluindo **Ciência da Computação** — perfil de Desenvolvedor / Engenheiro de Software.
+- **Profissional 2:** concluindo **Biotecnologia** — perfil de Técnico / Bioanalista / Pesquisador.
+
+### 13.2 Caminho recomendado para a dupla (Ciência da Computação + Biotecnologia)
+
+A convergência entre as duas formações aponta para os seguintes caminhos estratégicos na Europa:
+
+1. **Bioinformática / Saúde Tech:** vagas que exigem código + biologia/genômica/sequenciamento.
+2. **IA aplicada à biologia:** vagas de ML Engineer em pesquisa biomédica/farmacêutica.
+3. **Indústria farmacêutica / Biomanufatura:** engenharia de software, IA e DevOps em I&D.
+
+### 13.3 Onde se candidatar — por tipo de vaga (exemplos reais)
+
+| Tipo de vaga | Países com melhor viabilidade | Plataformas / empresas | Rota de visto |
+|---|---|---|---|
+| Dev / Engenharia de Software (Saúde Tech / healthtech) | PT, ES, NL, DE, IE, FR | Startups de saúde, scale-ups; LinkedIn, EURES, Glassdoor, Nature Jobs | Blue Card / DN |
+| Bioinformática / Data Science em genômica | DE, NL, FR, CH, SE, PT, ES | Empresas biotech (Siemens Healthineers, Roche, Thermo Fisher Scientific, Danaher/Cytiva), EMBL, Francis Crick Institute | Blue Card / Work / Researcher |
+| IA em saúde | DE, NL, FR, IE, UK | DeepMind, Insilico Medicine, BenevolentAI, startups europeias | Blue Card / Critical Skills / UK Skilled Worker |
+| Biomanufatura / Automação de laboratório | DE, FR, BE, NL, CH | Big Pharma (I&D) | Blue Card / Work |
+
+### 13.4 Passos práticos para a dupla conseguir emprego com visto
+
+1. Escolher rota única para ambos (ex.: **Portugal** — DN/D7 + residência dependente; ou **Alemanha** — Blue Card + dependente).
+2. Pesquisar vagas com palavras-chave: *bioinformatics, computational biology, health informatics, digital health, clinical data, genomics, machine learning biopharma, bio-IA*.
+3. Candidatar-se diretamente a empresas (lista da Seção 10.5.2) via e-mail/LinkedIn; vagas sem sponsor via Digital Nomad Visa (renda remota) como ponte.
+4. Documentação comum: diplomas (ENIC-NARIC nos dois países), apostila, antecedentes, seguro, custos de estadia.
+
+### 13.5 Checklist específico para o perfil da dupla
+
+- [ ] Diploma de Ciência da Computação + diploma de Biotecnologia.
+- [ ] Reconhecimento ENIC-NARIC nos países de destino (ambos).
+- [ ] Inglês avançado (IEL/TOEFL/IELTS) — essencial para vagas com visto.
+- [ ] Portfólio / projetos de código + biologia (ex.: análise de dados genômicos).
+- [ ] Certificações técnicas (cloud, ML/DevOps) conforme rota escolhida.
 
 ---
 

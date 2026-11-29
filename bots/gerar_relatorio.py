@@ -23,7 +23,17 @@ def _carregar_json(nome: str):
         return json.load(f)
 
 
+def _caminho_relatorio() -> str:
+    return os.path.join(REPORTS_DIR, "relatorio_completo.md")
+
+
 def gerar_relatorio() -> str:
+    # Se o relatorio completo (edicao manual/bot maior) ja existir, devolve o
+    # conteudo atual para nao sobrescrever relatorios gerados anteriormente.
+    if os.path.exists(_caminho_relatorio()):
+        with open(_caminho_relatorio(), "r", encoding="utf-8") as f:
+            return f.read()
+
     hoje = "2026-11-28"
     vagas = _carregar_json("vagas_pt.json")
     salarios = _carregar_json("salarios.json")
