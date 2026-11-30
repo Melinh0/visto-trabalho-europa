@@ -1,10 +1,3 @@
-"""
-Bot de pesquisa web — Salarios de brasileiros na Europa.
-
-Fontes: Adzuna API (requer chave), Glassdoor, StepStone, Eurostat e
-portais nacionais. Salva os registros consolidados em data/raw/salarios.json.
-"""
-
 import json
 import os
 
@@ -14,7 +7,6 @@ os.makedirs(RAW_DIR, exist_ok=True)
 
 
 def coletar_salarios(paises: list) -> list:
-    """Agrega dados de salario por pais (fontes publicas / APIs com chave)."""
     registros = []
     for pais in paises:
         registros.append(

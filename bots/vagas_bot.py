@@ -1,13 +1,3 @@
-"""
-Bot de pesquisa web — Coleta de vagas de emprego na Europa.
-
-Fonte principal: EURES — Portal Europeu de Mobilidade Laboral
-(https://ec.europa.eu/eures)
-
-Fonte complementar (opcional): EuroJobs, LinkedIn, Glassdoor, StepStone,
-Indeed e portais nacionais de empregos.
-"""
-
 import json
 import os
 import time
@@ -45,7 +35,6 @@ def _salvar(nome: str, dados: list) -> str:
 
 
 def coletar_vagas(pais: str, max_results: int = 25) -> list:
-    """Coleta vagas do EURES para a regiao/pais informado."""
     vagas = []
     page = 1
     while len(vagas) < max_results and page <= 5:

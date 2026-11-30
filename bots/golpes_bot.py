@@ -1,10 +1,3 @@
-"""
-Bot de verificacao — Golpes em vagas de emprego europeias para brasileiros.
-
-Fornece a lista de red flags de fraude e uma checagem auxiliar de URL,
-para uso pelos outros bots e pelo gerador de relatorio.
-"""
-
 RED_FLAGS = [
     "pagamento de taxa de visto",
     "pagamento antes do contrato",
@@ -16,7 +9,6 @@ RED_FLAGS = [
 
 
 def verificar_url(url: str) -> dict:
-    """Retorna status basico de acessibilidade da URL da empresa."""
     import requests
 
     try:
