@@ -6,6 +6,7 @@ import golpes_bot
 import impostos_bot
 import perfis_bot
 import plataformas_bot
+import portais_html_bot
 import salarios_bot
 import vagas_bot
 import vistos_bot
@@ -17,7 +18,7 @@ def executar() -> None:
     print("PIPELINE DE COLETA E GERACAO DE RELATORIO")
     print("=" * 68)
 
-    print("\n[1/9] Coletando dados oficiais do Eurostat (API)...")
+    print("\n[1/10] Coletando dados oficiais do Eurostat (API)...")
     try:
         eurostat_bot.coletar_tudo()
     except Exception as e:
@@ -25,27 +26,33 @@ def executar() -> None:
 
     time.sleep(1)
 
-    print("\n[2/9] Coletando vagas reais em APIs publicas de emprego...")
+    print("\n[2/10] Coletando vagas reais em APIs publicas de emprego...")
     fontes_online_bot.coletar_vagas_online()
 
-    print("\n[3/9] Coletando base curada de vagas...")
+    print("\n[3/10] Coletando vagas reais em portais HTML (DE, BE, PT, ES)...")
+    try:
+        portais_html_bot.coletar_portais_html()
+    except Exception as e:
+        print(f"   [aviso] falha no scraping HTML: {e}")
+
+    print("\n[4/10] Coletando base curada de vagas...")
     vagas_bot.coletar_todos()
 
-    print("\n[4/9] Coletando rotas de visto...")
+    print("\n[5/10] Coletando rotas de visto...")
     vistos_bot.coletar_vistos()
 
-    print("\n[5/9] Coletando salarios de referencia e faixas setoriais...")
+    print("\n[6/10] Coletando salarios de referencia e faixas setoriais...")
     salarios_bot.coletar_salarios()
     salarios_bot.coletar_faixas()
 
-    print("\n[6/9] Coletando tributacao comparada...")
+    print("\n[7/10] Coletando tributacao comparada...")
     impostos_bot.coletar_impostos()
 
-    print("\n[7/9] Coletando plataformas e palavras-chave...")
+    print("\n[8/10] Coletando plataformas e palavras-chave...")
     plataformas_bot.coletar_plataformas()
     plataformas_bot.coletar_palavras_chave()
 
-    print("\n[8/9] Coletando perfis, empresas e seguranca...")
+    print("\n[9/10] Coletando perfis, empresas e seguranca...")
     perfis_bot.coletar_perfis()
     perfis_bot.coletar_empresas()
     perfis_bot.calcular_adequacao_por_pais()
@@ -54,7 +61,7 @@ def executar() -> None:
 
     time.sleep(1)
 
-    print("\n[9/9] Gerando relatorio (Markdown + DOCX)...")
+    print("\n[10/10] Gerando relatorio (Markdown + DOCX)...")
     resultado = gerar()
 
     print("\n" + "=" * 68)

@@ -113,10 +113,10 @@ def _secao_procedencia(dados: dict) -> str:
     )
 
 
-def _secao_resumo_indicadores(vagas_online, sal_min, taxas, setores, vistos, plataformas, perfis) -> str:
-    paises_vagas = sorted({v.get("pais") for v in vagas_online if v.get("pais")})
+def _secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plataformas, perfis) -> str:
+    paises_vagas = sorted({v.get("pais") for v in vagas_reais if v.get("pais")})
     linhas = [
-        ["Vagas reais coletadas online", f"{len(vagas_online)}", "fontes_online_bot.py"],
+        ["Vagas reais coletadas online", f"{len(vagas_reais)}", "fontes_online_bot.py + portais_html_bot.py"],
         ["Países/regiões com vagas online", f"{len(paises_vagas)} ({', '.join(nome_pais(p) if p != 'Remoto' else 'Remoto (global)' for p in paises_vagas)})", "fontes_online_bot.py"],
         ["Salários mínimos oficiais", f"{len(sal_min)} países", "eurostat_bot.py (earn_mw_cur)"],
         ["Taxas de imposto oficiais", f"{len(taxas)} países", "eurostat_bot.py (earn_nt_taxrate)"],
@@ -191,9 +191,19 @@ def _secao_setores(setores) -> str:
     )
 
 
-def _secao_vagas_online(vagas_online) -> str:
+def _secao_vagas_online(vagas_reais) -> str:
+    def _data_ord(v: dict) -> str:
+        d = v.get("publicacao", "")
+        if not d:
+            return "0000"
+        if "/" in d:
+            dia, mes, ano = d.split("/")
+            return f"{ano}{mes}{dia}"
+        return d.replace("-", "")
+
+    ordenadas = sorted(vagas_reais, key=_data_ord, reverse=True)
     linhas = []
-    for v in vagas_online:
+    for v in ordenadas:
         empresa = v.get("empresa", "")
         salario = ""
         if v.get("salario_min_usd") and v.get("salario_max_usd"):
@@ -222,9 +232,9 @@ def _secao_vagas_online(vagas_online) -> str:
     )
 
 
-def _secao_votos_por_pais(vagas_online) -> str:
+def _secao_votos_por_pais(vagas_reais) -> str:
     cont = {}
-    for v in vagas_online:
+    for v in vagas_reais:
         cont[v.get("pais", "?")] = cont.get(v.get("pais", "?"), 0) + 1
     linhas = [
         [nome_pais(p) if p != "Remoto" else "Remoto (global)", qtd]
@@ -258,7 +268,7 @@ def _secao_vistos(vistos) -> str:
     )
 
 
-def _secao_perfil(perfil_nome: str, perfis, vagas_online, setores, num_capitulo: int = 3) -> str:
+def _secao_perfil(perfil_nome: str, perfis, vagas_reais, setores, num_capitulo: int = 3) -> str:
     p = next((x for x in perfis if x.get("perfil") == perfil_nome), None)
     if not p:
         return f"_Perfil {perfil_nome} não encontrado nos dados coletados._"
@@ -271,7 +281,7 @@ def _secao_perfil(perfil_nome: str, perfis, vagas_online, setores, num_capitulo:
     linhas_cert = [[c] for c in p.get("certificacoes_recomendadas", [])]
     bloco_cert = _tabela(["Certificação"], linhas_cert)
 
-    vagas_perfil = [v for v in vagas_online if v.get("perfil") == perfil_nome]
+    vagas_perfil = [v for v in vagas_reais if v.get("perfil") == perfil_nome]
     por_pais = {}
     for v in vagas_perfil:
         por_pais.setdefault(v.get("pais"), 0)
@@ -373,6 +383,7 @@ def _secao_golpes(red_flags, checks) -> str:
 def gerar_markdown() -> str:
     vagas_curadas = carregar_json("vagas_consolidadas.json")
     vagas_online = carregar_json("vagas_online.json")
+    vagas_html = carregar_json("vagas_portais_html.json")
     sal_min = carregar_json("eurostat_salarios_minimos.json")
     taxas = carregar_json("eurostat_taxas.json")
     setores = carregar_json("eurostat_setores.json")
@@ -387,8 +398,22 @@ def gerar_markdown() -> str:
     red_flags = carregar_json("red_flags.json")
     checks = carregar_json("verificacoes_recomendadas.json")
 
+    vagas_reais = []
+    for v in vagas_html:
+        vagas_reais.append({**v, "categoria": "portal nacional"})
+    for v in vagas_online:
+        vagas_reais.append({**v, "categoria": "API pública"})
+
+    contagem_fontes = {}
+    for v in vagas_reais:
+        contagem_fontes[v.get("fonte", "?")] = contagem_fontes.get(v.get("fonte", "?"), 0) + 1
+    contagem_paises = {}
+    for v in vagas_reais:
+        contagem_paises[v.get("pais", "?")] = contagem_paises.get(v.get("pais", "?"), 0) + 1
+
     dados_procedencia = {
-        "Vagas (coleta online)": vagas_online,
+        "Vagas (APIs públicas)": vagas_online,
+    "Vagas (portais HTML)": vagas_html,
         "Salários mínimos (Eurostat)": sal_min,
         "Taxas efetivas (Eurostat)": taxas,
         "Salários setoriais (Eurostat)": setores,
@@ -454,7 +479,7 @@ A distinção entre dado **coletado online** e **base curada** está explícita 
 
 ### 1.3 Dados coletados e origem
 
-{_secao_resumo_indicadores(vagas_online, sal_min, taxas, setores, vistos, plataformas, perfis)}
+{_secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plataformas, perfis)}
 
 ### 1.4 Fontes primárias
 
@@ -475,19 +500,27 @@ A tabela abaixo detalha a origem de cada base utilizada, separando registros **c
 
 ### 2.1 Fontes online efetivamente consultadas
 
-| Fonte | Endpoint | Situação |
+| Fonte | Endpoint | Vagas obtidas |
 |---|---|---|
-| Eurostat | https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ | Ativa — dados de 2026 |
-| Arbetsförmedlingen (JobSearch) | https://jobsearch.api.jobtechdev.se/search | Ativa — vagas da Suécia |
-| Remote OK | https://remoteok.com/api | Ativa — vagas remotas globais |
-| Jobicy | https://jobicy.com/api/v2/remote-jobs | Ativa — vagas remotas europeias |
-| Arbeitnow | https://api.arbeitnow.com/api/job-openings | Indisponível no ambiente de execução (falha de rede) |
+| Eurostat (API oficial UE) | `ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/` | Dados oficiais de 2025/2026 |
+| StepStone Alemanha | `https://www.stepstone.de/jobs/` | {contagem_fontes.get('StepStone (stepstone.de)', 0)} |
+| StepStone Bélgica | `https://www.stepstone.be/jobs/` | {contagem_fontes.get('StepStone (stepstone.be)', 0)} |
+| ITJobs Portugal | `https://www.itjobs.pt/emprego/` | {contagem_fontes.get('ITJobs.pt', 0)} |
+| Ticjob Espanha | `https://ticjob.es/esp/ofertas-trabajo-it/` | {contagem_fontes.get('Ticjob.es', 0)} |
+| Arbetsförmedlingen (JobSearch) | `https://jobsearch.api.jobtechdev.se/search` | {contagem_fontes.get('Arbetsförmedlingen (JobSearch API)', 0)} |
+| Remote OK | `https://remoteok.com/api` | {contagem_fontes.get('Remote OK', 0)} |
+| Jobicy | `https://jobicy.com/api/v2/remote-jobs` | {contagem_fontes.get('Jobicy', 0)} |
+| Arbeitnow | `https://api.arbeitnow.com/api/job-openings` | Indisponível no ambiente de execução (falha de rede) |
+
+**Total de vagas reais coletadas: {len(vagas_reais)}**
 
 ### 2.2 Limitações declaradas
 
-1. A API do EURES (`ec.europa.eu/eures`) retornou HTTP 404 nesta execução, razão pela qual as vagas de Portugal, Espanha, Países Baixos e demais países permanecem na base curada.
+1. A API do EURES (`ec.europa.eu/eures`) retornou HTTP 404 nesta execução, sem endpoint alternativo acessível. Para Portugal e Espanha, a cobertura real foi obtida por *scraping* do ITJobs.pt e do Ticjob.es.
 2. Indeed e Adzuna bloqueiam requisições automatizadas (HTTP 401/403), razão pela qual não foram utilizados como fonte.
 3. O dataset de salários setoriais do Eurostat (`earn_ses_pub2n`) tem como ano de referência mais recente **2022**, último levantamento publicado do *Structure of Earnings Survey*.
+4. Para Países Baixos, França, Itália e países nórdicos fora da Suécia, não foi identificada fonte pública acessível sem chave de API; as vagas permanecem na base curada do item 9.3.
+5. Aproximadamente 2% dos registros de vagas obtidos por *scraping* não expõem o nome da empresa na página de listagem, e 5% não expõem a cidade.
 
 ---
 
@@ -529,19 +562,19 @@ A **Autorização Europeia de Viagem (ETIAS)**, prevista para vigorar em 2026, s
 
 ## 5. PERFIL PROFISSIONAL: CIÊNCIA DA COMPUTAÇÃO
 
-{_secao_perfil("Ciencia da Computacao", perfis, vagas_online, setores, num_capitulo=5)}
+{_secao_perfil("Ciencia da Computacao", perfis, vagas_reais, setores, num_capitulo=5)}
 
 ---
 
 ## 6. PERFIL PROFISSIONAL: BIOTECNOLOGIA
 
-{_secao_perfil("Biotecnologia", perfis, vagas_online, setores, num_capitulo=6)}
+{_secao_perfil("Biotecnologia", perfis, vagas_reais, setores, num_capitulo=6)}
 
 ---
 
 ## 7. PERFIL HÍBRIDO: INTERSECÇÃO DAS DUAS FORMAÇÕES
 
-{_secao_perfil("Interseccao", perfis, vagas_online, setores, num_capitulo=7)}
+{_secao_perfil("Interseccao", perfis, vagas_reais, setores, num_capitulo=7)}
 
 ---
 
@@ -557,11 +590,11 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 
 ### 9.1 Distribuição por país
 
-{_secao_votos_por_pais(vagas_online)}
+{_secao_votos_por_pais(vagas_reais)}
 
 ### 9.2 Vagas coletadas online (com fonte e data de publicação)
 
-{_secao_vagas_online(vagas_online)}
+{_secao_vagas_online(vagas_reais)}
 
 ### 9.3 Base curada — vagas de referência por país
 

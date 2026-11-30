@@ -45,20 +45,32 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 
 ## 🌐 Fontes Online Reais
 
-| Fonte | Endpoint | Dados obtidos |
+| Fonte | Tipo | Dados obtidos |
 |---|---|---|
-| **Eurostat** (API oficial UE) | `ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/` | Salários mínimos nacionais (`earn_mw_cur`, até 2026-S2), taxas efetivas de IR (`earn_nt_taxrate`, até 2025), salários medianos por setor NACE (`earn_ses_pub2n`, 2022) |
-| **Arbetsförmedlingen** (agência pública sueca) | `jobsearch.api.jobtechdev.se/search` | Vagas reais da Suécia com empresa, cidade, data de publicação e ocupação classificada |
-| **Remote OK** | `remoteok.com/api` | Vagas remotas globais com faixa salarial em USD e tags |
-| **Jobicy** | `jobicy.com/api/v2/remote-jobs` | Vagas remotas com cobertura europeia |
-| **Arbeitnow** | `api.arbeitnow.com/api/job-openings` | Vagas na Alemanha (indisponível em alguns ambientes de rede) |
+| **Eurostat** (API oficial UE) | API JSON | Salários mínimos nacionais (`earn_mw_cur`, até 2026-S2), taxas efetivas de IR (`earn_nt_taxrate`, até 2025), salários medianos por setor NACE (`earn_ses_pub2n`, 2022) |
+| **StepStone Alemanha** | Scraping HTML | ~700 vagas reais com cargo, empresa, cidade e resumo |
+| **ITJobs.pt** | Scraping HTML | ~160 vagas reais de TI em Portugal, com empresa, cidade, modalidade e data |
+| **StepStone Bélgica** | Scraping HTML | ~75 vagas reais com cargo, empresa e cidade |
+| **Ticjob.es** | Scraping HTML | ~65 vagas reais de TI na Espanha, com empresa, região e data |
+| **Arbetsförmedlingen** (agência pública sueca) | API JSON | ~92 vagas reais da Suécia com ocupação classificada |
+| **Remote OK** | API JSON | 100 vagas remotas globais com faixa salarial em USD |
+| **Jobicy** | API JSON | Vagas remotas europeias (Alemanha, França, Irlanda) |
+| **Arbeitnow** | API JSON | Vagas na Alemanha (indisponível em alguns ambientes de rede) |
 
-## 🤖 Os 10 Bots
+**Total: mais de 1.200 vagas reais coletadas por execução, cobrindo 8 países/regiões.**
+
+### Fontes descartadas por bloqueio
+
+- **EURES** — API retorna HTTP 404 (sem endpoint alternativo acessível)
+- **Indeed, Adzuna, Jooble, NationaleVacaturebank, Monsterboard** — bloqueiam requisições automatizadas (HTTP 401/403)
+
+## 🤖 Os 11 Bots
 
 | Bot | Arquivo | O que coleta |
 |---|---|---|
 | Eurostat | `eurostat_bot.py` | Salários mínimos oficiais, taxas efetivas de IR e salários por setor NACE |
-| Vagas online | `fontes_online_bot.py` | Vagas reais de 4 APIs públicas, com fonte e data de publicação |
+| Vagas APIs | `fontes_online_bot.py` | Vagas reais de Arbetsförmedlingen, Remote OK, Jobicy e Arbeitnow |
+| **Vagas portais HTML** | **`portais_html_bot.py`** | **~1.000 vagas reais de StepStone DE/BE, ITJobs.pt e Ticjob.es** |
 | Vagas (curada) | `vagas_bot.py` | Base de referência por país e empresa |
 | Vistos | `vistos_bot.py` | 26 rotas de visto com renda mínima, taxa, prazo e patrocínio |
 | Salários | `salarios_bot.py` | Médias setoriais de referência e 12 faixas por cargo |
