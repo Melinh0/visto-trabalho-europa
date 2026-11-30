@@ -1,0 +1,32 @@
+[
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "AT",
+    "cargo": "Software Engineer",
+    "empresa": "Bitmovin",
+    "cidade": "Viena",
+    "area": "Backend",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "AT",
+    "cargo": "Laboratory Analyst (Biotechnology)",
+    "empresa": "Boehringer Ingelheim",
+    "cidade": "Viena",
+    "area": "Laboratorio",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "AT",
+    "cargo": "Cloud Engineer",
+    "empresa": "Dynatrace",
+    "cidade": "Linz",
+    "area": "Infraestrutura",
+    "modalidade": "remoto",
+    "perfil": "Ciencia da Computacao"
+  }
+]

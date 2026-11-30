@@ -1,0 +1,22 @@
+[
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "DK",
+    "cargo": "Software Engineer",
+    "empresa": "Lunar",
+    "cidade": "Copenhague",
+    "area": "Backend",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "DK",
+    "cargo": "Drug Discovery Data Scientist",
+    "empresa": "Novo Nordisk",
+    "cidade": "Copenhague",
+    "area": "Dados",
+    "modalidade": "presencial",
+    "perfil": "Interseccao"
+  }
+]

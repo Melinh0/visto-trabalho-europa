@@ -1,0 +1,52 @@
+[
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "ES",
+    "cargo": "Full Stack Developer",
+    "empresa": "Cabify",
+    "cidade": "Madrid",
+    "area": "Backend",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "ES",
+    "cargo": "HealthTech Product Engineer",
+    "empresa": "Sanitas",
+    "cidade": "Madrid",
+    "area": "HealthTech",
+    "modalidade": "presencial",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "ES",
+    "cargo": "QA Automation Engineer",
+    "empresa": "Glovo",
+    "cidade": "Barcelona",
+    "area": "Qualidade",
+    "modalidade": "remoto",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "ES",
+    "cargo": "Bioinformatician",
+    "empresa": "Institut de Recerca Sant Joan de Déu",
+    "cidade": "Barcelona",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "ES",
+    "cargo": "Platform Engineer",
+    "empresa": "Typeform",
+    "cidade": "Barcelona",
+    "area": "Infraestrutura",
+    "modalidade": "remoto",
+    "perfil": "Ciencia da Computacao"
+  }
+]

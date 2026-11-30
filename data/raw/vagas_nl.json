@@ -1,0 +1,52 @@
+[
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "NL",
+    "cargo": "Senior Java Developer",
+    "empresa": "Adyen",
+    "cidade": "Amesterdão",
+    "area": "Backend",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "NL",
+    "cargo": "Bioinformatics Scientist",
+    "empresa": "Leiden University Medical Center",
+    "cidade": "Leiden",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "NL",
+    "cargo": "Engineering Manager",
+    "empresa": "Picnic",
+    "cidade": "Amesterdão",
+    "area": "Gestao",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "NL",
+    "cargo": "MedTech Software Engineer",
+    "empresa": "Philips",
+    "cidade": "Eindhoven",
+    "area": "HealthTech",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "NL",
+    "cargo": "Data Platform Engineer",
+    "empresa": "Booking.com",
+    "cidade": "Amesterdão",
+    "area": "Dados",
+    "modalidade": "remoto",
+    "perfil": "Interseccao"
+  }
+]

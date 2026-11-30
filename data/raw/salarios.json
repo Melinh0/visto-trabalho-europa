@@ -1,0 +1,121 @@
+[
+  {
+    "pais": "PT",
+    "minimo_nacional_eur_mes": 870,
+    "media_ti_eur_mes": 2100,
+    "media_bio_eur_mes": 1800,
+    "fonte": "INE Portugal / SalaryExplorer"
+  },
+  {
+    "pais": "ES",
+    "minimo_nacional_eur_mes": 1134,
+    "media_ti_eur_mes": 2400,
+    "media_bio_eur_mes": 2100,
+    "fonte": "INE Espanha / SalaryExplorer"
+  },
+  {
+    "pais": "DE",
+    "minimo_nacional_eur_mes": 1681,
+    "media_ti_eur_mes": 4200,
+    "media_bio_eur_mes": 3800,
+    "fonte": "Destatis / StepStone Gehaltsreport"
+  },
+  {
+    "pais": "NL",
+    "minimo_nacional_eur_mes": 2201,
+    "media_ti_eur_mes": 3400,
+    "media_bio_eur_mes": 3000,
+    "fonte": "CBS Netherlands / Arbeidsmarkt"
+  },
+  {
+    "pais": "IE",
+    "minimo_nacional_eur_mes": 2400,
+    "media_ti_eur_mes": 3900,
+    "media_bio_eur_mes": 3400,
+    "fonte": "CSO Ireland"
+  },
+  {
+    "pais": "FR",
+    "minimo_nacional_eur_mes": 1801,
+    "media_ti_eur_mes": 2900,
+    "media_bio_eur_mes": 2600,
+    "fonte": "INSEE França"
+  },
+  {
+    "pais": "SE",
+    "minimo_nacional_eur_mes": 2200,
+    "media_ti_eur_mes": 3400,
+    "media_bio_eur_mes": 3100,
+    "fonte": "SCB Suécia"
+  },
+  {
+    "pais": "DK",
+    "minimo_nacional_eur_mes": 2400,
+    "media_ti_eur_mes": 4300,
+    "media_bio_eur_mes": 3900,
+    "fonte": "Danmarks Statistik"
+  },
+  {
+    "pais": "AT",
+    "minimo_nacional_eur_mes": 1600,
+    "media_ti_eur_mes": 3200,
+    "media_bio_eur_mes": 2900,
+    "fonte": "Statistik Austria"
+  },
+  {
+    "pais": "BE",
+    "minimo_nacional_eur_mes": 2029,
+    "media_ti_eur_mes": 3100,
+    "media_bio_eur_mes": 2800,
+    "fonte": "Statbel Bélgica"
+  },
+  {
+    "pais": "FI",
+    "minimo_nacional_eur_mes": 1600,
+    "media_ti_eur_mes": 2900,
+    "media_bio_eur_mes": 2600,
+    "fonte": "Tilastokeskus Finlândia"
+  },
+  {
+    "pais": "IT",
+    "minimo_nacional_eur_mes": 1300,
+    "media_ti_eur_mes": 2300,
+    "media_bio_eur_mes": 2100,
+    "fonte": "ISTAT Itália"
+  },
+  {
+    "pais": "GR",
+    "minimo_nacional_eur_mes": 830,
+    "media_ti_eur_mes": 1600,
+    "media_bio_eur_mes": 1500,
+    "fonte": "ELSTAT Grécia"
+  },
+  {
+    "pais": "HR",
+    "minimo_nacional_eur_mes": 700,
+    "media_ti_eur_mes": 1500,
+    "media_bio_eur_mes": 1400,
+    "fonte": "DZS Croácia"
+  },
+  {
+    "pais": "EE",
+    "minimo_nacional_eur_mes": 840,
+    "media_ti_eur_mes": 2300,
+    "media_bio_eur_mes": 2100,
+    "fonte": "Statistikaamet Estônia"
+  },
+  {
+    "pais": "LV",
+    "minimo_nacional_eur_mes": 700,
+    "media_ti_eur_mes": 1500,
+    "media_bio_eur_mes": 1400,
+    "fonte": "CSB Letônia"
+  },
+  {
+    "pais": "LT",
+    "minimo_nacional_eur_mes": 730,
+    "media_ti_eur_mes": 1400,
+    "media_bio_eur_mes": 1300,
+    "fonte": "Statistics Lituânia"
+  }
+]

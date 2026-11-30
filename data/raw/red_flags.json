@@ -1,0 +1,50 @@
+[
+  {
+    "fonte": "curated fraud database",
+    "sinal": "Pagamento de taxa de visto solicitado por agência não oficial",
+    "severidade": "alta",
+    "acao": "Nunca pagar; vistos são pagos diretamente aos consulados"
+  },
+  {
+    "fonte": "curated fraud database",
+    "sinal": "Solicitação de pagamento antes da assinatura do contrato",
+    "severidade": "alta",
+    "acao": "Interromper o processo imediatamente"
+  },
+  {
+    "fonte": "curated fraud database",
+    "sinal": "Contato inicial apenas por WhatsApp ou e-mail pessoal",
+    "severidade": "média",
+    "acao": "Exigir canal corporativo e contrato formal"
+  },
+  {
+    "fonte": "curated fraud database",
+    "sinal": "Salário muito acima da média de mercado sem justificativa",
+    "severidade": "alta",
+    "acao": "Verificar a empresa em fontes oficiais"
+  },
+  {
+    "fonte": "curated fraud database",
+    "sinal": "Empresa sem endereço físico ou sem registro no país",
+    "severidade": "alta",
+    "acao": "Consultar registro nacional/KVK/Companies House"
+  },
+  {
+    "fonte": "curated fraud database",
+    "sinal": "Falso recrutador cobrando 'taxa de processamento'",
+    "severidade": "alta",
+    "acao": "Reportar e bloquear o contato"
+  },
+  {
+    "fonte": "curated fraud database",
+    "sinal": "Oferta sem descrição de cargo nem requisitos técnicos",
+    "severidade": "média",
+    "acao": "Desconfiar e solicitar detalhamento por escrito"
+  },
+  {
+    "fonte": "curated fraud database",
+    "sinal": "Pedido de documentos pessoais (passaporte) por e-mail não seguro",
+    "severidade": "média",
+    "acao": "Não enviar documentos antes de validar a empresa"
+  }
+]

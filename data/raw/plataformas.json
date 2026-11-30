@@ -1,0 +1,116 @@
+[
+  {
+    "nome": "EURES",
+    "url": "https://ec.europa.eu/eures",
+    "tipo": "oficial_ue",
+    "areas": [
+      "TI",
+      "Biotecnologia",
+      "Saude"
+    ],
+    "filtro_visto": true,
+    "observacao": "Portal oficial europeu; vagas elegíveis ao Blue Card"
+  },
+  {
+    "nome": "EuroJobs",
+    "url": "https://eurojobs.eu",
+    "tipo": "privado_ue",
+    "areas": [
+      "TI",
+      "Saude"
+    ],
+    "filtro_visto": false,
+    "observacao": "Foco em vagas qualificadas no continente europeu"
+  },
+  {
+    "nome": "LinkedIn Jobs",
+    "url": "https://linkedin.com/jobs",
+    "tipo": "privado_global",
+    "areas": [
+      "TI",
+      "Biotecnologia",
+      "Saude",
+      "Dados"
+    ],
+    "filtro_visto": true,
+    "observacao": "Maior volume de vagas com 'visa sponsorship'"
+  },
+  {
+    "nome": "Indeed",
+    "url": "https://indeed.com",
+    "tipo": "agregador",
+    "areas": [
+      "TI",
+      "Saude"
+    ],
+    "filtro_visto": false,
+    "observacao": "Agregador com filtro por país e modalidade"
+  },
+  {
+    "nome": "Glassdoor",
+    "url": "https://glassdoor.com",
+    "tipo": "agregador",
+    "areas": [
+      "TI",
+      "Saude"
+    ],
+    "filtro_visto": false,
+    "observacao": "Referência de salários e avaliação de empresas"
+  },
+  {
+    "nome": "StepStone",
+    "url": "https://stepstone.com",
+    "tipo": "privado_de",
+    "areas": [
+      "TI",
+      "Biotecnologia"
+    ],
+    "filtro_visto": true,
+    "observacao": "Muito utilizado na Alemanha e na Áustria"
+  },
+  {
+    "nome": "Nature Jobs",
+    "url": "https://nature.jobs",
+    "tipo": "privado_cientifico",
+    "areas": [
+      "Biotecnologia",
+      "Pesquisa",
+      "Saude"
+    ],
+    "filtro_visto": true,
+    "observacao": "Especializado em ciência e pesquisa"
+  },
+  {
+    "nome": "Adzuna",
+    "url": "https://adzuna.com",
+    "tipo": "agregador",
+    "areas": [
+      "TI",
+      "Saude"
+    ],
+    "filtro_visto": false,
+    "observacao": "Dados de mercado e salários por cargo"
+  },
+  {
+    "nome": "InfoJobs",
+    "url": "https://infojobs.net",
+    "tipo": "privado_es",
+    "areas": [
+      "TI",
+      "Saude"
+    ],
+    "filtro_visto": false,
+    "observacao": "Principal portal de emprego da Espanha"
+  },
+  {
+    "nome": "Arbetsförmedlingen",
+    "url": "https://arbetsformedlingen.se",
+    "tipo": "oficial_se",
+    "areas": [
+      "TI",
+      "Saude"
+    ],
+    "filtro_visto": false,
+    "observacao": "Agência pública de emprego da Suécia"
+  }
+]

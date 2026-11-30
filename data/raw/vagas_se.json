@@ -1,0 +1,32 @@
+[
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "SE",
+    "cargo": "Backend Engineer",
+    "empresa": "Spotify",
+    "cidade": "Estocolmo",
+    "area": "Backend",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "SE",
+    "cargo": "Bioinformatician",
+    "empresa": "SciLifeLab",
+    "cidade": "Uppsala",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "SE",
+    "cargo": "Site Reliability Engineer",
+    "empresa": "Klarna",
+    "cidade": "Estocolmo",
+    "area": "Infraestrutura",
+    "modalidade": "remoto",
+    "perfil": "Ciencia da Computacao"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "BE",
+    "cargo": "RegTech Developer",
+    "empresa": "Epidemic",
+    "cidade": "Bruxelas",
+    "area": "Backend",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "BE",
+    "cargo": "Bioinformatics Data Analyst",
+    "empresa": "KU Leuven",
+    "cidade": "Leuven",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "BE",
+    "cargo": "Data Engineer",
+    "empresa": "NGDATA",
+    "cidade": "Ghent",
+    "area": "Dados",
+    "modalidade": "hibrido",
+    "perfil": "Interseccao"
+  }
+]

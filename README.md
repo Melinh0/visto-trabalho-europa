@@ -1,64 +1,84 @@
-# 🇪🇺🇧🇷 visto-trabalho-europa
+# 🇪🇺🇧🇷 Visto de Trabalho na Europa — Relatório Automatizado
 
-Repositório com **bots de pesquisa web** e **relatório completo** sobre como conseguir visto de trabalho na Europa para brasileiros.
+Repositório com um pipeline de bots de pesquisa web e um relatório formal (ABNT) sobre como brasileiros conseguem visto de trabalho na Europa, com análise separada para as formações de **Ciência da Computação** e **Biotecnologia**.
 
-## 📁 Estrutura
+## 📁 Estrutura do Projeto
 
 ```
 visto-trabalho-europa/
-├── bots/
-│   ├── vagas_bot.py        # Coleta de vagas (EURES, EuroJobs, LinkedIn...)
-│   ├── salarios_bot.py      # Coleta de salarios por pais
-│   ├── golpes_bot.py        # Verificacao de red flags / golpes
-│   ├── gerar_relatorio.py   # Gera o relatorio consolidado
+├── bots/                       # Pipeline de coleta de dados
+│   ├── config.py               # Caminhos, fontes e lista de países-alvo
+│   ├── utils.py                # Helpers de I/O, HTTP e logging
+│   ├── vagas_bot.py            # Coleta de vagas de emprego (EURES + base curada)
+│   ├── vistos_bot.py           # Rotas de visto e requisitos por país
+│   ├── salarios_bot.py         # Salários mínimos nacionais e faixas setoriais
+│   ├── impostos_bot.py         # Tributação comparada
+│   ├── plataformas_bot.py      # Plataformas de emprego e palavras-chave
+│   ├── perfis_bot.py           # Perfis profissionais, empresas-alvo e adequação
+│   ├── golpes_bot.py           # Red flags e verificação de URLs
+│   ├── gerar_relatorio.py      # Sintetiza os dados em Markdown e DOCX
+│   ├── run_all.py              # Orquestra todo o pipeline
 │   └── requirements.txt
-├── relatorio.md            # Relatório em formato Markdown (ABNT)
-├── relatorio.docx          # Relatório em formato Word (DOCX)
-├── reports/
-│   └── relatorio_completo.md   # Relatorio gerado (versão anterior)
-├── data/
-│   └── .gitkeep
+├── data/raw/                   # Dados coletados em JSON (saída dos bots)
+├── reports/                    # Relatórios finais (somente aqui)
+│   ├── relatorio.md            # Relatório em Markdown (estrutura ABNT)
+│   └── relatorio.docx          # Relatório em Word (estrutura ABNT)
 └── README.md
 ```
 
-## 🤖 Como rodar os bots
+## 🚀 Como Executar
 
 ```bash
-cd visto-trabalho-europa
-python -m venv .venv
-source .venv/bin/activate  # Linux/Mac
-.venv\Scripts\activate   # Windows
-pip install -r bots/requirements.txt
-python bots/vagas_bot.py
-python bots/salarios_bot.py
-python bots/golpes_bot.py
-python bots/gerar_relatorio.py
+cd bots
+pip install -r requirements.txt
+python run_all.py
 ```
 
-## 📄 Relatório completo
+O pipeline executa 7 etapas e ao final escreve:
 
-Este repositório contém **dois formatos** de relatório com estrutura formal seguindo as normas da ABNT:
+- `reports/relatorio.md`
+- `reports/relatorio.docx`
 
-### 📋 Formato Markdown (`relatorio.md`)
-Documento completo em Markdown, pronto para visualização no GitHub ou conversão para outros formatos.
+Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o relatório.
 
-### 📄 Formato Word (`relatorio.docx`)
-Documento formatado em Word com estrutura ABNT, pronto para impressão ou compartilhamento.
+## 🤖 Os 8 Bots
 
-### Antigo (`reports/relatorio_completo.md`)
-Versão anterior do relatório, preservada para referência.
+| Bot | Arquivo | O que coleta |
+|---|---|---|
+| Vagas | `vagas_bot.py` | Vagas por país, empresa, cidade, área, modalidade e perfil |
+| Vistos | `vistos_bot.py` | 26 rotas de visto com renda mínima, taxa, prazo e patrocínio |
+| Salários | `salarios_bot.py` | Mínimos nacionais, médias setoriais e faixas por cargo |
+| Impostos | `impostos_bot.py` | IR, contribuição social e regimes especiais |
+| Plataformas | `plataformas_bot.py` | Portais de emprego e termos de busca |
+| Perfis | `perfis_bot.py` | Skills, certificações, empresas-alvo e ranking de adequação |
+| Golpes | `golpes_bot.py` | Sinais de fraude e verificações recomendadas |
+| Gerador | `gerar_relatorio.py` | Consolida tudo nos dois formatos de relatório |
 
-### Conteúdo abordado:
-- Visas de trabalho por país (Digital Nomad, Blue Card, Critical Skills, Work permit)
-- Taxas, requisitos, salários médios e tributação
-- Análise separada para **Ciência da Computação** e **Biotecnologia**
-- Plataformas de emprego e sinais de golpe
-- Custos estimados e cronograma de ação
+## 📄 Estrutura do Relatório
+
+1. Introdução (objeto, metodologia, indicadores coletados, fontes)
+2. Panorama dos Vistos de Trabalho
+3. Perfil Profissional: Ciência da Computação
+4. Perfil Profissional: Biotecnologia
+5. Perfil Híbrido: Intersecção das Duas Formações
+6. Tributação Comparada
+7. Mercado de Trabalho: Vagas Coletadas
+8. Salários e Referências de Mercado
+9. Empresas e Instituições-Alvo
+10. Plataformas de Busca e Palavras-Chave
+11. Segurança: Golpes e Red Flags
+12. Plano de Ação
+13. Referências
+
+## 🌐 Fontes Primárias
+
+| Fonte | URL |
+|---|---|
+| EURES — Portal Europeu de Mobilidade Laboral | https://ec.europa.eu/eures |
+| Eurostat — Estatísticas da UE | https://ec.europa.eu/eurostat |
+| Comissão Europeia — Tributação e Alfândega | https://taxation-customs.ec.europa.eu |
+| Nature Jobs — Vagas científicas | https://nature.jobs |
 
 ## 🎯 Objetivo
 
-Servir de **estudo estratégico** para brasileiros que buscam trabalho na Europa sem nacionalidade europeia, com comparativo de custos, salários e vias de entrada.
-
----
-
-*Fim do repositorio.*
+Servir de estudo estratégico e documentado para brasileiros que buscam trabalho na Europa sem nacionalidade europeia, oferecendo comparativo de vistos, salários, tributos, mercado de trabalho e rotas por perfil profissional.

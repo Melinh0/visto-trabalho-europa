@@ -1,0 +1,22 @@
+[
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "LV",
+    "cargo": "Full Stack Developer",
+    "empresa": "Printful",
+    "cidade": "Riga",
+    "area": "Backend",
+    "modalidade": "remoto",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "LV",
+    "cargo": "Genomics Data Analyst",
+    "empresa": "Latvian Biomedical Research Centre",
+    "cidade": "Riga",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  }
+]

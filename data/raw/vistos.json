@@ -1,0 +1,262 @@
+[
+  {
+    "pais": "PT",
+    "pais_nome": "Portugal",
+    "tipo": "Digital Nomad Visa",
+    "renda_minima_eur_mes": 3280,
+    "taxa_eur": 90,
+    "prazo_meses": "2-4",
+    "residencia_permanente_anos": 5,
+    "exige_patrocinio": false
+  },
+  {
+    "pais": "PT",
+    "pais_nome": "Portugal",
+    "tipo": "D7 (renda passiva)",
+    "renda_minima_eur_ano": 7200,
+    "taxa_eur": 90,
+    "prazo_meses": "2-6",
+    "residencia_permanente_anos": 5,
+    "exige_patrocinio": false
+  },
+  {
+    "pais": "ES",
+    "pais_nome": "Espanha",
+    "tipo": "Digital Nomad Visa",
+    "renda_minima_eur_mes": 2268,
+    "taxa_eur": 90,
+    "prazo_meses": "2-4",
+    "residencia_permanente_anos": 2,
+    "exige_patrocinio": false
+  },
+  {
+    "pais": "ES",
+    "pais_nome": "Espanha",
+    "tipo": "Visto de trabalho (empregador)",
+    "renda_minima_eur_mes": 1134,
+    "taxa_eur": 90,
+    "prazo_meses": "2-4",
+    "residencia_permanente_anos": 5,
+    "exige_patrocinio": true
+  },
+  {
+    "pais": "DE",
+    "pais_nome": "Alemanha",
+    "tipo": "EU Blue Card",
+    "renda_minima_eur_ano": 48000,
+    "taxa_eur": 100,
+    "prazo_meses": "2-3",
+    "residencia_permanente_anos": 5,
+    "exige_patrocinio": true
+  },
+  {
+    "pais": "DE",
+    "pais_nome": "Alemanha",
+    "tipo": "EU Blue Card (escassez TI/saúde/engenharia)",
+    "renda_minima_eur_ano": 24000,
+    "taxa_eur": 100,
+    "prazo_meses": "2-3",
+    "residencia_permanente_anos": 5,
+    "exige_patrocinio": true
+  },
+  {
+    "pais": "DE",
+    "pais_nome": "Alemanha",
+    "tipo": "Visto de trabalho por acordo coletivo",
+    "renda_minima_eur_mes": null,
+    "taxa_eur": 90,
+    "prazo_meses": "2-3",
+    "residencia_permanente_anos": 5,
+    "exige_patrocinio": true
+  },
+  {
+    "pais": "NL",
+    "pais_nome": "Países Baixos",
+    "tipo": "Highly Skilled Migrant (HSM)",
+    "renda_minima_eur_ano": 48071,
+    "taxa_eur": 300,
+    "prazo_meses": "2-4",
+    "residencia_permanente_anos": 5,
+    "exige_patrocinio": true
+  },
+  {
+    "pais": "NL",
+    "pais_nome": "Países Baixos",
+    "tipo": "HSM jovens (<30 anos)",
+    "renda_minima_eur_ano": 35821,
+    "taxa_eur": 300,
+    "prazo_meses": "2-4",
+    "residencia_permanente_anos": 5,
+    "exige_patrocinio": true
+  },
+  {
+    "pais": "NL",
+    "pais_nome": "Países Baixos",
+    "tipo": "Startup Visa",
+    "renda_minima_eur_ano": null,
+    "taxa_eur": 1500,
+    "prazo_meses": "3-6",
+    "residencia_permanente_anos": 5,
+    "exige_patrocinio": true
+  },
+  {
+    "pais": "IE",
+    "pais_nome": "Irlanda",
+    "tipo": "Critical Skills Employment Permit",
+    "renda_minima_eur_ano": 44000,
+    "taxa_eur": 500,
+    "prazo_meses": "2-4",
+    "residencia_permanente_anos": 5,
+    "exige_patrocinio": true
+  },
+  {
+    "pais": "IE",
+    "pais_nome": "Irlanda",
+    "tipo": "General Employment Permit",
+    "renda_minima_eur_ano": 44000,
+    "taxa_eur": 500,
+    "prazo_meses": "3-6",
+    "residencia_permanente_anos": 5,
+    "exige_patrocinio": true
+  },
+  {
+    "pais": "IE",
+    "pais_nome": "Irlanda",
+    "tipo": "Third Level Graduate Visa",
+    "renda_minima_eur_ano": null,
+    "taxa_eur": 300,
+    "prazo_meses": "2-3",
+    "residencia_permanente_anos": 5,
+    "exige_patrocinio": false
+  },
+  {
+    "pais": "FR",
+    "pais_nome": "França",
+    "tipo": "Passeport Talent",
+    "renda_minima_eur_ano": 55000,
+    "taxa_eur": 90,
+    "prazo_meses": "2-3",
+    "residencia_permanente_anos": 5,
+    "exige_patrocinio": true
+  },
+  {
+    "pais": "FR",
+    "pais_nome": "França",
+    "tipo": "Talent Visa (ICT)",
+    "renda_minima_eur_ano": 55000,
+    "taxa_eur": 90,
+    "prazo_meses": "2-3",
+    "residencia_permanente_anos": 5,
+    "exige_patrocinio": true
+  },
+  {
+    "pais": "SE",
+    "pais_nome": "Suécia",
+    "tipo": "Visto de trabalho (empregador)",
+    "renda_minima_eur_mes": 2200,
+    "taxa_eur": 100,
+    "prazo_meses": "3-4",
+    "residencia_permanente_anos": 4,
+    "exige_patrocinio": true
+  },
+  {
+    "pais": "DK",
+    "pais_nome": "Dinamarca",
+    "tipo": "Visto de trabalho (lista positiva)",
+    "renda_minima_eur_ano": 59000,
+    "taxa_eur": 100,
+    "prazo_meses": "3-6",
+    "residencia_permanente_anos": 3,
+    "exige_patrocinio": true
+  },
+  {
+    "pais": "GR",
+    "pais_nome": "Grécia",
+    "tipo": "Digital Nomad Visa",
+    "renda_minima_eur_mes": 3000,
+    "taxa_eur": 90,
+    "prazo_meses": "2-3",
+    "residencia_permanente_anos": 7,
+    "exige_patrocinio": false
+  },
+  {
+    "pais": "HR",
+    "pais_nome": "Croácia",
+    "tipo": "Digital Nomad Visa",
+    "renda_minima_eur_mes": 2300,
+    "taxa_eur": 90,
+    "prazo_meses": "2-3",
+    "residencia_permanente_anos": 5,
+    "exige_patrocinio": false
+  },
+  {
+    "pais": "EE",
+    "pais_nome": "Estônia",
+    "tipo": "Digital Nomad Visa",
+    "renda_minima_eur_mes": 2000,
+    "taxa_eur": 80,
+    "prazo_meses": "2-3",
+    "residencia_permanente_anos": 5,
+    "exige_patrocinio": false
+  },
+  {
+    "pais": "AT",
+    "pais_nome": "Áustria",
+    "tipo": "EU Blue Card",
+    "renda_minima_eur_ano": 48000,
+    "taxa_eur": 100,
+    "prazo_meses": "2-3",
+    "residencia_permanente_anos": 5,
+    "exige_patrocinio": true
+  },
+  {
+    "pais": "BE",
+    "pais_nome": "Bélgica",
+    "tipo": "Work Permit A (salário qualificado)",
+    "renda_minima_eur_ano": 48000,
+    "taxa_eur": 100,
+    "prazo_meses": "3-4",
+    "residencia_permanente_anos": 5,
+    "exige_patrocinio": true
+  },
+  {
+    "pais": "FI",
+    "pais_nome": "Finlândia",
+    "tipo": "Visto de trabalho (empregador)",
+    "renda_minima_eur_mes": 2200,
+    "taxa_eur": 100,
+    "prazo_meses": "3-4",
+    "residencia_permanente_anos": 4,
+    "exige_patrocinio": true
+  },
+  {
+    "pais": "IT",
+    "pais_nome": "Itália",
+    "tipo": "Visto de trabalho (quotas)",
+    "renda_minima_eur_ano": 25000,
+    "taxa_eur": 90,
+    "prazo_meses": "4-6",
+    "residencia_permanente_anos": 5,
+    "exige_patrocinio": true
+  },
+  {
+    "pais": "LV",
+    "pais_nome": "Letônia",
+    "tipo": "Digital Nomad Visa",
+    "renda_minima_eur_mes": 2000,
+    "taxa_eur": 80,
+    "prazo_meses": "2-3",
+    "residencia_permanente_anos": 5,
+    "exige_patrocinio": false
+  },
+  {
+    "pais": "LT",
+    "pais_nome": "Lituânia",
+    "tipo": "Digital Nomad Visa",
+    "renda_minima_eur_mes": 2000,
+    "taxa_eur": 80,
+    "prazo_meses": "2-3",
+    "residencia_permanente_anos": 5,
+    "exige_patrocinio": false
+  }
+]

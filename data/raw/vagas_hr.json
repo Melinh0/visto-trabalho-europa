@@ -1,0 +1,22 @@
+[
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "HR",
+    "cargo": "Backend Developer",
+    "empresa": "Rimac Technology",
+    "cidade": "Zagreb",
+    "area": "Backend",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "HR",
+    "cargo": "Clinical Data Coordinator",
+    "empresa": "University Hospital Centre Zagreb",
+    "cidade": "Zagreb",
+    "area": "Dados",
+    "modalidade": "presencial",
+    "perfil": "Interseccao"
+  }
+]

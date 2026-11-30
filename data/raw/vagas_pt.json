@@ -1,0 +1,52 @@
+[
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "PT",
+    "cargo": "Senior Software Engineer",
+    "empresa": "Farfetch",
+    "cidade": "Porto",
+    "area": "Backend",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "PT",
+    "cargo": "Data Scientist",
+    "empresa": "Feedzai",
+    "cidade": "Lisboa",
+    "area": "Dados",
+    "modalidade": "presencial",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "PT",
+    "cargo": "Bioinformatics Analyst",
+    "empresa": "Champalimaud Foundation",
+    "cidade": "Lisboa",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "PT",
+    "cargo": "DevOps Engineer",
+    "empresa": "Talkdesk",
+    "cidade": "Lisboa",
+    "area": "Infraestrutura",
+    "modalidade": "remoto",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "PT",
+    "cargo": "Machine Learning Engineer",
+    "empresa": "Critical Software",
+    "cidade": "Coimbra",
+    "area": "IA",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  }
+]

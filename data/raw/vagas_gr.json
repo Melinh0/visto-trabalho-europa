@@ -1,0 +1,22 @@
+[
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "GR",
+    "cargo": "Software Engineer",
+    "empresa": "Beat",
+    "cidade": "Atenas",
+    "area": "Backend",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "GR",
+    "cargo": "Biotechnology Laboratory Technician",
+    "empresa": "Hellenic Pasteur Institute",
+    "cidade": "Atenas",
+    "area": "Laboratorio",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  }
+]

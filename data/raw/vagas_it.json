@@ -1,0 +1,32 @@
+[
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "IT",
+    "cargo": "Full Stack Developer",
+    "empresa": "Bending Spoons",
+    "cidade": "Milão",
+    "area": "Backend",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "IT",
+    "cargo": "Bioinformatics Specialist",
+    "empresa": "Istituto Italiano di Tecnologia",
+    "cidade": "Gênova",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base curada)",
+    "pais": "IT",
+    "cargo": "Data Analyst",
+    "empresa": "Reply",
+    "cidade": "Roma",
+    "area": "Dados",
+    "modalidade": "hibrido",
+    "perfil": "Interseccao"
+  }
+]
