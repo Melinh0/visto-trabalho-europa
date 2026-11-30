@@ -1,7 +1,7 @@
 import time
 
-from config import RAW_DIR
-
+import eurostat_bot
+import fontes_online_bot
 import golpes_bot
 import impostos_bot
 import perfis_bot
@@ -13,28 +13,39 @@ from gerar_relatorio import gerar
 
 
 def executar() -> None:
-    print("=" * 62)
+    print("=" * 68)
     print("PIPELINE DE COLETA E GERACAO DE RELATORIO")
-    print("=" * 62)
+    print("=" * 68)
 
-    print("\n[1/7] Coletando vagas de emprego...")
+    print("\n[1/9] Coletando dados oficiais do Eurostat (API)...")
+    try:
+        eurostat_bot.coletar_tudo()
+    except Exception as e:
+        print(f"   [aviso] falha na coleta Eurostat: {e}")
+
+    time.sleep(1)
+
+    print("\n[2/9] Coletando vagas reais em APIs publicas de emprego...")
+    fontes_online_bot.coletar_vagas_online()
+
+    print("\n[3/9] Coletando base curada de vagas...")
     vagas_bot.coletar_todos()
 
-    print("\n[2/7] Coletando rotas de visto...")
+    print("\n[4/9] Coletando rotas de visto...")
     vistos_bot.coletar_vistos()
 
-    print("\n[3/7] Coletando salarios e faixas setoriais...")
+    print("\n[5/9] Coletando salarios de referencia e faixas setoriais...")
     salarios_bot.coletar_salarios()
     salarios_bot.coletar_faixas()
 
-    print("\n[4/7] Coletando tributacao comparada...")
+    print("\n[6/9] Coletando tributacao comparada...")
     impostos_bot.coletar_impostos()
 
-    print("\n[5/7] Coletando plataformas e palavras-chave...")
+    print("\n[7/9] Coletando plataformas e palavras-chave...")
     plataformas_bot.coletar_plataformas()
     plataformas_bot.coletar_palavras_chave()
 
-    print("\n[6/7] Coletando perfis, empresas e seguranca...")
+    print("\n[8/9] Coletando perfis, empresas e seguranca...")
     perfis_bot.coletar_perfis()
     perfis_bot.coletar_empresas()
     perfis_bot.calcular_adequacao_por_pais()
@@ -43,14 +54,14 @@ def executar() -> None:
 
     time.sleep(1)
 
-    print("\n[7/7] Gerando relatorio (Markdown + DOCX)...")
+    print("\n[9/9] Gerando relatorio (Markdown + DOCX)...")
     resultado = gerar()
 
-    print("\n" + "=" * 62)
+    print("\n" + "=" * 68)
     print("CONCLUIDO")
     print(f"  Markdown: {resultado['md']}")
     print(f"  DOCX:     {resultado['docx']}")
-    print("=" * 62)
+    print("=" * 68)
 
 
 if __name__ == "__main__":

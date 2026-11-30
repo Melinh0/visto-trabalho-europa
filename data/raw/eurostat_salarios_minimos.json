@@ -1,0 +1,110 @@
+[
+  {
+    "pais": "BE",
+    "salario_minimo_eur_mes": 2234,
+    "periodo": "2026-S2",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_mw_cur",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "DE",
+    "salario_minimo_eur_mes": 2343,
+    "periodo": "2026-S2",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_mw_cur",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "EE",
+    "salario_minimo_eur_mes": 946,
+    "periodo": "2026-S2",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_mw_cur",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "ES",
+    "salario_minimo_eur_mes": 1425,
+    "periodo": "2026-S2",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_mw_cur",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "FR",
+    "salario_minimo_eur_mes": 1867,
+    "periodo": "2026-S2",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_mw_cur",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "GR",
+    "salario_minimo_eur_mes": 1073,
+    "periodo": "2026-S2",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_mw_cur",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "HR",
+    "salario_minimo_eur_mes": 1050,
+    "periodo": "2026-S2",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_mw_cur",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "IE",
+    "salario_minimo_eur_mes": 2391,
+    "periodo": "2026-S2",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_mw_cur",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "LT",
+    "salario_minimo_eur_mes": 1153,
+    "periodo": "2026-S2",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_mw_cur",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "LV",
+    "salario_minimo_eur_mes": 780,
+    "periodo": "2026-S2",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_mw_cur",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "NL",
+    "salario_minimo_eur_mes": 2338,
+    "periodo": "2026-S2",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_mw_cur",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "PT",
+    "salario_minimo_eur_mes": 1073,
+    "periodo": "2026-S2",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_mw_cur",
+    "coleta": "online",
+    "origem": "online"
+  }
+]
