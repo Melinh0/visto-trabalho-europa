@@ -98,6 +98,16 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 14. Plano de ação
 15. Referências
 
+### Formatação do DOCX (`docx_builder.py`)
+
+O documento Word segue uma formatação editorial rigorosa:
+
+- **Um tópico por página** — todo capítulo e subseção inicia em nova página
+- **Tabelas legíveis** — largura de cada coluna calculada pelo conteúdo real, com piso de 2,0 cm por coluna (nunca menos que isso)
+- **Tabelas largas em paisagem** — tabelas com mais de 6 colunas vão para seção paisagem automaticamente
+- **Cabeçalho repetido** — tabelas com mais de 120 linhas são divididas em blocos, sempre repetindo o cabeçalho e marcando-o como linha de repetição do Word
+- **Zero páginas em branco** — validado na geração
+
 ## 🎯 Objetivo
 
 Servir de estudo estratégico e documentado para brasileiros que buscam trabalho na Europa sem nacionalidade europeia, oferecendo comparativo de vistos, salários, tributos, mercado de trabalho e rotas por perfil profissional — com dados oficiais coletados em tempo real e rastreabilidade completa da origem de cada número.

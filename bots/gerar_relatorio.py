@@ -1,9 +1,11 @@
-import os
+﻿import os
+import re
 
 from config import RAW_DIR, REPORTS_DIR, nome_pais
+from docx_builder import converter_md_para_docx
 from utils import carregar_json
 
-VERSAO = "2.0"
+VERSAO = "3.0"
 DATA_DOC = "2026"
 
 PERFIS_EXIBICAO = {
@@ -76,11 +78,18 @@ def _fmt_pct(valor) -> str:
     return f"{valor:.1f}%".replace(".", ",")
 
 
+def _celula_segura(valor) -> str:
+    texto = str(valor)
+    texto = texto.replace("|", "/").replace("\n", " ").replace("\r", " ").replace("\t", " ")
+    return re.sub(r"\s+", " ", texto).strip()
+
+
 def _tabela(cabecalho: list, linhas: list) -> str:
     larg = len(cabecalho)
-    saida = ["| " + " | ".join(cabecalho) + " |", "|" + "---|" * larg]
+    cab = [_celula_segura(c) for c in cabecalho]
+    saida = ["| " + " | ".join(cab) + " |", "|" + "---|" * larg]
     for linha in linhas:
-        celulas = [str(c) for c in linha][:larg]
+        celulas = [_celula_segura(c) for c in linha][:larg]
         celulas += [""] * (larg - len(celulas))
         saida.append("| " + " | ".join(celulas) + " |")
     return "\n".join(saida)
@@ -169,8 +178,8 @@ def _secao_setores(setores) -> str:
 
     rotulos = {
         "J": "TI e comunicação",
-        "M": "Ativ. profissionais/científicas",
-        "C": "Indústria (farma/biotec)",
+        "M": "Profissional e científico",
+        "C": "Indústria e fármacos",
         "Q": "Saúde",
         "B-S_X_O": "Economia geral",
     }
@@ -724,104 +733,6 @@ def _secao_faixas(faixas) -> str:
     return _tabela(["Área", "Cargo", "Piso (€/mês)", "Teto (€/mês)"], linhas)
 
 
-def _md_para_docx(md_texto: str, caminho: str) -> None:
-    import re
-
-    from docx import Document
-    from docx.enum.text import WD_ALIGN_PARAGRAPH
-    from docx.shared import Inches, Pt
-
-    doc = Document()
-
-    estilo = doc.styles["Normal"]
-    estilo.font.name = "Times New Roman"
-    estilo.font.size = Pt(12)
-
-    secao = doc.sections[0]
-    secao.page_width = Inches(8.27)
-    secao.page_height = Inches(11.69)
-    secao.left_margin = Inches(2)
-    secao.right_margin = Inches(2)
-    secao.top_margin = Inches(1.5)
-    secao.bottom_margin = Inches(1.5)
-
-    def adicionar_texto(paragrafo, texto: str) -> None:
-        partes = re.split(r"(\*\*.+?\*\*)", texto)
-        for parte in partes:
-            if not parte:
-                continue
-            if parte.startswith("**") and parte.endswith("**") and len(parte) > 4:
-                run = paragrafo.add_run(parte[2:-2])
-                run.bold = True
-            else:
-                paragrafo.add_run(parte)
-
-    def fechar_tabela(documento, dados):
-        if not dados:
-            return
-        colunas = max(len(l) for l in dados)
-        colunas = min(colunas, 12)
-        t = documento.add_table(rows=len(dados), cols=colunas)
-        t.style = "Table Grid"
-        for i, linha in enumerate(dados):
-            for j in range(colunas):
-                valor = linha[j] if j < len(linha) else ""
-                t.rows[i].cells[j].text = str(valor)
-                if i == 0:
-                    for p in t.rows[i].cells[j].paragraphs:
-                        for run in p.runs:
-                            run.bold = True
-        documento.add_paragraph("")
-
-    linhas = md_texto.split("\n")
-    tabela_atual = []
-    dentro_tabela = False
-
-    for linha in linhas:
-        limpa = linha.strip()
-
-        if limpa.startswith("|"):
-            celulas = [c.strip() for c in limpa.strip("|").split("|")]
-            if celulas and all(set(c) <= set("-: ") and c for c in celulas):
-                continue
-            if not dentro_tabela:
-                dentro_tabela = True
-                tabela_atual = []
-            tabela_atual.append(celulas)
-            continue
-
-        if dentro_tabela:
-            fechar_tabela(doc, tabela_atual)
-            tabela_atual = []
-            dentro_tabela = False
-
-        if not limpa or limpa.startswith("---"):
-            continue
-
-        if limpa.startswith("# "):
-            doc.add_heading(limpa[2:].strip(), level=0).alignment = WD_ALIGN_PARAGRAPH.CENTER
-        elif limpa.startswith("## "):
-            doc.add_heading(limpa[3:].strip(), level=1)
-        elif limpa.startswith("### "):
-            doc.add_heading(limpa[4:].strip(), level=2)
-        elif limpa.startswith("#### "):
-            doc.add_heading(limpa[5:].strip(), level=3)
-        elif re.match(r"^\d+\.\s", limpa):
-            par = doc.add_paragraph(style="List Number")
-            adicionar_texto(par, re.sub(r"^\d+\.\s*", "", limpa))
-        elif limpa.startswith("- "):
-            par = doc.add_paragraph(style="List Bullet")
-            adicionar_texto(par, limpa[2:].strip())
-        else:
-            par = doc.add_paragraph()
-            adicionar_texto(par, limpa)
-
-    if dentro_tabela:
-        fechar_tabela(doc, tabela_atual)
-
-    doc.save(caminho)
-
-
 def gerar() -> dict:
     md = gerar_markdown()
     caminho_md = os.path.join(REPORTS_DIR, "relatorio.md")
@@ -829,7 +740,7 @@ def gerar() -> dict:
         f.write(md)
 
     caminho_docx = os.path.join(REPORTS_DIR, "relatorio.docx")
-    _md_para_docx(md, caminho_docx)
+    converter_md_para_docx(md, caminho_docx)
 
     return {"md": caminho_md, "docx": caminho_docx}
 

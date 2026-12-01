@@ -41,6 +41,12 @@ MESES_PT = {
 }
 
 
+def _limpar_texto(texto: str) -> str:
+    if not texto:
+        return ""
+    return re.sub(r"\s+", " ", str(texto)).strip()
+
+
 def _sopa(url: str, idioma: str = "") -> BeautifulSoup | None:
     hdrs = {**HEADERS_BASE}
     if idioma:
@@ -141,13 +147,17 @@ def _stepstone(pais: str, dominio: str, idioma: str, termos: list, paginas: int 
 
             for card in cards:
                 h2 = card.find(["h2", "h3"])
-                titulo = h2.get_text(strip=True) if h2 else ""
+                titulo = _limpar_texto(h2.get_text()) if h2 else ""
                 if not titulo:
                     continue
-                partes = [p.strip() for p in card.get_text(" | ", strip=True).split("|") if p.strip()]
+                partes = [
+                    _limpar_texto(p)
+                    for p in card.get_text(" | ", strip=True).split("|")
+                    if _limpar_texto(p)
+                ]
                 empresa = partes[1] if len(partes) > 1 else "não informado"
                 cidade = partes[2] if len(partes) > 2 else "não informado"
-                resumo = " ".join(partes[3:])[:200]
+                resumo = _limpar_texto(" ".join(partes[3:]))[:200]
 
                 href = ""
                 for a in card.find_all("a", href=True):
