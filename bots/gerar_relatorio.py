@@ -310,7 +310,6 @@ def _secao_perfil(perfil_nome: str, perfis, vagas_reais, setores, num_capitulo: 
     setores_relevantes = {
         "Ciencia da Computacao": ["J"],
         "Biotecnologia": ["M", "C", "Q"],
-        "Interseccao": ["J", "M", "C"],
     }.get(perfil_nome, [])
 
     rotulo_setor = {
@@ -358,6 +357,29 @@ def _secao_perfil(perfil_nome: str, perfis, vagas_reais, setores, num_capitulo: 
     return texto
 
 
+def _secao_formacoes(formacoes, num_capitulo: int = 7) -> str:
+    partes = [
+        "Este capítulo analisa cada formação de modo **independente** — Ciência da Computação e Biotecnologia são tratadas como graduações distintas, uma por subseção. Não é feita avaliação de perfil híbrido resultante da combinação das duas formações."
+    ]
+    for i, f in enumerate(formacoes, 1):
+        linhas = [
+            ["Curso no Brasil", f.get("curso_brasil", "")],
+            ["Nível", f.get("nivel", "")],
+            ["Duração média (Brasil)", f.get("duracao_media_brasil", "")],
+            ["Áreas de atuação", "; ".join(f.get("areas_atuacao", []))],
+            ["Profissão regulamentada na UE?", f.get("profissao_regulamentada_ue", "")],
+            ["Reconhecimento do diploma", f.get("reconhecimento_diploma", "")],
+            ["Uso no pedido de visto", f.get("uso_no_visto", "")],
+            ["Documentos necessários", "; ".join(f.get("documentos", []))],
+            ["Fonte", f.get("fonte", "")],
+        ]
+        partes.append(
+            f"### {num_capitulo}.{i} Formação: {_exibir(f.get('formacao', ''), PERFIS_EXIBICAO)}\n\n"
+            + _tabela(["Atributo", "Detalhe"], linhas)
+        )
+    return "\n\n".join(partes)
+
+
 def _secao_plataformas(plataformas, palavras) -> str:
     linhas = [
         [
@@ -403,6 +425,7 @@ def gerar_markdown() -> str:
     plataformas = carregar_json("plataformas.json")
     palavras = carregar_json("palavras_chave.json")
     perfis = carregar_json("perfis.json")
+    formacoes = carregar_json("formacoes.json")
     empresas = carregar_json("empresas_alvo.json")
     red_flags = carregar_json("red_flags.json")
     checks = carregar_json("verificacoes_recomendadas.json")
@@ -432,6 +455,7 @@ def gerar_markdown() -> str:
         "Tributação por país": impostos,
         "Plataformas": plataformas,
         "Perfis profissionais": perfis,
+        "Formações (análise independente)": formacoes,
         "Empresas-alvo": empresas,
         "Red flags": red_flags,
         "Vagas (base curada)": vagas_curadas,
@@ -458,7 +482,7 @@ def gerar_markdown() -> str:
 4. Panorama dos Vistos de Trabalho
 5. Perfil Profissional: Ciência da Computação
 6. Perfil Profissional: Biotecnologia
-7. Perfil Híbrido: Intersecção das Duas Formações
+7. Análise das Formações (independente por graduação)
 8. Tributação Comparada
 9. Mercado de Trabalho: Vagas Coletadas
 10. Salários e Referências de Mercado
@@ -474,7 +498,7 @@ def gerar_markdown() -> str:
 
 ### 1.1 Objeto
 
-O presente relatório analisa os requisitos e as possibilidades de obtenção de visto de trabalho na União Europeia para profissionais brasileiros, com análise separada para duas formações distintas: **Ciência da Computação** e **Biotecnologia**. Adicionalmente, avalia o perfil híbrido resultante da combinação das duas formações.
+O presente relatório analisa os requisitos e as possibilidades de obtenção de visto de trabalho na União Europeia para profissionais brasileiros, com análise separada para duas formações distintas: **Ciência da Computação** e **Biotecnologia**. Cada formação é tratada de modo independente — inclusive no Capítulo 7, que analisa os aspectos da própria formação (curso, diploma, reconhecimento e uso no visto). Não é feita avaliação de perfil híbrido resultante da combinação das duas formações.
 
 ### 1.2 Metodologia
 
@@ -581,9 +605,9 @@ A **Autorização Europeia de Viagem (ETIAS)**, prevista para vigorar em 2026, s
 
 ---
 
-## 7. PERFIL HÍBRIDO: INTERSECÇÃO DAS DUAS FORMAÇÕES
+## 7. ANÁLISE DAS FORMAÇÕES (INDEPENDENTE POR GRADUAÇÃO)
 
-{_secao_perfil("Interseccao", perfis, vagas_reais, setores, num_capitulo=7)}
+{_secao_formacoes(formacoes, num_capitulo=7)}
 
 ---
 

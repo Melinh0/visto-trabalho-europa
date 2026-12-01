@@ -80,39 +80,5 @@
       "SE"
     ],
     "salario_alvo_eur_mes": 3500
-  },
-  {
-    "perfil": "Interseccao",
-    "descricao": "Profissional que combina desenvolvimento de software com conhecimento biológico — atuação em bioinformática, HealthTech e dados clínicos.",
-    "skills_tecnicas": [
-      "Python/R",
-      "Pipelines de análise genômica",
-      "Nextflow/Snakemake",
-      "SQL/NoSQL",
-      "Cloud",
-      "Visualização de dados científicos"
-    ],
-    "skills_comportamentais": [
-      "Comunicação entre times técnicos e científicos",
-      "Inglês técnico e científico"
-    ],
-    "certificacoes_recomendadas": [
-      "ENIC-NARIC",
-      "Cloud fundamentals",
-      "Curso de bioinformática (Galaxy/EMBL-EBI)"
-    ],
-    "cargos_alvo": [
-      "Bioinformático",
-      "Engenheiro de Software para Saúde",
-      "Cientista de Dados Clínicos",
-      "Machine Learning Engineer aplicado à biologia"
-    ],
-    "paises_prioritarios": [
-      "DE",
-      "NL",
-      "FR",
-      "IE"
-    ],
-    "salario_alvo_eur_mes": 4500
   }
 ]

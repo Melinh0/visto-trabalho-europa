@@ -15,7 +15,7 @@
 4. Panorama dos Vistos de Trabalho
 5. Perfil Profissional: Ciência da Computação
 6. Perfil Profissional: Biotecnologia
-7. Perfil Híbrido: Intersecção das Duas Formações
+7. Análise das Formações (independente por graduação)
 8. Tributação Comparada
 9. Mercado de Trabalho: Vagas Coletadas
 10. Salários e Referências de Mercado
@@ -31,7 +31,7 @@
 
 ### 1.1 Objeto
 
-O presente relatório analisa os requisitos e as possibilidades de obtenção de visto de trabalho na União Europeia para profissionais brasileiros, com análise separada para duas formações distintas: **Ciência da Computação** e **Biotecnologia**. Adicionalmente, avalia o perfil híbrido resultante da combinação das duas formações.
+O presente relatório analisa os requisitos e as possibilidades de obtenção de visto de trabalho na União Europeia para profissionais brasileiros, com análise separada para duas formações distintas: **Ciência da Computação** e **Biotecnologia**. Cada formação é tratada de modo independente — inclusive no Capítulo 7, que analisa os aspectos da própria formação (curso, diploma, reconhecimento e uso no visto). Não é feita avaliação de perfil híbrido resultante da combinação das duas formações.
 
 ### 1.2 Metodologia
 
@@ -54,7 +54,7 @@ A distinção entre dado **coletado online** e **base curada** está explícita 
 | Salários setoriais oficiais | 85 combinações país × setor | eurostat_bot.py (earn_ses_pub2n) |
 | Rotas de visto mapeadas | 26 | vistos_bot.py |
 | Plataformas de busca | 10 | plataformas_bot.py |
-| Perfis analisados | 3 | perfis_bot.py |
+| Perfis analisados | 2 | perfis_bot.py |
 
 ### 1.4 Fontes primárias
 
@@ -83,7 +83,8 @@ A tabela abaixo detalha a origem de cada base utilizada, separando registros **c
 | Rotas de visto | 26 | 0 | 26 | base curada |
 | Tributação por país | 17 | 0 | 17 | taxation-customs.ec.europa.eu |
 | Plataformas | 10 | 0 | 10 | base curada |
-| Perfis profissionais | 3 | 0 | 3 | base curada |
+| Perfis profissionais | 2 | 0 | 2 | base curada |
+| Formações (análise independente) | 2 | 0 | 2 | Rede ENIC-NARIC (enic-naric.net); Diretiva (UE) 2021/1883 (EU Blue Card); base curada com fonte declarada |
 | Empresas-alvo | 4 | 0 | 4 | base curada |
 | Red flags | 8 | 0 | 8 | curated fraud database |
 | Vagas (base curada) | 58 | 0 | 58 | EURES (base curada) |
@@ -405,106 +406,37 @@ A **Autorização Europeia de Viagem (ETIAS)**, prevista para vigorar em 2026, s
 
 ---
 
-## 7. PERFIL HÍBRIDO: INTERSECÇÃO DAS DUAS FORMAÇÕES
+## 7. ANÁLISE DAS FORMAÇÕES (INDEPENDENTE POR GRADUAÇÃO)
 
-**Descrição:** Profissional que combina desenvolvimento de software com conhecimento biológico — atuação em bioinformática, HealthTech e dados clínicos.
+Este capítulo analisa cada formação de modo **independente** — Ciência da Computação e Biotecnologia são tratadas como graduações distintas, uma por subseção. Não é feita avaliação de perfil híbrido resultante da combinação das duas formações.
 
-**Salário-alvo de referência:** € 4.500/mês
+### 7.1 Formação: Ciência da Computação
 
-### 7.1 Competências técnicas identificadas
-
-| # | Competência técnica |
+| Atributo | Detalhe |
 |---|---|
-| 1 | Python/R |
-| 2 | Pipelines de análise genômica |
-| 3 | Nextflow/Snakemake |
-| 4 | SQL/NoSQL |
-| 5 | Cloud |
-| 6 | Visualização de dados científicos |
+| Curso no Brasil | Bacharelado em Ciência da Computação (ou Engenharia de Software/Computação) |
+| Nível | Graduação (Bacharelado) |
+| Duração média (Brasil) | 4 a 5 anos |
+| Áreas de atuação | Desenvolvimento de software; Engenharia de dados; Inteligência artificial; Infraestrutura e cloud; Segurança da informação; Produtos digitais |
+| Profissão regulamentada na UE? | Não — a área de TI não é profissão regulamentada na UE; o diploma comprova a formação superior exigida pelo visto |
+| Reconhecimento do diploma | Declaração de equivalência emitida pela rede ENIC-NARIC do país de destino (ex.: anabin/ZAB na Alemanha, DGES em Portugal) |
+| Uso no pedido de visto | EU Blue Card: aceita diploma de ensino superior reconhecido; para profissões não regulamentadas, 3 anos de experiência na área podem substituir o diploma |
+| Documentos necessários | Diploma; Histórico escolar; Ementas das disciplinas; Tradução juramentada |
+| Fonte | Rede ENIC-NARIC (enic-naric.net); Diretiva (UE) 2021/1883 (EU Blue Card); base curada com fonte declarada |
 
-### 7.2 Certificações recomendadas
+### 7.2 Formação: Biotecnologia
 
-| Certificação |
-|---|
-| ENIC-NARIC |
-| Cloud fundamentals |
-| Curso de bioinformática (Galaxy/EMBL-EBI) |
-
-### 7.3 Países prioritários
-
-| País prioritário | Salário-alvo de referência |
+| Atributo | Detalhe |
 |---|---|
-| Alemanha | € 4.500 |
-| Países Baixos | € 4.500 |
-| França | € 4.500 |
-| Irlanda | € 4.500 |
-
-### 7.4 Salários oficiais por setor (Eurostat)
-
-| País | Setor NACE | Salário mediano/hora (oficial) | Ano |
-|---|---|---|---|
-| Áustria | Indústria (farmacêutica e biotecnologia) | € 20,06 | 2022 |
-| Áustria | TI e comunicação | € 24,84 | 2022 |
-| Áustria | Atividades profissionais e científicas | € 21,47 | 2022 |
-| Bélgica | Indústria (farmacêutica e biotecnologia) | € 24,07 | 2022 |
-| Bélgica | TI e comunicação | € 28,57 | 2022 |
-| Bélgica | Atividades profissionais e científicas | € 30,41 | 2022 |
-| Alemanha | Indústria (farmacêutica e biotecnologia) | € 22,75 | 2022 |
-| Alemanha | TI e comunicação | € 28,21 | 2022 |
-| Alemanha | Atividades profissionais e científicas | € 24,33 | 2022 |
-| Dinamarca | Indústria (farmacêutica e biotecnologia) | € 34,70 | 2022 |
-| Dinamarca | TI e comunicação | € 37,81 | 2022 |
-| Dinamarca | Atividades profissionais e científicas | € 38,41 | 2022 |
-| Estônia | Indústria (farmacêutica e biotecnologia) | € 8,89 | 2022 |
-| Estônia | TI e comunicação | € 16,07 | 2022 |
-| Estônia | Atividades profissionais e científicas | € 11,94 | 2022 |
-| Espanha | Indústria (farmacêutica e biotecnologia) | € 11,70 | 2022 |
-| Espanha | TI e comunicação | € 15,06 | 2022 |
-| Espanha | Atividades profissionais e científicas | € 13,06 | 2022 |
-| Finlândia | Indústria (farmacêutica e biotecnologia) | € 21,48 | 2022 |
-| Finlândia | TI e comunicação | € 27,61 | 2022 |
-| Finlândia | Atividades profissionais e científicas | € 24,31 | 2022 |
-| França | Indústria (farmacêutica e biotecnologia) | € 17,80 | 2022 |
-| França | TI e comunicação | € 25,18 | 2022 |
-| França | Atividades profissionais e científicas | € 22,17 | 2022 |
-| Grécia | Indústria (farmacêutica e biotecnologia) | € 7,00 | 2022 |
-| Grécia | TI e comunicação | € 10,00 | 2022 |
-| Grécia | Atividades profissionais e científicas | € 8,00 | 2022 |
-| Croácia | Indústria (farmacêutica e biotecnologia) | € 6,18 | 2022 |
-| Croácia | TI e comunicação | € 12,26 | 2022 |
-| Croácia | Atividades profissionais e científicas | € 9,26 | 2022 |
-| Irlanda | Indústria (farmacêutica e biotecnologia) | € 22,10 | 2022 |
-| Irlanda | TI e comunicação | € 32,82 | 2022 |
-| Irlanda | Atividades profissionais e científicas | € 24,84 | 2022 |
-| Itália | Indústria (farmacêutica e biotecnologia) | € 13,11 | 2022 |
-| Itália | TI e comunicação | € 15,27 | 2022 |
-| Itália | Atividades profissionais e científicas | € 15,16 | 2022 |
-| Lituânia | Indústria (farmacêutica e biotecnologia) | € 8,81 | 2022 |
-| Lituânia | TI e comunicação | € 16,83 | 2022 |
-| Lituânia | Atividades profissionais e científicas | € 12,69 | 2022 |
-| Letônia | Indústria (farmacêutica e biotecnologia) | € 7,25 | 2022 |
-| Letônia | TI e comunicação | € 12,06 | 2022 |
-| Letônia | Atividades profissionais e científicas | € 10,12 | 2022 |
-| Países Baixos | Indústria (farmacêutica e biotecnologia) | € 20,86 | 2022 |
-| Países Baixos | TI e comunicação | € 24,51 | 2022 |
-| Países Baixos | Atividades profissionais e científicas | € 23,14 | 2022 |
-| Portugal | Indústria (farmacêutica e biotecnologia) | € 5,63 | 2022 |
-| Portugal | TI e comunicação | € 10,75 | 2022 |
-| Portugal | Atividades profissionais e científicas | € 9,29 | 2022 |
-| Suécia | Indústria (farmacêutica e biotecnologia) | € 20,55 | 2022 |
-| Suécia | TI e comunicação | € 25,95 | 2022 |
-| Suécia | Atividades profissionais e científicas | € 24,09 | 2022 |
-
-### 7.5 Vagas reais coletadas para este perfil
-
-| País | Vagas reais coletadas | Prioritário |
-|---|---|---|
-| Alemanha | 20 | Sim |
-| Suécia | 11 | Não |
-| Bélgica | 4 | Não |
-| Portugal | 1 | Não |
-| Remoto (global) | 1 | Não |
-| Irlanda | 1 | Sim |
+| Curso no Brasil | Bacharelado em Biotecnologia (ou Biomedicina, Farmácia, Biologia com ênfase em biotecnologia) |
+| Nível | Graduação (Bacharelado) |
+| Duração média (Brasil) | 4 a 5 anos |
+| Áreas de atuação | Pesquisa e desenvolvimento; Bioinformática; Controle de qualidade (QC/QA); Bioprocessos e produção; Dados clínicos; Assuntos regulatórios |
+| Profissão regulamentada na UE? | Em geral não — biotecnólogo não é profissão regulamentada na maioria dos países da UE; funções específicas de saúde exigem registro no conselho competente do país |
+| Reconhecimento do diploma | Declaração de equivalência pela rede ENIC-NARIC; alguns países exigem validação adicional para atuação em laboratórios (certificações GLP/GCP) |
+| Uso no pedido de visto | EU Blue Card: diploma de ensino superior reconhecido ou 3 anos de experiência na área |
+| Documentos necessários | Diploma; Histórico escolar; Ementas das disciplinas; Tradução juramentada; Certificados GLP/GMP quando aplicável à função |
+| Fonte | Rede ENIC-NARIC (enic-naric.net); Diretiva (UE) 2021/1883 (EU Blue Card); base curada com fonte declarada |
 
 ---
 

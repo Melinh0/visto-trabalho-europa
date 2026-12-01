@@ -1,6 +1,7 @@
 import time
 
 import eurostat_bot
+import formacao_bot
 import fontes_online_bot
 import golpes_bot
 import impostos_bot
@@ -52,10 +53,11 @@ def executar() -> None:
     plataformas_bot.coletar_plataformas()
     plataformas_bot.coletar_palavras_chave()
 
-    print("\n[9/10] Coletando perfis, empresas e seguranca...")
+    print("\n[9/10] Coletando perfis, empresas, formacoes e seguranca...")
     perfis_bot.coletar_perfis()
     perfis_bot.coletar_empresas()
     perfis_bot.calcular_adequacao_por_pais()
+    formacao_bot.coletar_formacoes()
     golpes_bot.coletar_red_flags()
     golpes_bot.coletar_verificacoes()
 

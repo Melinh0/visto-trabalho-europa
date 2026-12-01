@@ -13,6 +13,7 @@ FONTE_TABELA_PT = 8.5
 FONTE_CORPO_PT = 12
 LIMITE_COLUNAS_RETRATO = 6
 LARGURA_MIN_COLUNA_CM = 1.4
+PRETO = RGBColor(0, 0, 0)
 
 CAB = {"IN": "Introdução", "DP": "Procedência"}
 
@@ -81,6 +82,7 @@ def _celula_formatar(celula, negrito: bool = False, tamanho: float = FONTE_TABEL
         for run in p.runs:
             run.font.size = Pt(tamanho)
             run.font.name = "Times New Roman"
+            run.font.color.rgb = PRETO
             run.bold = negrito
 
 
@@ -90,6 +92,7 @@ def _quebrar_celulas_texto(celula, texto: str) -> None:
     run = par.add_run(str(texto))
     run.font.size = Pt(FONTE_TABELA_PT)
     run.font.name = "Times New Roman"
+    run.font.color.rgb = PRETO
 
 
 def _criar_tabela(doc, secao_atual: str, dados: list):
@@ -158,6 +161,7 @@ def _escrever_bloco(doc, bloco: list, larguras: list) -> None:
                 for p in celula.paragraphs:
                     for run in p.runs:
                         run.bold = True
+                        run.font.color.rgb = PRETO
                 celula._tc.get_or_add_tcPr().append(_elemento_sombreado())
 
     _marcar_cabecalho_repetido(tabela)
@@ -179,6 +183,7 @@ def _adicionar_formatado(paragrafo, texto: str, tamanho: float = FONTE_CORPO_PT)
             run = paragrafo.add_run(parte)
         run.font.size = Pt(tamanho)
         run.font.name = "Times New Roman"
+        run.font.color.rgb = PRETO
 
 
 def _blocos_md(linhas: list) -> list:
@@ -234,9 +239,16 @@ def _proxima_secao(blocos: list, indice: int):
 def converter_md_para_docx(md_texto: str, caminho: str) -> None:
     doc = Document()
 
+    for estilo in doc.styles:
+        try:
+            estilo.font.color.rgb = PRETO
+        except Exception:
+            pass
+
     estilo = doc.styles["Normal"]
     estilo.font.name = "Times New Roman"
     estilo.font.size = Pt(FONTE_CORPO_PT)
+    estilo.font.color.rgb = PRETO
 
     _definir_orientacao(doc.sections[0], False)
     secao_atual = "retrato"

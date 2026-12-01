@@ -94,8 +94,8 @@
     "pais": "DE",
     "perfil": "Interseccao",
     "vagas_coletadas": 1,
-    "prioritario": true,
-    "score": 3
+    "prioritario": false,
+    "score": 1
   },
   {
     "pais": "DE",
@@ -185,8 +185,8 @@
     "pais": "IE",
     "perfil": "Interseccao",
     "vagas_coletadas": 1,
-    "prioritario": true,
-    "score": 3
+    "prioritario": false,
+    "score": 1
   },
   {
     "pais": "IE",
@@ -262,8 +262,8 @@
     "pais": "NL",
     "perfil": "Interseccao",
     "vagas_coletadas": 1,
-    "prioritario": true,
-    "score": 3
+    "prioritario": false,
+    "score": 1
   },
   {
     "pais": "PT",
