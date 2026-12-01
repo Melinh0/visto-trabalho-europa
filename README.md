@@ -103,10 +103,14 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 O documento Word segue uma formatação editorial rigorosa:
 
 - **Um tópico por página** — todo capítulo e subseção inicia em nova página
+- **Sem páginas vazias ou "só título"** — o conversor faz previsão da estrutura
+  (blocos Markdown parseados antes da escrita): um título só abre página se já
+  houver conteúdo antes dele, e títulos seguidos de tabela com mudança de
+  orientação carregam a quebra de seção consigo. Validado por renderização do
+  PDF página a página: 0 páginas vazias e 0 páginas com menos de 0,5% de tinta
 - **Tabelas legíveis** — largura de cada coluna calculada pelo conteúdo real, com piso de 2,0 cm por coluna (nunca menos que isso)
 - **Tabelas largas em paisagem** — tabelas com mais de 6 colunas vão para seção paisagem automaticamente
 - **Cabeçalho repetido** — tabelas com mais de 120 linhas são divididas em blocos, sempre repetindo o cabeçalho e marcando-o como linha de repetição do Word
-- **Zero páginas em branco** — validado na geração
 
 ## 🎯 Objetivo
 

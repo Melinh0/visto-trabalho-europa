@@ -181,10 +181,54 @@ def _adicionar_formatado(paragrafo, texto: str, tamanho: float = FONTE_CORPO_PT)
         run.font.name = "Times New Roman"
 
 
-def _nova_pagina(doc, primeiro: bool) -> None:
-    if primeiro:
-        return
-    doc.add_page_break()
+def _blocos_md(linhas: list) -> list:
+    blocos = []
+    i = 0
+    while i < len(linhas):
+        limpa = linhas[i].strip()
+
+        if limpa.startswith("|"):
+            linhas_tabela = []
+            while i < len(linhas) and linhas[i].strip().startswith("|"):
+                celulas = [c.strip() for c in linhas[i].strip().strip("|").split("|")]
+                if celulas and all(set(c) <= set("-: ") and c for c in celulas):
+                    i += 1
+                    continue
+                linhas_tabela.append(celulas)
+                i += 1
+            if linhas_tabela:
+                n_col = len(linhas_tabela[0])
+                dados = [l + [""] * (n_col - len(l)) for l in linhas_tabela]
+                blocos.append(("tabela", dados))
+            continue
+
+        if not limpa or limpa.startswith("---"):
+            i += 1
+            continue
+
+        if limpa.startswith("#### "):
+            blocos.append(("titulo", 3, limpa[5:].strip()))
+        elif limpa.startswith("### "):
+            blocos.append(("titulo", 2, limpa[4:].strip()))
+        elif limpa.startswith("## "):
+            blocos.append(("titulo", 1, limpa[3:].strip()))
+        elif limpa.startswith("# "):
+            blocos.append(("titulo", 0, limpa[2:].strip()))
+        elif re.match(r"^\d+\.\s", limpa):
+            blocos.append(("lista", "num", limpa))
+        elif limpa.startswith("- "):
+            blocos.append(("lista", "bullet", limpa[2:].strip()))
+        else:
+            blocos.append(("paragrafo", limpa))
+        i += 1
+    return blocos
+
+
+def _proxima_secao(blocos: list, indice: int):
+    for j in range(indice + 1, len(blocos)):
+        if blocos[j][0] != "titulo":
+            return blocos[j]
+    return None
 
 
 def converter_md_para_docx(md_texto: str, caminho: str) -> None:
@@ -196,68 +240,50 @@ def converter_md_para_docx(md_texto: str, caminho: str) -> None:
 
     _definir_orientacao(doc.sections[0], False)
     secao_atual = "retrato"
+    pagina_com_conteudo = False
 
-    linhas = md_texto.split("\n")
-    tabela_atual = []
-    dentro_tabela = False
-    primeiro_conteudo = True
+    blocos = _blocos_md(md_texto.split("\n"))
 
-    def fechar_tabela():
-        nonlocal secao_atual, dentro_tabela, tabela_atual
-        if dentro_tabela and tabela_atual:
-            n_col = len(tabela_atual[0])
-            dados = [l + [""] * (n_col - len(l)) for l in tabela_atual]
-            secao_atual = _criar_tabela(doc, secao_atual, dados)
-        dentro_tabela = False
-        tabela_atual = []
+    for indice, bloco in enumerate(blocos):
+        tipo = bloco[0]
 
-    for linha in linhas:
-        limpa = linha.strip()
+        if tipo == "titulo":
+            seguinte = _proxima_secao(blocos, indice)
+            if seguinte and seguinte[0] == "tabela":
+                n_col = len(seguinte[1][0])
+                orient = "paisagem" if n_col > LIMITE_COLUNAS_RETRATO else "retrato"
+                if orient != secao_atual:
+                    doc.add_section(WD_SECTION.NEW_PAGE)
+                    _definir_orientacao(doc.sections[-1], orient == "paisagem")
+                    secao_atual = orient
+                    pagina_com_conteudo = False
 
-        if limpa.startswith("|"):
-            celulas = [c.strip() for c in limpa.strip("|").split("|")]
-            if celulas and all(set(c) <= set("-: ") and c for c in celulas):
-                continue
-            if not dentro_tabela:
-                dentro_tabela = True
-                tabela_atual = []
-            tabela_atual.append(celulas)
-            continue
+            if pagina_com_conteudo:
+                doc.add_page_break()
+            pagina_com_conteudo = False
 
-        if dentro_tabela:
-            fechar_tabela()
+            nivel = bloco[1]
+            par = doc.add_heading(bloco[2], level=nivel)
+            if nivel == 0:
+                par.alignment = WD_ALIGN_PARAGRAPH.CENTER
 
-        if not limpa or limpa.startswith("---"):
-            continue
+        elif tipo == "tabela":
+            secao_atual = _criar_tabela(doc, secao_atual, bloco[1])
+            pagina_com_conteudo = True
 
-        if limpa.startswith("# "):
-            _nova_pagina(doc, primeiro_conteudo)
-            doc.add_heading(limpa[2:].strip(), level=0).alignment = WD_ALIGN_PARAGRAPH.CENTER
-            primeiro_conteudo = False
-        elif limpa.startswith("## "):
-            _nova_pagina(doc, primeiro_conteudo)
-            doc.add_heading(limpa[3:].strip(), level=1)
-            primeiro_conteudo = False
-        elif limpa.startswith("### "):
-            _nova_pagina(doc, primeiro_conteudo)
-            doc.add_heading(limpa[4:].strip(), level=2)
-            primeiro_conteudo = False
-        elif limpa.startswith("#### "):
-            _nova_pagina(doc, primeiro_conteudo)
-            doc.add_heading(limpa[5:].strip(), level=3)
-            primeiro_conteudo = False
-        elif re.match(r"^\d+\.\s", limpa):
-            par = doc.add_paragraph(style="List Number")
-            _adicionar_formatado(par, re.sub(r"^\d+\.\s*", "", limpa))
-        elif limpa.startswith("- "):
-            par = doc.add_paragraph(style="List Bullet")
-            _adicionar_formatado(par, limpa[2:].strip())
+        elif tipo == "lista":
+            if bloco[1] == "num":
+                par = doc.add_paragraph(style="List Number")
+                _adicionar_formatado(par, re.sub(r"^\d+\.\s*", "", bloco[2]))
+            else:
+                par = doc.add_paragraph(style="List Bullet")
+                _adicionar_formatado(par, bloco[2])
+            pagina_com_conteudo = True
+
         else:
             par = doc.add_paragraph()
-            _adicionar_formatado(par, limpa)
-
-    if dentro_tabela:
-        fechar_tabela()
+            _adicionar_formatado(par, bloco[1])
+            pagina_com_conteudo = True
 
     doc.save(caminho)
 
