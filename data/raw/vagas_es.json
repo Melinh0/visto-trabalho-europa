@@ -1,6 +1,6 @@
 [
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "ES",
     "cargo": "Full Stack Developer",
     "empresa": "Cabify",
@@ -10,7 +10,7 @@
     "perfil": "Ciencia da Computacao"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "ES",
     "cargo": "HealthTech Product Engineer",
     "empresa": "Sanitas",
@@ -20,7 +20,7 @@
     "perfil": "Ciencia da Computacao"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "ES",
     "cargo": "QA Automation Engineer",
     "empresa": "Glovo",
@@ -30,7 +30,7 @@
     "perfil": "Ciencia da Computacao"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "ES",
     "cargo": "Bioinformatician",
     "empresa": "Institut de Recerca Sant Joan de Déu",
@@ -40,7 +40,7 @@
     "perfil": "Biotecnologia"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "ES",
     "cargo": "Platform Engineer",
     "empresa": "Typeform",

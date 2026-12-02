@@ -11,15 +11,18 @@ visto-trabalho-europa/
 │   ├── utils.py                   # Helpers de I/O, HTTP e logging
 │   ├── eurostat_bot.py            # DADOS OFICIAIS: salários mínimos, taxas e setoriais
 │   ├── fontes_online_bot.py       # VAGAS REAIS: Arbetsförmedlingen, Remote OK, Jobicy, Arbeitnow
-│   ├── vagas_bot.py               # Base curada de vagas (fallback por país)
+│   ├── vagas_bot.py               # Base de referência de vagas (fallback por país)
 │   ├── vistos_bot.py              # Rotas de visto e requisitos por país
 │   ├── salarios_bot.py            # Salários de referência e faixas setoriais
 │   ├── impostos_bot.py            # Tributação comparada
 │   ├── plataformas_bot.py         # Plataformas de emprego e palavras-chave
 │   ├── perfis_bot.py              # Perfis profissionais, empresas-alvo e adequação
 │   ├── formacao_bot.py            # Análise independente de cada formação (curso, diploma, ENIC-NARIC)
+│   ├── processo_visto_bot.py      # Etapas do processo de visto por país (fontes oficiais UE)
+│   ├── novidades_2026_bot.py      # Dados e novidades referentes a 2026 (Eurostat, ETIAS, Blue Card)
+│   ├── academico_bot.py           # Rota acadêmica: universidades, bolsas e trabalho de estudante
 │   ├── golpes_bot.py              # Red flags e verificação de URLs
-│   ├── docx_builder.py            # Conversor Markdown -> DOCX (paginação, tabelas, cor preta)
+│   ├── docx_builder.py            # Conversor Markdown -> DOCX (paginação, tabelas, links, preto)
 │   ├── gerar_relatorio.py         # Sintetiza os dados em Markdown e DOCX
 │   ├── run_all.py                 # Orquestra todo o pipeline
 │   └── requirements.txt
@@ -38,7 +41,7 @@ pip install -r requirements.txt
 python run_all.py
 ```
 
-O pipeline executa 9 etapas e ao final escreve:
+O pipeline executa 13 etapas e ao final escreve:
 
 - `reports/relatorio.md`
 - `reports/relatorio.docx`
@@ -66,40 +69,44 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 - **EURES** — API retorna HTTP 404 (sem endpoint alternativo acessível)
 - **Indeed, Adzuna, Jooble, NationaleVacaturebank, Monsterboard** — bloqueiam requisições automatizadas (HTTP 401/403)
 
-## 🤖 Os 12 Bots
+## 🤖 Os 15 Bots
 
 | Bot | Arquivo | O que coleta |
 |---|---|---|
 | Eurostat | `eurostat_bot.py` | Salários mínimos oficiais, taxas efetivas de IR e salários por setor NACE |
 | Vagas APIs | `fontes_online_bot.py` | Vagas reais de Arbetsförmedlingen, Remote OK, Jobicy e Arbeitnow |
 | **Vagas portais HTML** | **`portais_html_bot.py`** | **~1.000 vagas reais de StepStone DE/BE, ITJobs.pt e Ticjob.es** |
-| Vagas (curada) | `vagas_bot.py` | Base de referência por país e empresa |
+| Vagas (referência) | `vagas_bot.py` | Base de referência por país e empresa |
 | Vistos | `vistos_bot.py` | 26 rotas de visto com renda mínima, taxa, prazo e patrocínio |
 | Salários | `salarios_bot.py` | Médias setoriais de referência e 12 faixas por cargo |
 | Impostos | `impostos_bot.py` | IR, contribuição social e regimes especiais |
 | Plataformas | `plataformas_bot.py` | 10 portais de emprego e palavras-chave por perfil |
 | Perfis | `perfis_bot.py` | Skills, certificações, empresas-alvo e ranking de adequação |
 | Formações | `formacao_bot.py` | Análise independente de cada formação: curso, diploma, reconhecimento ENIC-NARIC, documentos e uso no visto |
+| Processo do visto | `processo_visto_bot.py` | Etapas do processo de visto por país com fontes oficiais da UE testadas online |
+| Novidades 2026 | `novidades_2026_bot.py` | Dados e regras de 2026: salário mínimo 2026-S2, ETIAS, Blue Card, vagas de 2026 |
+| Rota acadêmica | `academico_bot.py` | Universidades europeias, bolsas (Erasmus Mundus, DAAD etc.) e trabalho paralelo de estudante |
 | Golpes | `golpes_bot.py` | Sinais de fraude e verificações recomendadas |
 | Gerador | `gerar_relatorio.py` | Consolida tudo nos dois formatos de relatório |
 
 ## 📄 Estrutura do Relatório
 
 1. Introdução (objeto, metodologia, indicadores, fontes)
-2. **Procedência dos dados** — o que é online e o que é curado
-3. **Dados oficiais Eurostat** — salários mínimos, taxas e setoriais
-4. Panorama dos vistos de trabalho
+2. **Procedência dos dados** — o que é online e o que é base de referência
+3. **Dados oficiais Eurostat** — salários mínimos, taxas e setoriais + **novidades de 2026 (3.4)**
+4. Panorama dos vistos de trabalho + **processo passo a passo por país (4.3)**
 5. Perfil profissional: Ciência da Computação
 6. Perfil profissional: Biotecnologia
-7. **Análise das formações (independente por graduação)** — curso, diploma, reconhecimento e uso no visto; sem avaliação de perfil híbrido
-8. Tributação comparada
-9. Mercado de trabalho: vagas coletadas
-10. Salários e referências de mercado
-11. Empresas e instituições-alvo
-12. Plataformas de busca e palavras-chave
-13. Segurança: golpes e red flags
-14. Plano de ação
-15. Referências
+7. **Análise das formações (independente por graduação)** — curso, diploma, reconhecimento e uso no visto
+8. **Rota acadêmica: universidades, bolsas e trabalho paralelo**
+9. Tributação comparada
+10. Mercado de trabalho: vagas coletadas (**com link clicável para cada vaga**)
+11. Salários e referências de mercado
+12. Empresas e instituições-alvo
+13. Plataformas de busca e palavras-chave
+14. Segurança: golpes e red flags
+15. Plano de ação
+16. Referências
 
 ### Formatação do DOCX (`docx_builder.py`)
 
@@ -115,6 +122,8 @@ O documento Word segue uma formatação editorial rigorosa:
 - **Tabelas largas em paisagem** — tabelas com mais de 6 colunas vão para seção paisagem automaticamente
 - **Cabeçalho repetido** — tabelas com mais de 120 linhas são divididas em blocos, sempre repetindo o cabeçalho e marcando-o como linha de repetição do Word
 - **Todo o texto em preto** — todos os estilos e runs do documento usam `RGB(0,0,0)`; validado no XML: `word/document.xml` contém somente `w:color val="000000"`
+- **Links clicáveis** — cada vaga coletada online tem hyperlink real (`[Abrir vaga](url)`) no MD e no DOCX
+- **Sem travessões e sem linhas `---`** — o texto final é sanitizado: `—` vira `:` e linhas separadoras `---` são removidas
 
 ## 🎯 Objetivo
 

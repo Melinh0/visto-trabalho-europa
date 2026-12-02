@@ -1,6 +1,6 @@
 [
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "PT",
     "cargo": "Senior Software Engineer",
     "empresa": "Farfetch",
@@ -10,7 +10,7 @@
     "perfil": "Ciencia da Computacao"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "PT",
     "cargo": "Data Scientist",
     "empresa": "Feedzai",
@@ -20,7 +20,7 @@
     "perfil": "Interseccao"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "PT",
     "cargo": "Bioinformatics Analyst",
     "empresa": "Champalimaud Foundation",
@@ -30,7 +30,7 @@
     "perfil": "Biotecnologia"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "PT",
     "cargo": "DevOps Engineer",
     "empresa": "Talkdesk",
@@ -40,7 +40,7 @@
     "perfil": "Ciencia da Computacao"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "PT",
     "cargo": "Machine Learning Engineer",
     "empresa": "Critical Software",

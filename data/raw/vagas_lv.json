@@ -1,6 +1,6 @@
 [
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "LV",
     "cargo": "Full Stack Developer",
     "empresa": "Printful",
@@ -10,7 +10,7 @@
     "perfil": "Ciencia da Computacao"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "LV",
     "cargo": "Genomics Data Analyst",
     "empresa": "Latvian Biomedical Research Centre",

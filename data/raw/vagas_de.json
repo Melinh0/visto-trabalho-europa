@@ -1,6 +1,6 @@
 [
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "DE",
     "cargo": "Backend Engineer",
     "empresa": "Zalando",
@@ -10,7 +10,7 @@
     "perfil": "Ciencia da Computacao"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "DE",
     "cargo": "ML Engineer — Computational Biology",
     "empresa": "Bayer",
@@ -20,7 +20,7 @@
     "perfil": "Ciencia da Computacao"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "DE",
     "cargo": "Data Engineer",
     "empresa": "Siemens Healthineers",
@@ -30,7 +30,7 @@
     "perfil": "Interseccao"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "DE",
     "cargo": "Engenheiro de Automação em Biomanufatura",
     "empresa": "Roche Diagnostics",
@@ -40,7 +40,7 @@
     "perfil": "Biotecnologia"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "DE",
     "cargo": "Site Reliability Engineer",
     "empresa": "SAP",

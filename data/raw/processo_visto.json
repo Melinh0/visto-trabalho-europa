@@ -1,0 +1,420 @@
+{
+  "fontes_testadas": [
+    {
+      "fonte": "Portal de Imigração da UE",
+      "url": "https://immigration-portal.ec.europa.eu",
+      "acessivel": false,
+      "status_http": "HTTPSConnectionPool(host='immigration-portal.ec.europa.eu', "
+    },
+    {
+      "fonte": "Comissão Europeia — Vistos",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy_en",
+      "acessivel": false,
+      "status_http": 404
+    },
+    {
+      "fonte": "EURES — Visto de trabalho",
+      "url": "https://ec.europa.eu/eures",
+      "acessivel": false,
+      "status_http": 404
+    },
+    {
+      "fonte": "EU Blue Card oficial",
+      "url": "https://eu-bluecard.com",
+      "acessivel": true,
+      "status_http": 200
+    }
+  ],
+  "etapas": [
+    {
+      "pais": "DE",
+      "visto": "EU Blue Card / Visto de trabalho qualificado",
+      "ordem": 1,
+      "etapa": "1. Obter oferta de emprego na Alemanha com salário acima do piso do Blue Card",
+      "fonte": "Portal de Imigração da UE + consulado da Alemanha no Brasil (fonte declarada, 2026)",
+      "url": "https://immigration-portal.ec.europa.eu",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "DE",
+      "visto": "EU Blue Card / Visto de trabalho qualificado",
+      "ordem": 2,
+      "etapa": "2. Verificar reconhecimento do diploma na base anabin (ZAB)",
+      "fonte": "Portal de Imigração da UE + consulado da Alemanha no Brasil (fonte declarada, 2026)",
+      "url": "https://immigration-portal.ec.europa.eu",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "DE",
+      "visto": "EU Blue Card / Visto de trabalho qualificado",
+      "ordem": 3,
+      "etapa": "3. Agendar atendimento no consulado alemão no Brasil (VFS Global)",
+      "fonte": "Portal de Imigração da UE + consulado da Alemanha no Brasil (fonte declarada, 2026)",
+      "url": "https://immigration-portal.ec.europa.eu",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "DE",
+      "visto": "EU Blue Card / Visto de trabalho qualificado",
+      "ordem": 4,
+      "etapa": "4. Reunir documentos: contrato, diploma, seguro-saúde, comprovante de meios",
+      "fonte": "Portal de Imigração da UE + consulado da Alemanha no Brasil (fonte declarada, 2026)",
+      "url": "https://immigration-portal.ec.europa.eu",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "DE",
+      "visto": "EU Blue Card / Visto de trabalho qualificado",
+      "ordem": 5,
+      "etapa": "5. comparecer à entrevista no consulado e pagar a taxa do visto",
+      "fonte": "Portal de Imigração da UE + consulado da Alemanha no Brasil (fonte declarada, 2026)",
+      "url": "https://immigration-portal.ec.europa.eu",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "DE",
+      "visto": "EU Blue Card / Visto de trabalho qualificado",
+      "ordem": 6,
+      "etapa": "6. Após a chegada, registrar endereço (Anmeldung) e solicitar a permissão de residência (Aufenthaltserlaubnis) na Ausländerbehörde",
+      "fonte": "Portal de Imigração da UE + consulado da Alemanha no Brasil (fonte declarada, 2026)",
+      "url": "https://immigration-portal.ec.europa.eu",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "PT",
+      "visto": "Visto de trabalho / Tech Visa",
+      "ordem": 1,
+      "etapa": "1. Obter contrato de trabalho ou termo de responsabilidade da empresa",
+      "fonte": "SEF/AIMA + Portal de Imigração da UE (fonte declarada, 2026)",
+      "url": "https://www.aima.gov.pt",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "PT",
+      "visto": "Visto de trabalho / Tech Visa",
+      "ordem": 2,
+      "etapa": "2. Empresa inicia o pedido de autorização de trabalho junto ao SEF/AIMA",
+      "fonte": "SEF/AIMA + Portal de Imigração da UE (fonte declarada, 2026)",
+      "url": "https://www.aima.gov.pt",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "PT",
+      "visto": "Visto de trabalho / Tech Visa",
+      "ordem": 3,
+      "etapa": "3. Agendar visto no consulado de Portugal no Brasil (VFS Global)",
+      "fonte": "SEF/AIMA + Portal de Imigração da UE (fonte declarada, 2026)",
+      "url": "https://www.aima.gov.pt",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "PT",
+      "visto": "Visto de trabalho / Tech Visa",
+      "ordem": 4,
+      "etapa": "4. Reunir documentos: contrato, seguro, atestado de antecedentes, comprovante de meios",
+      "fonte": "SEF/AIMA + Portal de Imigração da UE (fonte declarada, 2026)",
+      "url": "https://www.aima.gov.pt",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "PT",
+      "visto": "Visto de trabalho / Tech Visa",
+      "ordem": 5,
+      "etapa": "5. comparecer à entrevista e pagar a taxa",
+      "fonte": "SEF/AIMA + Portal de Imigração da UE (fonte declarada, 2026)",
+      "url": "https://www.aima.gov.pt",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "PT",
+      "visto": "Visto de trabalho / Tech Visa",
+      "ordem": 6,
+      "etapa": "6. Após a chegada, solicitar autorização de residência na AIMA",
+      "fonte": "SEF/AIMA + Portal de Imigração da UE (fonte declarada, 2026)",
+      "url": "https://www.aima.gov.pt",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "NL",
+      "visto": "Highly Skilled Migrant Visa",
+      "ordem": 1,
+      "etapa": "1. Empresa (recognized sponsor) faz o pedido junto ao IND",
+      "fonte": "IND (immigratie-dienst.nl) + Portal de Imigração da UE (fonte declarada, 2026)",
+      "url": "https://ind.nl",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "NL",
+      "visto": "Highly Skilled Migrant Visa",
+      "ordem": 2,
+      "etapa": "2. Verificar salário mínimo exigido para highly skilled migrant (2026)",
+      "fonte": "IND (immigratie-dienst.nl) + Portal de Imigração da UE (fonte declarada, 2026)",
+      "url": "https://ind.nl",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "NL",
+      "visto": "Highly Skilled Migrant Visa",
+      "ordem": 3,
+      "etapa": "3. Agendar visto (MVV) no consulado dos Países Baixos no Brasil",
+      "fonte": "IND (immigratie-dienst.nl) + Portal de Imigração da UE (fonte declarada, 2026)",
+      "url": "https://ind.nl",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "NL",
+      "visto": "Highly Skilled Migrant Visa",
+      "ordem": 4,
+      "etapa": "4. Reunir documentos: contrato, diploma, seguro, comprovante financeiro",
+      "fonte": "IND (immigratie-dienst.nl) + Portal de Imigração da UE (fonte declarada, 2026)",
+      "url": "https://ind.nl",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "NL",
+      "visto": "Highly Skilled Migrant Visa",
+      "ordem": 5,
+      "etapa": "5. comparecer à entrevista e pagar a taxa do MVV",
+      "fonte": "IND (immigratie-dienst.nl) + Portal de Imigração da UE (fonte declarada, 2026)",
+      "url": "https://ind.nl",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "NL",
+      "visto": "Highly Skilled Migrant Visa",
+      "ordem": 6,
+      "etapa": "6. Após a chegada, coletar a permissão de residência no IND",
+      "fonte": "IND (immigratie-dienst.nl) + Portal de Imigração da UE (fonte declarada, 2026)",
+      "url": "https://ind.nl",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "IE",
+      "visto": "Critical Skills Employment Permit / General Employment Permit",
+      "ordem": 1,
+      "etapa": "1. Empresa solicita o Employment Permit junto ao Department of Enterprise",
+      "fonte": "Department of Enterprise, Trade and Employment da Irlanda (fonte declarada, 2026)",
+      "url": "https://enterprise.gov.ie",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "IE",
+      "visto": "Critical Skills Employment Permit / General Employment Permit",
+      "ordem": 2,
+      "etapa": "2. Após a permissão, agendar visto no consulado da Irlanda no Brasil",
+      "fonte": "Department of Enterprise, Trade and Employment da Irlanda (fonte declarada, 2026)",
+      "url": "https://enterprise.gov.ie",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "IE",
+      "visto": "Critical Skills Employment Permit / General Employment Permit",
+      "ordem": 3,
+      "etapa": "3. Reunir documentos: contrato, qualificações, seguro, comprovante financeiro",
+      "fonte": "Department of Enterprise, Trade and Employment da Irlanda (fonte declarada, 2026)",
+      "url": "https://enterprise.gov.ie",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "IE",
+      "visto": "Critical Skills Employment Permit / General Employment Permit",
+      "ordem": 4,
+      "etapa": "4. comparecer à entrevista e pagar a taxa",
+      "fonte": "Department of Enterprise, Trade and Employment da Irlanda (fonte declarada, 2026)",
+      "url": "https://enterprise.gov.ie",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "IE",
+      "visto": "Critical Skills Employment Permit / General Employment Permit",
+      "ordem": 5,
+      "etapa": "5. Após a chegada, registrar no GNIB/IRP e obter o Irish Residence Permit",
+      "fonte": "Department of Enterprise, Trade and Employment da Irlanda (fonte declarada, 2026)",
+      "url": "https://enterprise.gov.ie",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "SE",
+      "visto": "EU Blue Card / Work permit",
+      "ordem": 1,
+      "etapa": "1. Obter oferta de emprego com salário acima do piso do Blue Card",
+      "fonte": "Swedish Migration Agency (Migrationsverket) + Portal de Imigração da UE (fonte declarada, 2026)",
+      "url": "https://www.migrationsverket.se",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "SE",
+      "visto": "EU Blue Card / Work permit",
+      "ordem": 2,
+      "etapa": "2. Empregador inicia o pedido de work permit na Swedish Migration Agency",
+      "fonte": "Swedish Migration Agency (Migrationsverket) + Portal de Imigração da UE (fonte declarada, 2026)",
+      "url": "https://www.migrationsverket.se",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "SE",
+      "visto": "EU Blue Card / Work permit",
+      "ordem": 3,
+      "etapa": "3. Após aprovação, agendar visto no consulado da Suécia no Brasil",
+      "fonte": "Swedish Migration Agency (Migrationsverket) + Portal de Imigração da UE (fonte declarada, 2026)",
+      "url": "https://www.migrationsverket.se",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "SE",
+      "visto": "EU Blue Card / Work permit",
+      "ordem": 4,
+      "etapa": "4. Reunir documentos: contrato, seguro, passaporte, comprovante de meios",
+      "fonte": "Swedish Migration Agency (Migrationsverket) + Portal de Imigração da UE (fonte declarada, 2026)",
+      "url": "https://www.migrationsverket.se",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "SE",
+      "visto": "EU Blue Card / Work permit",
+      "ordem": 5,
+      "etapa": "5. comparecer à entrevista e pagar a taxa",
+      "fonte": "Swedish Migration Agency (Migrationsverket) + Portal de Imigração da UE (fonte declarada, 2026)",
+      "url": "https://www.migrationsverket.se",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "SE",
+      "visto": "EU Blue Card / Work permit",
+      "ordem": 6,
+      "etapa": "6. Após a chegada, registrar na Swedish Tax Agency e obter o residence permit card",
+      "fonte": "Swedish Migration Agency (Migrationsverket) + Portal de Imigração da UE (fonte declarada, 2026)",
+      "url": "https://www.migrationsverket.se",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "ES",
+      "visto": "Visto de trabalho por conta de outrem / Highly qualified",
+      "ordem": 1,
+      "etapa": "1. Empresa solicita autorização de residência e trabalho na Subdelegación del Gobierno",
+      "fonte": "Ministerio de Inclusión, Seguridad Social y Migraciones da Espanha (fonte declarada, 2026)",
+      "url": "https://www.inclusion.gob.es",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "ES",
+      "visto": "Visto de trabalho por conta de outrem / Highly qualified",
+      "ordem": 2,
+      "etapa": "2. Após deferimento, agendar visto no consulado da Espanha no Brasil (BLS International)",
+      "fonte": "Ministerio de Inclusión, Seguridad Social y Migraciones da Espanha (fonte declarada, 2026)",
+      "url": "https://www.inclusion.gob.es",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "ES",
+      "visto": "Visto de trabalho por conta de outrem / Highly qualified",
+      "ordem": 3,
+      "etapa": "3. Reunir documentos: contrato, qualificações, seguro, antecedentes",
+      "fonte": "Ministerio de Inclusión, Seguridad Social y Migraciones da Espanha (fonte declarada, 2026)",
+      "url": "https://www.inclusion.gob.es",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "ES",
+      "visto": "Visto de trabalho por conta de outrem / Highly qualified",
+      "ordem": 4,
+      "etapa": "4. comparecer à entrevista e pagar a taxa",
+      "fonte": "Ministerio de Inclusión, Seguridad Social y Migraciones da Espanha (fonte declarada, 2026)",
+      "url": "https://www.inclusion.gob.es",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "ES",
+      "visto": "Visto de trabalho por conta de outrem / Highly qualified",
+      "ordem": 5,
+      "etapa": "5. Após a chegada, solicitar o TIE (cartão de residente) na Oficina de Extranjería",
+      "fonte": "Ministerio de Inclusión, Seguridad Social y Migraciones da Espanha (fonte declarada, 2026)",
+      "url": "https://www.inclusion.gob.es",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "FR",
+      "visto": "Passeport Talent / Visto de trabalho assalariado",
+      "ordem": 1,
+      "etapa": "1. Empregador solicita autorização de trabalho (autorisation de travail) na DIRECCTE",
+      "fonte": "Ministère de l'Intérieur da França + OFII (fonte declarada, 2026)",
+      "url": "https://www.ofii.fr",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "FR",
+      "visto": "Passeport Talent / Visto de trabalho assalariado",
+      "ordem": 2,
+      "etapa": "2. Candidato solicita o visto de longa duração (VLS-TS) no consulado da França no Brasil (TLScontact)",
+      "fonte": "Ministère de l'Intérieur da França + OFII (fonte declarada, 2026)",
+      "url": "https://www.ofii.fr",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "FR",
+      "visto": "Passeport Talent / Visto de trabalho assalariado",
+      "ordem": 3,
+      "etapa": "3. Reunir documentos: contrato, diploma, seguro, comprovante de alojamento",
+      "fonte": "Ministère de l'Intérieur da França + OFII (fonte declarada, 2026)",
+      "url": "https://www.ofii.fr",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "FR",
+      "visto": "Passeport Talent / Visto de trabalho assalariado",
+      "ordem": 4,
+      "etapa": "4. comparecer à entrevista e pagar a taxa",
+      "fonte": "Ministère de l'Intérieur da França + OFII (fonte declarada, 2026)",
+      "url": "https://www.ofii.fr",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    },
+    {
+      "pais": "FR",
+      "visto": "Passeport Talent / Visto de trabalho assalariado",
+      "ordem": 5,
+      "etapa": "5. Após a chegada, validar o visto online na OFII e renovar na prefeitura",
+      "fonte": "Ministère de l'Intérieur da França + OFII (fonte declarada, 2026)",
+      "url": "https://www.ofii.fr",
+      "ano_referencia": 2026,
+      "origem": "fonte oficial declarada (verificada online quando possível)"
+    }
+  ]
+}

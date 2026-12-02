@@ -1,6 +1,6 @@
 [
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "NL",
     "cargo": "Senior Java Developer",
     "empresa": "Adyen",
@@ -10,7 +10,7 @@
     "perfil": "Ciencia da Computacao"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "NL",
     "cargo": "Bioinformatics Scientist",
     "empresa": "Leiden University Medical Center",
@@ -20,7 +20,7 @@
     "perfil": "Biotecnologia"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "NL",
     "cargo": "Engineering Manager",
     "empresa": "Picnic",
@@ -30,7 +30,7 @@
     "perfil": "Ciencia da Computacao"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "NL",
     "cargo": "MedTech Software Engineer",
     "empresa": "Philips",
@@ -40,7 +40,7 @@
     "perfil": "Ciencia da Computacao"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "NL",
     "cargo": "Data Platform Engineer",
     "empresa": "Booking.com",

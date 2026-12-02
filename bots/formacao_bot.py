@@ -18,7 +18,7 @@ FORMACOES = [
         "reconhecimento_diploma": "Declaração de equivalência emitida pela rede ENIC-NARIC do país de destino (ex.: anabin/ZAB na Alemanha, DGES em Portugal)",
         "uso_no_visto": "EU Blue Card: aceita diploma de ensino superior reconhecido; para profissões não regulamentadas, 3 anos de experiência na área podem substituir o diploma",
         "documentos": ["Diploma", "Histórico escolar", "Ementas das disciplinas", "Tradução juramentada"],
-        "fonte": "Rede ENIC-NARIC (enic-naric.net); Diretiva (UE) 2021/1883 (EU Blue Card); base curada com fonte declarada",
+        "fonte": "Rede ENIC-NARIC (enic-naric.net); Diretiva (UE) 2021/1883 (EU Blue Card); base de referência com fonte declarada",
     },
     {
         "formacao": "Biotecnologia",
@@ -43,7 +43,7 @@ FORMACOES = [
             "Tradução juramentada",
             "Certificados GLP/GMP quando aplicável à função",
         ],
-        "fonte": "Rede ENIC-NARIC (enic-naric.net); Diretiva (UE) 2021/1883 (EU Blue Card); base curada com fonte declarada",
+        "fonte": "Rede ENIC-NARIC (enic-naric.net); Diretiva (UE) 2021/1883 (EU Blue Card); base de referência com fonte declarada",
     },
 ]
 

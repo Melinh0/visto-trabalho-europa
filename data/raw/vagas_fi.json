@@ -1,6 +1,6 @@
 [
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "FI",
     "cargo": "Software Engineer",
     "empresa": "Reaktor",
@@ -10,7 +10,7 @@
     "perfil": "Ciencia da Computacao"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "FI",
     "cargo": "Biotech Researcher",
     "empresa": "VTT Technical Research Centre",

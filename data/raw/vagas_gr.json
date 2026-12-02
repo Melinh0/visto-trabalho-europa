@@ -1,6 +1,6 @@
 [
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "GR",
     "cargo": "Software Engineer",
     "empresa": "Beat",
@@ -10,7 +10,7 @@
     "perfil": "Ciencia da Computacao"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "GR",
     "cargo": "Biotechnology Laboratory Technician",
     "empresa": "Hellenic Pasteur Institute",

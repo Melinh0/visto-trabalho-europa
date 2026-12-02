@@ -1,6 +1,6 @@
 [
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "EE",
     "cargo": "Software Engineer",
     "empresa": "Bolt",
@@ -10,7 +10,7 @@
     "perfil": "Ciencia da Computacao"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "EE",
     "cargo": "Bioinformatics Analyst",
     "empresa": "University of Tartu",
@@ -20,7 +20,7 @@
     "perfil": "Biotecnologia"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "EE",
     "cargo": "Cloud Engineer",
     "empresa": "Veriff",

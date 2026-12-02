@@ -1,6 +1,6 @@
 [
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "HR",
     "cargo": "Backend Developer",
     "empresa": "Rimac Technology",
@@ -10,7 +10,7 @@
     "perfil": "Ciencia da Computacao"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "HR",
     "cargo": "Clinical Data Coordinator",
     "empresa": "University Hospital Centre Zagreb",

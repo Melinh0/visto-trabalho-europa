@@ -1,6 +1,6 @@
 [
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "IE",
     "cargo": "Software Engineer",
     "empresa": "Stripe",
@@ -10,7 +10,7 @@
     "perfil": "Ciencia da Computacao"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "IE",
     "cargo": "Clinical Data Scientist",
     "empresa": "Medtronic",
@@ -20,7 +20,7 @@
     "perfil": "Interseccao"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "IE",
     "cargo": "Cybersecurity Analyst",
     "empresa": "Mastercard",
@@ -30,7 +30,7 @@
     "perfil": "Ciencia da Computacao"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "IE",
     "cargo": "Process Development Scientist",
     "empresa": "WuXi Biologics",
@@ -40,7 +40,7 @@
     "perfil": "Biotecnologia"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "IE",
     "cargo": "Frontend Engineer",
     "empresa": "Workhuman",

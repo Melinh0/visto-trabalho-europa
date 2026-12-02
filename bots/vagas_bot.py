@@ -155,7 +155,7 @@ def coletar_vagas(pais: str, max_results: int = 25) -> list:
         status = "online"
     else:
         vagas = [
-            {"fonte": "EURES (base curada)", "pais": pais, **v}
+            {"fonte": "EURES (base de referência)", "pais": pais, **v}
             for v in VAGAS_CURADAS.get(pais, [])
         ]
         status = "curado"

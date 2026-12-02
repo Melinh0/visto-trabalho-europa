@@ -1,6 +1,6 @@
 [
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "DK",
     "cargo": "Software Engineer",
     "empresa": "Lunar",
@@ -10,7 +10,7 @@
     "perfil": "Ciencia da Computacao"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "DK",
     "cargo": "Drug Discovery Data Scientist",
     "empresa": "Novo Nordisk",

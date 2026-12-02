@@ -86,9 +86,48 @@ def _celula_formatar(celula, negrito: bool = False, tamanho: float = FONTE_TABEL
             run.bold = negrito
 
 
+def _add_hyperlink(paragraph, url: str, texto: str, tamanho: float = FONTE_CORPO_PT) -> None:
+    from docx.oxml import OxmlElement
+
+    part = paragraph.part
+    r_id = part.relate_to(
+        url,
+        "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+        is_external=True,
+    )
+    h = OxmlElement("w:hyperlink")
+    h.set(qn("r:id"), r_id)
+    run = OxmlElement("w:r")
+    rpr = OxmlElement("w:rPr")
+    rf = OxmlElement("w:rFonts")
+    rf.set(qn("w:ascii"), "Times New Roman")
+    rf.set(qn("w:hAnsi"), "Times New Roman")
+    rpr.append(rf)
+    sz = OxmlElement("w:sz")
+    sz.set(qn("w:val"), str(int(tamanho * 2)))
+    rpr.append(sz)
+    cor = OxmlElement("w:color")
+    cor.set(qn("w:val"), "000000")
+    rpr.append(cor)
+    u = OxmlElement("w:u")
+    u.set(qn("w:val"), "single")
+    rpr.append(u)
+    run.append(rpr)
+    t = OxmlElement("w:t")
+    t.set(qn("xml:space"), "preserve")
+    t.text = texto
+    run.append(t)
+    h.append(run)
+    paragraph._p.append(h)
+
+
 def _quebrar_celulas_texto(celula, texto: str) -> None:
     celula.text = ""
     par = celula.paragraphs[0]
+    m = re.fullmatch(r"\[(.+?)\]\((https?://[^)]+)\)", str(texto).strip())
+    if m:
+        _add_hyperlink(par, m.group(2), m.group(1), FONTE_TABELA_PT)
+        return
     run = par.add_run(str(texto))
     run.font.size = Pt(FONTE_TABELA_PT)
     run.font.name = "Times New Roman"
@@ -169,9 +208,13 @@ def _escrever_bloco(doc, bloco: list, larguras: list) -> None:
 
 
 def _adicionar_formatado(paragrafo, texto: str, tamanho: float = FONTE_CORPO_PT) -> None:
-    partes = re.split(r"(\*\*.+?\*\*|\*.+?\*)", texto)
+    partes = re.split(r"(\[.+?\]\(https?://[^)]+\)|\*\*.+?\*\*|\*.+?\*)", texto)
     for parte in partes:
         if not parte:
+            continue
+        m = re.fullmatch(r"\[(.+?)\]\((https?://[^)]+)\)", parte)
+        if m:
+            _add_hyperlink(paragrafo, m.group(2), m.group(1), tamanho)
             continue
         if parte.startswith("**") and parte.endswith("**") and len(parte) > 4:
             run = paragrafo.add_run(parte[2:-2])

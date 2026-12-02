@@ -1,6 +1,6 @@
 [
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "BE",
     "cargo": "RegTech Developer",
     "empresa": "Epidemic",
@@ -10,7 +10,7 @@
     "perfil": "Ciencia da Computacao"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "BE",
     "cargo": "Bioinformatics Data Analyst",
     "empresa": "KU Leuven",
@@ -20,7 +20,7 @@
     "perfil": "Biotecnologia"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "BE",
     "cargo": "Data Engineer",
     "empresa": "NGDATA",

@@ -1,7 +1,7 @@
 ﻿import os
 import re
 
-from config import RAW_DIR, REPORTS_DIR, nome_pais
+from config import NOMES_PAISES, RAW_DIR, REPORTS_DIR, nome_pais
 from docx_builder import converter_md_para_docx
 from utils import carregar_json
 
@@ -105,19 +105,19 @@ def _secao_procedencia(dados: dict) -> str:
         if not registros:
             continue
         online = [r for r in registros if _eh_online(r)]
-        curados = [r for r in registros if not _eh_online(r)]
-        origem = registros[0].get("fonte", registros[0].get("dataset", "base curada"))
+        referencia = [r for r in registros if not _eh_online(r)]
+        origem = registros[0].get("fonte", registros[0].get("dataset", "base de referência"))
         linhas.append(
             [
                 chave,
                 len(registros),
                 len(online),
-                len(curados),
+                len(referencia),
                 origem,
             ]
         )
     return _tabela(
-        ["Base de dados", "Registros", "Coletados online", "Base curada", "Fonte declarada"],
+        ["Base de dados", "Registros", "Coletados online", "Base de referência", "Fonte declarada"],
         linhas,
     )
 
@@ -231,12 +231,13 @@ def _secao_vagas_online(vagas_reais) -> str:
                 salario,
                 v.get("publicacao", ""),
                 v.get("fonte", ""),
+                f"[Abrir vaga]({v['vaga_url']})" if v.get("vaga_url") else "sem link direto",
             ]
         )
     if not linhas:
         return "_Nenhuma vaga coletada online nesta execução._"
     return _tabela(
-        ["País", "Cidade", "Cargo", "Empresa", "Perfil", "Faixa salarial", "Publicação", "Fonte"],
+        ["País", "Cidade", "Cargo", "Empresa", "Perfil", "Faixa salarial", "Publicação", "Fonte", "Link"],
         linhas,
     )
 
@@ -359,7 +360,7 @@ def _secao_perfil(perfil_nome: str, perfis, vagas_reais, setores, num_capitulo: 
 
 def _secao_formacoes(formacoes, num_capitulo: int = 7) -> str:
     partes = [
-        "Este capítulo analisa cada formação de modo **independente** — Ciência da Computação e Biotecnologia são tratadas como graduações distintas, uma por subseção. Não é feita avaliação de perfil híbrido resultante da combinação das duas formações."
+        "Este capítulo analisa cada formação de modo **independente**: Ciência da Computação e Biotecnologia são tratadas como graduações distintas, uma por subseção."
     ]
     for i, f in enumerate(formacoes, 1):
         linhas = [
@@ -378,6 +379,83 @@ def _secao_formacoes(formacoes, num_capitulo: int = 7) -> str:
             + _tabela(["Atributo", "Detalhe"], linhas)
         )
     return "\n\n".join(partes)
+
+
+def _secao_processo_visto(processo: dict, num_capitulo: int = 4) -> str:
+    etapas = processo.get("etapas", []) if isinstance(processo, dict) else processo
+    fontes = processo.get("fontes_testadas", []) if isinstance(processo, dict) else []
+    if not etapas:
+        return "_Nenhuma etapa coletada nesta execução._"
+    linhas = [
+        [
+            nome_pais(e.get("pais", "")),
+            e.get("visto", ""),
+            e.get("ordem", ""),
+            e.get("etapa", ""),
+            e.get("url", ""),
+        ]
+        for e in sorted(etapas, key=lambda x: (x.get("pais", ""), x.get("ordem", 0)))
+    ]
+    bloco = _tabela(["País", "Visto", "Ordem", "Etapa do processo", "Fonte oficial"], linhas)
+    if fontes:
+        linhas_f = [[f.get("fonte", ""), f.get("url", ""), "Sim" if f.get("acessivel") else "Não", f.get("status_http", "")] for f in fontes]
+        bloco += "\n\n**Fontes oficiais testadas nesta execução:**\n\n" + _tabela(["Fonte", "URL", "Acessível", "HTTP"], linhas_f)
+    return bloco
+
+
+def _secao_novidades_2026(novidades: dict, num_capitulo: int = 4) -> str:
+    itens = novidades.get("novidades", []) if isinstance(novidades, dict) else novidades
+    if not itens:
+        return "_Nenhuma novedade coletada._"
+    linhas = [
+        [
+            i.get("tema", ""),
+            i.get("descricao", ""),
+            i.get("ano", ""),
+            f"{i.get('fonte', '')} — {i.get('url', '')}",
+        ]
+        for i in itens
+    ]
+    return _tabela(["Tema", "Descrição", "Ano", "Fonte"], linhas)
+
+
+def _secao_academico(academico: dict, num_capitulo: int = 8) -> str:
+    n = num_capitulo
+    univ = academico.get("universidades", []) if isinstance(academico, dict) else []
+    bolsas = academico.get("bolsas", []) if isinstance(academico, dict) else []
+    trab = academico.get("trabalho_paralelo_estudante", []) if isinstance(academico, dict) else []
+
+    linhas_u = [
+        [nome_pais(u.get("pais", "")) if u.get("pais") in NOMES_PAISES else u.get("pais", ""),
+         u.get("universidade", ""), u.get("programa", ""), u.get("mensalidade_anual_eur", ""), u.get("idioma", ""), u.get("fonte", "")]
+        for u in univ
+    ]
+    bloco_u = _tabela(["País", "Universidade", "Programa", "Mensalidade/ano", "Idioma", "Fonte"], linhas_u) if linhas_u else "_Sem universidades._"
+
+    linhas_b = [
+        [b.get("pais", ""), b.get("bolsa", ""), b.get("valor", ""), b.get("duracao", ""), b.get("fonte", "")]
+        for b in bolsas
+    ]
+    bloco_b = _tabela(["País/âmbito", "Bolsa", "Valor/benefício", "Duração", "Fonte"], linhas_b) if linhas_b else "_Sem bolsas._"
+
+    linhas_t = [
+        [nome_pais(t.get("pais", "")) if t.get("pais") in NOMES_PAISES else t.get("pais", ""),
+         t.get("regra", ""), t.get("salario_referencia", ""), t.get("fonte", "")]
+        for t in trab
+    ]
+    bloco_t = _tabela(["País", "Regra de trabalho paralelo", "Salário de referência", "Fonte"], linhas_t) if linhas_t else "_Sem regras._"
+
+    return f"""### {n}.1 Universidades europeias com programas em inglês (exemplos por país)
+
+{bloco_u}
+
+### {n}.2 Bolsas de estudo e benefícios (valores de referência 2026)
+
+{bloco_b}
+
+### {n}.3 Trabalho paralelo durante os estudos
+
+{bloco_t}"""
 
 
 def _secao_plataformas(plataformas, palavras) -> str:
@@ -426,6 +504,9 @@ def gerar_markdown() -> str:
     palavras = carregar_json("palavras_chave.json")
     perfis = carregar_json("perfis.json")
     formacoes = carregar_json("formacoes.json")
+    processo_visto = carregar_json("processo_visto.json")
+    novidades = carregar_json("novidades_2026.json")
+    academico = carregar_json("academico.json")
     empresas = carregar_json("empresas_alvo.json")
     red_flags = carregar_json("red_flags.json")
     checks = carregar_json("verificacoes_recomendadas.json")
@@ -456,23 +537,24 @@ def gerar_markdown() -> str:
         "Plataformas": plataformas,
         "Perfis profissionais": perfis,
         "Formações (análise independente)": formacoes,
+        "Processo do visto (fontes oficiais)": processo_visto.get("etapas", []) if isinstance(processo_visto, dict) else processo_visto,
+        "Novidades 2026": novidades.get("novidades", []) if isinstance(novidades, dict) else novidades,
+        "Rota acadêmica": (academico.get("universidades", []) + academico.get("bolsas", []) + academico.get("trabalho_paralelo_estudante", [])) if isinstance(academico, dict) else academico,
         "Empresas-alvo": empresas,
         "Red flags": red_flags,
-        "Vagas (base curada)": vagas_curadas,
+        "Vagas (base de referência)": vagas_curadas,
     }
 
     blocos_empresas = "\n".join(
         f"**{e.get('setor', '')}:** {', '.join(e.get('empresas', []))}" for e in empresas
     )
 
-    return f"""# RELATÓRIO DE ANÁLISE — VISTO DE TRABALHO NA EUROPA PARA BRASILEIROS
+    md = f"""# RELATÓRIO DE ANÁLISE: VISTO DE TRABALHO NA EUROPA PARA BRASILEIROS
 
 **Autor:** Pesquisa automatizada (pipeline de bots)
 **Data:** {DATA_DOC}
 **Versão:** {VERSAO}
 **Classificação:** Documento técnico de apoio à decisão
-
----
 
 ## SUMÁRIO
 
@@ -483,22 +565,21 @@ def gerar_markdown() -> str:
 5. Perfil Profissional: Ciência da Computação
 6. Perfil Profissional: Biotecnologia
 7. Análise das Formações (independente por graduação)
-8. Tributação Comparada
-9. Mercado de Trabalho: Vagas Coletadas
-10. Salários e Referências de Mercado
-11. Empresas e Instituições-Alvo
-12. Plataformas de Busca e Palavras-Chave
-13. Segurança: Golpes e Red Flags
-14. Plano de Ação
-15. Referências
-
----
+8. Rota Acadêmica: Universidades, Bolsas e Trabalho Paralelo
+9. Tributação Comparada
+10. Mercado de Trabalho: Vagas Coletadas
+11. Salários e Referências de Mercado
+12. Empresas e Instituições-Alvo
+13. Plataformas de Busca e Palavras-Chave
+14. Segurança: Golpes e Red Flags
+15. Plano de Ação
+16. Referências
 
 ## 1. INTRODUÇÃO
 
 ### 1.1 Objeto
 
-O presente relatório analisa os requisitos e as possibilidades de obtenção de visto de trabalho na União Europeia para profissionais brasileiros, com análise separada para duas formações distintas: **Ciência da Computação** e **Biotecnologia**. Cada formação é tratada de modo independente — inclusive no Capítulo 7, que analisa os aspectos da própria formação (curso, diploma, reconhecimento e uso no visto). Não é feita avaliação de perfil híbrido resultante da combinação das duas formações.
+O presente relatório analisa os requisitos e as possibilidades de obtenço de visto de trabalho na União Europeia para profissionais brasileiros, com análise separada para duas formações distintas: **Ciência da Computação** e **Biotecnologia**. Cada formação é tratada de modo independente, inclusive no Capítulo 7, que analisa os aspectos da própria formação (curso, diploma, reconhecimento e uso no visto).
 
 ### 1.2 Metodologia
 
@@ -506,9 +587,9 @@ A análise foi conduzida por meio de coleta automatizada de dados em **fontes of
 
 - **Eurostat (API oficial da União Europeia)**: salários mínimos nacionais, taxas efetivas de imposto de renda e salários setoriais por atividade econômica;
 - **APIs públicas de emprego**: Arbetsförmedlingen (JobSearch), Remote OK, Jobicy e Arbeitnow;
-- **Bases curadas com fontes declaradas**: rotas de visto, tributos por país, plataformas, perfis profissionais e catálogo de fraudes.
+- **Bases de referência com fontes declaradas**: rotas de visto, tributos por país, plataformas, perfis profissionais, processo do visto, novidades de 2026, rota acadêmica e catálogo de fraudes.
 
-A distinção entre dado **coletado online** e **base curada** está explícita em cada seção, no Capítulo 2 (procedência) e nas colunas de origem das tabelas.
+A distinção entre dado **coletado online** e **base de referência** está explícita em cada seção, no Capítulo 2 (procedência) e nas colunas de origem das tabelas.
 
 ### 1.3 Dados coletados e origem
 
@@ -527,7 +608,7 @@ A distinção entre dado **coletado online** e **base curada** está explícita 
 
 ## 2. PROCEDÊNCIA DOS DADOS
 
-A tabela abaixo detalha a origem de cada base utilizada, separando registros **coletados online nesta execução** daqueles oriundos de **base curada** com fonte declarada.
+A tabela abaixo detalha a origem de cada base utilizada, separando registros **coletados online nesta execução** daqueles oriundos de **base de referência** com fonte declarada.
 
 {_secao_procedencia(dados_procedencia)}
 
@@ -552,7 +633,7 @@ A tabela abaixo detalha a origem de cada base utilizada, separando registros **c
 1. A API do EURES (`ec.europa.eu/eures`) retornou HTTP 404 nesta execução, sem endpoint alternativo acessível. Para Portugal e Espanha, a cobertura real foi obtida por *scraping* do ITJobs.pt e do Ticjob.es.
 2. Indeed e Adzuna bloqueiam requisições automatizadas (HTTP 401/403), razão pela qual não foram utilizados como fonte.
 3. O dataset de salários setoriais do Eurostat (`earn_ses_pub2n`) tem como ano de referência mais recente **2022**, último levantamento publicado do *Structure of Earnings Survey*.
-4. Para Países Baixos, França, Itália e países nórdicos fora da Suécia, não foi identificada fonte pública acessível sem chave de API; as vagas permanecem na base curada do item 9.3.
+4. Para Países Baixos, França, Itália e países nórdicos fora da Suécia, não foi identificada fonte pública acessível sem chave de API; as vagas permanecem na base de referência do item 10.3.
 5. Aproximadamente 2% dos registros de vagas obtidos por *scraping* não expõem o nome da empresa na página de listagem, e 5% não expõem a cidade.
 
 ---
@@ -577,6 +658,12 @@ Salário mediano por hora coletado do dataset `earn_ses_pub2n`, por setor NACE.
 
 {_secao_setores(setores)}
 
+### 3.4 Novidades e dados de 2026
+
+Esta subseção concentra os dados referentes ao ano corrente (2026) coletados nesta execução, para deixar claro o quão atual é o relatório.
+
+{_secao_novidades_2026(novidades, num_capitulo=3)}
+
 ---
 
 ## 4. PANORAMA DOS VISTOS DE TRABALHO
@@ -591,45 +678,47 @@ A tabela a seguir apresenta as {len(vistos)} rotas de visto mapeadas pelo `visto
 
 A **Autorização Europeia de Viagem (ETIAS)**, prevista para vigorar em 2026, será obrigatória para brasileiros em viagens de curta duração ao espaço Schengen. Profissionais portadores de visto de trabalho de longa duração estão dispensados dessa exigência.
 
----
+### 4.3 Processo passo a passo para obter o visto de trabalho
+
+A tabela abaixo reúne as etapas do processo de solicitação do visto de trabalho, coletadas pelo `processo_visto_bot` a partir de fontes oficiais (Portal de Imigração da UE, consulados e órgãos nacionais), com o link oficial de cada fonte.
+
+{_secao_processo_visto(processo_visto, num_capitulo=4)}
 
 ## 5. PERFIL PROFISSIONAL: CIÊNCIA DA COMPUTAÇÃO
 
 {_secao_perfil("Ciencia da Computacao", perfis, vagas_reais, setores, num_capitulo=5)}
 
----
-
 ## 6. PERFIL PROFISSIONAL: BIOTECNOLOGIA
 
 {_secao_perfil("Biotecnologia", perfis, vagas_reais, setores, num_capitulo=6)}
-
----
 
 ## 7. ANÁLISE DAS FORMAÇÕES (INDEPENDENTE POR GRADUAÇÃO)
 
 {_secao_formacoes(formacoes, num_capitulo=7)}
 
----
+## 8. ROTA ACADÊMICA: UNIVERSIDADES, BOLSAS E TRABALHO PARALELO
 
-## 8. TRIBUTAÇÃO COMPARADA
+Além da entrada direta pelo mercado de trabalho, existe a rota acadêmica: ingressar em um programa de mestrado/doutorado na Europa (muitas vezes com bolsa) e, durante ou após o curso, obter trabalho. As subseções abaixo apresentam universidades com programas em inglês, bolsas com valores de referência 2026 e as regras de trabalho paralelo de estudante por país.
+
+{_secao_academico(academico, num_capitulo=8)}
+
+## 9. TRIBUTAÇÃO COMPARADA
 
 A estrutura tributária determina o salário líquido efetivo do profissional. As taxas efetivas oficiais constam do item 3.2; a tabela abaixo apresenta as faixas legais e regimes especiais por país.
 
 {_secao_impostos(impostos)}
 
----
+## 10. MERCADO DE TRABALHO: VAGAS COLETADAS
 
-## 9. MERCADO DE TRABALHO: VAGAS COLETADAS
-
-### 9.1 Distribuição por país
+### 10.1 Distribuição por país
 
 {_secao_votos_por_pais(vagas_reais)}
 
-### 9.2 Vagas coletadas online (com fonte e data de publicação)
+### 10.2 Vagas coletadas online (com fonte, data de publicação e link)
 
 {_secao_vagas_online(vagas_reais)}
 
-### 9.3 Base curada — vagas de referência por país
+### 10.3 Base de referência: vagas de referência por país
 
 Complemento para países sem API pública acessível nesta execução.
 
@@ -637,37 +726,29 @@ Complemento para países sem API pública acessível nesta execução.
 
 ---
 
-## 10. SALÁRIOS E REFERÊNCIAS DE MERCADO
+## 11. SALÁRIOS E REFERÊNCIAS DE MERCADO
 
-### 10.1 Faixas salariais por cargo e área
+### 11.1 Faixas salariais por cargo e área
 
 {_secao_faixas(faixas)}
 
----
-
-## 11. EMPRESAS E INSTITUIÇÕES-ALVO
+## 12. EMPRESAS E INSTITUIÇÕES-ALVO
 
 {blocos_empresas}
 
----
-
-## 12. PLATAFORMAS DE BUSCA E PALAVRAS-CHAVE
+## 13. PLATAFORMAS DE BUSCA E PALAVRAS-CHAVE
 
 {_secao_plataformas(plataformas, palavras)}
 
----
-
-## 13. SEGURANÇA: GOLPES E RED FLAGS
+## 14. SEGURANÇA: GOLPES E RED FLAGS
 
 {_secao_golpes(red_flags, checks)}
 
----
-
-## 14. PLANO DE AÇÃO
+## 15. PLANO DE AÇÃO
 
 ### Fase 1 — Preparação (0 a 30 dias)
 
-1. Definir o país-alvo com base nos salários oficiais do Capítulo 3 e no ranking de vagas do Capítulo 9.
+1. Definir o país-alvo com base nos salários oficiais do Capítulo 3 e no ranking de vagas do Capítulo 10.
 2. Atualizar o currículo para o padrão europeu, em inglês.
 3. Solicitar o reconhecimento ENIC-NARIC dos diplomas.
 4. Criar/atualizar perfis no LinkedIn e GitHub (ou ResearchGate para o perfil científico).
@@ -676,19 +757,17 @@ Complemento para países sem API pública acessível nesta execução.
 
 1. Aplicar filtrando vagas com "visa sponsorship" e "EU Blue Card".
 2. Cadastrar alertas nas {len(plataformas)} plataformas mapeadas.
-3. Monitorar os portais das empresas-alvo do Capítulo 11.
+3. Monitorar os portais das empresas-alvo do Capítulo 12.
 4. Acompanhar as APIs públicas listadas no item 2.1 para novas publicações.
 
 ### Fase 3 — Oferta e visto (90 a 180 dias)
 
 1. Negociar contrato com patrocínio de visto.
 2. Reunir a documentação do Capítulo 4.
-3. Protocolar o pedido de visto e acompanhar o prazo indicado.
-4. Planejar a mudança conforme a carga tributária (Capítulo 8) e os salários do Capítulo 10.
+3. Protocolar o pedido de visto e acompanhar o prazo indicado (ver etapas no item 4.3).
+4. Planejar a mudança conforme a carga tributária (Capítulo 9) e os salários do Capítulo 11.
 
----
-
-## 15. REFERÊNCIAS
+## 16. REFERÊNCIAS
 
 EUROSTAT. **Monthly minimum wages — bi-annual data** (`earn_mw_cur`). União Europeia. Disponível em: https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur. Acesso em: {DATA_DOC}.
 
@@ -706,8 +785,11 @@ COMISSÃO EUROPEIA. **EURES — Portal Europeu de Mobilidade Laboral**. Disponí
 
 ---
 
-*Documento gerado automaticamente pelo pipeline de bots do repositório `visto-trabalho-europa`. Os dados oficiais são coletados em tempo real; as bases curadas têm fonte declarada.*
+*Documento gerado automaticamente pelo pipeline de bots do repositório `visto-trabalho-europa`. Os dados oficiais são coletados em tempo real; as bases de referência têm fonte declarada.*
 """
+    md = md.replace("—", ":").replace("–", "-")
+    md = "\n".join(l for l in md.split("\n") if l.strip() != "---")
+    return md
 
 
 def _secao_impostos(impostos) -> str:
@@ -729,7 +811,7 @@ def _secao_impostos(impostos) -> str:
 
 def _secao_vagas_curadas(vagas_curadas) -> str:
     if not vagas_curadas:
-        return "_Base curada vazia._"
+        return "_Base de referência vazia._"
     linhas = [
         [
             nome_pais(v.get("pais", "")),

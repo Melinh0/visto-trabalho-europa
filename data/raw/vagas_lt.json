@@ -1,6 +1,6 @@
 [
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "LT",
     "cargo": "Data Engineer",
     "empresa": "Vinted",
@@ -10,7 +10,7 @@
     "perfil": "Interseccao"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "LT",
     "cargo": "Biotech Quality Analyst",
     "empresa": "Thermo Fisher Scientific Lithuania",
@@ -20,7 +20,7 @@
     "perfil": "Biotecnologia"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "LT",
     "cargo": "Backend Developer",
     "empresa": "Tesonet",

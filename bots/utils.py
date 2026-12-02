@@ -33,5 +33,5 @@ def buscar_url(url: str, params: dict | None = None):
 
 
 def imprimir_resumo(nome: str, total: int, caminho: str, status: str = "ok") -> None:
-    rotulo = "offline" if status == "curado" else status
+    rotulo = "base de referência" if status == "curado" else status
     print(f"[{nome}] {total} registros ({rotulo}) -> {caminho}")

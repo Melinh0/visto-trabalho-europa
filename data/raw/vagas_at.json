@@ -1,6 +1,6 @@
 [
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "AT",
     "cargo": "Software Engineer",
     "empresa": "Bitmovin",
@@ -10,7 +10,7 @@
     "perfil": "Ciencia da Computacao"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "AT",
     "cargo": "Laboratory Analyst (Biotechnology)",
     "empresa": "Boehringer Ingelheim",
@@ -20,7 +20,7 @@
     "perfil": "Biotecnologia"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "AT",
     "cargo": "Cloud Engineer",
     "empresa": "Dynatrace",

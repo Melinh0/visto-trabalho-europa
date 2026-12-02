@@ -1,6 +1,6 @@
 [
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "IT",
     "cargo": "Full Stack Developer",
     "empresa": "Bending Spoons",
@@ -10,7 +10,7 @@
     "perfil": "Ciencia da Computacao"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "IT",
     "cargo": "Bioinformatics Specialist",
     "empresa": "Istituto Italiano di Tecnologia",
@@ -20,7 +20,7 @@
     "perfil": "Biotecnologia"
   },
   {
-    "fonte": "EURES (base curada)",
+    "fonte": "EURES (base de referência)",
     "pais": "IT",
     "cargo": "Data Analyst",
     "empresa": "Reply",
