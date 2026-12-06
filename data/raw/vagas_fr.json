@@ -48,5 +48,45 @@
     "area": "Produto",
     "modalidade": "hibrido",
     "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FR",
+    "cargo": "Biotechnology Research Scientist",
+    "empresa": "bioMérieux",
+    "cidade": "Lyon",
+    "area": "Pesquisa",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FR",
+    "cargo": "Bioinformatics Analyst (Genômica)",
+    "empresa": "Institut Pasteur",
+    "cidade": "Paris",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FR",
+    "cargo": "Sales Development Representative",
+    "empresa": "Doctolib",
+    "cidade": "Paris",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FR",
+    "cargo": "Marketing Manager HealthTech",
+    "empresa": "Lifen",
+    "cidade": "Nantes",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
   }
 ]

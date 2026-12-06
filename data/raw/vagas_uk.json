@@ -1,0 +1,52 @@
+[
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "UK",
+    "cargo": "Software Engineer",
+    "empresa": "Revolut",
+    "cidade": "Londres",
+    "area": "Backend",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "UK",
+    "cargo": "Bioinformatics Scientist",
+    "empresa": "Wellcome Sanger Institute",
+    "cidade": "Cambridge",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "UK",
+    "cargo": "Data Scientist",
+    "empresa": "AstraZeneca",
+    "cidade": "Cambridge",
+    "area": "Dados",
+    "modalidade": "hibrido",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "UK",
+    "cargo": "Clinical Trial Data Coordinator",
+    "empresa": "GSK",
+    "cidade": "Londres",
+    "area": "Pesquisa",
+    "modalidade": "hibrido",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "UK",
+    "cargo": "Customer Success Manager",
+    "empresa": "Google DeepMind",
+    "cidade": "Londres",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
+  }
+]

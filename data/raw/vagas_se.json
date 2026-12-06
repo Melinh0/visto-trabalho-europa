@@ -28,5 +28,35 @@
     "area": "Infraestrutura",
     "modalidade": "remoto",
     "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "SE",
+    "cargo": "Research Scientist (Bioprocessos)",
+    "empresa": "Cytiva",
+    "cidade": "Upsália",
+    "area": "Pesquisa",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "SE",
+    "cargo": "Genomics Data Scientist",
+    "empresa": "SciLifeLab",
+    "cidade": "Upsália",
+    "area": "Dados",
+    "modalidade": "presencial",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "SE",
+    "cargo": "Customer Success Manager",
+    "empresa": "Spotify",
+    "cidade": "Estocolmo",
+    "area": "Geral",
+    "modalidade": "remoto",
+    "perfil": "Geral"
   }
 ]

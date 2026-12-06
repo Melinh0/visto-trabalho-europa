@@ -51,6 +51,46 @@
   },
   {
     "fonte": "EURES (base de referência)",
+    "pais": "PT",
+    "cargo": "Research Scientist (Biotecnologia)",
+    "empresa": "Bial",
+    "cidade": "Porto",
+    "area": "Pesquisa",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "PT",
+    "cargo": "Quality Control Analyst",
+    "empresa": "Medinfar",
+    "cidade": "Lisboa",
+    "area": "Laboratorio",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "PT",
+    "cargo": "Customer Success Manager",
+    "empresa": "Cloudflare",
+    "cidade": "Lisboa",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "PT",
+    "cargo": "Technical Writer",
+    "empresa": "Feedzai",
+    "cidade": "Coimbra",
+    "area": "Geral",
+    "modalidade": "remoto",
+    "perfil": "Geral"
+  },
+  {
+    "fonte": "EURES (base de referência)",
     "pais": "ES",
     "cargo": "Full Stack Developer",
     "empresa": "Cabify",
@@ -98,6 +138,46 @@
     "area": "Infraestrutura",
     "modalidade": "remoto",
     "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "ES",
+    "cargo": "Regulatory Affairs Specialist (Biotecnologia)",
+    "empresa": "Grifols",
+    "cidade": "Barcelona",
+    "area": "Pesquisa",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "ES",
+    "cargo": "Process Development Scientist",
+    "empresa": "Esteve",
+    "cidade": "Barcelona",
+    "area": "Bioprocessos",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "ES",
+    "cargo": "Technical Writer",
+    "empresa": "Typeform",
+    "cidade": "Barcelona",
+    "area": "Geral",
+    "modalidade": "remoto",
+    "perfil": "Geral"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "ES",
+    "cargo": "Sales Development Representative",
+    "empresa": "Glovo",
+    "cidade": "Madri",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -151,6 +231,46 @@
   },
   {
     "fonte": "EURES (base de referência)",
+    "pais": "DE",
+    "cargo": "Process Development Scientist",
+    "empresa": "Merck KGaA",
+    "cidade": "Darmstadt",
+    "area": "Bioprocessos",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "DE",
+    "cargo": "Quality Control Analyst",
+    "empresa": "Boehringer Ingelheim",
+    "cidade": "Ingelheim",
+    "area": "Laboratorio",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "DE",
+    "cargo": "Bioinformatics Engineer",
+    "empresa": "Bayer",
+    "cidade": "Wuppertal",
+    "area": "Bioinformatica",
+    "modalidade": "hibrido",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "DE",
+    "cargo": "HR Business Partner",
+    "empresa": "Siemens",
+    "cidade": "Erlangen",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
+  },
+  {
+    "fonte": "EURES (base de referência)",
     "pais": "NL",
     "cargo": "Senior Java Developer",
     "empresa": "Adyen",
@@ -198,6 +318,46 @@
     "area": "Dados",
     "modalidade": "remoto",
     "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "NL",
+    "cargo": "Quality Control Analyst",
+    "empresa": "DSM-Firmenich",
+    "cidade": "Delft",
+    "area": "Laboratorio",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "NL",
+    "cargo": "Genomics Scientist",
+    "empresa": "Wageningen University",
+    "cidade": "Wageningen",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "NL",
+    "cargo": "Scrum Master",
+    "empresa": "ASML",
+    "cidade": "Eindhoven",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "NL",
+    "cargo": "Operations Analyst",
+    "empresa": "Adyen",
+    "cidade": "Amesterdão",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -251,6 +411,46 @@
   },
   {
     "fonte": "EURES (base de referência)",
+    "pais": "IE",
+    "cargo": "Genomics Analyst",
+    "empresa": "Fujifilm Diosynth",
+    "cidade": "Cork",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "IE",
+    "cargo": "Process Scientist (Biotecnologia)",
+    "empresa": "Pfizer",
+    "cidade": "Dublin",
+    "area": "Bioprocessos",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "IE",
+    "cargo": "Operations Analyst",
+    "empresa": "Stripe",
+    "cidade": "Dublin",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "IE",
+    "cargo": "Customer Success Manager",
+    "empresa": "Workhuman",
+    "cidade": "Dublin",
+    "area": "Geral",
+    "modalidade": "remoto",
+    "perfil": "Geral"
+  },
+  {
+    "fonte": "EURES (base de referência)",
     "pais": "FR",
     "cargo": "Software Engineer",
     "empresa": "Sanofi",
@@ -301,6 +501,46 @@
   },
   {
     "fonte": "EURES (base de referência)",
+    "pais": "FR",
+    "cargo": "Biotechnology Research Scientist",
+    "empresa": "bioMérieux",
+    "cidade": "Lyon",
+    "area": "Pesquisa",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FR",
+    "cargo": "Bioinformatics Analyst (Genômica)",
+    "empresa": "Institut Pasteur",
+    "cidade": "Paris",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FR",
+    "cargo": "Sales Development Representative",
+    "empresa": "Doctolib",
+    "cidade": "Paris",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FR",
+    "cargo": "Marketing Manager HealthTech",
+    "empresa": "Lifen",
+    "cidade": "Nantes",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
+  },
+  {
+    "fonte": "EURES (base de referência)",
     "pais": "SE",
     "cargo": "Backend Engineer",
     "empresa": "Spotify",
@@ -331,6 +571,36 @@
   },
   {
     "fonte": "EURES (base de referência)",
+    "pais": "SE",
+    "cargo": "Research Scientist (Bioprocessos)",
+    "empresa": "Cytiva",
+    "cidade": "Upsália",
+    "area": "Pesquisa",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "SE",
+    "cargo": "Genomics Data Scientist",
+    "empresa": "SciLifeLab",
+    "cidade": "Upsália",
+    "area": "Dados",
+    "modalidade": "presencial",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "SE",
+    "cargo": "Customer Success Manager",
+    "empresa": "Spotify",
+    "cidade": "Estocolmo",
+    "area": "Geral",
+    "modalidade": "remoto",
+    "perfil": "Geral"
+  },
+  {
+    "fonte": "EURES (base de referência)",
     "pais": "DK",
     "cargo": "Software Engineer",
     "empresa": "Lunar",
@@ -348,6 +618,36 @@
     "area": "Dados",
     "modalidade": "presencial",
     "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "DK",
+    "cargo": "Laboratory Scientist (Biotecnologia)",
+    "empresa": "Novonesis",
+    "cidade": "Copenhague",
+    "area": "Laboratorio",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "DK",
+    "cargo": "Bioinformatics Scientist",
+    "empresa": "Novo Nordisk",
+    "cidade": "Copenhague",
+    "area": "Bioinformatica",
+    "modalidade": "hibrido",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "DK",
+    "cargo": "Technical Writer",
+    "empresa": "Unity",
+    "cidade": "Copenhague",
+    "area": "Geral",
+    "modalidade": "remoto",
+    "perfil": "Geral"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -381,6 +681,36 @@
   },
   {
     "fonte": "EURES (base de referência)",
+    "pais": "AT",
+    "cargo": "Bioprocess Engineer",
+    "empresa": "Novartis",
+    "cidade": "Kundl",
+    "area": "Bioprocessos",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "AT",
+    "cargo": "Bioinformatics Analyst",
+    "empresa": "Boehringer Ingelheim RCV",
+    "cidade": "Viena",
+    "area": "Bioinformatica",
+    "modalidade": "hibrido",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "AT",
+    "cargo": "Financial Analyst",
+    "empresa": "Andritz",
+    "cidade": "Graz",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
+  },
+  {
+    "fonte": "EURES (base de referência)",
     "pais": "BE",
     "cargo": "RegTech Developer",
     "empresa": "Epidemic",
@@ -411,6 +741,36 @@
   },
   {
     "fonte": "EURES (base de referência)",
+    "pais": "BE",
+    "cargo": "Clinical Research Associate (Biotecnologia)",
+    "empresa": "UCB",
+    "cidade": "Bruxelas",
+    "area": "Pesquisa",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "BE",
+    "cargo": "Quality Control Analyst",
+    "empresa": "Janssen Pharmaceutica",
+    "cidade": "Beerse",
+    "area": "Laboratorio",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "BE",
+    "cargo": "Marketing Manager",
+    "empresa": "Barco",
+    "cidade": "Cortrique",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
+  },
+  {
+    "fonte": "EURES (base de referência)",
     "pais": "FI",
     "cargo": "Software Engineer",
     "empresa": "Reaktor",
@@ -428,6 +788,36 @@
     "area": "Pesquisa",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FI",
+    "cargo": "Bioinformatics Analyst",
+    "empresa": "VTT Technical Research Centre",
+    "cidade": "Espoo",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FI",
+    "cargo": "Quality Control Analyst",
+    "empresa": "Orion",
+    "cidade": "Espoo",
+    "area": "Laboratorio",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FI",
+    "cargo": "HR Business Partner",
+    "empresa": "Wärtsilä",
+    "cidade": "Helsínquia",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -461,6 +851,36 @@
   },
   {
     "fonte": "EURES (base de referência)",
+    "pais": "IT",
+    "cargo": "Process Scientist (Biotecnologia)",
+    "empresa": "Chiesi",
+    "cidade": "Parma",
+    "area": "Bioprocessos",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "IT",
+    "cargo": "Bioinformatics Analyst",
+    "empresa": "Istituto Europeo di Oncologia",
+    "cidade": "Milão",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "IT",
+    "cargo": "Sales Development Representative",
+    "empresa": "Bending Spoons",
+    "cidade": "Milão",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
+  },
+  {
+    "fonte": "EURES (base de referência)",
     "pais": "GR",
     "cargo": "Software Engineer",
     "empresa": "Beat",
@@ -481,6 +901,36 @@
   },
   {
     "fonte": "EURES (base de referência)",
+    "pais": "GR",
+    "cargo": "Bioinformatics Analyst",
+    "empresa": "Biomedical Research Foundation",
+    "cidade": "Atenas",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "GR",
+    "cargo": "Quality Control Analyst",
+    "empresa": "Pharmathen",
+    "cidade": "Atenas",
+    "area": "Laboratorio",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "GR",
+    "cargo": "Customer Success Manager",
+    "empresa": "PeopleCert",
+    "cidade": "Atenas",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
+  },
+  {
+    "fonte": "EURES (base de referência)",
     "pais": "HR",
     "cargo": "Backend Developer",
     "empresa": "Rimac Technology",
@@ -498,6 +948,36 @@
     "area": "Dados",
     "modalidade": "presencial",
     "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "HR",
+    "cargo": "Research Scientist (Biotecnologia)",
+    "empresa": "Ruđer Bošković Institute",
+    "cidade": "Zagreb",
+    "area": "Pesquisa",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "HR",
+    "cargo": "Bioinformatics Analyst",
+    "empresa": "University of Zagreb",
+    "cidade": "Zagreb",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "HR",
+    "cargo": "Operations Analyst",
+    "empresa": "Rimac Technology",
+    "cidade": "Zagreb",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -531,6 +1011,36 @@
   },
   {
     "fonte": "EURES (base de referência)",
+    "pais": "EE",
+    "cargo": "Genomics Scientist",
+    "empresa": "Estonian Genome Center",
+    "cidade": "Tartu",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "EE",
+    "cargo": "Quality Control Analyst",
+    "empresa": "University of Tartu",
+    "cidade": "Tartu",
+    "area": "Laboratorio",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "EE",
+    "cargo": "Technical Writer",
+    "empresa": "Bolt",
+    "cidade": "Tallinn",
+    "area": "Geral",
+    "modalidade": "remoto",
+    "perfil": "Geral"
+  },
+  {
+    "fonte": "EURES (base de referência)",
     "pais": "LV",
     "cargo": "Full Stack Developer",
     "empresa": "Printful",
@@ -548,6 +1058,36 @@
     "area": "Bioinformatica",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "LV",
+    "cargo": "Quality Control Analyst (Biotecnologia)",
+    "empresa": "Latvian Biomedical Research Centre",
+    "cidade": "Riga",
+    "area": "Laboratorio",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "LV",
+    "cargo": "Bioinformatics Analyst",
+    "empresa": "University of Latvia",
+    "cidade": "Riga",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "LV",
+    "cargo": "Customer Success Manager",
+    "empresa": "Printful",
+    "cidade": "Riga",
+    "area": "Geral",
+    "modalidade": "remoto",
+    "perfil": "Geral"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -578,5 +1118,155 @@
     "area": "Backend",
     "modalidade": "remoto",
     "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "LT",
+    "cargo": "Genomics Analyst",
+    "empresa": "Vilnius University",
+    "cidade": "Vilnius",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "LT",
+    "cargo": "Fermentation Scientist (Biotecnologia)",
+    "empresa": "Thermo Fisher Scientific Lithuania",
+    "cidade": "Vilnius",
+    "area": "Bioprocessos",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "LT",
+    "cargo": "Scrum Master",
+    "empresa": "Vinted",
+    "cidade": "Vilnius",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "UK",
+    "cargo": "Software Engineer",
+    "empresa": "Revolut",
+    "cidade": "Londres",
+    "area": "Backend",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "UK",
+    "cargo": "Bioinformatics Scientist",
+    "empresa": "Wellcome Sanger Institute",
+    "cidade": "Cambridge",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "UK",
+    "cargo": "Data Scientist",
+    "empresa": "AstraZeneca",
+    "cidade": "Cambridge",
+    "area": "Dados",
+    "modalidade": "hibrido",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "UK",
+    "cargo": "Clinical Trial Data Coordinator",
+    "empresa": "GSK",
+    "cidade": "Londres",
+    "area": "Pesquisa",
+    "modalidade": "hibrido",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "UK",
+    "cargo": "Customer Success Manager",
+    "empresa": "Google DeepMind",
+    "cidade": "Londres",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "CH",
+    "cargo": "Software Engineer",
+    "empresa": "Google Zurich",
+    "cidade": "Zurique",
+    "area": "Backend",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "CH",
+    "cargo": "Bioinformatics Scientist",
+    "empresa": "ETH Zürich",
+    "cidade": "Zurique",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "CH",
+    "cargo": "Research Scientist (Biotecnologia)",
+    "empresa": "Roche",
+    "cidade": "Basileia",
+    "area": "Pesquisa",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "CH",
+    "cargo": "Operations Analyst",
+    "empresa": "Nestlé",
+    "cidade": "Lausanne",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "LU",
+    "cargo": "Software Engineer",
+    "empresa": "Amazon Luxembourg",
+    "cidade": "Luxemburgo",
+    "area": "Backend",
+    "modalidade": "presencial",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "LU",
+    "cargo": "Bioinformatics Analyst",
+    "empresa": "Luxembourg Institute of Health",
+    "cidade": "Luxemburgo",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "LU",
+    "cargo": "Financial Analyst",
+    "empresa": "POST Luxembourg",
+    "cidade": "Luxemburgo",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
   }
 ]

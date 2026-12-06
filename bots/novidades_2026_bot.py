@@ -8,7 +8,7 @@ EURSTAT_MW = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/dat
 NOVEDADES_2026 = [
     {
         "tema": "Salário mínimo nacional 2026",
-        "descricao": "Eurostat publica atualizações semestrais do salário mínimo. O período mais recente coletado nesta execução é 2026-S2 (segundo semestre de 2026).",
+        "descricao": "Eurostat publica atualizações semestrais do salário mínimo. O período mais recente coletado nesta edição é 2026-S2 (segundo semestre de 2026).",
         "ano": 2026,
         "fonte": "Eurostat — earn_mw_cur (API oficial UE)",
         "url": "https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur",
@@ -22,7 +22,7 @@ NOVEDADES_2026 = [
     },
     {
         "tema": "Vagas coletadas em 2026",
-        "descricao": "As vagas online coletadas nesta execução são de outubro a dezembro de 2026, com data de publicação registrada por fonte (Arbetsförmedlingen, Remote OK, Jobicy, StepStone, ITJobs.pt, Ticjob.es).",
+        "descricao": "As vagas online coletadas nesta edição são de outubro a dezembro de 2026, com data de publicação registrada por fonte (Arbetsförmedlingen, Remote OK, Jobicy, StepStone, ITJobs.pt, Ticjob.es).",
         "ano": 2026,
         "fonte": "APIs e portais de emprego listados no Capítulo 2",
         "url": "https://ec.europa.eu/eures",

@@ -21,6 +21,7 @@ visto-trabalho-europa/
 │   ├── processo_visto_bot.py      # Etapas do processo de visto por país (fontes oficiais UE)
 │   ├── novidades_2026_bot.py      # Dados e novidades referentes a 2026 (Eurostat, ETIAS, Blue Card)
 │   ├── academico_bot.py           # Rota acadêmica: universidades, bolsas e trabalho de estudante
+│   ├── bolsas_pos_bot.py          # Bolsas de pós-graduação (PT a Londres), modalidades e candidatura
 │   ├── golpes_bot.py              # Red flags e verificação de URLs
 │   ├── docx_builder.py            # Conversor Markdown -> DOCX (paginação, tabelas, links, preto)
 │   ├── gerar_relatorio.py         # Sintetiza os dados em Markdown e DOCX
@@ -41,7 +42,7 @@ pip install -r requirements.txt
 python run_all.py
 ```
 
-O pipeline executa 13 etapas e ao final escreve:
+O pipeline executa 14 etapas e ao final escreve:
 
 - `reports/relatorio.md`
 - `reports/relatorio.docx`
@@ -62,14 +63,14 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 | **Jobicy** | API JSON | Vagas remotas europeias (Alemanha, França, Irlanda) |
 | **Arbeitnow** | API JSON | Vagas na Alemanha (indisponível em alguns ambientes de rede) |
 
-**Total: mais de 1.200 vagas reais coletadas por execução, cobrindo 8 países/regiões.**
+**Total: mais de 1.100 vagas reais coletadas por execução, cobrindo 8 países/regiões, mais 127 vagas de base de referência em 20 países.**
 
 ### Fontes descartadas por bloqueio
 
 - **EURES** — API retorna HTTP 404 (sem endpoint alternativo acessível)
 - **Indeed, Adzuna, Jooble, NationaleVacaturebank, Monsterboard** — bloqueiam requisições automatizadas (HTTP 401/403)
 
-## 🤖 Os 15 Bots
+## 🤖 Os 16 Bots
 
 | Bot | Arquivo | O que coleta |
 |---|---|---|
@@ -86,6 +87,7 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 | Processo do visto | `processo_visto_bot.py` | Etapas do processo de visto por país com fontes oficiais da UE testadas online |
 | Novidades 2026 | `novidades_2026_bot.py` | Dados e regras de 2026: salário mínimo 2026-S2, ETIAS, Blue Card, vagas de 2026 |
 | Rota acadêmica | `academico_bot.py` | Universidades europeias, bolsas (Erasmus Mundus, DAAD etc.) e trabalho paralelo de estudante |
+| Bolsas de pós | `bolsas_pos_bot.py` | Programas de pós-graduação de Portugal a Londres (inclusive cidades do interior), com valor 2026, visto de estudante, modalidade da bolsa (exclusiva, projeto com empresa, trabalho paralelo), processo de candidatura e requisitos; portais oficiais testados online |
 | Golpes | `golpes_bot.py` | Sinais de fraude e verificações recomendadas |
 | Gerador | `gerar_relatorio.py` | Consolida tudo nos dois formatos de relatório |
 
@@ -98,9 +100,9 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 5. Perfil profissional: Ciência da Computação
 6. Perfil profissional: Biotecnologia
 7. **Análise das formações (independente por graduação)** — curso, diploma, reconhecimento e uso no visto
-8. **Rota acadêmica: universidades, bolsas e trabalho paralelo**
+8. **Rota acadêmica: universidades, bolsas e trabalho paralelo** + bolsas de pós-graduação por universidade (8.4), modalidades de dedicação (8.5), portais verificados (8.6) e processo de candidatura (8.7)
 9. Tributação comparada
-10. Mercado de trabalho: vagas coletadas (**com link clicável para cada vaga**)
+10. Mercado de trabalho: vagas coletadas (**com link clicável para cada vaga e cargo traduzido para português**)
 11. Salários e referências de mercado
 12. Empresas e instituições-alvo
 13. Plataformas de busca e palavras-chave
@@ -118,11 +120,21 @@ O documento Word segue uma formatação editorial rigorosa:
   houver conteúdo antes dele, e títulos seguidos de tabela com mudança de
   orientação carregam a quebra de seção consigo. Validado por renderização do
   PDF página a página: 0 páginas vazias e 0 páginas com menos de 0,5% de tinta
-- **Tabelas legíveis** — largura de cada coluna calculada pelo conteúdo real, com piso de 2,0 cm por coluna (nunca menos que isso)
+- **Sem linha azul na capa** — o estilo de título do Word traz, por padrão, uma
+  borda inferior azul (tema `accent1`); o construtor remove a borda do estilo
+  (`Title`, `Heading`) e ainda neutraliza qualquer borda em nível de parágrafo
+- **Tabelas padronizadas** — todas as tabelas ocupam exatamente a largura útil
+  da página, com layout fixo (`w:tblLayout`), grade de colunas (`w:tblGrid`)
+  definida e piso de 2,0 cm por coluna: quando o texto não cabe na largura, a
+  linha cresce para baixo (o texto é quebrado dentro da célula, inclusive em
+  URLs longas) em vez de comprimir as colunas na horizontal
 - **Tabelas largas em paisagem** — tabelas com mais de 6 colunas vão para seção paisagem automaticamente
 - **Cabeçalho repetido** — tabelas com mais de 120 linhas são divididas em blocos, sempre repetindo o cabeçalho e marcando-o como linha de repetição do Word
 - **Todo o texto em preto** — todos os estilos e runs do documento usam `RGB(0,0,0)`; validado no XML: `word/document.xml` contém somente `w:color val="000000"`
-- **Links clicáveis** — cada vaga coletada online tem hyperlink real (`[Abrir vaga](url)`) no MD e no DOCX
+- **Links clicáveis** — vagas, portais de bolsa e fontes oficiais têm hyperlink real (`[texto](url)`) no MD e no DOCX
+- **Cidades e países em português** — nomes das cidades coletadas são convertidos para português (Berlim, Munique, Lovaina, Zurique etc.) e países pelo nome oficial
+- **Cargos traduzidos** — as vagas coletadas em inglês, espanhol ou alemão ganham uma coluna "Cargo em português" com a tradução do que é a vaga
+- **Sem menção a geração automática** — o documento não declara em nenhum ponto que foi gerado por pipeline; a autoria da metodologia aparece como coleta em fontes oficiais e APIs públicas
 - **Sem travessões e sem linhas `---`** — o texto final é sanitizado: `—` vira `:` e linhas separadoras `---` são removidas
 
 ## 🎯 Objetivo

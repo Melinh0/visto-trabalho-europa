@@ -48,5 +48,45 @@
     "area": "Dados",
     "modalidade": "remoto",
     "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "NL",
+    "cargo": "Quality Control Analyst",
+    "empresa": "DSM-Firmenich",
+    "cidade": "Delft",
+    "area": "Laboratorio",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "NL",
+    "cargo": "Genomics Scientist",
+    "empresa": "Wageningen University",
+    "cidade": "Wageningen",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "NL",
+    "cargo": "Scrum Master",
+    "empresa": "ASML",
+    "cidade": "Eindhoven",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "NL",
+    "cargo": "Operations Analyst",
+    "empresa": "Adyen",
+    "cidade": "Amesterdão",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
   }
 ]

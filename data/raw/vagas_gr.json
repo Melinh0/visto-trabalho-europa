@@ -18,5 +18,35 @@
     "area": "Laboratorio",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "GR",
+    "cargo": "Bioinformatics Analyst",
+    "empresa": "Biomedical Research Foundation",
+    "cidade": "Atenas",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "GR",
+    "cargo": "Quality Control Analyst",
+    "empresa": "Pharmathen",
+    "cidade": "Atenas",
+    "area": "Laboratorio",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "GR",
+    "cargo": "Customer Success Manager",
+    "empresa": "PeopleCert",
+    "cidade": "Atenas",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
   }
 ]

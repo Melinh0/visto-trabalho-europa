@@ -44,7 +44,7 @@ NOMES_PAISES = {
     "IE": "Irlanda", "FR": "França", "SE": "Suécia", "DK": "Dinamarca",
     "GR": "Grécia", "HR": "Croácia", "EE": "Estônia", "AT": "Áustria",
     "BE": "Bélgica", "FI": "Finlândia", "IT": "Itália", "LV": "Letônia",
-    "LT": "Lituânia", "CH": "Suíça", "UK": "Reino Unido",
+    "LT": "Lituânia", "CH": "Suíça", "UK": "Reino Unido", "LU": "Luxemburgo",
 }
 
 

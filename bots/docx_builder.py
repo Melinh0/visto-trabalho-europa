@@ -40,39 +40,121 @@ def _largura_util_cm(secao) -> float:
 PISO_COLUNA_CM = 2.0
 
 
-def _larguras_colunas(dados: list, total_cm: float) -> list:
+def _larguras_colunas(dados: list, total_cm: float, minimo_cm: float) -> list:
     n_col = len(dados[0])
     pesos = []
     for j in range(n_col):
-        comp = len(str(dados[0][j]))
-        amostras = [len(str(l[j])) for l in dados[:80] if j < len(l)]
-        media = sum(amostras) / len(amostras) if amostras else comp
-        pesos.append(max(comp * 1.3, media, 7))
+        cab = len(str(dados[0][j]))
+        amostras = [len(str(l[j])) for l in dados[1:] if j < len(l)]
+        media = sum(amostras) / len(amostras) if amostras else cab
+        pesos.append(max(cab * 1.2, media, 6))
 
-    total = sum(pesos)
-    larguras = [total_cm * p / total for p in pesos]
+    soma = sum(pesos)
+    larguras = [total_cm * p / soma for p in pesos]
 
-    if n_col * PISO_COLUNA_CM > total_cm:
-        return [_garantir_minimo(l, LARGURA_MIN_COLUNA_CM) for l in larguras]
-
-    for _ in range(4):
-        deficit = sum(PISO_COLUNA_CM - w for w in larguras if w < PISO_COLUNA_CM)
+    minimo = min(minimo_cm, total_cm / n_col)
+    for _ in range(8):
+        deficit = sum(minimo - w for w in larguras if w < minimo)
         if deficit <= 0.01:
             break
-        folga = sum(w - PISO_COLUNA_CM for w in larguras if w > PISO_COLUNA_CM)
+        folga = sum(w - minimo for w in larguras if w > minimo)
         if folga <= 0:
             break
         fator = 1 - deficit / folga
-        larguras = [
-            w * fator if w > PISO_COLUNA_CM else max(w, PISO_COLUNA_CM)
-            for w in larguras
-        ]
+        larguras = [w * fator if w > minimo else minimo for w in larguras]
 
+    soma_final = sum(larguras)
+    if soma_final > 0:
+        larguras = [w * total_cm / soma_final for w in larguras]
     return larguras
 
 
 def _garantir_minimo(l: float, minimo: float) -> float:
     return max(l, minimo)
+
+
+def _quebrar_tokens_longo(texto: str, maximo: int = 20) -> str:
+    def _parte(m):
+        t = m.group(0)
+        return "\u200b".join(t[i : i + maximo] for i in range(0, len(t), maximo))
+
+    return re.sub(r"\S{%d,}" % (maximo + 1), _parte, texto)
+
+
+def _sem_bordas_branco() -> "OxmlElement":
+    from docx.oxml import OxmlElement
+
+    pBdr = OxmlElement("w:pBdr")
+    for lado in ("top", "left", "bottom", "right", "between", "bar"):
+        b = OxmlElement("w:" + lado)
+        b.set(qn("w:val"), "none")
+        b.set(qn("w:sz"), "0")
+        b.set(qn("w:space"), "0")
+        b.set(qn("w:color"), "auto")
+        pBdr.append(b)
+    return pBdr
+
+
+def _remover_azul_estilo(estilo) -> None:
+    el = estilo.element
+    rpr = el.find(qn("w:rPr"))
+    if rpr is not None:
+        cor = rpr.find(qn("w:color"))
+        if cor is not None:
+            cor.set(qn("w:val"), "000000")
+            for attr in ("w:themeColor", "w:themeShade", "w:themeTint"):
+                if cor.get(qn(attr)) is not None:
+                    del cor.attrib[qn(attr)]
+    ppr = el.find(qn("w:pPr"))
+    if ppr is not None:
+        for borda in ppr.findall(qn("w:pBdr")):
+            ppr.remove(borda)
+
+
+def _titulo_preto(par) -> None:
+    pPr = par._p.get_or_add_pPr()
+    for borda in pPr.findall(qn("w:pBdr")):
+        pPr.remove(borda)
+    pPr.append(_sem_bordas_branco())
+    for run in par.runs:
+        run.font.color.rgb = PRETO
+        run.font.name = "Times New Roman"
+
+
+def _aplicar_layout_tabela(tabela, larguras_cm: list) -> None:
+    from docx.oxml import OxmlElement
+
+    tbl = tabela._tbl
+    tblPr = tbl.tblPr
+
+    for w in tblPr.findall(qn("w:tblW")):
+        tblPr.remove(w)
+    tblW = OxmlElement("w:tblW")
+    tblW.set(qn("w:w"), str(int(round(sum(larguras_cm) * 567))))
+    tblW.set(qn("w:type"), "dxa")
+    tblPr.append(tblW)
+
+    for lay in tblPr.findall(qn("w:tblLayout")):
+        tblPr.remove(lay)
+    lay = OxmlElement("w:tblLayout")
+    lay.set(qn("w:type"), "fixed")
+    tblPr.append(lay)
+
+    for ind in tblPr.findall(qn("w:tblInd")):
+        tblPr.remove(ind)
+    ind = OxmlElement("w:tblInd")
+    ind.set(qn("w:w"), "0")
+    ind.set(qn("w:type"), "dxa")
+    tblPr.append(ind)
+
+    for grid in tbl.findall(qn("w:tblGrid")):
+        tbl.remove(grid)
+    grid = OxmlElement("w:tblGrid")
+    for largura in larguras_cm:
+        coluna = OxmlElement("w:gridCol")
+        coluna.set(qn("w:w"), str(int(round(largura * 567))))
+        grid.append(coluna)
+    tblPr.addnext(grid)
 
 
 def _celula_formatar(celula, negrito: bool = False, tamanho: float = FONTE_TABELA_PT) -> None:
@@ -124,11 +206,12 @@ def _add_hyperlink(paragraph, url: str, texto: str, tamanho: float = FONTE_CORPO
 def _quebrar_celulas_texto(celula, texto: str) -> None:
     celula.text = ""
     par = celula.paragraphs[0]
-    m = re.fullmatch(r"\[(.+?)\]\((https?://[^)]+)\)", str(texto).strip())
+    bruto = str(texto).strip()
+    m = re.fullmatch(r"\[(.+?)\]\((https?://[^)]+)\)", bruto)
     if m:
         _add_hyperlink(par, m.group(2), m.group(1), FONTE_TABELA_PT)
         return
-    run = par.add_run(str(texto))
+    run = par.add_run(_quebrar_tokens_longo(bruto))
     run.font.size = Pt(FONTE_TABELA_PT)
     run.font.name = "Times New Roman"
     run.font.color.rgb = PRETO
@@ -144,7 +227,8 @@ def _criar_tabela(doc, secao_atual: str, dados: list):
         secao_atual = "paisagem" if paisagem else "retrato"
 
     largura_total = _largura_util_cm(doc.sections[-1])
-    larguras = _larguras_colunas(dados, largura_total)
+    minimo_cm = PISO_COLUNA_CM if n_col * PISO_COLUNA_CM <= largura_total else largura_total / n_col
+    larguras = _larguras_colunas(dados, largura_total, minimo_cm)
 
     cabecalho = dados[0]
     corpo = dados[1:]
@@ -189,6 +273,7 @@ def _escrever_bloco(doc, bloco: list, larguras: list) -> None:
     tabela.style = "Table Grid"
     tabela.alignment = WD_TABLE_ALIGNMENT.LEFT
     tabela.autofit = False
+    _aplicar_layout_tabela(tabela, larguras)
 
     for i, linha in enumerate(bloco):
         for j in range(n_col):
@@ -223,7 +308,7 @@ def _adicionar_formatado(paragrafo, texto: str, tamanho: float = FONTE_CORPO_PT)
             run = paragrafo.add_run(parte[1:-1])
             run.italic = True
         else:
-            run = paragrafo.add_run(parte)
+            run = paragrafo.add_run(_quebrar_tokens_longo(parte))
         run.font.size = Pt(tamanho)
         run.font.name = "Times New Roman"
         run.font.color.rgb = PRETO
@@ -287,6 +372,10 @@ def converter_md_para_docx(md_texto: str, caminho: str) -> None:
             estilo.font.color.rgb = PRETO
         except Exception:
             pass
+        try:
+            _remover_azul_estilo(estilo)
+        except Exception:
+            pass
 
     estilo = doc.styles["Normal"]
     estilo.font.name = "Times New Roman"
@@ -319,6 +408,7 @@ def converter_md_para_docx(md_texto: str, caminho: str) -> None:
 
             nivel = bloco[1]
             par = doc.add_heading(bloco[2], level=nivel)
+            _titulo_preto(par)
             if nivel == 0:
                 par.alignment = WD_ALIGN_PARAGRAPH.CENTER
 

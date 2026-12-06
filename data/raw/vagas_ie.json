@@ -48,5 +48,45 @@
     "area": "Frontend",
     "modalidade": "remoto",
     "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "IE",
+    "cargo": "Genomics Analyst",
+    "empresa": "Fujifilm Diosynth",
+    "cidade": "Cork",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "IE",
+    "cargo": "Process Scientist (Biotecnologia)",
+    "empresa": "Pfizer",
+    "cidade": "Dublin",
+    "area": "Bioprocessos",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "IE",
+    "cargo": "Operations Analyst",
+    "empresa": "Stripe",
+    "cidade": "Dublin",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "IE",
+    "cargo": "Customer Success Manager",
+    "empresa": "Workhuman",
+    "cidade": "Dublin",
+    "area": "Geral",
+    "modalidade": "remoto",
+    "perfil": "Geral"
   }
 ]

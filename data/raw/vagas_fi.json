@@ -18,5 +18,35 @@
     "area": "Pesquisa",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FI",
+    "cargo": "Bioinformatics Analyst",
+    "empresa": "VTT Technical Research Centre",
+    "cidade": "Espoo",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FI",
+    "cargo": "Quality Control Analyst",
+    "empresa": "Orion",
+    "cidade": "Espoo",
+    "area": "Laboratorio",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FI",
+    "cargo": "HR Business Partner",
+    "empresa": "Wärtsilä",
+    "cidade": "Helsínquia",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
   }
 ]

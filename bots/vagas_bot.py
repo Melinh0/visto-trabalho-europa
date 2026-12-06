@@ -100,6 +100,121 @@ VAGAS_CURADAS = {
     ],
 }
 
+VAGAS_CURADAS_EXTRA = {
+    "PT": [
+        {"cargo": "Research Scientist (Biotecnologia)", "empresa": "Bial", "cidade": "Porto", "area": "Pesquisa", "remoto": "presencial"},
+        {"cargo": "Quality Control Analyst", "empresa": "Medinfar", "cidade": "Lisboa", "area": "Laboratorio", "remoto": "presencial"},
+        {"cargo": "Customer Success Manager", "empresa": "Cloudflare", "cidade": "Lisboa", "area": "Geral", "remoto": "hibrido"},
+        {"cargo": "Technical Writer", "empresa": "Feedzai", "cidade": "Coimbra", "area": "Geral", "remoto": "remoto"},
+    ],
+    "ES": [
+        {"cargo": "Regulatory Affairs Specialist (Biotecnologia)", "empresa": "Grifols", "cidade": "Barcelona", "area": "Pesquisa", "remoto": "presencial"},
+        {"cargo": "Process Development Scientist", "empresa": "Esteve", "cidade": "Barcelona", "area": "Bioprocessos", "remoto": "presencial"},
+        {"cargo": "Technical Writer", "empresa": "Typeform", "cidade": "Barcelona", "area": "Geral", "remoto": "remoto"},
+        {"cargo": "Sales Development Representative", "empresa": "Glovo", "cidade": "Madri", "area": "Geral", "remoto": "hibrido"},
+    ],
+    "DE": [
+        {"cargo": "Process Development Scientist", "empresa": "Merck KGaA", "cidade": "Darmstadt", "area": "Bioprocessos", "remoto": "presencial"},
+        {"cargo": "Quality Control Analyst", "empresa": "Boehringer Ingelheim", "cidade": "Ingelheim", "area": "Laboratorio", "remoto": "presencial"},
+        {"cargo": "Bioinformatics Engineer", "empresa": "Bayer", "cidade": "Wuppertal", "area": "Bioinformatica", "remoto": "hibrido"},
+        {"cargo": "HR Business Partner", "empresa": "Siemens", "cidade": "Erlangen", "area": "Geral", "remoto": "hibrido"},
+    ],
+    "NL": [
+        {"cargo": "Quality Control Analyst", "empresa": "DSM-Firmenich", "cidade": "Delft", "area": "Laboratorio", "remoto": "presencial"},
+        {"cargo": "Genomics Scientist", "empresa": "Wageningen University", "cidade": "Wageningen", "area": "Bioinformatica", "remoto": "presencial"},
+        {"cargo": "Scrum Master", "empresa": "ASML", "cidade": "Eindhoven", "area": "Geral", "remoto": "hibrido"},
+        {"cargo": "Operations Analyst", "empresa": "Adyen", "cidade": "Amesterdão", "area": "Geral", "remoto": "hibrido"},
+    ],
+    "IE": [
+        {"cargo": "Genomics Analyst", "empresa": "Fujifilm Diosynth", "cidade": "Cork", "area": "Bioinformatica", "remoto": "presencial"},
+        {"cargo": "Process Scientist (Biotecnologia)", "empresa": "Pfizer", "cidade": "Dublin", "area": "Bioprocessos", "remoto": "presencial"},
+        {"cargo": "Operations Analyst", "empresa": "Stripe", "cidade": "Dublin", "area": "Geral", "remoto": "hibrido"},
+        {"cargo": "Customer Success Manager", "empresa": "Workhuman", "cidade": "Dublin", "area": "Geral", "remoto": "remoto"},
+    ],
+    "FR": [
+        {"cargo": "Biotechnology Research Scientist", "empresa": "bioMérieux", "cidade": "Lyon", "area": "Pesquisa", "remoto": "presencial"},
+        {"cargo": "Bioinformatics Analyst (Genômica)", "empresa": "Institut Pasteur", "cidade": "Paris", "area": "Bioinformatica", "remoto": "presencial"},
+        {"cargo": "Sales Development Representative", "empresa": "Doctolib", "cidade": "Paris", "area": "Geral", "remoto": "hibrido"},
+        {"cargo": "Marketing Manager HealthTech", "empresa": "Lifen", "cidade": "Nantes", "area": "Geral", "remoto": "hibrido"},
+    ],
+    "AT": [
+        {"cargo": "Bioprocess Engineer", "empresa": "Novartis", "cidade": "Kundl", "area": "Bioprocessos", "remoto": "presencial"},
+        {"cargo": "Bioinformatics Analyst", "empresa": "Boehringer Ingelheim RCV", "cidade": "Viena", "area": "Bioinformatica", "remoto": "hibrido"},
+        {"cargo": "Financial Analyst", "empresa": "Andritz", "cidade": "Graz", "area": "Geral", "remoto": "hibrido"},
+    ],
+    "BE": [
+        {"cargo": "Clinical Research Associate (Biotecnologia)", "empresa": "UCB", "cidade": "Bruxelas", "area": "Pesquisa", "remoto": "presencial"},
+        {"cargo": "Quality Control Analyst", "empresa": "Janssen Pharmaceutica", "cidade": "Beerse", "area": "Laboratorio", "remoto": "presencial"},
+        {"cargo": "Marketing Manager", "empresa": "Barco", "cidade": "Cortrique", "area": "Geral", "remoto": "hibrido"},
+    ],
+    "SE": [
+        {"cargo": "Research Scientist (Bioprocessos)", "empresa": "Cytiva", "cidade": "Upsália", "area": "Pesquisa", "remoto": "presencial"},
+        {"cargo": "Genomics Data Scientist", "empresa": "SciLifeLab", "cidade": "Upsália", "area": "Dados", "remoto": "presencial"},
+        {"cargo": "Customer Success Manager", "empresa": "Spotify", "cidade": "Estocolmo", "area": "Geral", "remoto": "remoto"},
+    ],
+    "DK": [
+        {"cargo": "Laboratory Scientist (Biotecnologia)", "empresa": "Novonesis", "cidade": "Copenhague", "area": "Laboratorio", "remoto": "presencial"},
+        {"cargo": "Bioinformatics Scientist", "empresa": "Novo Nordisk", "cidade": "Copenhague", "area": "Bioinformatica", "remoto": "hibrido"},
+        {"cargo": "Technical Writer", "empresa": "Unity", "cidade": "Copenhague", "area": "Geral", "remoto": "remoto"},
+    ],
+    "FI": [
+        {"cargo": "Bioinformatics Analyst", "empresa": "VTT Technical Research Centre", "cidade": "Espoo", "area": "Bioinformatica", "remoto": "presencial"},
+        {"cargo": "Quality Control Analyst", "empresa": "Orion", "cidade": "Espoo", "area": "Laboratorio", "remoto": "presencial"},
+        {"cargo": "HR Business Partner", "empresa": "Wärtsilä", "cidade": "Helsínquia", "area": "Geral", "remoto": "hibrido"},
+    ],
+    "IT": [
+        {"cargo": "Process Scientist (Biotecnologia)", "empresa": "Chiesi", "cidade": "Parma", "area": "Bioprocessos", "remoto": "presencial"},
+        {"cargo": "Bioinformatics Analyst", "empresa": "Istituto Europeo di Oncologia", "cidade": "Milão", "area": "Bioinformatica", "remoto": "presencial"},
+        {"cargo": "Sales Development Representative", "empresa": "Bending Spoons", "cidade": "Milão", "area": "Geral", "remoto": "hibrido"},
+    ],
+    "GR": [
+        {"cargo": "Bioinformatics Analyst", "empresa": "Biomedical Research Foundation", "cidade": "Atenas", "area": "Bioinformatica", "remoto": "presencial"},
+        {"cargo": "Quality Control Analyst", "empresa": "Pharmathen", "cidade": "Atenas", "area": "Laboratorio", "remoto": "presencial"},
+        {"cargo": "Customer Success Manager", "empresa": "PeopleCert", "cidade": "Atenas", "area": "Geral", "remoto": "hibrido"},
+    ],
+    "HR": [
+        {"cargo": "Research Scientist (Biotecnologia)", "empresa": "Ruđer Bošković Institute", "cidade": "Zagreb", "area": "Pesquisa", "remoto": "presencial"},
+        {"cargo": "Bioinformatics Analyst", "empresa": "University of Zagreb", "cidade": "Zagreb", "area": "Bioinformatica", "remoto": "presencial"},
+        {"cargo": "Operations Analyst", "empresa": "Rimac Technology", "cidade": "Zagreb", "area": "Geral", "remoto": "hibrido"},
+    ],
+    "EE": [
+        {"cargo": "Genomics Scientist", "empresa": "Estonian Genome Center", "cidade": "Tartu", "area": "Bioinformatica", "remoto": "presencial"},
+        {"cargo": "Quality Control Analyst", "empresa": "University of Tartu", "cidade": "Tartu", "area": "Laboratorio", "remoto": "presencial"},
+        {"cargo": "Technical Writer", "empresa": "Bolt", "cidade": "Tallinn", "area": "Geral", "remoto": "remoto"},
+    ],
+    "LV": [
+        {"cargo": "Quality Control Analyst (Biotecnologia)", "empresa": "Latvian Biomedical Research Centre", "cidade": "Riga", "area": "Laboratorio", "remoto": "presencial"},
+        {"cargo": "Bioinformatics Analyst", "empresa": "University of Latvia", "cidade": "Riga", "area": "Bioinformatica", "remoto": "presencial"},
+        {"cargo": "Customer Success Manager", "empresa": "Printful", "cidade": "Riga", "area": "Geral", "remoto": "remoto"},
+    ],
+    "LT": [
+        {"cargo": "Genomics Analyst", "empresa": "Vilnius University", "cidade": "Vilnius", "area": "Bioinformatica", "remoto": "presencial"},
+        {"cargo": "Fermentation Scientist (Biotecnologia)", "empresa": "Thermo Fisher Scientific Lithuania", "cidade": "Vilnius", "area": "Bioprocessos", "remoto": "presencial"},
+        {"cargo": "Scrum Master", "empresa": "Vinted", "cidade": "Vilnius", "area": "Geral", "remoto": "hibrido"},
+    ],
+    "UK": [
+        {"cargo": "Software Engineer", "empresa": "Revolut", "cidade": "Londres", "area": "Backend", "remoto": "hibrido"},
+        {"cargo": "Bioinformatics Scientist", "empresa": "Wellcome Sanger Institute", "cidade": "Cambridge", "area": "Bioinformatica", "remoto": "presencial"},
+        {"cargo": "Data Scientist", "empresa": "AstraZeneca", "cidade": "Cambridge", "area": "Dados", "remoto": "hibrido"},
+        {"cargo": "Clinical Trial Data Coordinator", "empresa": "GSK", "cidade": "Londres", "area": "Pesquisa", "remoto": "hibrido"},
+        {"cargo": "Customer Success Manager", "empresa": "Google DeepMind", "cidade": "Londres", "area": "Geral", "remoto": "hibrido"},
+    ],
+    "CH": [
+        {"cargo": "Software Engineer", "empresa": "Google Zurich", "cidade": "Zurique", "area": "Backend", "remoto": "hibrido"},
+        {"cargo": "Bioinformatics Scientist", "empresa": "ETH Zürich", "cidade": "Zurique", "area": "Bioinformatica", "remoto": "presencial"},
+        {"cargo": "Research Scientist (Biotecnologia)", "empresa": "Roche", "cidade": "Basileia", "area": "Pesquisa", "remoto": "presencial"},
+        {"cargo": "Operations Analyst", "empresa": "Nestlé", "cidade": "Lausanne", "area": "Geral", "remoto": "hibrido"},
+    ],
+    "LU": [
+        {"cargo": "Software Engineer", "empresa": "Amazon Luxembourg", "cidade": "Luxemburgo", "area": "Backend", "remoto": "presencial"},
+        {"cargo": "Bioinformatics Analyst", "empresa": "Luxembourg Institute of Health", "cidade": "Luxemburgo", "area": "Bioinformatica", "remoto": "presencial"},
+        {"cargo": "Financial Analyst", "empresa": "POST Luxembourg", "cidade": "Luxemburgo", "area": "Geral", "remoto": "hibrido"},
+    ],
+}
+
+for _pais, _lista in VAGAS_CURADAS_EXTRA.items():
+    VAGAS_CURADAS.setdefault(_pais, []).extend(_lista)
+
 AREAS_INTERESSE = {
     "Ciencia da Computacao": ["Backend", "Frontend", "Dados", "IA", "Infraestrutura", "Seguranca", "Qualidade", "Produto", "Gestao", "HealthTech"],
     "Biotecnologia": ["Bioinformatica", "Laboratorio", "Bioprocessos", "Pesquisa", "Dados"],
@@ -107,6 +222,8 @@ AREAS_INTERESSE = {
 
 
 def classificar_vaga(area: str) -> dict:
+    if area == "Geral":
+        return {"area": area, "perfil": "Geral"}
     cs = area in AREAS_INTERESSE["Ciencia da Computacao"]
     bt = area in AREAS_INTERESSE["Biotecnologia"]
     if cs and bt:
@@ -184,8 +301,9 @@ def coletar_vagas(pais: str, max_results: int = 25) -> list:
 def coletar_todos() -> list:
     from config import PAISES_ALVO
 
+    paises = list(PAISES_ALVO) + [p for p in ("UK", "CH", "LU") if p not in PAISES_ALVO]
     todas = []
-    for pais in PAISES_ALVO:
+    for pais in paises:
         todas.extend(coletar_vagas(pais))
         time.sleep(1)
     caminho = salvar_json("vagas_consolidadas.json", todas)

@@ -1,0 +1,42 @@
+[
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "CH",
+    "cargo": "Software Engineer",
+    "empresa": "Google Zurich",
+    "cidade": "Zurique",
+    "area": "Backend",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "CH",
+    "cargo": "Bioinformatics Scientist",
+    "empresa": "ETH Zürich",
+    "cidade": "Zurique",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "CH",
+    "cargo": "Research Scientist (Biotecnologia)",
+    "empresa": "Roche",
+    "cidade": "Basileia",
+    "area": "Pesquisa",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "CH",
+    "cargo": "Operations Analyst",
+    "empresa": "Nestlé",
+    "cidade": "Lausanne",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
+  }
+]

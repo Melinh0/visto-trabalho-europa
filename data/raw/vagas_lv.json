@@ -18,5 +18,35 @@
     "area": "Bioinformatica",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "LV",
+    "cargo": "Quality Control Analyst (Biotecnologia)",
+    "empresa": "Latvian Biomedical Research Centre",
+    "cidade": "Riga",
+    "area": "Laboratorio",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "LV",
+    "cargo": "Bioinformatics Analyst",
+    "empresa": "University of Latvia",
+    "cidade": "Riga",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "LV",
+    "cargo": "Customer Success Manager",
+    "empresa": "Printful",
+    "cidade": "Riga",
+    "area": "Geral",
+    "modalidade": "remoto",
+    "perfil": "Geral"
   }
 ]
