@@ -31,12 +31,12 @@ FAIXAS_SETORIAIS = {
         "Engenheiro de Plataforma": (3000, 7000),
     },
     "Biotecnologia": {
-        "Técnico de Biotecnologia": (1200, 2500),
-        "Analista de Qualidade (QC)": (2000, 4000),
-        "Bioinformático": (2500, 5000),
-        "Cientista de Dados Clínicos": (3000, 4500),
-        "Engenheiro de Bioprocessos": (3000, 6000),
-        "Engenheiro de Software para Saúde": (3000, 6500),
+        "Técnico de Laboratório (Microbiologia)": (1500, 2800),
+        "Microbiologista de Alimentos": (2200, 4200),
+        "Analista de Controle de Qualidade (QC)": (2000, 4000),
+        "Especialista em Segurança Alimentar (HACCP)": (2800, 5000),
+        "Engenheiro de Processos de Alimentos": (3000, 5500),
+        "Engenheiro de Bioprocessos (Fermentação)": (3000, 6000),
     },
 }
 

@@ -12,32 +12,12 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "IE",
-    "cargo": "Clinical Data Scientist",
-    "empresa": "Medtronic",
-    "cidade": "Galway",
-    "area": "Dados",
-    "modalidade": "presencial",
-    "perfil": "Interseccao"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "IE",
     "cargo": "Cybersecurity Analyst",
     "empresa": "Mastercard",
     "cidade": "Dublin",
     "area": "Seguranca",
     "modalidade": "hibrido",
     "perfil": "Ciencia da Computacao"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "IE",
-    "cargo": "Process Development Scientist",
-    "empresa": "WuXi Biologics",
-    "cidade": "Dundalk",
-    "area": "Bioprocessos",
-    "modalidade": "presencial",
-    "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -52,20 +32,30 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "IE",
-    "cargo": "Genomics Analyst",
-    "empresa": "Fujifilm Diosynth",
-    "cidade": "Cork",
-    "area": "Bioinformatica",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Glanbia",
+    "cidade": "Kilkenny",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "IE",
-    "cargo": "Process Scientist (Biotecnologia)",
-    "empresa": "Pfizer",
-    "cidade": "Dublin",
-    "area": "Bioprocessos",
+    "cargo": "Analista de Qualidade (Ingredientes)",
+    "empresa": "Kerry Group",
+    "cidade": "Tralee",
+    "area": "Qualidade",
+    "modalidade": "presencial",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "IE",
+    "cargo": "Engenheiro de Processos de Alimentos",
+    "empresa": "Dairygold",
+    "cidade": "Mitchelstown",
+    "area": "Alimentos",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
@@ -77,16 +67,6 @@
     "cidade": "Dublin",
     "area": "Geral",
     "modalidade": "hibrido",
-    "perfil": "Geral"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "IE",
-    "cargo": "Customer Success Manager",
-    "empresa": "Workhuman",
-    "cidade": "Dublin",
-    "area": "Geral",
-    "modalidade": "remoto",
     "perfil": "Geral"
   }
 ]

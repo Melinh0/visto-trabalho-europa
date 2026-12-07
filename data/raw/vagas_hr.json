@@ -12,31 +12,31 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "HR",
-    "cargo": "Clinical Data Coordinator",
-    "empresa": "University Hospital Centre Zagreb",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Zvijezda",
     "cidade": "Zagreb",
-    "area": "Dados",
-    "modalidade": "presencial",
-    "perfil": "Interseccao"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "HR",
-    "cargo": "Research Scientist (Biotecnologia)",
-    "empresa": "Ruđer Bošković Institute",
-    "cidade": "Zagreb",
-    "area": "Pesquisa",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "HR",
-    "cargo": "Bioinformatics Analyst",
-    "empresa": "University of Zagreb",
-    "cidade": "Zagreb",
-    "area": "Bioinformatica",
+    "cargo": "Analista de Qualidade (Conservas)",
+    "empresa": "Podravka",
+    "cidade": "Koprivnica",
+    "area": "Qualidade",
     "modalidade": "presencial",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "HR",
+    "cargo": "Engenheiro de Processos de Alimentos",
+    "empresa": "Vindija",
+    "cidade": "Zagreb",
+    "area": "Alimentos",
+    "modalidade": "hibrido",
     "perfil": "Biotecnologia"
   },
   {

@@ -11,21 +11,22 @@ PERFIS = {
         "salario_alvo_eur_mes": 4000,
     },
     "Biotecnologia": {
-        "descricao": "Profissional de pesquisa, análise ou produção em ciências biológicas, bioinformática e processos biotecnológicos.",
-        "skills_tecnicas": ["PCR/qPCR", "Cromatografia", "Cultura celular", "Anotação genômica", "Python/R para bioinformática", "GLP/GMP/GCP", "Análise de dados clínicos"],
-        "skills_comportamentais": ["Inglês científico", "Documentação rigorosa", "Trabalho em equipe multidisciplinar"],
-        "certificacoes_recomendadas": ["ENIC-NARIC", "Good Laboratory Practice (GLP)", "Good Manufacturing Practice (GMP)", "IELTS 6.5+"],
-        "cargos_alvo": ["Técnico de Biotecnologia", "Analista de Qualidade (QC)", "Bioinformático", "Cientista de Dados Clínicos", "Engenheiro de Bioprocessos"],
-        "paises_prioritarios": ["DE", "NL", "FR", "SE"],
+        "descricao": "Profissional de pesquisa, análise, controle de qualidade e produção na área de alimentos e biotecnologia, com foco em microbiologia, segurança alimentar e processos de fabricação.",
+        "skills_tecnicas": ["Microbiologia analítica", "PCR/qPCR", "Cromatografia (HPLC/GC)", "Cultura celular", "Contagem microbiana", "HACCP e BPF (GMP)", "ISO 17025", "Controle de qualidade analítico", "Fermentação e bioprocessos"],
+        "skills_comportamentais": ["Inglês técnico", "Documentação rigorosa (BPF)", "Trabalho em equipe multidisciplinar", "Atenção a detalhes analíticos"],
+        "certificacoes_recomendadas": ["ENIC-NARIC", "Good Laboratory Practice (GLP)", "Good Manufacturing Practice (GMP)", "HACCP (Codex Alimentarius)", "IELTS 6.5+"],
+        "cargos_alvo": ["Microbiologista de Alimentos", "Analista de Qualidade (QC)", "Especialista em Segurança Alimentar", "Engenheiro de Processos de Alimentos", "Engenheiro de Bioprocessos (Fermentação)"],
+        "paises_prioritarios": ["DE", "NL", "FR", "SE", "DK", "IE"],
         "salario_alvo_eur_mes": 3500,
     },
 }
 
 EMPRESAS_ALVO = {
-    "Indústria farmacêutica": ["Roche", "Novartis", "Sanofi", "Bayer", "AstraZeneca", "Novo Nordisk", "GSK", "Pfizer", "Merck (MSD)", "AbbVie", "Janssen", "Biogen", "Amgen"],
-    "Diagnóstico e instrumentos": ["Siemens Healthineers", "Thermo Fisher Scientific", "Danaher (Cytiva)", "Illumina", "Agilent Technologies"],
-    "HealthTech / IA em saúde": ["Philips Healthcare", "Medtronic", "DeepMind", "Insilico Medicine", "BenevolentAI", "Owkin"],
-    "Investigação científica": ["EMBL (Heidelberg)", "Francis Crick Institute (Londres)", "Max Planck Society", "Institut Pasteur", "Champalimaud Foundation (Lisboa)", "SciLifeLab (Suécia)"],
+    "Alimentos, laticínios e bebidas": ["Nestlé", "Danone", "Lactalis", "Arla Foods", "FrieslandCampina", "Unilever", "Dr. Oetker", "Müller Group", "Kerry Group", "Glanbia", "Barry Callebaut", "Hero Group"],
+    "Ingredientes e nutrição": ["DSM-Firmenich", "IFF (International Flavors & Fragrances)", "Givaudan", "Puratos", "Ajinomoto", "Cargill"],
+    "Indústria farmacêutica": ["Roche", "Novartis", "Sanofi", "Bayer", "AstraZeneca", "Novo Nordisk", "GSK", "Pfizer", "Merck (MSD)", "Boehringer Ingelheim"],
+    "Diagnóstico e instrumentos": ["Siemens Healthineers", "Thermo Fisher Scientific", "Danaher (Cytiva)", "Agilent Technologies"],
+    "Investigação em alimentos e agricultura": ["Wageningen University & Research", "INRAE (França)", "Agroscope (Suíça)", "Teagasc (Irlanda)", "Aarhus University (Dinamarca)"],
 }
 
 

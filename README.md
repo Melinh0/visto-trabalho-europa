@@ -77,7 +77,7 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 | Eurostat | `eurostat_bot.py` | Salários mínimos oficiais, taxas efetivas de IR e salários por setor NACE |
 | Vagas APIs | `fontes_online_bot.py` | Vagas reais de Arbetsförmedlingen, Remote OK, Jobicy e Arbeitnow |
 | **Vagas portais HTML** | **`portais_html_bot.py`** | **~1.000 vagas reais de StepStone DE/BE, ITJobs.pt e Ticjob.es** |
-| Vagas (referência) | `vagas_bot.py` | Base de referência por país e empresa |
+| Vagas (referência) | `vagas_bot.py` | Base de referência por país e empresa (123 vagas em 20 países, com biotecnologia focada em alimentos, microbiologia e qualidade, mais vagas de TI e vagas gerais sem limite de formação) |
 | Vistos | `vistos_bot.py` | 26 rotas de visto com renda mínima, taxa, prazo e patrocínio |
 | Salários | `salarios_bot.py` | Médias setoriais de referência e 12 faixas por cargo |
 | Impostos | `impostos_bot.py` | IR, contribuição social e regimes especiais |
@@ -87,7 +87,7 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 | Processo do visto | `processo_visto_bot.py` | Etapas do processo de visto por país com fontes oficiais da UE testadas online |
 | Novidades 2026 | `novidades_2026_bot.py` | Dados e regras de 2026: salário mínimo 2026-S2, ETIAS, Blue Card, vagas de 2026 |
 | Rota acadêmica | `academico_bot.py` | Universidades europeias, bolsas (Erasmus Mundus, DAAD etc.) e trabalho paralelo de estudante |
-| Bolsas de pós | `bolsas_pos_bot.py` | Programas de pós-graduação de Portugal a Londres (inclusive cidades do interior), com valor 2026, visto de estudante, modalidade da bolsa (exclusiva, projeto com empresa, trabalho paralelo), processo de candidatura e requisitos; portais oficiais testados online |
+| Bolsas de pós | `bolsas_pos_bot.py` | Programas de pós-graduação de Portugal a Londres (inclusive cidades do interior), com valor 2026, visto de estudante, modalidade da bolsa (exclusiva, projeto com empresa, trabalho paralelo), processo de candidatura e requisitos; inclui programas de alimentos, microbiologia e qualidade (Wageningen, Hohenheim, BOKU, Reading, UCC, UdL, Ghent, ESB Porto); 43 programas; portais oficiais testados online |
 | Golpes | `golpes_bot.py` | Sinais de fraude e verificações recomendadas |
 | Gerador | `gerar_relatorio.py` | Consolida tudo nos dois formatos de relatório |
 
@@ -100,7 +100,7 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 5. Perfil profissional: Ciência da Computação
 6. Perfil profissional: Biotecnologia
 7. **Análise das formações (independente por graduação)** — curso, diploma, reconhecimento e uso no visto
-8. **Rota acadêmica: universidades, bolsas e trabalho paralelo** + bolsas de pós-graduação por universidade (8.4), modalidades de dedicação (8.5), portais verificados (8.6) e processo de candidatura (8.7)
+8. **Rota acadêmica: universidades, bolsas e trabalho paralelo** + bolsas de pós-graduação por universidade (8.4), modalidades de dedicação (8.5), portais verificados (8.6) e processo de candidatura (8.7); perfil de Biotecnologia focado em alimentos, microbiologia e qualidade
 9. Tributação comparada
 10. Mercado de trabalho: vagas coletadas (**com link clicável para cada vaga e cargo traduzido para português**)
 11. Salários e referências de mercado
@@ -114,7 +114,8 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 
 O documento Word segue uma formatação editorial rigorosa:
 
-- **Um tópico por página** — todo capítulo e subseção inicia em nova página
+- **Um tópico por página** — todo capítulo e subseção inicia em nova página (quebra por propriedade do parágrafo, sem gerar páginas vazias)
+- **Sumário com páginas** — o sumário lista capítulos e subseções (52 entradas) com o número da página em que cada um inicia, medido automaticamente por exportação do PDF e realimentado até o número estabilizar; há ainda número de página no rodapé
 - **Sem páginas vazias ou "só título"** — o conversor faz previsão da estrutura
   (blocos Markdown parseados antes da escrita): um título só abre página se já
   houver conteúdo antes dele, e títulos seguidos de tabela com mudança de

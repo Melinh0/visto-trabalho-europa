@@ -14,7 +14,7 @@ GEO_ALIAS = {"EL": "GR", "UK": "UK", "EU27_2020": "UE"}
 SETORES_NACE = {
     "J": {"rotulo": "Tecnologia da informação e comunicação", "perfil": "Ciencia da Computacao"},
     "M": {"rotulo": "Atividades profissionais, científicas e técnicas", "perfil": "Biotecnologia"},
-    "C": {"rotulo": "Indústria transformadora (farmacêutica e biotecnologia)", "perfil": "Biotecnologia"},
+    "C": {"rotulo": "Indústria transformadora (alimentos, fármacos e biotecnologia)", "perfil": "Biotecnologia"},
     "Q": {"rotulo": "Saúde humana e trabalho social", "perfil": "Biotecnologia"},
     "B-S_X_O": {"rotulo": "Indústria, construção e serviços (geral)", "perfil": "Geral"},
 }

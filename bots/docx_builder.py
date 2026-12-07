@@ -4,7 +4,7 @@ import re
 from docx import Document
 from docx.enum.section import WD_ORIENT, WD_SECTION
 from docx.enum.table import WD_TABLE_ALIGNMENT
-from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_TAB_ALIGNMENT, WD_TAB_LEADER
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
 
@@ -355,7 +355,6 @@ def _escrever_bloco(doc, bloco: list, larguras: list) -> None:
                 celula._tc.get_or_add_tcPr().append(_elemento_sombreado())
 
     _marcar_cabecalho_repetido(tabela)
-    doc.add_paragraph("")
 
 
 def _limpar_realce(texto: str):
@@ -402,7 +401,8 @@ def _adicionar_formatado(paragrafo, texto: str, tamanho: float = FONTE_CORPO_PT)
             elif pedaco.startswith("*") and pedaco.endswith("*") and len(pedaco) > 2:
                 pedaco = pedaco[1:-1]
                 i = True
-            if not pedaco:
+            pedaco = pedaco.replace("**", "").replace("*", "")
+            if not pedaco.strip():
                 continue
             run = paragrafo.add_run(_quebrar_tokens_longo(pedaco))
             run.font.size = Pt(tamanho)
@@ -434,6 +434,12 @@ def _blocos_md(linhas: list) -> list:
             continue
 
         if not limpa or limpa.startswith("---"):
+            i += 1
+            continue
+
+        m_sum = re.match(r"^(\d+(?:\.\d+)?[.\s].+?)\s*\.{3,}\s*(\d+)$", limpa)
+        if m_sum:
+            blocos.append(("sumario", m_sum.group(1), m_sum.group(2)))
             i += 1
             continue
 
@@ -491,8 +497,10 @@ def converter_md_para_docx(md_texto: str, caminho: str) -> None:
 
     for indice, bloco in enumerate(blocos):
         tipo = bloco[0]
+        bloco_anterior = blocos[indice - 1][0] if indice > 0 else None
 
         if tipo == "titulo":
+            quebrar_antes = pagina_com_conteudo
             seguinte = _proxima_secao(blocos, indice)
             if seguinte and seguinte[0] == "tabela":
                 n_col = len(seguinte[1][0])
@@ -503,13 +511,13 @@ def converter_md_para_docx(md_texto: str, caminho: str) -> None:
                     secao_atual = orient
                     pagina_com_conteudo = False
 
-            if pagina_com_conteudo:
-                doc.add_page_break()
             pagina_com_conteudo = False
 
             nivel = bloco[1]
             par = doc.add_heading(bloco[2], level=nivel)
             _titulo_preto(par)
+            if quebrar_antes:
+                par.paragraph_format.page_break_before = True
             if nivel == 0:
                 par.alignment = WD_ALIGN_PARAGRAPH.CENTER
             if re.match(r"^\d+(\.\d+)?[.\s]", bloco[2]):
@@ -520,7 +528,32 @@ def converter_md_para_docx(md_texto: str, caminho: str) -> None:
                     marcadores.add(nome)
 
         elif tipo == "tabela":
+            if bloco_anterior == "tabela":
+                espaco = doc.add_paragraph()
+                espaco.paragraph_format.space_before = Pt(0)
+                espaco.paragraph_format.space_after = Pt(0)
+                espaco_run = espaco.add_run("")
+                espaco_run.font.size = Pt(2)
+                espaco_run.font.color.rgb = PRETO
             secao_atual = _criar_tabela(doc, secao_atual, bloco[1])
+            pagina_com_conteudo = True
+
+        elif tipo == "sumario":
+            texto_titulo, pagina = bloco[1], bloco[2]
+            subsessao = re.match(r"^\d+\.\d+\s", texto_titulo)
+            par = doc.add_paragraph()
+            par.paragraph_format.space_before = Pt(6 if not subsessao else 0)
+            par.paragraph_format.space_after = Pt(2)
+            par.paragraph_format.left_indent = Cm(0 if not subsessao else 0.8)
+            largura = _largura_util_cm(doc.sections[-1])
+            par.paragraph_format.tab_stops.add_tab_stop(Cm(largura), WD_TAB_ALIGNMENT.RIGHT, WD_TAB_LEADER.DOTS)
+            _add_internal_hyperlink(par, _slug_titulo(texto_titulo), texto_titulo, FONTE_CORPO_PT)
+            run = par.add_run("\t" + str(pagina))
+            run.font.size = Pt(FONTE_CORPO_PT)
+            run.font.name = "Times New Roman"
+            run.font.color.rgb = PRETO
+            if not subsessao:
+                run.bold = True
             pagina_com_conteudo = True
 
         elif tipo == "lista":
@@ -537,7 +570,37 @@ def converter_md_para_docx(md_texto: str, caminho: str) -> None:
             _adicionar_formatado(par, bloco[1])
             pagina_com_conteudo = True
 
+    for posicao, secao in enumerate(doc.sections):
+        if posicao > 0:
+            try:
+                secao.footer.is_linked_to_previous = True
+            except Exception:
+                pass
+    _adicionar_numero_pagina(doc.sections[0])
+
     doc.save(caminho)
+
+
+def _adicionar_numero_pagina(secao) -> None:
+    from docx.oxml import OxmlElement
+
+    rodape = secao.footer
+    par = rodape.paragraphs[0] if rodape.paragraphs else rodape.add_paragraph()
+    par.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    run = par.add_run()
+    inicio = OxmlElement("w:fldChar")
+    inicio.set(qn("w:fldCharType"), "begin")
+    instr = OxmlElement("w:instrText")
+    instr.set(qn("xml:space"), "preserve")
+    instr.text = " PAGE "
+    fim = OxmlElement("w:fldChar")
+    fim.set(qn("w:fldCharType"), "end")
+    run._r.append(inicio)
+    run._r.append(instr)
+    run._r.append(fim)
+    run.font.size = Pt(10)
+    run.font.name = "Times New Roman"
+    run.font.color.rgb = PRETO
 
 
 def gerar_docx(md_texto: str, caminho: str) -> None:

@@ -1,5 +1,33 @@
 [
   {
+    "setor": "Alimentos, laticínios e bebidas",
+    "empresas": [
+      "Nestlé",
+      "Danone",
+      "Lactalis",
+      "Arla Foods",
+      "FrieslandCampina",
+      "Unilever",
+      "Dr. Oetker",
+      "Müller Group",
+      "Kerry Group",
+      "Glanbia",
+      "Barry Callebaut",
+      "Hero Group"
+    ]
+  },
+  {
+    "setor": "Ingredientes e nutrição",
+    "empresas": [
+      "DSM-Firmenich",
+      "IFF (International Flavors & Fragrances)",
+      "Givaudan",
+      "Puratos",
+      "Ajinomoto",
+      "Cargill"
+    ]
+  },
+  {
     "setor": "Indústria farmacêutica",
     "empresas": [
       "Roche",
@@ -11,10 +39,7 @@
       "GSK",
       "Pfizer",
       "Merck (MSD)",
-      "AbbVie",
-      "Janssen",
-      "Biogen",
-      "Amgen"
+      "Boehringer Ingelheim"
     ]
   },
   {
@@ -23,30 +48,17 @@
       "Siemens Healthineers",
       "Thermo Fisher Scientific",
       "Danaher (Cytiva)",
-      "Illumina",
       "Agilent Technologies"
     ]
   },
   {
-    "setor": "HealthTech / IA em saúde",
+    "setor": "Investigação em alimentos e agricultura",
     "empresas": [
-      "Philips Healthcare",
-      "Medtronic",
-      "DeepMind",
-      "Insilico Medicine",
-      "BenevolentAI",
-      "Owkin"
-    ]
-  },
-  {
-    "setor": "Investigação científica",
-    "empresas": [
-      "EMBL (Heidelberg)",
-      "Francis Crick Institute (Londres)",
-      "Max Planck Society",
-      "Institut Pasteur",
-      "Champalimaud Foundation (Lisboa)",
-      "SciLifeLab (Suécia)"
+      "Wageningen University & Research",
+      "INRAE (França)",
+      "Agroscope (Suíça)",
+      "Teagasc (Irlanda)",
+      "Aarhus University (Dinamarca)"
     ]
   }
 ]

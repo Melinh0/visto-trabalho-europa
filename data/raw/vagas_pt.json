@@ -17,17 +17,7 @@
     "cidade": "Lisboa",
     "area": "Dados",
     "modalidade": "presencial",
-    "perfil": "Interseccao"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "PT",
-    "cargo": "Bioinformatics Analyst",
-    "empresa": "Champalimaud Foundation",
-    "cidade": "Lisboa",
-    "area": "Bioinformatica",
-    "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Ciencia da Computacao"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -52,20 +42,50 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "PT",
-    "cargo": "Research Scientist (Biotecnologia)",
-    "empresa": "Bial",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Lactogal",
     "cidade": "Porto",
-    "area": "Pesquisa",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "PT",
-    "cargo": "Quality Control Analyst",
-    "empresa": "Medinfar",
+    "cargo": "Analista de Qualidade (Microbiologia)",
+    "empresa": "Competro",
     "cidade": "Lisboa",
-    "area": "Laboratorio",
+    "area": "Qualidade",
+    "modalidade": "presencial",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "PT",
+    "cargo": "Engenheiro de Processos de Alimentos",
+    "empresa": "Sumol+Compal",
+    "cidade": "Alcochete",
+    "area": "Alimentos",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "PT",
+    "cargo": "Especialista em Segurança Alimentar (HACCP)",
+    "empresa": "Sonae MC",
+    "cidade": "Matosinhos",
+    "area": "Alimentos",
+    "modalidade": "hibrido",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "PT",
+    "cargo": "Técnico de Laboratório de Microbiologia",
+    "empresa": "Frulact",
+    "cidade": "Maia",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
@@ -77,16 +97,6 @@
     "cidade": "Lisboa",
     "area": "Geral",
     "modalidade": "hibrido",
-    "perfil": "Geral"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "PT",
-    "cargo": "Technical Writer",
-    "empresa": "Feedzai",
-    "cidade": "Coimbra",
-    "area": "Geral",
-    "modalidade": "remoto",
     "perfil": "Geral"
   }
 ]

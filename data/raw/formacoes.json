@@ -25,16 +25,16 @@
   },
   {
     "formacao": "Biotecnologia",
-    "curso_brasil": "Bacharelado em Biotecnologia (ou Biomedicina, Farmácia, Biologia com ênfase em biotecnologia)",
+    "curso_brasil": "Bacharelado em Biotecnologia (ou Biomedicina, Farmácia, Biologia, Engenharia de Alimentos com ênfase em microbiologia e qualidade)",
     "nivel": "Graduação (Bacharelado)",
     "duracao_media_brasil": "4 a 5 anos",
     "areas_atuacao": [
-      "Pesquisa e desenvolvimento",
-      "Bioinformática",
+      "Microbiologia de alimentos",
       "Controle de qualidade (QC/QA)",
-      "Bioprocessos e produção",
-      "Dados clínicos",
-      "Assuntos regulatórios"
+      "Segurança alimentar (HACCP)",
+      "Bioprocessos e produção (fermentação)",
+      "Pesquisa e desenvolvimento em alimentos",
+      "Assuntos regulatórios de alimentos"
     ],
     "profissao_regulamentada_ue": "Em geral não — biotecnólogo não é profissão regulamentada na maioria dos países da UE; funções específicas de saúde exigem registro no conselho competente do país",
     "reconhecimento_diploma": "Declaração de equivalência pela rede ENIC-NARIC; alguns países exigem validação adicional para atuação em laboratórios (certificações GLP/GCP)",

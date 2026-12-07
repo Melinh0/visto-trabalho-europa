@@ -12,30 +12,30 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "FI",
-    "cargo": "Biotech Researcher",
-    "empresa": "VTT Technical Research Centre",
-    "cidade": "Espoo",
-    "area": "Pesquisa",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Valio",
+    "cidade": "Helsínquia",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "FI",
-    "cargo": "Bioinformatics Analyst",
-    "empresa": "VTT Technical Research Centre",
-    "cidade": "Espoo",
-    "area": "Bioinformatica",
+    "cargo": "Analista de Qualidade (Panificação)",
+    "empresa": "Fazer",
+    "cidade": "Vantaa",
+    "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Interseccao"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "FI",
-    "cargo": "Quality Control Analyst",
-    "empresa": "Orion",
-    "cidade": "Espoo",
-    "area": "Laboratorio",
+    "cargo": "Engenheiro de Processos de Alimentos",
+    "empresa": "Atria",
+    "cidade": "Seinäjoki",
+    "area": "Alimentos",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },

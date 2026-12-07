@@ -12,16 +12,6 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "EE",
-    "cargo": "Bioinformatics Analyst",
-    "empresa": "University of Tartu",
-    "cidade": "Tartu",
-    "area": "Bioinformatica",
-    "modalidade": "presencial",
-    "perfil": "Biotecnologia"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "EE",
     "cargo": "Cloud Engineer",
     "empresa": "Veriff",
     "cidade": "Tallinn",
@@ -32,22 +22,22 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "EE",
-    "cargo": "Genomics Scientist",
-    "empresa": "Estonian Genome Center",
+    "cargo": "Microbiologista de Alimentos (Laticínios)",
+    "empresa": "Tere",
     "cidade": "Tartu",
-    "area": "Bioinformatica",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "EE",
-    "cargo": "Quality Control Analyst",
-    "empresa": "University of Tartu",
+    "cargo": "Analista de Qualidade (Bebidas)",
+    "empresa": "A. Le Coq",
     "cidade": "Tartu",
-    "area": "Laboratorio",
+    "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Interseccao"
   },
   {
     "fonte": "EURES (base de referência)",

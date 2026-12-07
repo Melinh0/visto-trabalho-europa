@@ -45,39 +45,45 @@
   },
   {
     "perfil": "Biotecnologia",
-    "descricao": "Profissional de pesquisa, análise ou produção em ciências biológicas, bioinformática e processos biotecnológicos.",
+    "descricao": "Profissional de pesquisa, análise, controle de qualidade e produção na área de alimentos e biotecnologia, com foco em microbiologia, segurança alimentar e processos de fabricação.",
     "skills_tecnicas": [
+      "Microbiologia analítica",
       "PCR/qPCR",
-      "Cromatografia",
+      "Cromatografia (HPLC/GC)",
       "Cultura celular",
-      "Anotação genômica",
-      "Python/R para bioinformática",
-      "GLP/GMP/GCP",
-      "Análise de dados clínicos"
+      "Contagem microbiana",
+      "HACCP e BPF (GMP)",
+      "ISO 17025",
+      "Controle de qualidade analítico",
+      "Fermentação e bioprocessos"
     ],
     "skills_comportamentais": [
-      "Inglês científico",
-      "Documentação rigorosa",
-      "Trabalho em equipe multidisciplinar"
+      "Inglês técnico",
+      "Documentação rigorosa (BPF)",
+      "Trabalho em equipe multidisciplinar",
+      "Atenção a detalhes analíticos"
     ],
     "certificacoes_recomendadas": [
       "ENIC-NARIC",
       "Good Laboratory Practice (GLP)",
       "Good Manufacturing Practice (GMP)",
+      "HACCP (Codex Alimentarius)",
       "IELTS 6.5+"
     ],
     "cargos_alvo": [
-      "Técnico de Biotecnologia",
+      "Microbiologista de Alimentos",
       "Analista de Qualidade (QC)",
-      "Bioinformático",
-      "Cientista de Dados Clínicos",
-      "Engenheiro de Bioprocessos"
+      "Especialista em Segurança Alimentar",
+      "Engenheiro de Processos de Alimentos",
+      "Engenheiro de Bioprocessos (Fermentação)"
     ],
     "paises_prioritarios": [
       "DE",
       "NL",
       "FR",
-      "SE"
+      "SE",
+      "DK",
+      "IE"
     ],
     "salario_alvo_eur_mes": 3500
   }

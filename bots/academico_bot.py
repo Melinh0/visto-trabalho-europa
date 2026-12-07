@@ -1,21 +1,26 @@
 from utils import salvar_json, imprimir_resumo
 
 UNIVERSIDADES = [
-    {"pais": "DE", "universidade": "TU Munich (TUM)", "programa": "M.Sc. Informatics / Bioinformatics", "mensalidade_anual_eur": "0 (universidade pública; taxa semestre ~€150)", "idioma": "Inglês", "fonte": "tum.de", "ano": 2026},
+    {"pais": "DE", "universidade": "TU Munich (TUM)", "programa": "M.Sc. Informatics", "mensalidade_anual_eur": "0 (universidade pública; taxa semestre ~€150)", "idioma": "Inglês", "fonte": "tum.de", "ano": 2026},
     {"pais": "DE", "universidade": "RWTH Aachen", "programa": "M.Sc. Data Science", "mensalidade_anual_eur": "0 (pública; taxa semestre ~€320)", "idioma": "Inglês", "fonte": "rwth-aachen.de", "ano": 2026},
-    {"pais": "DE", "universidade": "University of Bonn", "programa": "M.Sc. Life Science Informatics", "mensalidade_anual_eur": "0 (pública; taxa semestre ~€330)", "idioma": "Inglês", "fonte": "uni-bonn.de", "ano": 2026},
-    {"pais": "NL", "universidade": "TU Delft", "programa": "M.Sc. Computer Science / Bioinformatics", "mensalidade_anual_eur": "~€22.000/ano (não-UE)", "idioma": "Inglês", "fonte": "tudelft.nl", "ano": 2026},
-    {"pais": "NL", "universidade": "University of Amsterdam", "programa": "M.Sc. Bioinformatics", "mensalidade_anual_eur": "~€20.000/ano (não-UE)", "idioma": "Inglês", "fonte": "uva.nl", "ano": 2026},
-    {"pais": "PT", "universidade": "Universidade de Lisboa (IST)", "programa": "Mestrado em Engenharia Informática / Bioengenharia", "mensalidade_anual_eur": "~€3.000 a €7.000/ano (internacional)", "idioma": "Português/Inglês", "fonte": "tecnico.ulisboa.pt", "ano": 2026},
-    {"pais": "PT", "universidade": "Universidade do Porto (FCUP/FEUP)", "programa": "Mestrado em Ciência de Dados / Bioinformática", "mensalidade_anual_eur": "~€3.000 a €4.500/ano (internacional)", "idioma": "Português/Inglês", "fonte": "up.pt", "ano": 2026},
-    {"pais": "SE", "universidade": "KTH Royal Institute of Technology", "programa": "M.Sc. Machine Learning / Biotechnology", "mensalidade_anual_eur": "~SEK 190.000/ano (~€16.500, não-UE)", "idioma": "Inglês", "fonte": "kth.se", "ano": 2026},
-    {"pais": "SE", "universidade": "Uppsala University", "programa": "M.Sc. Bioinformatics", "mensalidade_anual_eur": "~SEK 270.000/ano (~€23.500, não-UE)", "idioma": "Inglês", "fonte": "uu.se", "ano": 2026},
-    {"pais": "IE", "universidade": "Trinity College Dublin / UCD", "programa": "M.Sc. Computer Science / Bioinformatics", "mensalidade_anual_eur": "~€20.000 a €28.000/ano (não-UE)", "idioma": "Inglês", "fonte": "tcd.ie / ucd.ie", "ano": 2026},
-    {"pais": "FR", "universidade": "Université Paris-Saclay", "programa": "Master Informatique / Bioinformatique", "mensalidade_anual_eur": "~€243 (taxa nacional) + CVEC ~€100; alguns mestrados €3.000+", "idioma": "Inglês/Francês", "fonte": "universite-paris-saclay.fr", "ano": 2026},
-    {"pais": "ES", "universidade": "Universitat de Barcelona (UB)", "programa": "Máster en Bioinformática / Ingeniería Informática", "mensalidade_anual_eur": "~€2.700 a €5.000/ano (pública catalã)", "idioma": "Espanhol/Inglês", "fonte": "ub.edu", "ano": 2026},
-    {"pais": "BE", "universidade": "KU Leuven", "programa": "M.Sc. Bioinformatics / Computer Science", "mensalidade_anual_eur": "~€6.000/ano (não-UE)", "idioma": "Inglês", "fonte": "kul.be", "ano": 2026},
-    {"pais": "AT", "universidade": "TU Wien", "programa": "M.Sc. Medical Informatics / Bioinformatics", "mensalidade_anual_eur": "~€1.500/ano (não-UE) + taxa semestre", "idioma": "Inglês/Alemão", "fonte": "tuwien.at", "ano": 2026},
-    {"pais": "FI", "universidade": "Aalto University", "programa": "M.Sc. Computer Science / Life Science Technologies", "mensalidade_anual_eur": "~€12.000 a €15.000/ano (não-UE)", "idioma": "Inglês", "fonte": "aalto.fi", "ano": 2026},
+    {"pais": "DE", "universidade": "Universität Hohenheim (Estugarda)", "programa": "M.Sc. Food Science and Biotechnology", "mensalidade_anual_eur": "0 (pública; taxa semestre ~€190)", "idioma": "Inglês", "fonte": "uni-hohenheim.de", "ano": 2026},
+    {"pais": "NL", "universidade": "TU Delft", "programa": "M.Sc. Computer Science", "mensalidade_anual_eur": "~€22.000/ano (não-UE)", "idioma": "Inglês", "fonte": "tudelft.nl", "ano": 2026},
+    {"pais": "NL", "universidade": "Wageningen University & Research (interior)", "programa": "M.Sc. Food Technology / Food Safety", "mensalidade_anual_eur": "~€19.000/ano (não-UE)", "idioma": "Inglês", "fonte": "wur.nl", "ano": 2026},
+    {"pais": "PT", "universidade": "Universidade de Lisboa (IST)", "programa": "Mestrado em Engenharia Informática e Computação", "mensalidade_anual_eur": "~€3.000 a €7.000/ano (internacional)", "idioma": "Português/Inglês", "fonte": "tecnico.ulisboa.pt", "ano": 2026},
+    {"pais": "PT", "universidade": "Universidade Católica (Escola Superior de Biotecnologia)", "programa": "Mestrado em Microbiologia Aplicada / Ciência e Tecnologia dos Alimentos", "mensalidade_anual_eur": "~€4.000 a €6.000/ano", "idioma": "Português/Inglês", "fonte": "esb.ucp.pt", "ano": 2026},
+    {"pais": "SE", "universidade": "KTH Royal Institute of Technology", "programa": "M.Sc. Machine Learning", "mensalidade_anual_eur": "~SEK 190.000/ano (~€16.500, não-UE)", "idioma": "Inglês", "fonte": "kth.se", "ano": 2026},
+    {"pais": "SE", "universidade": "SLU (Universidade Sueca de Ciências Agrárias, Uppsala)", "programa": "M.Sc. Food Science", "mensalidade_anual_eur": "~SEK 270.000/ano (~€23.500, não-UE)", "idioma": "Inglês", "fonte": "slu.se", "ano": 2026},
+    {"pais": "IE", "universidade": "Trinity College Dublin / UCD", "programa": "M.Sc. Computer Science", "mensalidade_anual_eur": "~€20.000 a €28.000/ano (não-UE)", "idioma": "Inglês", "fonte": "tcd.ie / ucd.ie", "ano": 2026},
+    {"pais": "IE", "universidade": "University College Cork (interior)", "programa": "M.Sc. Microbiologia de Alimentos", "mensalidade_anual_eur": "~€16.000 a €22.000/ano (não-UE)", "idioma": "Inglês", "fonte": "ucc.ie", "ano": 2026},
+    {"pais": "FR", "universidade": "Université Paris-Saclay", "programa": "Master Informatique", "mensalidade_anual_eur": "~€243 (taxa nacional) + CVEC ~€100; alguns mestrados €3.000+", "idioma": "Inglês/Francês", "fonte": "universite-paris-saclay.fr", "ano": 2026},
+    {"pais": "FR", "universidade": "Agrocampus Ouest (Rennes)", "programa": "Master Food Science", "mensalidade_anual_eur": "~€243 (taxa nacional) + CVEC € 100", "idioma": "Inglês/Francês", "fonte": "agrocampus-ouest.fr", "ano": 2026},
+    {"pais": "ES", "universidade": "Universitat de Lleida (interior)", "programa": "Máster en Ciencia y Tecnología de los Alimentos", "mensalidade_anual_eur": "~€2.700 a €5.000/ano (pública catalã)", "idioma": "Espanhol/Inglês", "fonte": "udl.cat", "ano": 2026},
+    {"pais": "BE", "universidade": "KU Leuven", "programa": "M.Sc. Computer Science", "mensalidade_anual_eur": "~€6.000/ano (não-UE)", "idioma": "Inglês", "fonte": "kul.be", "ano": 2026},
+    {"pais": "BE", "universidade": "Ghent University (interior)", "programa": "M.Sc. Food Technology", "mensalidade_anual_eur": "~€6.000/ano (não-UE)", "idioma": "Inglês", "fonte": "ugent.be", "ano": 2026},
+    {"pais": "AT", "universidade": "TU Wien", "programa": "M.Sc. Computer Science / Medical Informatics", "mensalidade_anual_eur": "~€1.500/ano (não-UE) + taxa semestre", "idioma": "Inglês/Alemão", "fonte": "tuwien.at", "ano": 2026},
+    {"pais": "AT", "universidade": "BOKU Viena", "programa": "M.Sc. Food Science and Technology", "mensalidade_anual_eur": "~€1.500/ano (não-UE) + taxa semestre", "idioma": "Inglês", "fonte": "boku.ac.at", "ano": 2026},
+    {"pais": "FI", "universidade": "Aalto University", "programa": "M.Sc. Computer Science", "mensalidade_anual_eur": "~€12.000 a €15.000/ano (não-UE)", "idioma": "Inglês", "fonte": "aalto.fi", "ano": 2026},
+    {"pais": "UK", "universidade": "University of Reading (interior)", "programa": "M.Sc. Food Science", "mensalidade_anual_eur": "~£12.000 a £28.000/ano (não-UE)", "idioma": "Inglês", "fonte": "reading.ac.uk", "ano": 2026},
 ]
 
 BOLSAS = [
@@ -31,6 +36,10 @@ BOLSAS = [
     {"pais": "ES", "bolsa": "Becas Fundación Carolina / MEC Espanha", "valor": "cobre mensalidade parcial ou integral + ajuda mensal (~€600 a €900)", "duracao": "conforme edital", "fonte": "fundacioncarolina.es", "ano": 2026},
     {"pais": "BE", "bolsa": "Bolsas ARES / VLIR-UOS (desenvolvimento)", "valor": "variável; programas de mestrado ~€5.000 a €12.000/ano de mensalidade coberta", "duracao": "conforme programa", "fonte": "ares-ac.be", "ano": 2026},
     {"pais": "UE (todos)", "bolsa": "Bolsas de universidade (institutional)", "valor": "cada universidade publica editais próprios (waiver de mensalidade ou bolsas parciais)", "duracao": "conforme edital", "fonte": "site de cada universidade listada", "ano": 2026},
+    {"pais": "PT", "bolsa": "Bolsas FCT em ciência e tecnologia de alimentos", "valor": "conforme tabela FCT (doutoramento BIPD a partir de € 2.118,65/mês)", "duracao": "até 48 meses", "fonte": "fct.pt", "ano": 2026},
+    {"pais": "SE", "bolsa": "Formas (Conselho Sueco de Pesquisa) em alimentação e agricultura", "valor": "conforme edital (cobertura de propina e subsídio mensal em projetos)", "duracao": "conforme projeto", "fonte": "formas.se", "ano": 2026},
+    {"pais": "IE", "bolsa": "Bolsas Teagasc (investigação agroalimentar, Irlanda)", "valor": "conforme edital (bolsa anual de investigação)", "duracao": "1 a 4 anos", "fonte": "teagasc.ie", "ano": 2026},
+    {"pais": "DK", "bolsa": "Bolsas de investigação em alimentos (Aarhus University)", "valor": "conforme edital (bolsa mensal em projetos de ciência e tecnologia de alimentos)", "duracao": "até 36 meses", "fonte": "au.dk", "ano": 2026},
 ]
 
 TRABALHO_PARALELO = [

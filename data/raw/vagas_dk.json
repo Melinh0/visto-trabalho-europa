@@ -12,30 +12,30 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "DK",
-    "cargo": "Drug Discovery Data Scientist",
-    "empresa": "Novo Nordisk",
-    "cidade": "Copenhague",
-    "area": "Dados",
-    "modalidade": "presencial",
-    "perfil": "Interseccao"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "DK",
-    "cargo": "Laboratory Scientist (Biotecnologia)",
-    "empresa": "Novonesis",
-    "cidade": "Copenhague",
-    "area": "Laboratorio",
+    "cargo": "Microbiologista de Alimentos (Laticínios)",
+    "empresa": "Arla Foods",
+    "cidade": "Viby",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "DK",
-    "cargo": "Bioinformatics Scientist",
-    "empresa": "Novo Nordisk",
+    "cargo": "Analista de Qualidade (Carne)",
+    "empresa": "Danish Crown",
+    "cidade": "Randers",
+    "area": "Qualidade",
+    "modalidade": "presencial",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "DK",
+    "cargo": "Especialista em Fermentação (Cervejaria)",
+    "empresa": "Carlsberg",
     "cidade": "Copenhague",
-    "area": "Bioinformatica",
+    "area": "Bioprocessos",
     "modalidade": "hibrido",
     "perfil": "Biotecnologia"
   },

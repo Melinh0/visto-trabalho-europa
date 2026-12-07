@@ -12,31 +12,41 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "UK",
-    "cargo": "Bioinformatics Scientist",
-    "empresa": "Wellcome Sanger Institute",
+    "cargo": "Data Scientist",
+    "empresa": "AstraZeneca",
     "cidade": "Cambridge",
-    "area": "Bioinformatica",
+    "area": "Dados",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "UK",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Müller UK",
+    "cidade": "Market Drayton",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "UK",
-    "cargo": "Data Scientist",
-    "empresa": "AstraZeneca",
-    "cidade": "Cambridge",
-    "area": "Dados",
+    "cargo": "Analista de Qualidade (Laticínios)",
+    "empresa": "Arla UK",
+    "cidade": "Leeds",
+    "area": "Qualidade",
     "modalidade": "hibrido",
     "perfil": "Interseccao"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "UK",
-    "cargo": "Clinical Trial Data Coordinator",
-    "empresa": "GSK",
-    "cidade": "Londres",
-    "area": "Pesquisa",
-    "modalidade": "hibrido",
+    "cargo": "Engenheiro de Processos de Alimentos",
+    "empresa": "Greencore",
+    "cidade": "Northampton",
+    "area": "Alimentos",
+    "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {

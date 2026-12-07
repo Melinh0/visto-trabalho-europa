@@ -12,20 +12,30 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "CH",
-    "cargo": "Bioinformatics Scientist",
-    "empresa": "ETH Zürich",
-    "cidade": "Zurique",
-    "area": "Bioinformatica",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Emmi",
+    "cidade": "Lucerna",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "CH",
-    "cargo": "Research Scientist (Biotecnologia)",
-    "empresa": "Roche",
-    "cidade": "Basileia",
-    "area": "Pesquisa",
+    "cargo": "Analista de Qualidade (Biscoitos)",
+    "empresa": "Hero Group",
+    "cidade": "Lenzburg",
+    "area": "Qualidade",
+    "modalidade": "presencial",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "CH",
+    "cargo": "Especialista em Chocolate e Cacau",
+    "empresa": "Barry Callebaut",
+    "cidade": "Dübendorf",
+    "area": "Alimentos",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },

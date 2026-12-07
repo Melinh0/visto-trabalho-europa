@@ -12,16 +12,6 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "AT",
-    "cargo": "Laboratory Analyst (Biotechnology)",
-    "empresa": "Boehringer Ingelheim",
-    "cidade": "Viena",
-    "area": "Laboratorio",
-    "modalidade": "presencial",
-    "perfil": "Biotecnologia"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "AT",
     "cargo": "Cloud Engineer",
     "empresa": "Dynatrace",
     "cidade": "Linz",
@@ -32,22 +22,42 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "AT",
-    "cargo": "Bioprocess Engineer",
-    "empresa": "Novartis",
-    "cidade": "Kundl",
-    "area": "Bioprocessos",
+    "cargo": "Laboratory Analyst (Biotechnology)",
+    "empresa": "Boehringer Ingelheim",
+    "cidade": "Viena",
+    "area": "Laboratorio",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "AT",
-    "cargo": "Bioinformatics Analyst",
-    "empresa": "Boehringer Ingelheim RCV",
-    "cidade": "Viena",
-    "area": "Bioinformatica",
-    "modalidade": "hibrido",
+    "cargo": "Engenheiro de Processos de Alimentos",
+    "empresa": "Agrana",
+    "cidade": "Tulln",
+    "area": "Alimentos",
+    "modalidade": "presencial",
     "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "AT",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Mautner Markhof",
+    "cidade": "Viena",
+    "area": "Microbiologia",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "AT",
+    "cargo": "Analista de Qualidade (Bebidas)",
+    "empresa": "Spitz",
+    "cidade": "Attnang-Puchheim",
+    "area": "Qualidade",
+    "modalidade": "presencial",
+    "perfil": "Interseccao"
   },
   {
     "fonte": "EURES (base de referência)",

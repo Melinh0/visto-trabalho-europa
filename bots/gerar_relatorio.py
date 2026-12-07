@@ -3,7 +3,7 @@ import re
 
 from config import NOMES_PAISES, RAW_DIR, REPORTS_DIR, nome_pais
 from docx_builder import converter_md_para_docx
-from utils import carregar_json
+from utils import carregar_json, salvar_json
 
 VERSAO = "3.0"
 DATA_DOC = "2026"
@@ -41,6 +41,72 @@ TITULOS_SUBSECOES = {
     "10.2": "10.2 Vagas coletadas online (com fonte, data de publicação e link)",
     "10.3": "10.3 Base de referência: vagas de referência por país",
 }
+
+
+SUMARIO_TITULOS = []
+
+
+def _bloco_sumario(titulos: list) -> str:
+    paginas = carregar_json("paginas_sumario.json") or {}
+    linhas = ["## SUMÁRIO", ""]
+    for t in titulos:
+        if not re.match(r"^\d+(\.\d+)?[.\s]", t):
+            continue
+        pagina = paginas.get(t, "00")
+        linhas.append(f"{t} .......... {pagina}")
+    return "\n".join(linhas)
+
+
+def _exportar_pdf(caminho_docx: str, caminho_pdf: str) -> bool:
+    import subprocess
+
+    script = (
+        "$word = New-Object -ComObject Word.Application; "
+        "$word.Visible = $false; "
+        f"$doc = $word.Documents.Open('{caminho_docx}', $false, $true); "
+        f"$doc.ExportAsFixedFormat('{caminho_pdf}', 17); "
+        "$doc.Close($false); $word.Quit()"
+    )
+    try:
+        subprocess.run(
+            ["powershell", "-ExecutionPolicy", "Bypass", "-Command", script],
+            check=True,
+            capture_output=True,
+            timeout=900,
+        )
+    except Exception:
+        return False
+    return os.path.exists(caminho_pdf)
+
+
+def _medir_paginas(caminho_pdf: str) -> dict:
+    import pymupdf
+
+    medidas = {}
+    doc = pymupdf.open(caminho_pdf)
+    textos = [re.sub(r"\s+", " ", p.get_text()) for p in doc]
+    for titulo in SUMARIO_TITULOS:
+        alvo = re.sub(r"\s+", " ", titulo)
+        for numero, texto in enumerate(textos, 1):
+            if alvo in texto:
+                medidas[titulo] = numero
+    return medidas
+
+
+def gerar_com_paginacao(max_tentativas: int = 4) -> dict:
+    caminho_pdf = os.path.join(os.environ.get("TEMP", "."), "relatorio_sumar.pdf")
+    medidas_anteriores = None
+    resultado = {}
+    for _ in range(max_tentativas):
+        resultado = gerar()
+        if not _exportar_pdf(resultado["docx"], caminho_pdf):
+            break
+        medidas = _medir_paginas(caminho_pdf)
+        if not medidas or medidas == medidas_anteriores:
+            break
+        salvar_json("paginas_sumario.json", medidas)
+        medidas_anteriores = medidas
+    return gerar()
 
 
 def _slug(titulo: str) -> str:
@@ -98,6 +164,9 @@ AREAS_EXIBICAO = {
     "TI": "Tecnologia da Informação",
     "Saude": "Saúde",
     "Geral": "Geral (qualquer formação)",
+    "Alimentos": "Alimentos",
+    "Microbiologia": "Microbiologia",
+    "Qualidade": "Qualidade (controle de qualidade)",
 }
 
 CIDADES_EXIBICAO = {
@@ -449,6 +518,7 @@ def _fmt_pct(valor) -> str:
 def _celula_segura(valor) -> str:
     texto = str(valor)
     texto = texto.replace("|", "/").replace("\n", " ").replace("\r", " ").replace("\t", " ")
+    texto = texto.replace("**", "-")
     texto = _reparar_mojibake(texto)
     texto = re.sub(r"\s+,", ",", texto)
     texto = re.sub(r",([^\d\s])", r", \1", texto)
@@ -565,7 +635,7 @@ def _secao_setores(setores) -> str:
     rotulos = {
         "J": "TI e comunicação",
         "M": "Profissional e científico",
-        "C": "Indústria e fármacos",
+        "C": "Indústria (alimentos e fármacos)",
         "Q": "Saúde",
         "B-S_X_O": "Economia geral",
     }
@@ -703,7 +773,7 @@ def _secao_perfil(perfil_nome: str, perfis, vagas_reais, setores, num_capitulo: 
     rotulo_setor = {
         "J": "TI e comunicação",
         "M": "Atividades profissionais e científicas",
-        "C": "Indústria (farmacêutica e biotecnologia)",
+        "C": "Indústria (alimentos, fármacos e biotecnologia)",
         "Q": "Saúde",
     }
     linhas_setor = []
@@ -1035,32 +1105,7 @@ def gerar_markdown() -> str:
     H = TITULOS_CAPITULOS
     I = TITULOS_SUBSECOES
 
-    md = f"""# RELATÓRIO DE ANÁLISE: VISTO DE TRABALHO NA EUROPA PARA BRASILEIROS
-
-**Data:** {DATA_DOC}
-**Versão:** {VERSAO}
-**Classificação:** Documento técnico de apoio à decisão
-
-## SUMÁRIO
-
-1. Introdução
-2. Procedência dos Dados
-3. Dados Oficiais Eurostat
-4. Panorama dos Vistos de Trabalho
-5. Perfil Profissional: Ciência da Computação
-6. Perfil Profissional: Biotecnologia
-7. Análise das Formações (independente por graduação)
-8. Rota Acadêmica: Universidades, Bolsas e Trabalho Paralelo
-9. Tributação Comparada
-10. Mercado de Trabalho: Vagas Coletadas
-11. Salários e Referências de Mercado
-12. Empresas e Instituições-Alvo
-13. Plataformas de Busca e Palavras-Chave
-14. Segurança: Golpes e Red Flags
-15. Plano de Ação
-16. Referências
-
-## {H[1]}
+    corpo = f"""## {H[1]}
 
 ### 1.1 Objeto
 
@@ -1121,6 +1166,7 @@ A tabela abaixo detalha a origem de cada base utilizada, separando registros **c
 3. O dataset de salários setoriais do Eurostat (`earn_ses_pub2n`) tem como ano de referência mais recente **2022**, último levantamento publicado do *Structure of Earnings Survey*.
 4. Para Países Baixos, França, Itália e países nórdicos fora da Suécia, não foi identificada fonte pública acessível sem chave de API; as vagas permanecem na base de referência do {_li('10.3')}.
 5. Aproximadamente 2% dos registros de vagas obtidos nos portais de listagem não expõem o nome da empresa na página, e 5% não expõem a cidade.
+6. StepStone Alemanha e Bélgica retornaram HTTP 403 nesta edição (bloqueio automático de coleta); os registros desses portais foram recuperados da coleta anterior e reclassificados com os critérios atuais, permanecendo sinalizados na procedência do Capítulo 2.
 
 ---
 
@@ -1275,6 +1321,22 @@ COMISSÃO EUROPEIA. **EURES — Portal Europeu de Mobilidade Laboral**. Disponí
 
 *As fontes de cada dado estão declaradas nas tabelas, no {_lc(2)} (procedência) e no {_lc(16)} (referências).*
 """
+    corpo = corpo.replace("—", ":").replace("–", "-")
+    corpo = "\n".join(l for l in corpo.split("\n") if l.strip() != "---")
+
+    titulos = [t for t in re.findall(r"^#{2,3} (.+)$", corpo, re.M) if re.match(r"^\d+(\.\d+)?[.\s]", t)]
+    SUMARIO_TITULOS.clear()
+    SUMARIO_TITULOS.extend(titulos)
+
+    md = f"""# RELATÓRIO DE ANÁLISE: VISTO DE TRABALHO NA EUROPA PARA BRASILEIROS
+
+Data: {DATA_DOC}
+Versão: {VERSAO}
+Classificação: Documento técnico de apoio à decisão
+
+{_bloco_sumario(titulos)}
+
+{corpo}"""
     md = md.replace("—", ":").replace("–", "-")
     md = "\n".join(l for l in md.split("\n") if l.strip() != "---")
 
@@ -1348,6 +1410,7 @@ def gerar() -> dict:
 
 
 if __name__ == "__main__":
-    resultado = gerar()
+    resultado = gerar_com_paginacao()
     print(f"Relatório gerado -> {resultado['md']}")
     print(f"Relatório gerado -> {resultado['docx']}")
+    print(f"Sumário com páginas: {os.path.join(RAW_DIR, 'paginas_sumario.json')}")

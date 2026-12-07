@@ -17,17 +17,7 @@
     "cidade": "Lisboa",
     "area": "Dados",
     "modalidade": "presencial",
-    "perfil": "Interseccao"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "PT",
-    "cargo": "Bioinformatics Analyst",
-    "empresa": "Champalimaud Foundation",
-    "cidade": "Lisboa",
-    "area": "Bioinformatica",
-    "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Ciencia da Computacao"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -52,20 +42,50 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "PT",
-    "cargo": "Research Scientist (Biotecnologia)",
-    "empresa": "Bial",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Lactogal",
     "cidade": "Porto",
-    "area": "Pesquisa",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "PT",
-    "cargo": "Quality Control Analyst",
-    "empresa": "Medinfar",
+    "cargo": "Analista de Qualidade (Microbiologia)",
+    "empresa": "Competro",
     "cidade": "Lisboa",
-    "area": "Laboratorio",
+    "area": "Qualidade",
+    "modalidade": "presencial",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "PT",
+    "cargo": "Engenheiro de Processos de Alimentos",
+    "empresa": "Sumol+Compal",
+    "cidade": "Alcochete",
+    "area": "Alimentos",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "PT",
+    "cargo": "Especialista em Segurança Alimentar (HACCP)",
+    "empresa": "Sonae MC",
+    "cidade": "Matosinhos",
+    "area": "Alimentos",
+    "modalidade": "hibrido",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "PT",
+    "cargo": "Técnico de Laboratório de Microbiologia",
+    "empresa": "Frulact",
+    "cidade": "Maia",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
@@ -81,32 +101,12 @@
   },
   {
     "fonte": "EURES (base de referência)",
-    "pais": "PT",
-    "cargo": "Technical Writer",
-    "empresa": "Feedzai",
-    "cidade": "Coimbra",
-    "area": "Geral",
-    "modalidade": "remoto",
-    "perfil": "Geral"
-  },
-  {
-    "fonte": "EURES (base de referência)",
     "pais": "ES",
     "cargo": "Full Stack Developer",
     "empresa": "Cabify",
-    "cidade": "Madrid",
+    "cidade": "Madri",
     "area": "Backend",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "ES",
-    "cargo": "HealthTech Product Engineer",
-    "empresa": "Sanitas",
-    "cidade": "Madrid",
-    "area": "HealthTech",
-    "modalidade": "presencial",
     "perfil": "Ciencia da Computacao"
   },
   {
@@ -117,17 +117,7 @@
     "cidade": "Barcelona",
     "area": "Qualidade",
     "modalidade": "remoto",
-    "perfil": "Ciencia da Computacao"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "ES",
-    "cargo": "Bioinformatician",
-    "empresa": "Institut de Recerca Sant Joan de Déu",
-    "cidade": "Barcelona",
-    "area": "Bioinformatica",
-    "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Interseccao"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -142,21 +132,41 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "ES",
-    "cargo": "Regulatory Affairs Specialist (Biotecnologia)",
-    "empresa": "Grifols",
-    "cidade": "Barcelona",
-    "area": "Pesquisa",
+    "cargo": "Engenheiro de Processos de Alimentos",
+    "empresa": "Grupo Siro",
+    "cidade": "Venta de Baños",
+    "area": "Alimentos",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "ES",
-    "cargo": "Process Development Scientist",
-    "empresa": "Esteve",
-    "cidade": "Barcelona",
-    "area": "Bioprocessos",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Calidad Pascual",
+    "cidade": "Aranda de Duero",
+    "area": "Microbiologia",
     "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "ES",
+    "cargo": "Analista de Controle de Qualidade",
+    "empresa": "Hero España",
+    "cidade": "Granollers",
+    "area": "Qualidade",
+    "modalidade": "presencial",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "ES",
+    "cargo": "Especialista em Segurança Alimentar",
+    "empresa": "Gallina Blanca",
+    "cidade": "Sant Joan les Fonts",
+    "area": "Alimentos",
+    "modalidade": "hibrido",
     "perfil": "Biotecnologia"
   },
   {
@@ -167,16 +177,6 @@
     "cidade": "Barcelona",
     "area": "Geral",
     "modalidade": "remoto",
-    "perfil": "Geral"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "ES",
-    "cargo": "Sales Development Representative",
-    "empresa": "Glovo",
-    "cidade": "Madri",
-    "area": "Geral",
-    "modalidade": "hibrido",
     "perfil": "Geral"
   },
   {
@@ -192,32 +192,12 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "DE",
-    "cargo": "ML Engineer — Computational Biology",
-    "empresa": "Bayer",
-    "cidade": "Berlim",
-    "area": "IA",
-    "modalidade": "presencial",
-    "perfil": "Ciencia da Computacao"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "DE",
     "cargo": "Data Engineer",
     "empresa": "Siemens Healthineers",
     "cidade": "Erlangen",
     "area": "Dados",
     "modalidade": "hibrido",
-    "perfil": "Interseccao"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "DE",
-    "cargo": "Engenheiro de Automação em Biomanufatura",
-    "empresa": "Roche Diagnostics",
-    "cidade": "Mannheim",
-    "area": "Bioprocessos",
-    "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Ciencia da Computacao"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -232,9 +212,9 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "DE",
-    "cargo": "Process Development Scientist",
-    "empresa": "Merck KGaA",
-    "cidade": "Darmstadt",
+    "cargo": "Engenheiro de Bioprocessos (Fermentação)",
+    "empresa": "Hochwald Foods",
+    "cidade": "Thalfang",
     "area": "Bioprocessos",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
@@ -242,20 +222,30 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "DE",
-    "cargo": "Quality Control Analyst",
-    "empresa": "Boehringer Ingelheim",
-    "cidade": "Ingelheim",
-    "area": "Laboratorio",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Dr. Oetker",
+    "cidade": "Bielefeld",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "DE",
-    "cargo": "Bioinformatics Engineer",
-    "empresa": "Bayer",
-    "cidade": "Wuppertal",
-    "area": "Bioinformatica",
+    "cargo": "Analista de Qualidade (Laboratório)",
+    "empresa": "Müller Group",
+    "cidade": "Aretsried",
+    "area": "Qualidade",
+    "modalidade": "presencial",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "DE",
+    "cargo": "Engenheiro de Processos de Alimentos",
+    "empresa": "Südzucker",
+    "cidade": "Mannheim",
+    "area": "Alimentos",
     "modalidade": "hibrido",
     "perfil": "Biotecnologia"
   },
@@ -278,16 +268,6 @@
     "area": "Backend",
     "modalidade": "hibrido",
     "perfil": "Ciencia da Computacao"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "NL",
-    "cargo": "Bioinformatics Scientist",
-    "empresa": "Leiden University Medical Center",
-    "cidade": "Leiden",
-    "area": "Bioinformatica",
-    "modalidade": "presencial",
-    "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -317,26 +297,36 @@
     "cidade": "Amesterdão",
     "area": "Dados",
     "modalidade": "remoto",
-    "perfil": "Interseccao"
+    "perfil": "Ciencia da Computacao"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "NL",
-    "cargo": "Quality Control Analyst",
-    "empresa": "DSM-Firmenich",
-    "cidade": "Delft",
-    "area": "Laboratorio",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "FrieslandCampina",
+    "cidade": "Amersfoort",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "NL",
-    "cargo": "Genomics Scientist",
-    "empresa": "Wageningen University",
-    "cidade": "Wageningen",
-    "area": "Bioinformatica",
+    "cargo": "Analista de Qualidade (QC)",
+    "empresa": "Vion Food Group",
+    "cidade": "Boxtel",
+    "area": "Qualidade",
     "modalidade": "presencial",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "NL",
+    "cargo": "Especialista em Segurança Alimentar",
+    "empresa": "Refresco",
+    "cidade": "Roterdã",
+    "area": "Alimentos",
+    "modalidade": "hibrido",
     "perfil": "Biotecnologia"
   },
   {
@@ -351,16 +341,6 @@
   },
   {
     "fonte": "EURES (base de referência)",
-    "pais": "NL",
-    "cargo": "Operations Analyst",
-    "empresa": "Adyen",
-    "cidade": "Amesterdão",
-    "area": "Geral",
-    "modalidade": "hibrido",
-    "perfil": "Geral"
-  },
-  {
-    "fonte": "EURES (base de referência)",
     "pais": "IE",
     "cargo": "Software Engineer",
     "empresa": "Stripe",
@@ -368,16 +348,6 @@
     "area": "Backend",
     "modalidade": "hibrido",
     "perfil": "Ciencia da Computacao"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "IE",
-    "cargo": "Clinical Data Scientist",
-    "empresa": "Medtronic",
-    "cidade": "Galway",
-    "area": "Dados",
-    "modalidade": "presencial",
-    "perfil": "Interseccao"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -392,16 +362,6 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "IE",
-    "cargo": "Process Development Scientist",
-    "empresa": "WuXi Biologics",
-    "cidade": "Dundalk",
-    "area": "Bioprocessos",
-    "modalidade": "presencial",
-    "perfil": "Biotecnologia"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "IE",
     "cargo": "Frontend Engineer",
     "empresa": "Workhuman",
     "cidade": "Dublin",
@@ -412,20 +372,30 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "IE",
-    "cargo": "Genomics Analyst",
-    "empresa": "Fujifilm Diosynth",
-    "cidade": "Cork",
-    "area": "Bioinformatica",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Glanbia",
+    "cidade": "Kilkenny",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "IE",
-    "cargo": "Process Scientist (Biotecnologia)",
-    "empresa": "Pfizer",
-    "cidade": "Dublin",
-    "area": "Bioprocessos",
+    "cargo": "Analista de Qualidade (Ingredientes)",
+    "empresa": "Kerry Group",
+    "cidade": "Tralee",
+    "area": "Qualidade",
+    "modalidade": "presencial",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "IE",
+    "cargo": "Engenheiro de Processos de Alimentos",
+    "empresa": "Dairygold",
+    "cidade": "Mitchelstown",
+    "area": "Alimentos",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
@@ -441,16 +411,6 @@
   },
   {
     "fonte": "EURES (base de referência)",
-    "pais": "IE",
-    "cargo": "Customer Success Manager",
-    "empresa": "Workhuman",
-    "cidade": "Dublin",
-    "area": "Geral",
-    "modalidade": "remoto",
-    "perfil": "Geral"
-  },
-  {
-    "fonte": "EURES (base de referência)",
     "pais": "FR",
     "cargo": "Software Engineer",
     "empresa": "Sanofi",
@@ -458,16 +418,6 @@
     "area": "Backend",
     "modalidade": "hibrido",
     "perfil": "Ciencia da Computacao"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "FR",
-    "cargo": "Bioinformatics Engineer",
-    "empresa": "Institut Pasteur",
-    "cidade": "Paris",
-    "area": "Bioinformatica",
-    "modalidade": "presencial",
-    "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -492,31 +442,31 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "FR",
-    "cargo": "Product Manager HealthTech",
-    "empresa": "Doctolib",
-    "cidade": "Paris",
-    "area": "Produto",
-    "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "FR",
-    "cargo": "Biotechnology Research Scientist",
-    "empresa": "bioMérieux",
-    "cidade": "Lyon",
-    "area": "Pesquisa",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Lactalis",
+    "cidade": "Laval",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "FR",
-    "cargo": "Bioinformatics Analyst (Genômica)",
-    "empresa": "Institut Pasteur",
-    "cidade": "Paris",
-    "area": "Bioinformatica",
+    "cargo": "Analista de Qualidade (Microbiologia)",
+    "empresa": "Bonduelle",
+    "cidade": "Villeneuve-d'Ascq",
+    "area": "Qualidade",
     "modalidade": "presencial",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FR",
+    "cargo": "Engenheiro de Processos de Alimentos",
+    "empresa": "Savencia Fromage & Dairy",
+    "cidade": "Viroflay",
+    "area": "Alimentos",
+    "modalidade": "hibrido",
     "perfil": "Biotecnologia"
   },
   {
@@ -525,16 +475,6 @@
     "cargo": "Sales Development Representative",
     "empresa": "Doctolib",
     "cidade": "Paris",
-    "area": "Geral",
-    "modalidade": "hibrido",
-    "perfil": "Geral"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "FR",
-    "cargo": "Marketing Manager HealthTech",
-    "empresa": "Lifen",
-    "cidade": "Nantes",
     "area": "Geral",
     "modalidade": "hibrido",
     "perfil": "Geral"
@@ -552,10 +492,10 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "SE",
-    "cargo": "Bioinformatician",
-    "empresa": "SciLifeLab",
-    "cidade": "Uppsala",
-    "area": "Bioinformatica",
+    "cargo": "Cientista de Pesquisa em Alimentos",
+    "empresa": "Lantmännen Research",
+    "cidade": "Upsália",
+    "area": "Pesquisa",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
@@ -572,21 +512,31 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "SE",
-    "cargo": "Research Scientist (Bioprocessos)",
-    "empresa": "Cytiva",
-    "cidade": "Upsália",
-    "area": "Pesquisa",
+    "cargo": "Engenheiro de Processos de Alimentos (Bebidas vegetais)",
+    "empresa": "Oatly",
+    "cidade": "Landskrona",
+    "area": "Alimentos",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "SE",
-    "cargo": "Genomics Data Scientist",
-    "empresa": "SciLifeLab",
-    "cidade": "Upsália",
-    "area": "Dados",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Findus",
+    "cidade": "Bjuv",
+    "area": "Microbiologia",
     "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "SE",
+    "cargo": "Analista de Qualidade (Laticínios)",
+    "empresa": "Lantmännen",
+    "cidade": "Estocolmo",
+    "area": "Qualidade",
+    "modalidade": "hibrido",
     "perfil": "Interseccao"
   },
   {
@@ -612,30 +562,30 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "DK",
-    "cargo": "Drug Discovery Data Scientist",
-    "empresa": "Novo Nordisk",
-    "cidade": "Copenhague",
-    "area": "Dados",
-    "modalidade": "presencial",
-    "perfil": "Interseccao"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "DK",
-    "cargo": "Laboratory Scientist (Biotecnologia)",
-    "empresa": "Novonesis",
-    "cidade": "Copenhague",
-    "area": "Laboratorio",
+    "cargo": "Microbiologista de Alimentos (Laticínios)",
+    "empresa": "Arla Foods",
+    "cidade": "Viby",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "DK",
-    "cargo": "Bioinformatics Scientist",
-    "empresa": "Novo Nordisk",
+    "cargo": "Analista de Qualidade (Carne)",
+    "empresa": "Danish Crown",
+    "cidade": "Randers",
+    "area": "Qualidade",
+    "modalidade": "presencial",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "DK",
+    "cargo": "Especialista em Fermentação (Cervejaria)",
+    "empresa": "Carlsberg",
     "cidade": "Copenhague",
-    "area": "Bioinformatica",
+    "area": "Bioprocessos",
     "modalidade": "hibrido",
     "perfil": "Biotecnologia"
   },
@@ -662,16 +612,6 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "AT",
-    "cargo": "Laboratory Analyst (Biotechnology)",
-    "empresa": "Boehringer Ingelheim",
-    "cidade": "Viena",
-    "area": "Laboratorio",
-    "modalidade": "presencial",
-    "perfil": "Biotecnologia"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "AT",
     "cargo": "Cloud Engineer",
     "empresa": "Dynatrace",
     "cidade": "Linz",
@@ -682,22 +622,42 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "AT",
-    "cargo": "Bioprocess Engineer",
-    "empresa": "Novartis",
-    "cidade": "Kundl",
-    "area": "Bioprocessos",
+    "cargo": "Laboratory Analyst (Biotechnology)",
+    "empresa": "Boehringer Ingelheim",
+    "cidade": "Viena",
+    "area": "Laboratorio",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "AT",
-    "cargo": "Bioinformatics Analyst",
-    "empresa": "Boehringer Ingelheim RCV",
-    "cidade": "Viena",
-    "area": "Bioinformatica",
-    "modalidade": "hibrido",
+    "cargo": "Engenheiro de Processos de Alimentos",
+    "empresa": "Agrana",
+    "cidade": "Tulln",
+    "area": "Alimentos",
+    "modalidade": "presencial",
     "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "AT",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Mautner Markhof",
+    "cidade": "Viena",
+    "area": "Microbiologia",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "AT",
+    "cargo": "Analista de Qualidade (Bebidas)",
+    "empresa": "Spitz",
+    "cidade": "Attnang-Puchheim",
+    "area": "Qualidade",
+    "modalidade": "presencial",
+    "perfil": "Interseccao"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -722,40 +682,40 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "BE",
-    "cargo": "Bioinformatics Data Analyst",
-    "empresa": "KU Leuven",
-    "cidade": "Leuven",
-    "area": "Bioinformatica",
+    "cargo": "Data Engineer",
+    "empresa": "NGDATA",
+    "cidade": "Gante",
+    "area": "Dados",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "BE",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Puratos",
+    "cidade": "Groot-Bijgaarden",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "BE",
-    "cargo": "Data Engineer",
-    "empresa": "NGDATA",
-    "cidade": "Ghent",
-    "area": "Dados",
-    "modalidade": "hibrido",
+    "cargo": "Analista de Qualidade (Padaria)",
+    "empresa": "Lotus Bakeries",
+    "cidade": "Lembeke",
+    "area": "Qualidade",
+    "modalidade": "presencial",
     "perfil": "Interseccao"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "BE",
-    "cargo": "Clinical Research Associate (Biotecnologia)",
-    "empresa": "UCB",
-    "cidade": "Bruxelas",
-    "area": "Pesquisa",
-    "modalidade": "presencial",
-    "perfil": "Biotecnologia"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "BE",
-    "cargo": "Quality Control Analyst",
-    "empresa": "Janssen Pharmaceutica",
-    "cidade": "Beerse",
-    "area": "Laboratorio",
+    "cargo": "Engenheiro de Processos de Alimentos",
+    "empresa": "Meurens",
+    "cidade": "Aubel",
+    "area": "Alimentos",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
@@ -782,30 +742,30 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "FI",
-    "cargo": "Biotech Researcher",
-    "empresa": "VTT Technical Research Centre",
-    "cidade": "Espoo",
-    "area": "Pesquisa",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Valio",
+    "cidade": "Helsínquia",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "FI",
-    "cargo": "Bioinformatics Analyst",
-    "empresa": "VTT Technical Research Centre",
-    "cidade": "Espoo",
-    "area": "Bioinformatica",
+    "cargo": "Analista de Qualidade (Panificação)",
+    "empresa": "Fazer",
+    "cidade": "Vantaa",
+    "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Interseccao"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "FI",
-    "cargo": "Quality Control Analyst",
-    "empresa": "Orion",
-    "cidade": "Espoo",
-    "area": "Laboratorio",
+    "cargo": "Engenheiro de Processos de Alimentos",
+    "empresa": "Atria",
+    "cidade": "Seinäjoki",
+    "area": "Alimentos",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
@@ -832,41 +792,41 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "IT",
-    "cargo": "Bioinformatics Specialist",
-    "empresa": "Istituto Italiano di Tecnologia",
-    "cidade": "Gênova",
-    "area": "Bioinformatica",
-    "modalidade": "presencial",
-    "perfil": "Biotecnologia"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "IT",
     "cargo": "Data Analyst",
     "empresa": "Reply",
     "cidade": "Roma",
     "area": "Dados",
     "modalidade": "hibrido",
-    "perfil": "Interseccao"
+    "perfil": "Ciencia da Computacao"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "IT",
-    "cargo": "Process Scientist (Biotecnologia)",
-    "empresa": "Chiesi",
-    "cidade": "Parma",
-    "area": "Bioprocessos",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Parmalat",
+    "cidade": "Collecchio",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "IT",
-    "cargo": "Bioinformatics Analyst",
-    "empresa": "Istituto Europeo di Oncologia",
-    "cidade": "Milão",
-    "area": "Bioinformatica",
+    "cargo": "Analista de Qualidade (Massas)",
+    "empresa": "Barilla",
+    "cidade": "Parma",
+    "area": "Qualidade",
     "modalidade": "presencial",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "IT",
+    "cargo": "Engenheiro de Processos de Alimentos",
+    "empresa": "Granarolo",
+    "cidade": "Bolonha",
+    "area": "Alimentos",
+    "modalidade": "hibrido",
     "perfil": "Biotecnologia"
   },
   {
@@ -892,31 +852,31 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "GR",
-    "cargo": "Biotechnology Laboratory Technician",
-    "empresa": "Hellenic Pasteur Institute",
+    "cargo": "Microbiologista de Alimentos (Iogurte)",
+    "empresa": "FAGE",
     "cidade": "Atenas",
-    "area": "Laboratorio",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "GR",
-    "cargo": "Bioinformatics Analyst",
-    "empresa": "Biomedical Research Foundation",
-    "cidade": "Atenas",
-    "area": "Bioinformatica",
+    "cargo": "Analista de Qualidade (Bebidas)",
+    "empresa": "Kyknos",
+    "cidade": "Tessalônica",
+    "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Interseccao"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "GR",
-    "cargo": "Quality Control Analyst",
-    "empresa": "Pharmathen",
+    "cargo": "Engenheiro de Processos de Alimentos",
+    "empresa": "Chipita",
     "cidade": "Atenas",
-    "area": "Laboratorio",
-    "modalidade": "presencial",
+    "area": "Alimentos",
+    "modalidade": "hibrido",
     "perfil": "Biotecnologia"
   },
   {
@@ -942,31 +902,31 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "HR",
-    "cargo": "Clinical Data Coordinator",
-    "empresa": "University Hospital Centre Zagreb",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Zvijezda",
     "cidade": "Zagreb",
-    "area": "Dados",
-    "modalidade": "presencial",
-    "perfil": "Interseccao"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "HR",
-    "cargo": "Research Scientist (Biotecnologia)",
-    "empresa": "Ruđer Bošković Institute",
-    "cidade": "Zagreb",
-    "area": "Pesquisa",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "HR",
-    "cargo": "Bioinformatics Analyst",
-    "empresa": "University of Zagreb",
-    "cidade": "Zagreb",
-    "area": "Bioinformatica",
+    "cargo": "Analista de Qualidade (Conservas)",
+    "empresa": "Podravka",
+    "cidade": "Koprivnica",
+    "area": "Qualidade",
     "modalidade": "presencial",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "HR",
+    "cargo": "Engenheiro de Processos de Alimentos",
+    "empresa": "Vindija",
+    "cidade": "Zagreb",
+    "area": "Alimentos",
+    "modalidade": "hibrido",
     "perfil": "Biotecnologia"
   },
   {
@@ -992,16 +952,6 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "EE",
-    "cargo": "Bioinformatics Analyst",
-    "empresa": "University of Tartu",
-    "cidade": "Tartu",
-    "area": "Bioinformatica",
-    "modalidade": "presencial",
-    "perfil": "Biotecnologia"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "EE",
     "cargo": "Cloud Engineer",
     "empresa": "Veriff",
     "cidade": "Tallinn",
@@ -1012,22 +962,22 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "EE",
-    "cargo": "Genomics Scientist",
-    "empresa": "Estonian Genome Center",
+    "cargo": "Microbiologista de Alimentos (Laticínios)",
+    "empresa": "Tere",
     "cidade": "Tartu",
-    "area": "Bioinformatica",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "EE",
-    "cargo": "Quality Control Analyst",
-    "empresa": "University of Tartu",
+    "cargo": "Analista de Qualidade (Bebidas)",
+    "empresa": "A. Le Coq",
     "cidade": "Tartu",
-    "area": "Laboratorio",
+    "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Interseccao"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1052,32 +1002,22 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "LV",
-    "cargo": "Genomics Data Analyst",
-    "empresa": "Latvian Biomedical Research Centre",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Food Union",
     "cidade": "Riga",
-    "area": "Bioinformatica",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "LV",
-    "cargo": "Quality Control Analyst (Biotecnologia)",
-    "empresa": "Latvian Biomedical Research Centre",
+    "cargo": "Analista de Qualidade (Sorvete)",
+    "empresa": "Food Union Riga",
     "cidade": "Riga",
-    "area": "Laboratorio",
+    "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "LV",
-    "cargo": "Bioinformatics Analyst",
-    "empresa": "University of Latvia",
-    "cidade": "Riga",
-    "area": "Bioinformatica",
-    "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Interseccao"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1097,17 +1037,7 @@
     "cidade": "Vilnius",
     "area": "Dados",
     "modalidade": "hibrido",
-    "perfil": "Interseccao"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "LT",
-    "cargo": "Biotech Quality Analyst",
-    "empresa": "Thermo Fisher Scientific Lithuania",
-    "cidade": "Vilnius",
-    "area": "Laboratorio",
-    "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Ciencia da Computacao"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1122,22 +1052,22 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "LT",
-    "cargo": "Genomics Analyst",
-    "empresa": "Vilnius University",
-    "cidade": "Vilnius",
-    "area": "Bioinformatica",
+    "cargo": "Microbiologista de Alimentos (Laticínios)",
+    "empresa": "Rokiškio sūris",
+    "cidade": "Rokiškis",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "LT",
-    "cargo": "Fermentation Scientist (Biotecnologia)",
-    "empresa": "Thermo Fisher Scientific Lithuania",
-    "cidade": "Vilnius",
-    "area": "Bioprocessos",
+    "cargo": "Analista de Qualidade (Laticínios)",
+    "empresa": "Žemaitijos pieninė",
+    "cidade": "Šiauliai",
+    "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Interseccao"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1162,31 +1092,41 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "UK",
-    "cargo": "Bioinformatics Scientist",
-    "empresa": "Wellcome Sanger Institute",
+    "cargo": "Data Scientist",
+    "empresa": "AstraZeneca",
     "cidade": "Cambridge",
-    "area": "Bioinformatica",
+    "area": "Dados",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "UK",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Müller UK",
+    "cidade": "Market Drayton",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "UK",
-    "cargo": "Data Scientist",
-    "empresa": "AstraZeneca",
-    "cidade": "Cambridge",
-    "area": "Dados",
+    "cargo": "Analista de Qualidade (Laticínios)",
+    "empresa": "Arla UK",
+    "cidade": "Leeds",
+    "area": "Qualidade",
     "modalidade": "hibrido",
     "perfil": "Interseccao"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "UK",
-    "cargo": "Clinical Trial Data Coordinator",
-    "empresa": "GSK",
-    "cidade": "Londres",
-    "area": "Pesquisa",
-    "modalidade": "hibrido",
+    "cargo": "Engenheiro de Processos de Alimentos",
+    "empresa": "Greencore",
+    "cidade": "Northampton",
+    "area": "Alimentos",
+    "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
@@ -1212,20 +1152,30 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "CH",
-    "cargo": "Bioinformatics Scientist",
-    "empresa": "ETH Zürich",
-    "cidade": "Zurique",
-    "area": "Bioinformatica",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Emmi",
+    "cidade": "Lucerna",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "CH",
-    "cargo": "Research Scientist (Biotecnologia)",
-    "empresa": "Roche",
-    "cidade": "Basileia",
-    "area": "Pesquisa",
+    "cargo": "Analista de Qualidade (Biscoitos)",
+    "empresa": "Hero Group",
+    "cidade": "Lenzburg",
+    "area": "Qualidade",
+    "modalidade": "presencial",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "CH",
+    "cargo": "Especialista em Chocolate e Cacau",
+    "empresa": "Barry Callebaut",
+    "cidade": "Dübendorf",
+    "area": "Alimentos",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
@@ -1252,12 +1202,22 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "LU",
-    "cargo": "Bioinformatics Analyst",
-    "empresa": "Luxembourg Institute of Health",
-    "cidade": "Luxemburgo",
-    "area": "Bioinformatica",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Luxlait",
+    "cidade": "Roeser",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "LU",
+    "cargo": "Analista de Qualidade (Laticínios)",
+    "empresa": "Groupe Cactus",
+    "cidade": "Bascharage",
+    "area": "Qualidade",
+    "modalidade": "presencial",
+    "perfil": "Interseccao"
   },
   {
     "fonte": "EURES (base de referência)",

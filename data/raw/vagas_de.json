@@ -12,32 +12,12 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "DE",
-    "cargo": "ML Engineer — Computational Biology",
-    "empresa": "Bayer",
-    "cidade": "Berlim",
-    "area": "IA",
-    "modalidade": "presencial",
-    "perfil": "Ciencia da Computacao"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "DE",
     "cargo": "Data Engineer",
     "empresa": "Siemens Healthineers",
     "cidade": "Erlangen",
     "area": "Dados",
     "modalidade": "hibrido",
-    "perfil": "Interseccao"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "DE",
-    "cargo": "Engenheiro de Automação em Biomanufatura",
-    "empresa": "Roche Diagnostics",
-    "cidade": "Mannheim",
-    "area": "Bioprocessos",
-    "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Ciencia da Computacao"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -52,9 +32,9 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "DE",
-    "cargo": "Process Development Scientist",
-    "empresa": "Merck KGaA",
-    "cidade": "Darmstadt",
+    "cargo": "Engenheiro de Bioprocessos (Fermentação)",
+    "empresa": "Hochwald Foods",
+    "cidade": "Thalfang",
     "area": "Bioprocessos",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
@@ -62,20 +42,30 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "DE",
-    "cargo": "Quality Control Analyst",
-    "empresa": "Boehringer Ingelheim",
-    "cidade": "Ingelheim",
-    "area": "Laboratorio",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Dr. Oetker",
+    "cidade": "Bielefeld",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "DE",
-    "cargo": "Bioinformatics Engineer",
-    "empresa": "Bayer",
-    "cidade": "Wuppertal",
-    "area": "Bioinformatica",
+    "cargo": "Analista de Qualidade (Laboratório)",
+    "empresa": "Müller Group",
+    "cidade": "Aretsried",
+    "area": "Qualidade",
+    "modalidade": "presencial",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "DE",
+    "cargo": "Engenheiro de Processos de Alimentos",
+    "empresa": "Südzucker",
+    "cidade": "Mannheim",
+    "area": "Alimentos",
     "modalidade": "hibrido",
     "perfil": "Biotecnologia"
   },

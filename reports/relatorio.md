@@ -1,27 +1,63 @@
 # RELATÓRIO DE ANÁLISE: VISTO DE TRABALHO NA EUROPA PARA BRASILEIROS
 
-**Data:** 2026
-**Versão:** 3.0
-**Classificação:** Documento técnico de apoio à decisão
+Data: 2026
+Versão: 3.0
+Classificação: Documento técnico de apoio à decisão
 
 ## SUMÁRIO
 
-1. Introdução
-2. Procedência dos Dados
-3. Dados Oficiais Eurostat
-4. Panorama dos Vistos de Trabalho
-5. Perfil Profissional: Ciência da Computação
-6. Perfil Profissional: Biotecnologia
-7. Análise das Formações (independente por graduação)
-8. Rota Acadêmica: Universidades, Bolsas e Trabalho Paralelo
-9. Tributação Comparada
-10. Mercado de Trabalho: Vagas Coletadas
-11. Salários e Referências de Mercado
-12. Empresas e Instituições-Alvo
-13. Plataformas de Busca e Palavras-Chave
-14. Segurança: Golpes e Red Flags
-15. Plano de Ação
-16. Referências
+1. INTRODUÇÃO .......... 4
+1.1 Objeto .......... 4
+1.2 Metodologia .......... 5
+1.3 Dados coletados e origem .......... 6
+1.4 Fontes primárias .......... 7
+2. PROCEDÊNCIA DOS DADOS .......... 8
+2.1 Fontes online efetivamente consultadas .......... 9
+2.2 Limitações declaradas .......... 10
+3. DADOS OFICIAIS EUROSTAT .......... 11
+3.1 Salários mínimos nacionais .......... 11
+3.2 Taxas efetivas de imposto de renda .......... 12
+3.3 Salários medianos por setor de atividade .......... 13
+3.4 Novidades e dados de 2026 .......... 15
+4. PANORAMA DOS VISTOS DE TRABALHO .......... 17
+4.1 Tipos de visto disponíveis .......... 17
+4.2 ETIAS (2026) .......... 19
+4.3 Processo passo a passo para obter o visto de trabalho .......... 20
+5. PERFIL PROFISSIONAL: CIÊNCIA DA COMPUTAÇÃO .......... 23
+5.1 Competências técnicas identificadas .......... 24
+5.2 Certificações recomendadas .......... 25
+5.3 Países prioritários .......... 26
+5.4 Salários oficiais por setor (Eurostat) .......... 27
+5.5 Vagas reais coletadas para este perfil .......... 28
+6. PERFIL PROFISSIONAL: BIOTECNOLOGIA .......... 29
+6.1 Competências técnicas identificadas .......... 30
+6.2 Certificações recomendadas .......... 31
+6.3 Países prioritários .......... 32
+6.4 Salários oficiais por setor (Eurostat) .......... 33
+6.5 Vagas reais coletadas para este perfil .......... 34
+7. ANÁLISE DAS FORMAÇÕES (INDEPENDENTE POR GRADUAÇÃO) .......... 35
+7.1 Formação: Ciência da Computação .......... 36
+7.2 Formação: Biotecnologia .......... 37
+8. ROTA ACADÊMICA: UNIVERSIDADES, BOLSAS E TRABALHO PARALELO .......... 38
+8.1 Universidades europeias com programas em inglês (exemplos por país) .......... 39
+8.2 Bolsas de estudo e benefícios (valores de referência 2026) .......... 40
+8.3 Trabalho paralelo durante os estudos .......... 41
+8.4 Bolsas de pós-graduação por universidade (de Portugal a Londres, incluindo cidades do interior) .......... 42
+8.5 Modalidades da bolsa: dedicação exclusiva, projeto com empresa e trabalho paralelo .......... 48
+8.6 Portais oficiais de bolsas testados nesta edição .......... 50
+8.7 Como concorrer às bolsas e requisitos .......... 51
+9. TRIBUTAÇÃO COMPARADA .......... 52
+10. MERCADO DE TRABALHO: VAGAS COLETADAS .......... 53
+10.1 Distribuição por país .......... 53
+10.2 Vagas coletadas online (com fonte, data de publicação e link) .......... 54
+10.3 Base de referência: vagas de referência por país .......... 174
+11. SALÁRIOS E REFERÊNCIAS DE MERCADO .......... 178
+11.1 Faixas salariais por cargo e área .......... 178
+12. EMPRESAS E INSTITUIÇÕES-ALVO .......... 179
+13. PLATAFORMAS DE BUSCA E PALAVRAS-CHAVE .......... 180
+14. SEGURANÇA: GOLPES E RED FLAGS .......... 181
+15. PLANO DE AÇÃO .......... 183
+16. REFERÊNCIAS .......... 186
 
 ## 1. INTRODUÇÃO
 
@@ -43,15 +79,15 @@ A distinção entre dado **coletado online** e **base de referência** está exp
 
 | Indicador | Valor coletado | Origem |
 |---|---|---|
-| Vagas reais coletadas online | 1165 | APIs públicas e portais nacionais de emprego |
-| Países/regiões com vagas online | 8 (Bélgica, Alemanha, Espanha, França, Irlanda, Portugal, Remoto (global), Suécia) | APIs públicas de emprego |
+| Vagas reais coletadas online | 1205 | APIs públicas e portais nacionais de emprego |
+| Países/regiões com vagas online | 8 (Bélgica, Alemanha, Estônia, Espanha, Remoto (global), Portugal, Remoto (global), Suécia) | APIs públicas de emprego |
 | Salários mínimos oficiais | 12 países | Eurostat (earn_mw_cur) |
 | Taxas de imposto oficiais | 17 países | Eurostat (earn_nt_taxrate) |
 | Salários setoriais oficiais | 85 combinações país × setor | Eurostat (earn_ses_pub2n) |
 | Rotas de visto mapeadas | 26 | órgãos oficiais de imigração |
 | Plataformas de busca | 10 | portais de emprego |
 | Perfis analisados | 2 | análise de perfis profissionais |
-| Programas de pós-graduação com bolsa | 38 programas em 11 países | portais oficiais de bolsas e universidades |
+| Programas de pós-graduação com bolsa | 43 programas em 11 países | portais oficiais de bolsas e universidades |
 
 ### 1.4 Fontes primárias
 
@@ -70,8 +106,8 @@ A tabela abaixo detalha a origem de cada base utilizada, separando registros **c
 
 | Base de dados | Registros | Coletados online | Base de referência | Fonte declarada |
 |---|---|---|---|---|
-| Vagas (APIs públicas) | 195 | 195 | 0 | Arbetsförmedlingen (JobSearch API) |
-| Vagas (portais HTML) | 970 | 970 | 0 | StepStone (stepstone.de) |
+| Vagas (APIs públicas) | 197 | 197 | 0 | Arbetsförmedlingen (JobSearch API) |
+| Vagas (portais HTML) | 1008 | 1008 | 0 | StepStone (stepstone.de) |
 | Salários mínimos (Eurostat) | 12 | 12 | 0 | Eurostat (API oficial da União Europeia) |
 | Taxas efetivas (Eurostat) | 17 | 17 | 0 | Eurostat (API oficial da União Europeia) |
 | Salários setoriais (Eurostat) | 85 | 85 | 0 | Eurostat (API oficial da União Europeia) |
@@ -84,11 +120,11 @@ A tabela abaixo detalha a origem de cada base utilizada, separando registros **c
 | Formações (análise independente) | 2 | 0 | 2 | Rede ENIC-NARIC (enic-naric.net); Diretiva (UE) 2021/1883 (EU Blue Card); base de referência com fonte declarada |
 | Processo do visto (fontes oficiais) | 39 | 0 | 39 | Portal de Imigração da UE + consulado da Alemanha no Brasil (fonte declarada, 2026) |
 | Novidades 2026 | 5 | 0 | 5 | Eurostat : earn_mw_cur (API oficial UE) |
-| Rota acadêmica | 37 | 0 | 37 | tum.de |
-| Bolsas de pós-graduação | 38 | 0 | 38 | tecnico.ulisboa.pt |
-| Empresas-alvo | 4 | 0 | 4 | base de referência |
+| Rota acadêmica | 46 | 0 | 46 | tum.de |
+| Bolsas de pós-graduação | 43 | 0 | 43 | tecnico.ulisboa.pt |
+| Empresas-alvo | 5 | 0 | 5 | base de referência |
 | Red flags | 8 | 0 | 8 | curated fraud database |
-| Vagas (base de referência) | 127 | 0 | 127 | EURES (base de referência) |
+| Vagas (base de referência) | 123 | 0 | 123 | EURES (base de referência) |
 
 ### 2.1 Fontes online efetivamente consultadas
 
@@ -97,14 +133,14 @@ A tabela abaixo detalha a origem de cada base utilizada, separando registros **c
 | Eurostat (API oficial UE) | `ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/` | Dados oficiais de 2025/2026 |
 | StepStone Alemanha | `https://www.stepstone.de/jobs/` | 673 |
 | StepStone Bélgica | `https://www.stepstone.be/jobs/` | 75 |
-| ITJobs Portugal | `https://www.itjobs.pt/emprego/` | 157 |
-| Ticjob Espanha | `https://ticjob.es/esp/ofertas-trabajo-it/` | 65 |
-| Arbetsförmedlingen (JobSearch) | `https://jobsearch.api.jobtechdev.se/search` | 92 |
-| Remote OK | `https://remoteok.com/api` | 100 |
-| Jobicy | `https://jobicy.com/api/v2/remote-jobs` | 3 |
+| ITJobs Portugal | `https://www.itjobs.pt/emprego/` | 189 |
+| Ticjob Espanha | `https://ticjob.es/esp/ofertas-trabajo-it/` | 71 |
+| Arbetsförmedlingen (JobSearch) | `https://jobsearch.api.jobtechdev.se/search` | 87 |
+| Remote OK | `https://remoteok.com/api` | 99 |
+| Jobicy | `https://jobicy.com/api/v2/remote-jobs` | 11 |
 | Arbeitnow | `https://api.arbeitnow.com/api/job-openings` | Indisponível (falha de acesso na data da coleta) |
 
-**Total de vagas reais coletadas: 1165**
+**Total de vagas reais coletadas: 1205**
 
 ### 2.2 Limitações declaradas
 
@@ -113,6 +149,7 @@ A tabela abaixo detalha a origem de cada base utilizada, separando registros **c
 3. O dataset de salários setoriais do Eurostat (`earn_ses_pub2n`) tem como ano de referência mais recente **2022**, último levantamento publicado do *Structure of Earnings Survey*.
 4. Para Países Baixos, França, Itália e países nórdicos fora da Suécia, não foi identificada fonte pública acessível sem chave de API; as vagas permanecem na base de referência do [item 10.3](#103-base-de-referência-vagas-de-referência-por-país).
 5. Aproximadamente 2% dos registros de vagas obtidos nos portais de listagem não expõem o nome da empresa na página, e 5% não expõem a cidade.
+6. StepStone Alemanha e Bélgica retornaram HTTP 403 nesta edição (bloqueio automático de coleta); os registros desses portais foram recuperados da coleta anterior e reclassificados com os critérios atuais, permanecendo sinalizados na procedência do Capítulo 2.
 
 
 ## 3. DADOS OFICIAIS EUROSTAT
@@ -164,7 +201,7 @@ Taxa calculada pelo Eurostat (dataset `earn_nt_taxrate`) para o perfil *solteiro
 
 Salário mediano por hora coletado do dataset `earn_ses_pub2n`, por setor NACE.
 
-| País | TI e comunicação | Profissional e científico | Indústria e fármacos | Saúde | Economia geral | Ano |
+| País | TI e comunicação | Profissional e científico | Indústria (alimentos e fármacos) | Saúde | Economia geral | Ano |
 |---|---|---|---|---|---|---|
 | Áustria | € 24,84 | € 21,47 | € 20,06 | € 18,15 | € 17,65 | 2022 |
 | Bélgica | € 28,57 | € 30,41 | € 24,07 | € 22,62 | € 23,84 | 2022 |
@@ -357,17 +394,17 @@ A tabela abaixo reúne as etapas do processo de solicitação do visto de trabal
 
 | País | Vagas reais coletadas | Prioritário |
 |---|---|---|
-| Alemanha | 359 | Sim |
-| Portugal | 149 | Sim |
+| Alemanha | 360 | Sim |
+| Portugal | 170 | Sim |
 | Bélgica | 60 | Não |
-| Suécia | 53 | Sim |
-| Remoto (global) | 29 | Não |
+| Suécia | 52 | Sim |
+| Remoto (global) | 35 | Não |
 | Espanha | 22 | Não |
-| França | 1 | Não |
+| Europe | 4 | Não |
 
 ## 6. PERFIL PROFISSIONAL: BIOTECNOLOGIA
 
-**Descrição:** Profissional de pesquisa, análise ou produção em ciências biológicas, bioinformática e processos biotecnológicos.
+**Descrição:** Profissional de pesquisa, análise, controle de qualidade e produção na área de alimentos e biotecnologia, com foco em microbiologia, segurança alimentar e processos de fabricação.
 
 **Salário-alvo de referência:** € 3.500/mês
 
@@ -375,13 +412,15 @@ A tabela abaixo reúne as etapas do processo de solicitação do visto de trabal
 
 | # | Competência técnica |
 |---|---|
-| 1 | PCR/qPCR |
-| 2 | Cromatografia |
-| 3 | Cultura celular |
-| 4 | Anotação genômica |
-| 5 | Python/R para bioinformática |
-| 6 | GLP/GMP/GCP |
-| 7 | Análise de dados clínicos |
+| 1 | Microbiologia analítica |
+| 2 | PCR/qPCR |
+| 3 | Cromatografia (HPLC/GC) |
+| 4 | Cultura celular |
+| 5 | Contagem microbiana |
+| 6 | HACCP e BPF (GMP) |
+| 7 | ISO 17025 |
+| 8 | Controle de qualidade analítico |
+| 9 | Fermentação e bioprocessos |
 
 ### 6.2 Certificações recomendadas
 
@@ -390,6 +429,7 @@ A tabela abaixo reúne as etapas do processo de solicitação do visto de trabal
 | ENIC-NARIC |
 | Good Laboratory Practice (GLP) |
 | Good Manufacturing Practice (GMP) |
+| HACCP (Codex Alimentarius) |
 | IELTS 6.5+ |
 
 ### 6.3 Países prioritários
@@ -400,60 +440,62 @@ A tabela abaixo reúne as etapas do processo de solicitação do visto de trabal
 | Países Baixos | € 3.500 |
 | França | € 3.500 |
 | Suécia | € 3.500 |
+| Dinamarca | € 3.500 |
+| Irlanda | € 3.500 |
 
 ### 6.4 Salários oficiais por setor (Eurostat)
 
 | País | Setor NACE | Salário mediano/hora (oficial) | Ano |
 |---|---|---|---|
-| Áustria | Indústria (farmacêutica e biotecnologia) | € 20,06 | 2022 |
+| Áustria | Indústria (alimentos, fármacos e biotecnologia) | € 20,06 | 2022 |
 | Áustria | Atividades profissionais e científicas | € 21,47 | 2022 |
 | Áustria | Saúde | € 18,15 | 2022 |
-| Bélgica | Indústria (farmacêutica e biotecnologia) | € 24,07 | 2022 |
+| Bélgica | Indústria (alimentos, fármacos e biotecnologia) | € 24,07 | 2022 |
 | Bélgica | Atividades profissionais e científicas | € 30,41 | 2022 |
 | Bélgica | Saúde | € 22,62 | 2022 |
-| Alemanha | Indústria (farmacêutica e biotecnologia) | € 22,75 | 2022 |
+| Alemanha | Indústria (alimentos, fármacos e biotecnologia) | € 22,75 | 2022 |
 | Alemanha | Atividades profissionais e científicas | € 24,33 | 2022 |
 | Alemanha | Saúde | € 19,67 | 2022 |
-| Dinamarca | Indústria (farmacêutica e biotecnologia) | € 34,70 | 2022 |
+| Dinamarca | Indústria (alimentos, fármacos e biotecnologia) | € 34,70 | 2022 |
 | Dinamarca | Atividades profissionais e científicas | € 38,41 | 2022 |
 | Dinamarca | Saúde | € 27,75 | 2022 |
-| Estônia | Indústria (farmacêutica e biotecnologia) | € 8,89 | 2022 |
+| Estônia | Indústria (alimentos, fármacos e biotecnologia) | € 8,89 | 2022 |
 | Estônia | Atividades profissionais e científicas | € 11,94 | 2022 |
 | Estônia | Saúde | € 9,46 | 2022 |
-| Espanha | Indústria (farmacêutica e biotecnologia) | € 11,70 | 2022 |
+| Espanha | Indústria (alimentos, fármacos e biotecnologia) | € 11,70 | 2022 |
 | Espanha | Atividades profissionais e científicas | € 13,06 | 2022 |
 | Espanha | Saúde | € 12,16 | 2022 |
-| Finlândia | Indústria (farmacêutica e biotecnologia) | € 21,48 | 2022 |
+| Finlândia | Indústria (alimentos, fármacos e biotecnologia) | € 21,48 | 2022 |
 | Finlândia | Atividades profissionais e científicas | € 24,31 | 2022 |
 | Finlândia | Saúde | € 17,82 | 2022 |
-| França | Indústria (farmacêutica e biotecnologia) | € 17,80 | 2022 |
+| França | Indústria (alimentos, fármacos e biotecnologia) | € 17,80 | 2022 |
 | França | Atividades profissionais e científicas | € 22,17 | 2022 |
 | França | Saúde | € 16,43 | 2022 |
-| Grécia | Indústria (farmacêutica e biotecnologia) | € 7,00 | 2022 |
+| Grécia | Indústria (alimentos, fármacos e biotecnologia) | € 7,00 | 2022 |
 | Grécia | Atividades profissionais e científicas | € 8,00 | 2022 |
 | Grécia | Saúde | € 8,00 | 2022 |
-| Croácia | Indústria (farmacêutica e biotecnologia) | € 6,18 | 2022 |
+| Croácia | Indústria (alimentos, fármacos e biotecnologia) | € 6,18 | 2022 |
 | Croácia | Atividades profissionais e científicas | € 9,26 | 2022 |
 | Croácia | Saúde | € 8,30 | 2022 |
-| Irlanda | Indústria (farmacêutica e biotecnologia) | € 22,10 | 2022 |
+| Irlanda | Indústria (alimentos, fármacos e biotecnologia) | € 22,10 | 2022 |
 | Irlanda | Atividades profissionais e científicas | € 24,84 | 2022 |
 | Irlanda | Saúde | € 22,57 | 2022 |
-| Itália | Indústria (farmacêutica e biotecnologia) | € 13,11 | 2022 |
+| Itália | Indústria (alimentos, fármacos e biotecnologia) | € 13,11 | 2022 |
 | Itália | Atividades profissionais e científicas | € 15,16 | 2022 |
 | Itália | Saúde | € 14,22 | 2022 |
-| Lituânia | Indústria (farmacêutica e biotecnologia) | € 8,81 | 2022 |
+| Lituânia | Indústria (alimentos, fármacos e biotecnologia) | € 8,81 | 2022 |
 | Lituânia | Atividades profissionais e científicas | € 12,69 | 2022 |
 | Lituânia | Saúde | € 10,15 | 2022 |
-| Letônia | Indústria (farmacêutica e biotecnologia) | € 7,25 | 2022 |
+| Letônia | Indústria (alimentos, fármacos e biotecnologia) | € 7,25 | 2022 |
 | Letônia | Atividades profissionais e científicas | € 10,12 | 2022 |
 | Letônia | Saúde | € 7,66 | 2022 |
-| Países Baixos | Indústria (farmacêutica e biotecnologia) | € 20,86 | 2022 |
+| Países Baixos | Indústria (alimentos, fármacos e biotecnologia) | € 20,86 | 2022 |
 | Países Baixos | Atividades profissionais e científicas | € 23,14 | 2022 |
 | Países Baixos | Saúde | € 20,30 | 2022 |
-| Portugal | Indústria (farmacêutica e biotecnologia) | € 5,63 | 2022 |
+| Portugal | Indústria (alimentos, fármacos e biotecnologia) | € 5,63 | 2022 |
 | Portugal | Atividades profissionais e científicas | € 9,29 | 2022 |
 | Portugal | Saúde | € 5,94 | 2022 |
-| Suécia | Indústria (farmacêutica e biotecnologia) | € 20,55 | 2022 |
+| Suécia | Indústria (alimentos, fármacos e biotecnologia) | € 20,55 | 2022 |
 | Suécia | Atividades profissionais e científicas | € 24,09 | 2022 |
 | Suécia | Saúde | € 18,44 | 2022 |
 
@@ -461,10 +503,11 @@ A tabela abaixo reúne as etapas do processo de solicitação do visto de trabal
 
 | País | Vagas reais coletadas | Prioritário |
 |---|---|---|
-| Alemanha | 136 | Sim |
-| Suécia | 25 | Sim |
-| Remoto (global) | 3 | Não |
+| Alemanha | 133 | Sim |
+| Suécia | 23 | Sim |
+| Remoto (global) | 2 | Não |
 | Espanha | 1 | Não |
+| Europe | 1 | Não |
 
 ## 7. ANÁLISE DAS FORMAÇÕES (INDEPENDENTE POR GRADUAÇÃO)
 
@@ -488,10 +531,10 @@ Este capítulo analisa cada formação de modo **independente**: Ciência da Com
 
 | Atributo | Detalhe |
 |---|---|
-| Curso no Brasil | Bacharelado em Biotecnologia (ou Biomedicina, Farmácia, Biologia com ênfase em biotecnologia) |
+| Curso no Brasil | Bacharelado em Biotecnologia (ou Biomedicina, Farmácia, Biologia, Engenharia de Alimentos com ênfase em microbiologia e qualidade) |
 | Nível | Graduação (Bacharelado) |
 | Duração média (Brasil) | 4 a 5 anos |
-| Áreas de atuação | Pesquisa e desenvolvimento; Bioinformática; Controle de qualidade (QC/QA); Bioprocessos e produção; Dados clínicos; Assuntos regulatórios |
+| Áreas de atuação | Microbiologia de alimentos; Controle de qualidade (QC/QA); Segurança alimentar (HACCP); Bioprocessos e produção (fermentação); Pesquisa e desenvolvimento em alimentos; Assuntos regulatórios de alimentos |
 | Profissão regulamentada na UE? | Em geral não : biotecnólogo não é profissão regulamentada na maioria dos países da UE; funções específicas de saúde exigem registro no conselho competente do país |
 | Reconhecimento do diploma | Declaração de equivalência pela rede ENIC-NARIC; alguns países exigem validação adicional para atuação em laboratórios (certificações GLP/GCP) |
 | Uso no pedido de visto | EU Blue Card: diploma de ensino superior reconhecido ou 3 anos de experiência na área |
@@ -506,21 +549,26 @@ Além da entrada direta pelo mercado de trabalho, existe a rota acadêmica: ingr
 
 | País | Universidade | Programa | Mensalidade/ano | Idioma | Fonte |
 |---|---|---|---|---|---|
-| Alemanha | TU Munich (TUM) | M.Sc. Informatics / Bioinformatics | 0 (universidade pública; taxa semestre ~€150) | Inglês | [tum.de](https://tum.de) |
+| Alemanha | TU Munich (TUM) | M.Sc. Informatics | 0 (universidade pública; taxa semestre ~€150) | Inglês | [tum.de](https://tum.de) |
 | Alemanha | RWTH Aachen | M.Sc. Data Science | 0 (pública; taxa semestre ~€320) | Inglês | [rwth-aachen.de](https://rwth-aachen.de) |
-| Alemanha | University of Bonn | M.Sc. Life Science Informatics | 0 (pública; taxa semestre ~€330) | Inglês | [uni-bonn.de](https://uni-bonn.de) |
-| Países Baixos | TU Delft | M.Sc. Computer Science / Bioinformatics | ~€22.000/ano (não-UE) | Inglês | [tudelft.nl](https://tudelft.nl) |
-| Países Baixos | University of Amsterdam | M.Sc. Bioinformatics | ~€20.000/ano (não-UE) | Inglês | [uva.nl](https://uva.nl) |
-| Portugal | Universidade de Lisboa (IST) | Mestrado em Engenharia Informática / Bioengenharia | ~€3.000 a €7.000/ano (internacional) | Português/Inglês | [tecnico.ulisboa.pt](https://tecnico.ulisboa.pt) |
-| Portugal | Universidade do Porto (FCUP/FEUP) | Mestrado em Ciência de Dados / Bioinformática | ~€3.000 a €4.500/ano (internacional) | Português/Inglês | [up.pt](https://up.pt) |
-| Suécia | KTH Royal Institute of Technology | M.Sc. Machine Learning / Biotechnology | ~SEK 190.000/ano (~€16.500, não-UE) | Inglês | [kth.se](https://kth.se) |
-| Suécia | Uppsala University | M.Sc. Bioinformatics | ~SEK 270.000/ano (~€23.500, não-UE) | Inglês | [uu.se](https://uu.se) |
-| Irlanda | Trinity College Dublin / UCD | M.Sc. Computer Science / Bioinformatics | ~€20.000 a €28.000/ano (não-UE) | Inglês | tcd.ie / ucd.ie |
-| França | Université Paris-Saclay | Master Informatique / Bioinformatique | ~€243 (taxa nacional) + CVEC ~€100; alguns mestrados €3.000+ | Inglês/Francês | [universite-paris-saclay.fr](https://universite-paris-saclay.fr) |
-| Espanha | Universitat de Barcelona (UB) | Máster en Bioinformática / Ingeniería Informática | ~€2.700 a €5.000/ano (pública catalã) | Espanhol/Inglês | [ub.edu](https://ub.edu) |
-| Bélgica | KU Leuven | M.Sc. Bioinformatics / Computer Science | ~€6.000/ano (não-UE) | Inglês | [kul.be](https://kul.be) |
-| Áustria | TU Wien | M.Sc. Medical Informatics / Bioinformatics | ~€1.500/ano (não-UE) + taxa semestre | Inglês/Alemão | [tuwien.at](https://tuwien.at) |
-| Finlândia | Aalto University | M.Sc. Computer Science / Life Science Technologies | ~€12.000 a €15.000/ano (não-UE) | Inglês | [aalto.fi](https://aalto.fi) |
+| Alemanha | Universität Hohenheim (Estugarda) | M.Sc. Food Science and Biotechnology | 0 (pública; taxa semestre ~€190) | Inglês | [uni-hohenheim.de](https://uni-hohenheim.de) |
+| Países Baixos | TU Delft | M.Sc. Computer Science | ~€22.000/ano (não-UE) | Inglês | [tudelft.nl](https://tudelft.nl) |
+| Países Baixos | Wageningen University & Research (interior) | M.Sc. Food Technology / Food Safety | ~€19.000/ano (não-UE) | Inglês | [wur.nl](https://wur.nl) |
+| Portugal | Universidade de Lisboa (IST) | Mestrado em Engenharia Informática e Computação | ~€3.000 a €7.000/ano (internacional) | Português/Inglês | [tecnico.ulisboa.pt](https://tecnico.ulisboa.pt) |
+| Portugal | Universidade Católica (Escola Superior de Biotecnologia) | Mestrado em Microbiologia Aplicada / Ciência e Tecnologia dos Alimentos | ~€4.000 a €6.000/ano | Português/Inglês | [esb.ucp.pt](https://esb.ucp.pt) |
+| Suécia | KTH Royal Institute of Technology | M.Sc. Machine Learning | ~SEK 190.000/ano (~€16.500, não-UE) | Inglês | [kth.se](https://kth.se) |
+| Suécia | SLU (Universidade Sueca de Ciências Agrárias, Uppsala) | M.Sc. Food Science | ~SEK 270.000/ano (~€23.500, não-UE) | Inglês | [slu.se](https://slu.se) |
+| Irlanda | Trinity College Dublin / UCD | M.Sc. Computer Science | ~€20.000 a €28.000/ano (não-UE) | Inglês | tcd.ie / ucd.ie |
+| Irlanda | University College Cork (interior) | M.Sc. Microbiologia de Alimentos | ~€16.000 a €22.000/ano (não-UE) | Inglês | [ucc.ie](https://ucc.ie) |
+| França | Université Paris-Saclay | Master Informatique | ~€243 (taxa nacional) + CVEC ~€100; alguns mestrados €3.000+ | Inglês/Francês | [universite-paris-saclay.fr](https://universite-paris-saclay.fr) |
+| França | Agrocampus Ouest (Rennes) | Master Food Science | ~€243 (taxa nacional) + CVEC € 100 | Inglês/Francês | [agrocampus-ouest.fr](https://agrocampus-ouest.fr) |
+| Espanha | Universitat de Lleida (interior) | Máster en Ciencia y Tecnología de los Alimentos | ~€2.700 a €5.000/ano (pública catalã) | Espanhol/Inglês | [udl.cat](https://udl.cat) |
+| Bélgica | KU Leuven | M.Sc. Computer Science | ~€6.000/ano (não-UE) | Inglês | [kul.be](https://kul.be) |
+| Bélgica | Ghent University (interior) | M.Sc. Food Technology | ~€6.000/ano (não-UE) | Inglês | [ugent.be](https://ugent.be) |
+| Áustria | TU Wien | M.Sc. Computer Science / Medical Informatics | ~€1.500/ano (não-UE) + taxa semestre | Inglês/Alemão | [tuwien.at](https://tuwien.at) |
+| Áustria | BOKU Viena | M.Sc. Food Science and Technology | ~€1.500/ano (não-UE) + taxa semestre | Inglês | [boku.ac.at](https://boku.ac.at) |
+| Finlândia | Aalto University | M.Sc. Computer Science | ~€12.000 a €15.000/ano (não-UE) | Inglês | [aalto.fi](https://aalto.fi) |
+| Reino Unido | University of Reading (interior) | M.Sc. Food Science | ~£12.000 a £28.000/ano (não-UE) | Inglês | [reading.ac.uk](https://reading.ac.uk) |
 
 ### 8.2 Bolsas de estudo e benefícios (valores de referência 2026)
 
@@ -538,6 +586,10 @@ Além da entrada direta pelo mercado de trabalho, existe a rota acadêmica: ingr
 | ES | Becas Fundación Carolina / MEC Espanha | cobre mensalidade parcial ou integral + ajuda mensal (~€600 a €900) | conforme edital | [fundacioncarolina.es](https://fundacioncarolina.es) |
 | BE | Bolsas ARES / VLIR-UOS (desenvolvimento) | variável; programas de mestrado ~€5.000 a €12.000/ano de mensalidade coberta | conforme programa | [ares-ac.be](https://ares-ac.be) |
 | UE (todos) | Bolsas de universidade (institutional) | cada universidade publica editais próprios (waiver de mensalidade ou bolsas parciais) | conforme edital | site de cada universidade listada |
+| PT | Bolsas FCT em ciência e tecnologia de alimentos | conforme tabela FCT (doutoramento BIPD a partir de € 2.118,65/mês) | até 48 meses | [fct.pt](https://fct.pt) |
+| SE | Formas (Conselho Sueco de Pesquisa) em alimentação e agricultura | conforme edital (cobertura de propina e subsídio mensal em projetos) | conforme projeto | [formas.se](https://formas.se) |
+| IE | Bolsas Teagasc (investigação agroalimentar, Irlanda) | conforme edital (bolsa anual de investigação) | 1 a 4 anos | [teagasc.ie](https://teagasc.ie) |
+| DK | Bolsas de investigação em alimentos (Aarhus University) | conforme edital (bolsa mensal em projetos de ciência e tecnologia de alimentos) | até 36 meses | [au.dk](https://au.dk) |
 
 ### 8.3 Trabalho paralelo durante os estudos
 
@@ -561,43 +613,48 @@ A tabela abaixo reúne programas de pós-graduação de universidades de Portuga
 | País | Cidade | Universidade | Programa (nível) | Aceita estrangeiros | Visto acadêmico | Bolsa | Valor 2026 e duração | Modalidade da bolsa | Fonte |
 |---|---|---|---|---|---|---|---|---|---|
 | Portugal | Lisboa | Universidade de Lisboa (IST) | Mestrado em Engenharia Informática e Computação (Mestrado) | Sim | Visto de estudante (D2/D3); aceita estrangeiros | Bolsas internas da universidade e bolsas FCT para projetos de doutoramento | bolsas internas conforme edital; FCT doutoramento a partir de € 2.118,65/mês (BIPD). 1 a 2 anos (mestrado); até 48 meses (doutorado) | Dedicação exclusiva | [tecnico.ulisboa.pt](https://tecnico.ulisboa.pt/en/education/masters-programmes/) |
-| Portugal | Porto | Universidade do Porto (FCUP) | Mestrado em Bioinformática e Aplicações (Mestrado) | Sim | Visto de estudante (D2/D3); aceita estrangeiros | Bolsas de mérito da UP e bolsas de mobilidade internacionais | isenção parcial ou integral da propina conforme edital. 2 anos | Dedicação exclusiva | [www.up.pt](https://www.up.pt/) |
-| Portugal | Coimbra (interior) | Universidade de Coimbra | Mestrado em Ciência de Dados / Biologia Computacional (Mestrado) | Sim | Visto de estudante (D2/D3); aceita estrangeiros | Bolsas da universidade e projetos FCT | conforme edital (isenção parcial ou integral da propina). 2 anos | Dedicação exclusiva | [www.uc.pt](https://www.uc.pt/en) |
-| Portugal | Braga (interior) | Universidade do Minho | Mestrado em Engenharia Biomédica e Engenharia Informática (Mestrado) | Sim | Visto de estudante (D2/D3); aceita estrangeiros | Bolsas de mérito da UMinho e projetos em parceria com empresas | conforme edital (isenção parcial ou bolsa mensal). 2 anos | Flexível: permite trabalho paralelo | [www.uminho.pt](https://www.uminho.pt/en) |
-| Portugal | Aveiro (interior) | Universidade de Aveiro | Mestrado em Bioinformática (Mestrado) | Sim | Visto de estudante (D2/D3); aceita estrangeiros | Bolsas de investigação da Universidade de Aveiro | conforme edital (bolsa mensal em projetos de investigação). 2 anos | Flexível: projeto com empresa | [www.ua.pt](https://www.ua.pt/en) |
-| Espanha | Valência (interior) | Universitat de València | Máster Universitario en Bioinformática (Mestrado) | Sim | Visto de estudio; aceita estrangeiros | Becas Fundación Carolina e bolsas próprias da universidade | Fundación Carolina: € 600 a € 900/mês mais isenção parcial ou integral da matrícula. conforme edital | Dedicação exclusiva | [www.uv.es](https://www.uv.es/uvweb/universidad/en/) |
-| Espanha | Salamanca (interior) | Universidad de Salamanca | Máster en Inteligencia Artificial y Bioinformática (Mestrado) | Sim | Visto de estudio; aceita estrangeiros | Becas MEC y Fundación Carolina | conforme edital (bolsa mensal e isenção parcial da matrícula). 1 a 2 anos | Dedicação exclusiva | [www.usal.es](https://www.usal.es/) |
-| Espanha | Barcelona | Universitat de Barcelona | Máster en Bioinformática y Estadística Genómica (Mestrado) | Sim | Visto de estudio; aceita estrangeiros | Bolsas da universidade e projetos em parceria com o IBEC | conforme edital (isenção parcial ou bolsa mensal). 2 anos | Flexível: projeto com empresa | [www.ub.edu](https://web.ub.edu/en/) |
-| Espanha | Granada (interior) | Universidad de Granada | Máster en Biotecnología Avanzada (Mestrado) | Sim | Visto de estudio; aceita estrangeiros | Becas da universidade e projetos de investigação | conforme edital (bolsa mensal em projetos). 1 ano | Dedicação exclusiva | [www.ugr.es](https://www.ugr.es/en/) |
-| França | Grenoble (interior) | Université Grenoble Alpes | Master 2 Computer Science / Bioinformatics (Mestrado) | Sim | VLS-TS étudiant; aceita estrangeiros | Bolsa Eiffel (Campus France), bolsas regionais e doutorado CIFRE com empresa | Eiffel mestrado: € 1.181/mês mais passagem aérea; CIFRE doutorado: contrato de trabalho com salário de empresa. 12 meses (mestrado); até 36 meses (CIFRE) | Flexível: projeto com empresa | [www.univ-grenoble-alpes.fr](https://www.univ-grenoble-alpes.fr/en/) |
-| França | Lyon | Université de Lyon (UCB Lyon 1) | Master Bioinformatique et Informatique (Mestrado) | Sim | VLS-TS étudiant; aceita estrangeiros | Bolsa Eiffel e bolsas da região Auvergne-Rhône-Alpes | Eiffel mestrado: € 1.181/mês. 12 a 24 meses | Dedicação exclusiva | [www.universite-lyon.fr](https://www.universite-lyon.fr/en/) |
-| França | Toulouse (interior) | Université Toulouse III Paul Sabatier | Master Bioinformatique (Mestrado) | Sim | VLS-TS étudiant; aceita estrangeiros | Bolsas da universidade e projetos em parceria com o setor aeroespacial | conforme edital (bolsa mensal em projetos). 2 anos | Flexível: projeto com empresa | [www.univ-tlse3.fr](https://www.univ-tlse3.fr/) |
-| Bélgica | Lovaina (interior) | KU Leuven | M.Sc. Bioinformatics / Computer Science (Mestrado) | Sim | Visto de estudante; aceita estrangeiros | Bolsas VLIR-UOS e bolsas próprias da KU Leuven | VLIR-UOS: cobertura de mensalidade mais subsídio mensal. 1 a 2 anos | Dedicação exclusiva | [www.kuleuven.be](https://www.kuleuven.be/en/) |
-| Bélgica | Gante (interior) | Ghent University | M.Sc. Bioinformatics / Computer Science (Mestrado) | Sim | Visto de estudante; aceita estrangeiros | Bolsas da universidade e projetos financiados pelo FWO | conforme edital (projetos de pesquisa com subsídio mensal). 2 anos | Flexível: projeto com empresa | [www.ugent.be](https://www.ugent.be/en) |
+| Portugal | Porto | Universidade do Porto (FEUP) | Mestrado em Engenharia de Software (Mestrado) | Sim | Visto de estudante (D2/D3); aceita estrangeiros | Bolsas de mérito da UP e bolsas de mobilidade internacionais | isenção parcial ou integral da propina conforme edital. 2 anos | Dedicação exclusiva | [www.up.pt](https://www.up.pt/) |
+| Portugal | Coimbra (interior) | Universidade de Coimbra | Mestrado em Ciência de Dados (Mestrado) | Sim | Visto de estudante (D2/D3); aceita estrangeiros | Bolsas da universidade e projetos FCT | conforme edital (isenção parcial ou integral da propina). 2 anos | Dedicação exclusiva | [www.uc.pt](https://www.uc.pt/en) |
+| Portugal | Porto | Universidade Católica (Escola Superior de Biotecnologia) | Mestrado em Microbiologia Aplicada (Mestrado) | Sim | Visto de estudante (D2/D3); aceita estrangeiros | Bolsas da universidade e projetos de investigação em microbiologia | conforme edital (bolsa mensal em projetos de laboratório). 2 anos | Flexível: permite trabalho paralelo | [www.esb.ucp.pt](https://www.esb.ucp.pt/) |
+| Portugal | Porto | Universidade Católica (Escola Superior de Biotecnologia) | Mestrado em Ciência e Tecnologia dos Alimentos (Mestrado) | Sim | Visto de estudante (D2/D3); aceita estrangeiros | Bolsas da universidade e bolsas FCT em ciência e tecnologia de alimentos | conforme edital (isenção parcial ou bolsa mensal). 2 anos | Flexível: permite trabalho paralelo | [www.esb.ucp.pt](https://www.esb.ucp.pt/) |
+| Portugal | Bragança (interior) | Instituto Politécnico de Bragança | Mestrado em Qualidade e Segurança Alimentar (Mestrado) | Sim | Visto de estudante (D2/D3); aceita estrangeiros | Bolsas do instituto e projetos de investigação aplicada | conforme edital (bolsa mensal em projetos aplicados). 2 anos | Flexível: permite trabalho paralelo | [www.ipb.pt](https://www.ipb.pt/) |
+| Espanha | Lleida (interior) | Universitat de Lleida (ETSEA) | Máster en Ciencia y Tecnología de los Alimentos (Mestrado) | Sim | Visto de estudio; aceita estrangeiros | Becas da universidade e projetos de investigação agroalimentar | conforme edital (isenção parcial ou bolsa mensal). 1 ano | Flexível: permite trabalho paralelo | [www.udl.cat](https://www.udl.cat/en/) |
+| Espanha | Barcelona | Universitat de Barcelona | Máster en Ingeniería Informática (Mestrado) | Sim | Visto de estudio; aceita estrangeiros | Bolsas da universidade e projetos em parceria com o setor | conforme edital (isenção parcial ou bolsa mensal). 2 anos | Dedicação exclusiva | [web.ub.edu](https://web.ub.edu/en/) |
+| Espanha | Madri | Universidad Politécnica de Madrid | Máster en Ingeniería Agroalimentaria (Mestrado) | Sim | Visto de estudio; aceita estrangeiros | Becas MEC y Fundación Carolina | Fundación Carolina: € 600 a € 900/mês mais isenção parcial da matrícula. 1 a 2 anos | Flexível: permite trabalho paralelo | [www.upm.es](https://www.upm.es/) |
+| França | Grenoble (interior) | Université Grenoble Alpes | Master 2 Computer Science / Génie Logiciel (Mestrado) | Sim | VLS-TS étudiant; aceita estrangeiros | Bolsa Eiffel (Campus France), bolsas regionais e doutorado CIFRE com empresa | Eiffel mestrado: € 1.181/mês mais passagem aérea; CIFRE doutorado: contrato de trabalho com salário de empresa. 12 meses (mestrado); até 36 meses (CIFRE) | Flexível: projeto com empresa | [www.univ-grenoble-alpes.fr](https://www.univ-grenoble-alpes.fr/en/) |
+| França | Lyon | Université de Lyon (UCB Lyon 1) | Master Informatique (Mestrado) | Sim | VLS-TS étudiant; aceita estrangeiros | Bolsa Eiffel e bolsas da região Auvergne-Rhône-Alpes | Eiffel mestrado: € 1.181/mês. 12 a 24 meses | Dedicação exclusiva | [www.universite-lyon.fr](https://www.universite-lyon.fr/en/) |
+| França | Rennes (interior) | Agrocampus Ouest | Master Food Science (engenharia agroalimentar) (Mestrado) | Sim | VLS-TS étudiant; aceita estrangeiros | Bolsa Eiffel e bolsas da região Bretanha | Eiffel mestrado: € 1.181/mês. 12 a 24 meses | Flexível: permite trabalho paralelo | [www.agrocampus-ouest.fr](https://www.agrocampus-ouest.fr/) |
+| França | Montpellier (interior) | Université de Montpellier | Master Science et Technologie des Aliments (Mestrado) | Sim | VLS-TS étudiant; aceita estrangeiros | Bolsas da universidade e bolsas regionais | conforme edital (bolsa mensal em projetos). 2 anos | Flexível: permite trabalho paralelo | [www.umontpellier.fr](https://www.umontpellier.fr/en/) |
+| Bélgica | Lovaina (interior) | KU Leuven | M.Sc. Computer Science (Mestrado) | Sim | Visto de estudante; aceita estrangeiros | Bolsas VLIR-UOS e bolsas próprias da KU Leuven | VLIR-UOS: cobertura de mensalidade mais subsídio mensal. 1 a 2 anos | Dedicação exclusiva | [www.kuleuven.be](https://www.kuleuven.be/en/) |
+| Bélgica | Gante (interior) | Ghent University | M.Sc. Food Technology (Mestrado) | Sim | Visto de estudante; aceita estrangeiros | Bolsas da universidade e projetos financiados pelo FWO | conforme edital (projetos de pesquisa com subsídio mensal). 2 anos | Flexível: permite trabalho paralelo | [www.ugent.be](https://www.ugent.be/en) |
 | Países Baixos | Eindhoven (interior) | TU Eindhoven | M.Sc. Data Science / Computer Systems Engineering (Mestrado) | Sim | Visto de estudante (MVV + residence permit); aceita estrangeiros | Holland Scholarship (Nuffic) e bolsas da TU/e | Holland Scholarship: € 5.000 no primeiro ano. 2 anos | Dedicação exclusiva | [www.tue.nl](https://www.tue.nl/en/) |
+| Países Baixos | Wageningen (interior) | Wageningen University & Research | M.Sc. Food Technology / Food Safety (Mestrado) | Sim | Visto de estudante (MVV + residence permit); aceita estrangeiros | Wageningen University Scholarship e bolsas de pesquisa agroalimentar | conforme edital (redução parcial ou integral da propina). 2 anos | Flexível: permite trabalho paralelo | [www.wur.nl](https://www.wur.nl/en.htm) |
 | Países Baixos | Enschede (interior) | University of Twente | M.Sc. Computer Science / Biomedical Engineering (Mestrado) | Sim | Visto de estudante (MVV + residence permit); aceita estrangeiros | Bolsas da universidade e University of Twente Scholarship | conforme edital (redução parcial ou integral da propina). 2 anos | Dedicação exclusiva | [www.utwente.nl](https://www.utwente.nl/en/) |
-| Países Baixos | Leida (interior) | Leiden University | M.Sc. Bioinformatics / Computer Science (Mestrado) | Sim | Visto de estudante (MVV + residence permit); aceita estrangeiros | Holland Scholarship e bolsas Leiden University Medical Center | Holland Scholarship: € 5.000 no primeiro ano. 2 anos | Dedicação exclusiva | [www.universiteitleiden.nl](https://www.universiteitleiden.nl/en) |
-| Países Baixos | Groningen (interior) | University of Groningen | M.Sc. Computing Science (Mestrado) | Sim | Visto de estudante (MVV + residence permit); aceita estrangeiros | Bolsas da universidade e bolsas de pesquisa | conforme edital (bolsa parcial ou total). 1 a 2 anos | Flexível: permite trabalho paralelo | [www.rug.nl](https://www.rug.nl/) |
-| Luxemburgo | Luxemburgo | University of Luxembourg (campus de Belval) | M.Sc. in Computer Science / Life Sciences (Mestrado) | Sim | Autorização de estadia de estudante; aceita estrangeiros | Bolsas de pesquisa da universidade e projetos financiados pelo FNR | contrato de bolsista com subsídio mensal conforme projeto FNR. 2 anos (mestrado); até 36 meses (doutorado) | Flexível: projeto com empresa | [www.uni.lu](https://www.uni.lu/en/) |
-| Alemanha | Munique | TU Munich (TUM) | M.Sc. Informatics / Bioinformatics (Mestrado) | Sim | Visto de estudante (Ausbildungs- ou Studierendenvisum); aceita estrangeiros | Deutschlandstipendium, bolsas DAAD e doutorado industrial com empresas | Deutschlandstipendium: € 300/mês; DAAD mestrado a partir de € 934/mês; doutorado industrial: salário da empresa. 2 anos (mestrado); até 48 meses (doutorado) | Flexível: projeto com empresa | [www.tum.de](https://www.tum.de/en/) |
-| Alemanha | Aachen (interior) | RWTH Aachen | M.Sc. Data Science / Life Science Informatics (Mestrado) | Sim | Visto de estudante (Ausbildungs- ou Studierendenvisum); aceita estrangeiros | Bolsas RWTH e bolsas DAAD | conforme edital (bolsa mensal a partir de € 934/mês no DAAD). 2 anos | Dedicação exclusiva | [www.rwth-aachen.de](https://www.rwth-aachen.de/en/) |
-| Alemanha | Heidelberg (interior) | Universität Heidelberg | M.Sc. Bioinformatics / Scientific Computing (Mestrado) | Sim | Visto de estudante (Ausbildungs- ou Studierendenvisum); aceita estrangeiros | Bolsas da universidade e da Fundação Alemã de Pesquisa (DFG) | conforme edital (bolsa mensal em grupos de pesquisa). 2 anos | Flexível: projeto com empresa | [www.uni-heidelberg.de](https://www.uni-heidelberg.de/en) |
-| Alemanha | Karlsruhe (interior) | KIT Karlsruhe Institute of Technology | M.Sc. Informatics / Bioengineering (Mestrado) | Sim | Visto de estudante (Ausbildungs- ou Studierendenvisum); aceita estrangeiros | Bolsas KIT e projetos em parceria com a indústria | conforme edital (bolsa mensal em projetos aplicados). 2 anos | Flexível: projeto com empresa | [www.kit.edu](https://www.kit.edu/english/) |
-| Alemanha | Bona (interior) | Universität Bonn | M.Sc. Life Science Informatics (Mestrado) | Sim | Visto de estudante (Ausbildungs- ou Studierendenvisum); aceita estrangeiros | Bolsas da universidade e projetos financiados pelo B-IT | conforme edital (bolsa mensal em projetos). 2 anos | Dedicação exclusiva | [www.uni-bonn.de](https://www.uni-bonn.de/en) |
-| Alemanha | Estugarda (interior) | Universität Stuttgart | M.Sc. Computer Science / Simulation Technology (Mestrado) | Sim | Visto de estudante (Ausbildungs- ou Studierendenvisum); aceita estrangeiros | Bolsas da universidade e doutorado industrial com o setor automotivo | conforme edital; doutorado industrial com salário de empresa. 2 anos (mestrado); até 42 meses (doutorado) | Flexível: projeto com empresa | [www.uni-stuttgart.de](https://www.uni-stuttgart.de/en/) |
-| Áustria | Viena | TU Wien | M.Sc. Medical Informatics / Computer Science (Mestrado) | Sim | Visto de estudante; aceita estrangeiros | Bolsas OeAD e bolsas da TU Wien | conforme edital (até € 1.000/mês em bolsas OeAD). 2 anos | Dedicação exclusiva | [www.tuwien.at](https://www.tuwien.at/en/) |
-| Áustria | Graz (interior) | Universität Graz | M.Sc. Bioinformatics (Mestrado) | Sim | Visto de estudante; aceita estrangeiros | Bolsas OeAD e projetos da universidade | conforme edital (bolsa mensal em projetos). 2 anos | Flexível: projeto com empresa | [www.uni-graz.at](https://www.uni-graz.at/en/) |
-| Áustria | Innsbruck (interior) | Universität Innsbruck | M.Sc. Molecular Biosciences / Informatik (Mestrado) | Sim | Visto de estudante; aceita estrangeiros | Bolsas OeAD e projetos de pesquisa da universidade | conforme edital (bolsa mensal em projetos). 2 anos | Dedicação exclusiva | [www.uibk.ac.at](https://www.uibk.ac.at/en/) |
-| Suíça | Zurique | ETH Zürich | M.Sc. Computer Science / Health Sciences and Technology (Mestrado) | Sim | Autorização de residência de estudante; aceita estrangeiros | ETH Excellence Scholarship e doutorado com salário | ETH Excellence Scholarship: CHF 12.000/ano; doutorado: aprox. CHF 50.000/ano como salário. 1,5 a 2 anos (mestrado); até 48 meses (doutorado) | Flexível: projeto com empresa | [ethz.ch](https://ethz.ch/en.html) |
+| Países Baixos | Leida (interior) | Leiden University | M.Sc. Computer Science (Mestrado) | Sim | Visto de estudante (MVV + residence permit); aceita estrangeiros | Holland Scholarship e bolsas Leiden University Medical Center | Holland Scholarship: € 5.000 no primeiro ano. 2 anos | Dedicação exclusiva | [www.universiteitleiden.nl](https://www.universiteitleiden.nl/en) |
+| Luxemburgo | Luxemburgo | University of Luxembourg (campus de Belval) | M.Sc. in Computer Science (Mestrado) | Sim | Autorização de estadia de estudante; aceita estrangeiros | Bolsas de pesquisa da universidade e projetos financiados pelo FNR | contrato de bolsista com subsídio mensal conforme projeto FNR. 2 anos (mestrado); até 36 meses (doutorado) | Flexível: projeto com empresa | [www.uni.lu](https://www.uni.lu/en/) |
+| Alemanha | Munique | TU Munich (TUM) | M.Sc. Informatics (Mestrado) | Sim | Visto de estudante (Studierendenvisum); aceita estrangeiros | Deutschlandstipendium, bolsas DAAD e doutorado industrial com empresas | Deutschlandstipendium: € 300/mês; DAAD mestrado a partir de € 934/mês; doutorado industrial: salário da empresa. 2 anos (mestrado); até 48 meses (doutorado) | Flexível: projeto com empresa | [www.tum.de](https://www.tum.de/en/) |
+| Alemanha | Aachen (interior) | RWTH Aachen | M.Sc. Data Science (Mestrado) | Sim | Visto de estudante (Studierendenvisum); aceita estrangeiros | Bolsas RWTH e bolsas DAAD | conforme edital (bolsa mensal a partir de € 934/mês no DAAD). 2 anos | Dedicação exclusiva | [www.rwth-aachen.de](https://www.rwth-aachen.de/en/) |
+| Alemanha | Estugarda (interior) | Universität Hohenheim | M.Sc. Food Science and Biotechnology (Mestrado) | Sim | Visto de estudante (Studierendenvisum); aceita estrangeiros | Bolsas da universidade e projetos em parceria com a indústria alimentar | conforme edital (bolsa mensal em projetos aplicados). 2 anos | Flexível: projeto com empresa | [www.uni-hohenheim.de](https://www.uni-hohenheim.de/en) |
+| Alemanha | Heidelberg (interior) | Universität Heidelberg | M.Sc. Scientific Computing (Mestrado) | Sim | Visto de estudante (Studierendenvisum); aceita estrangeiros | Bolsas da universidade e da Fundação Alemã de Pesquisa (DFG) | conforme edital (bolsa mensal em grupos de pesquisa). 2 anos | Flexível: permite trabalho paralelo | [www.uni-heidelberg.de](https://www.uni-heidelberg.de/en) |
+| Alemanha | Karlsruhe (interior) | KIT Karlsruhe Institute of Technology | M.Sc. Informatics / Bioengineering (Mestrado) | Sim | Visto de estudante (Studierendenvisum); aceita estrangeiros | Bolsas KIT e projetos em parceria com a indústria | conforme edital (bolsa mensal em projetos aplicados). 2 anos | Flexível: projeto com empresa | [www.kit.edu](https://www.kit.edu/english/) |
+| Alemanha | Estugarda (interior) | Universität Stuttgart | M.Sc. Computer Science / Simulation Technology (Mestrado) | Sim | Visto de estudante (Studierendenvisum); aceita estrangeiros | Bolsas da universidade e doutorado industrial com o setor automotivo | conforme edital; doutorado industrial com salário de empresa. 2 anos (mestrado); até 42 meses (doutorado) | Flexível: projeto com empresa | [www.uni-stuttgart.de](https://www.uni-stuttgart.de/en/) |
+| Áustria | Viena | TU Wien | M.Sc. Computer Science / Medical Informatics (Mestrado) | Sim | Visto de estudante; aceita estrangeiros | Bolsas OeAD e bolsas da TU Wien | conforme edital (até € 1.000/mês em bolsas OeAD). 2 anos | Dedicação exclusiva | [www.tuwien.at](https://www.tuwien.at/en/) |
+| Áustria | Viena | BOKU (Universidade de Recursos Naturais e Ciências da Vida) | M.Sc. Food Science and Technology (Mestrado) | Sim | Visto de estudante; aceita estrangeiros | Bolsas OeAD e projetos de investigação agroalimentar | conforme edital (bolsa mensal em projetos). 2 anos | Flexível: projeto com empresa | [boku.ac.at](https://boku.ac.at/en/) |
+| Áustria | Graz (interior) | Universität Graz | M.Sc. Microbiologia (Mestrado) | Sim | Visto de estudante; aceita estrangeiros | Bolsas OeAD e projetos da universidade | conforme edital (bolsa mensal em projetos). 2 anos | Flexível: permite trabalho paralelo | [www.uni-graz.at](https://www.uni-graz.at/en/) |
+| Áustria | Innsbruck (interior) | Universität Innsbruck | M.Sc. Molecular Biosciences (Mestrado) | Sim | Visto de estudante; aceita estrangeiros | Bolsas OeAD e projetos de pesquisa da universidade | conforme edital (bolsa mensal em projetos). 2 anos | Dedicação exclusiva | [www.uibk.ac.at](https://www.uibk.ac.at/en/) |
+| Suíça | Zurique | ETH Zürich | M.Sc. Computer Science (Mestrado) | Sim | Autorização de residência de estudante; aceita estrangeiros | ETH Excellence Scholarship e doutorado com salário | ETH Excellence Scholarship: CHF 12.000/ano; doutorado: aprox. CHF 50.000/ano como salário. 1,5 a 2 anos (mestrado); até 48 meses (doutorado) | Flexível: projeto com empresa | [ethz.ch](https://ethz.ch/en.html) |
 | Suíça | Lausanne | EPFL | M.Sc. Computer Science / Life Sciences Engineering (Mestrado) | Sim | Autorização de residência de estudante; aceita estrangeiros | EPFL Excellence Fellowship e projetos industriais | conforme edital (subsídio e isenção parcial de taxas). 2 anos | Flexível: projeto com empresa | [www.epfl.ch](https://www.epfl.ch/en/) |
-| Suíça | Basileia | Universität Basel | M.Sc. Computational Biology (Mestrado) | Sim | Autorização de residência de estudante; aceita estrangeiros | Bolsas da universidade e projetos do Swiss Institute of Bioinformatics | conforme edital (bolsa mensal em projetos). 2 anos | Flexível: permite trabalho paralelo | [www.unibas.ch](https://www.unibas.ch/en/) |
-| Irlanda | Dublin | Trinity College Dublin e University College Dublin | M.Sc. Computer Science / Bioinformatics (Mestrado) | Sim | Visto de estudante; aceita estrangeiros | Government of Ireland International Education Scholarship | € 10.000 de subsídio anual mais isenção da propina (1 ano). 1 ano | Dedicação exclusiva | [www.educationinireland.com](https://www.educationinireland.com/en/) |
-| Irlanda | Galway (interior) | University of Galway | M.Sc. Computer Science (Data Analytics) / Biomedical Science (Mestrado) | Sim | Visto de estudante; aceita estrangeiros | Bolsas da universidade e projetos de pesquisa financiados pelo Irish Research Council | conforme edital (bolsa anual em projetos). 1 ano | Flexível: projeto com empresa | [www.universityofgalway.ie](https://www.universityofgalway.ie/) |
-| Irlanda | Cork (interior) | University College Cork | M.Sc. Bioinformatics / Computer Science (Mestrado) | Sim | Visto de estudante; aceita estrangeiros | Bolsas da universidade e projetos em parceria com o setor farmacêutico | conforme edital (bolsa anual em projetos). 1 ano | Flexível: permite trabalho paralelo | [www.ucc.ie](https://www.ucc.ie/en/) |
-| Reino Unido | Londres | Imperial College London e University College London | M.Sc. Computer Science / Bioinformatics (Mestrado) | Sim | Student visa (patrocínio da universidade); aceita estrangeiros | Bolsas de mérito departamentais, Chevening e bolsas das faculdades | conforme edital (até cobertura integral da propina mais subsídio de manutenção). 1 ano | Dedicação exclusiva | [www.imperial.ac.uk](https://www.imperial.ac.uk/study/apply/postgraduate-taught/) |
-| Reino Unido | Edimburgo | University of Edinburgh | M.Sc. Artificial Intelligence / Bioinformatics (Mestrado) | Sim | Student visa (patrocínio da universidade); aceita estrangeiros | Bolsas de mérito escola de informática e projetos de pesquisa | conforme edital (redução parcial ou integral da propina). 1 ano | Dedicação exclusiva | [www.ed.ac.uk](https://www.ed.ac.uk/studying/postgraduate/degrees/index.php) |
-| Reino Unido | Manchester (interior) | University of Manchester | M.Sc. Advanced Computer Science / Bioinformatics (Mestrado) | Sim | Student visa (patrocínio da universidade); aceita estrangeiros | Bolsas de mérito da universidade e Chevening | conforme edital (bolsa parcial ou integral). 1 ano | Dedicação exclusiva | [www.manchester.ac.uk](https://www.manchester.ac.uk/study/masters/) |
-| Reino Unido | Glasgow | University of Glasgow | M.Sc. Data Science / Biotechnology (Mestrado) | Sim | Student visa (patrocínio da universidade); aceita estrangeiros | Bolsas da universidade e GREAT Scholarships | GREAT: £ 10.000 de redução da propina. 1 ano | Dedicação exclusiva | [www.gla.ac.uk](https://www.gla.ac.uk/postgraduate/) |
+| Suíça | Basileia | Universität Basel | M.Sc. Microbiologia (Mestrado) | Sim | Autorização de residência de estudante; aceita estrangeiros | Bolsas da universidade e projetos de pesquisa em microbiologia | conforme edital (bolsa mensal em projetos). 2 anos | Flexível: permite trabalho paralelo | [www.unibas.ch](https://www.unibas.ch/en/) |
+| Suíça | Wädenswil (interior) | ZHAW (escolas de ciências da vida) | M.Sc. Ciência dos Alimentos e Gestão da Qualidade (Mestrado) | Sim | Autorização de residência de estudante; aceita estrangeiros | Bolsas próprias da ZHAW e projetos em parceria com a indústria alimentar | conforme edital (bolsa parcial ou total). 2 anos | Flexível: permite trabalho paralelo | [www.zhaw.ch](https://www.zhaw.ch/en/) |
+| Irlanda | Dublin | Trinity College Dublin e University College Dublin | M.Sc. Computer Science (Mestrado) | Sim | Visto de estudante; aceita estrangeiros | Government of Ireland International Education Scholarship | € 10.000 de subsídio anual mais isenção da propina (1 ano). 1 ano | Dedicação exclusiva | [www.educationinireland.com](https://www.educationinireland.com/en/) |
+| Irlanda | Cork (interior) | University College Cork | M.Sc. Microbiologia de Alimentos (Food Microbiology) (Mestrado) | Sim | Visto de estudante; aceita estrangeiros | Bolsas da universidade, projetos do Irish Research Council e bolsas Teagasc (investigação agroalimentar) | conforme edital (bolsa anual em projetos). 1 ano | Flexível: permite trabalho paralelo | [www.ucc.ie](https://www.ucc.ie/en/) |
+| Irlanda | Galway (interior) | University of Galway | M.Sc. Computer Science (Data Analytics) (Mestrado) | Sim | Visto de estudante; aceita estrangeiros | Bolsas da universidade e projetos de pesquisa financiados pelo Irish Research Council | conforme edital (bolsa anual em projetos). 1 ano | Flexível: projeto com empresa | [www.universityofgalway.ie](https://www.universityofgalway.ie/) |
+| Reino Unido | Londres | Imperial College London e University College London | M.Sc. Computer Science (Mestrado) | Sim | Student visa (patrocínio da universidade); aceita estrangeiros | Bolsas de mérito departamentais, Chevening e bolsas das faculdades | conforme edital (até cobertura integral da propina mais subsídio de manutenção). 1 ano | Dedicação exclusiva | [www.imperial.ac.uk](https://www.imperial.ac.uk/study/apply/postgraduate-taught/) |
+| Reino Unido | Reading (interior) | University of Reading | M.Sc. Food Science (Mestrado) | Sim | Student visa (patrocínio da universidade); aceita estrangeiros | Bolsas de mérito da universidade e GREAT Scholarships | GREAT: £ 10.000 de redução da propina. 1 ano | Flexível: permite trabalho paralelo | [www.reading.ac.uk](https://www.reading.ac.uk/) |
+| Reino Unido | Edimburgo | University of Edinburgh | M.Sc. Artificial Intelligence / Computer Science (Mestrado) | Sim | Student visa (patrocínio da universidade); aceita estrangeiros | Bolsas de mérito escola de informática e projetos de pesquisa | conforme edital (redução parcial ou integral da propina). 1 ano | Dedicação exclusiva | [www.ed.ac.uk](https://www.ed.ac.uk/studying/postgraduate/degrees/index.php) |
+| Reino Unido | Manchester (interior) | University of Manchester | M.Sc. Advanced Computer Science (Mestrado) | Sim | Student visa (patrocínio da universidade); aceita estrangeiros | Bolsas de mérito da universidade e Chevening | conforme edital (bolsa parcial ou integral). 1 ano | Dedicação exclusiva | [www.manchester.ac.uk](https://www.manchester.ac.uk/study/masters/) |
+| Reino Unido | Nottingham (interior) | University of Nottingham | M.Sc. Microbiologia de Alimentos (Mestrado) | Sim | Student visa (patrocínio da universidade); aceita estrangeiros | Bolsas de mérito da universidade e bolsas de pesquisa | conforme edital (bolsa parcial ou total). 1 ano | Flexível: permite trabalho paralelo | [www.nottingham.ac.uk](https://www.nottingham.ac.uk/postgraduate/) |
+| Reino Unido | Glasgow | University of Glasgow | M.Sc. Data Science (Mestrado) | Sim | Student visa (patrocínio da universidade); aceita estrangeiros | Bolsas da universidade e GREAT Scholarships | GREAT: £ 10.000 de redução da propina. 1 ano | Dedicação exclusiva | [www.gla.ac.uk](https://www.gla.ac.uk/postgraduate/) |
 
 ### 8.5 Modalidades da bolsa: dedicação exclusiva, projeto com empresa e trabalho paralelo
 
@@ -605,9 +662,9 @@ As bolsas europeias não seguem um modelo único. O resumo abaixo explica as tr�
 
 | Modalidade da bolsa | Programas mapeados | Como funciona | Exemplos | Trabalho externo permitido |
 |---|---|---|---|---|
-| Dedicação exclusiva | 20 programas | A bolsa exige dedicação integral ao programa: não é permitido manter vínculo empregatício fora da universidade. Atividades internas (monitoria, assistência de ensino) dependem de autorização do programa. | Erasmus Mundus Joint Masters, DAAD, Bolsa Eiffel, Holland Scholarship, Swedish Institute, Government of Ireland | Não, apenas atividades internas autorizadas |
-| Flexível: projeto com empresa | 14 programas | A bolsa ou o contrato de pesquisa é vinculado a um projeto em parceria com uma empresa: o estudante mantém rotina na universidade e na empresa, com plano de pesquisa aplicado. | CIFRE (França), doutorado industrial (Alemanha e Áustria), projetos financiados pelo FNR em parceria com indústria (Luxemburgo) | Sim, na empresa parceira do projeto |
-| Flexível: permite trabalho paralelo | 4 programas | A bolsa convive com trabalho remunerado fora da universidade dentro dos limites do visto de estudante: horas semanais por país durante o período letivo e tempo integral nas férias escolares. | Programas com visto de estudante em Portugal, Países Baixos, Irlanda, Bélgica e Áustria (limite de 16 a 20 horas por semana) | Sim, dentro do limite do visto de estudante |
+| Dedicação exclusiva | 17 programas | A bolsa exige dedicação integral ao programa: não é permitido manter vínculo empregatício fora da universidade. Atividades internas (monitoria, assistência de ensino) dependem de autorização do programa. | Erasmus Mundus Joint Masters, DAAD, Bolsa Eiffel, Holland Scholarship, Swedish Institute, Government of Ireland | Não, apenas atividades internas autorizadas |
+| Flexível: projeto com empresa | 10 programas | A bolsa ou o contrato de pesquisa é vinculado a um projeto em parceria com uma empresa: o estudante mantém rotina na universidade e na empresa, com plano de pesquisa aplicado. | CIFRE (França), doutorado industrial (Alemanha e Áustria), projetos financiados pelo FNR em parceria com indústria (Luxemburgo) | Sim, na empresa parceira do projeto |
+| Flexível: permite trabalho paralelo | 16 programas | A bolsa convive com trabalho remunerado fora da universidade dentro dos limites do visto de estudante: horas semanais por país durante o período letivo e tempo integral nas férias escolares. | Programas com visto de estudante em Portugal, Países Baixos, Irlanda, Bélgica, Áustria e Reino Unido (limite de 16 a 20 horas por semana) | Sim, dentro do limite do visto de estudante |
 
 ### 8.6 Portais oficiais de bolsas testados nesta edição
 
@@ -677,32 +734,175 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 
 | País / região | Vagas coletadas online |
 |---|---|
-| Alemanha | 674 |
-| Portugal | 157 |
-| Remoto (global) | 100 |
-| Suécia | 92 |
+| Alemanha | 677 |
+| Portugal | 189 |
+| Remoto (global) | 98 |
+| Suécia | 87 |
 | Bélgica | 75 |
-| Espanha | 65 |
-| Irlanda | 1 |
-| França | 1 |
+| Espanha | 71 |
+| Europe | 7 |
+| Estônia | 1 |
 
 ### 10.2 Vagas coletadas online (com fonte, data de publicação e link)
 
 | País | Cidade | Cargo (original) | Cargo em português | Empresa | Perfil | Faixa salarial | Publicação | Fonte | Link |
 |---|---|---|---|---|---|---|---|---|---|
-| Espanha | Cataluña | Especialista Observabilidad y Monitorización IT ** L'Hospitalet de Llobregat | Especialista Observabilidad y Monitorización IT ** L'Hospitalet de Llobregat | Grupo Digital | Outros | não informado | 2026-11-30 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/especialista-observabilidad-monitorizacion-it-lhospitalet-llobregat/70842) |
-| Suécia | Västerås | Mjukvaruutvecklare C#/.NET robotik/HMI Västerås | Desenvolvedor de software C#/.NET robotik/HMI Västerås | Soros Consulting AB | Ciência da Computação | não informado | 2026-11-30 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31795720) |
+| Suécia | Karlskrona | Laboratorietekniker till semestervikariat | Laboratorietekniker till semestervikariat | Karlskrona kommun | Biotecnologia | não informado | 2026-12-07 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31819527) |
+| Remoto | Europe | Staff AI Engineer - Grafana AI/ML / Spain / Remote | Staff AI engenheiro - Grafana AI/ML / Spain / Remote | Grafana Labs | Ciência da Computação | não informado | 2026-12-06 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-1138638) |
+| Remoto | UK Only | Staff AI Engineer - Grafana AI/ML / United Kingdom / Remote | Staff AI engenheiro - Grafana AI/ML / United Kingdom / Remote | Grafana Labs | Ciência da Computação | não informado | 2026-12-06 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-grafana-labs-1138637) |
+| Remoto | US Only | Mainframe Systems Programmer - IMS Physical | Mainframe Systems Programmer - IMS Physical | Ensono | Ciência da Computação | não informado | 2026-12-06 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-mainframe-systems-programmer-ims-physical-ensono-1138636) |
+| Remoto | US Only | Software Engineer | Engenheiro de software | Coinbase | Ciência da Computação | não informado | 2026-12-06 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-software-engineer-coinbase-1138635) |
+| Remoto | US Only | Senior z/OS Systems Programmer | Sênior z/OS Systems Programmer | Ensono | Ciência da Computação | não informado | 2026-12-06 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-z-os-systems-programmer-ensono-1138634) |
+| Remoto | US Only | Senior Staff Technical Program Manager, Observability | Sênior Staff Technical Program gerente, Observability | Cribl | Outros | não informado | 2026-12-06 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-staff-technical-program-manager-observability-cribl-1138633) |
+| Remoto | US Only | Staff Software Engineer, Developer Success | Staff engenheiro de software, desenvolvedor Success | Twilio | Ciência da Computação | não informado | 2026-12-06 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-developer-success-twilio-1138632) |
+| Remoto | Palo Alto | Developer Relations | Desenvolvedor Relations | Clera | Ciência da Computação | não informado | 2026-12-06 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-developer-relations-clera-1138631) |
+| Remoto | US Only | Senior Manager, Growth Marketing Strategy & Analytics | Sênior gerente, Growth Marketing Strategy & Analytics | Reddit | Outros | não informado | 2026-12-06 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-manager-growth-marketing-strategy-analytics-reddit-1138630) |
+| Europe | Europe | System Engineer (Compute Node) | System engenheiro (Compute Node) | Nebius | Ciência da Computação | não informado | 2026-12-06 | Jobicy | [Abrir vaga](https://jobicy.com/jobs/167767-system-engineer-compute-node-2) |
+| Alemanha | Germany, UK, USA | AI/ML Engineer | AI/ML engenheiro | Melotech | Ciência da Computação | não informado | 2026-12-06 | Jobicy | [Abrir vaga](https://jobicy.com/jobs/167718-ai-ml-engineer) |
+| Europe | Europe | AI Product Engineer | AI Product engenheiro | Finary | Interseção | não informado | 2026-12-06 | Jobicy | [Abrir vaga](https://jobicy.com/jobs/167714-ai-product-engineer-2) |
+| Europe | Europe | Senior AI & ML Engineer - AML Search Quality | Sênior AI & ML engenheiro - AML Search Quality | SEON | Interseção | não informado | 2026-12-06 | Jobicy | [Abrir vaga](https://jobicy.com/jobs/167709-senior-ai-ml-engineer-aml-search-quality) |
+| Alemanha | Brazil, Germany | Associate Medical Editor - Portuguese (Brazil) (MD/DO) | Associate Medical Editor - Portuguese (Brazil) (MD/DO) | AMBOSS | Outros | não informado | 2026-12-06 | Jobicy | [Abrir vaga](https://jobicy.com/jobs/167694-associate-medical-editor-portuguese-brazil-md-do) |
+| Alemanha | Germany, UK, USA | Data Scientist | Cientista de dados | Melotech | Ciência da Computação | não informado | 2026-12-06 | Jobicy | [Abrir vaga](https://jobicy.com/jobs/167693-data-scientist-8) |
+| Alemanha | Germany, UK, USA | Full-Stack Developer, Music & Audio | Full-Stack desenvolvedor, Music & Audio | Melotech | Ciência da Computação | não informado | 2026-12-06 | Jobicy | [Abrir vaga](https://jobicy.com/jobs/167690-full-stack-developer-music-audio) |
+| Europe | Europe | English to Serbian Linguist for Life Sciences | English to Serbian Linguist for Life Sciences | Welo Global | Biotecnologia | não informado | 2026-12-06 | Jobicy | [Abrir vaga](https://jobicy.com/jobs/167677-english-to-serbian-linguist-for-life-sciences) |
+| Europe | APAC, EMEA, LATAM, Canada, USA | Senior Rust Engineer | Sênior Rust engenheiro | Polygon Labs | Ciência da Computação | não informado | 2026-12-06 | Jobicy | [Abrir vaga](https://jobicy.com/jobs/167675-senior-rust-engineer) |
+| Europe | EMEA, USA | AI Platform Engineer | AI Platform engenheiro | Polygon Labs | Ciência da Computação | não informado | 2026-12-06 | Jobicy | [Abrir vaga](https://jobicy.com/jobs/167674-ai-platform-engineer-2) |
+| Europe | EMEA | Platform Engineer | Engenheiro de plataformas | Polygon Labs | Ciência da Computação | não informado | 2026-12-06 | Jobicy | [Abrir vaga](https://jobicy.com/jobs/167667-platform-engineer-5) |
+| Remoto | US Only | QA Lead, AI Quality Engineering | QA líder, AI Quality Engineering | Urrly | Interseção | US$ 125.000-155.000 | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629) |
+| Remoto | US Only | Director, Strategy & Operations | Director, Strategy & Operations | Urrly | Outros | US$ 155.000-185.000 | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628) |
+| Remoto | US Only | Technology Operations Specialist | Technology Operations especialista | How to Manage a Small Law Firm | Ciência da Computação | não informado | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-technology-operations-specialist-how-to-manage-a-small-law-firm-1138627) |
+| Remoto | Worldwide | Product Manager | Gerente de produto | EULER | Outros | não informado | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-product-manager-euler-1138626) |
+| Remoto | US Only | Training Specialist/Healthcare Education Trainer (Remote Opportunity) | Training especialista/Healthcare Education Trainer (Remote Opportunity) | Mind Computing | Outros | US$ 75.000-85.000 | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-training-specialist-healthcare-education-trainer-remote-opportunity-mind-computing-1138625) |
+| Remoto | US Only | Technical Project Manager (Agile Delivery) | Technical Project gerente (Agile Delivery) | Urrly | Outros | US$ 110.000-150.000 | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-technical-project-manager-agile-delivery-urrly-1138624) |
+| Remoto | Oceania | Forward Deployed Engineer (Brisbane) | Forward Deployed engenheiro (Brisbane) | Assignar | Ciência da Computação | não informado | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623) |
+| Remoto | US Only | SaaS Onboarding Coordinator, North America | SaaS Onboarding Coordinator, North America | Machinio | Outros | US$ 62.000-65.000 | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-saas-onboarding-coordinator-north-america-machinio-1138622) |
+| Remoto | Latin America | LATAM - Jr Solutions Developer | LATAM - Jr Solutions desenvolvedor | Ruvixx | Ciência da Computação | não informado | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621) |
+| Remoto | Asia | Amazon PPC & Brand Manager | Amazon PPC & Brand gerente | GNO Partners | Outros | não informado | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-amazon-ppc-brand-manager-gno-partners-1138620) |
+| Remoto | Canada Only | Senior Back-End Java Engineer (CX domain) | Sênior Back-End Java engenheiro (CX domain) | Miratech | Ciência da Computação | não informado | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619) |
+| Remoto | Canada Only | Site Reliability Engineer (AWS & GCP) | Engenheiro de confiabilidade de sistemas | Miratech | Ciência da Computação | não informado | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618) |
+| Remoto | Canada Only | Associate Distinguished Engineer - SAP Architect (S/4HANA Transformations) | Associate Distinguished engenheiro - SAP arquiteto (S/4HANA Transformations) | Nagarro | Ciência da Computação | não informado | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-associate-distinguished-engineer-sap-architect-s-4hana-transformations-nagarro-1138616) |
+| Remoto | US Only | Managed Enterprise Account Executive - US (Remote) | Managed Enterprise Account Executive - US (Remote) | AireSpring | Outros | US$ 125.000 | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-managed-enterprise-account-executive-us-remote-airespring-1138611) |
+| Remoto | US Only | Account Executive, Enterprise and Direct Sales Development - US (Remote) | Account Executive, Enterprise and Direct Sales Development - US (Remote) | AireSpring | Outros | US$ 80.000 | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-account-executive-enterprise-and-direct-sales-development-us-remote-airespring-1138610) |
+| Remoto | Europe | Manager, Solution Engineering (Acquisition) | Gerente, Solution Engineering (Acquisition) | Snowflake | Ciência da Computação | não informado | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-manager-solution-engineering-acquisition-snowflake-1138607) |
+| Remoto | Asia | Head of Solutions Architecture - APJ | Head of Solutions Architecture - APJ | ClickHouse | Ciência da Computação | não informado | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-head-of-solutions-architecture-apj-clickhouse-1138605) |
+| Remoto | Asia | Recruiter - India | Recruiter - India | Oscilar | Outros | US$ 1-1 | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-recruiter-india-oscilar-1138603) |
+| Remoto | US Only | Threat Intelligence Analyst, Asset Tracer | Threat Intelligence analista, Asset Tracer | TRM Labs | Outros | US$ 99.116-168.000 | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-asset-tracer-trm-labs-1138602) |
+| Remoto | US Only | Talent Operations | Talent Operations | ONE | Outros | US$ 130.000-160.000 | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-talent-operations-one-1138601) |
+| Remoto | US Only | Senior Commercial Counsel | Sênior Commercial Counsel | SentiLink | Outros | não informado | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-commercial-counsel-sentilink-1138600) |
+| Remoto | US Only | Principal Product Manager - ClickStack | Principal Product gerente - ClickStack | ClickHouse | Outros | US$ 190.000-265.000 | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-principal-product-manager-clickstack-clickhouse-1138599) |
+| Remoto | Latin America | Account Executive - Brazil - Mid Market | Account Executive - Brazil - Mid Market | ElevenLabs | Outros | não informado | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-account-executive-brazil-mid-market-elevenlabs-1138598) |
+| Remoto | Latin America | Account Executive, Expansion Brazil | Account Executive, Expansion Brazil | Snowflake | Outros | não informado | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-account-executive-expansion-brazil-snowflake-1138597) |
+| Remoto | US Only | Threat Intelligence Analyst, All Source | Threat Intelligence analista, All Source | TRM Labs | Outros | não informado | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-all-source-trm-labs-1138596) |
+| Remoto | Canada Only | Senior GRC & Customer Trust Engineer | Sênior GRC & Customer Trust engenheiro | Lattice | Ciência da Computação | não informado | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-grc-customer-trust-engineer-lattice-1138595) |
+| Remoto | US Only | Member Experience, Senior Operations Specialist (12-month Fixed-Term) | Member Experience, sênior Operations especialista (12-month Fixed-Term) | ÅURA | Outros | não informado | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-member-experience-senior-operations-specialist-12-month-fixed-term-oura-1138594) |
+| Remoto | Asia | Account Executive, China | Account Executive, China | Everpure | Outros | não informado | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-account-executive-china-everpure-1138593) |
+| Remoto | Europe | Senior Solutions Architect | Sênior Solutions arquiteto | GitLab | Ciência da Computação | não informado | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-solutions-architect-gitlab-1138592) |
+| Remoto | Europe | Regional Sales Director, Growth (Germany) | Regional Sales Director, Growth (Germany) | Grafana Labs | Outros | não informado | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-regional-sales-director-growth-germany-grafana-labs-1138591) |
+| Remoto | US Only | Strategic Account Executive, Financial Services - US West | Strategic Account Executive, Financial Services - US West | GitLab | Outros | não informado | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-strategic-account-executive-financial-services-us-west-gitlab-1138590) |
+| Remoto | Worldwide | Head of Global Campaigns | Head of Global Campaigns | Asana | Outros | não informado | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-head-of-global-campaigns-asana-1138584) |
+| Remoto | US Only | Senior Recruiter, Revenue & Growth | Sênior Recruiter, Revenue & Growth | Included Health | Outros | não informado | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-recruiter-revenue-growth-included-health-1138581) |
+| Remoto | Remoto | Collaborative Physician Mississippi | Collaborative Physician Mississippi | Advantmed | Outros | não informado | 2026-12-05 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-collaborative-physician-mississippi-advantmed-1138582) |
+| Portugal | Lisboa | Integration Platform Engineer Expert | Integration Platform engenheiro Expert | Olisipo | Ciência da Computação | não informado | 04/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519088/integration-platform-engineer-expert) |
+| Espanha | Madri | Desarrollador/a jr Murex Datamart (Remoto) | Desenvolvedor/a jr Murex Datamart (Remoto) | Grupo Digital | Ciência da Computação | não informado | 2026-12-04 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/desarrollador-jr-murex-datamart-remoto/70851) |
+| Espanha | Madri | SAP IS-U Billing Specialist - 100% Remoto | SAP IS-U Billing especialista - 100% Remoto | Grupo Digital | Outros | não informado | 2026-12-04 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/sap-is-u-billing-specialist-100-remoto/70849) |
+| Suécia | Lund | Senior utvecklare för konsumentplattform | Sênior utvecklare för konsumentplattform | Agile Resources AB | Ciência da Computação | não informado | 2026-12-04 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31816401) |
+| Suécia | Tystberga | Utvecklare Digitala Lösningar- Studsvik | Utvecklare Digitala Lösningar- Studsvik | Studsvik Nuclear Aktiebolag | Ciência da Computação | não informado | 2026-12-04 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31815626) |
+| Suécia | Malmö | Data Engineer | Engenheiro de dados | Sigma Industry Evolution AB | Ciência da Computação | não informado | 2026-12-04 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31815055) |
+| Suécia | Upsália | QC Laboratorieingenjör | QC Engenheiro de laboratório | Randstad AB | Biotecnologia | não informado | 2026-12-04 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31817853) |
+| Suécia | UPPSALA | Adeccos kund Thermo Fisher Scientific söker en laboratorietekniker | Adeccos kund Thermo Fisher Scientific söker en laboratorietekniker | Adecco Sweden Aktiebolag | Biotecnologia | não informado | 2026-12-04 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31815327) |
+| Remoto | US Only | Membership Content Producer | Membership Content Producer | Healthy Gamer | Outros | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-membership-content-producer-healthy-gamer-1138580) |
+| Remoto | Latin America | LATAM- Virtual Events Coordinator (Argentina Listed for Platform Purposes) | LATAM- Virtual Events Coordinator (Argentina Listed for Platform Purposes) | Ruvixx | Outros | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-latam-virtual-events-coordinator-argentina-listed-for-platform-purposes-ruvixx-1138577) |
+| Remoto | Canada Only | Senior Staff Engineer | Sênior Staff engenheiro | Nagarro | Ciência da Computação | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-nagarro-1138574) |
+| Remoto | US Only | Technical Product Manager | Technical Product gerente | Miratech | Outros | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-technical-product-manager-miratech-1138573) |
+| Remoto | UK Only | Senior HR Business Partner | Sênior HR Business Partner | Lyra Health | Outros | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-hr-business-partner-lyra-health-1138572) |
+| Remoto | US Only | Sr. Strategic Account Manager - Intelligent Labels (RFID) NA | Sr. Strategic Account gerente - Intelligent Labels (RFID) NA | Avery Dennison | Outros | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-sr-strategic-account-manager-intelligent-labels-rfid-na-avery-dennison-1138571) |
+| Remoto | US Only | Product Designer - Remote | Product designer - Remote | TermGrid | Outros | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-product-designer-remote-termgrid-1138569) |
+| Remoto | UK Only | Growth Marketing Director | Growth Marketing Director | Miratech | Outros | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-growth-marketing-director-miratech-1138568) |
+| Remoto | US Only | Client Executive, Healthcare SaaS Sales (US NE Region - DE, MD, PA) | Client Executive, Healthcare SaaS Sales (US NE Region - DE, MD, PA) | Experian | Outros | US$ 90.000-150.000 | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-client-executive-healthcare-saas-sales-us-ne-region-de-md-pa-experian-1138566) |
+| Remoto | US Only | Associate Product Manager, Media Solutions | Associate Product gerente, Media Solutions | Avery Dennison | Outros | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-associate-product-manager-media-solutions-avery-dennison-1138565) |
+| Remoto | UK Only | Client Development Manager | Client Development gerente | Sibylline Ltd | Outros | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-client-development-manager-sibylline-ltd-1138564) |
+| Remoto | US Only | Product Manager, Media Solutions | Product gerente, Media Solutions | Avery Dennison | Outros | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-product-manager-media-solutions-avery-dennison-1138563) |
+| Remoto | UK Only | Senior Technical Account Manager - Travel Supply | Sênior Technical Account gerente - Travel Supply | Hopper | Outros | US$ 95.000-130.000 | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-technical-account-manager-travel-supply-hopper-1138562) |
+| Remoto | Europe | Junior Performance Marketer (Remote - Ukraine) | Júnior Performance Marketer (Remote - Ukraine) | EverAI | Outros | US$ 37.000-47.000 | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-junior-performance-marketer-remote-ukraine-everai-1138561) |
+| Remoto | US Only | Device Fingerprint - Researcher | Device Fingerprint - pesquisador | Sardine | Biotecnologia | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-device-fingerprint-researcher-sardine-1138560) |
+| Remoto | US Only | Principal Software Engineer, Runtime (Seattle Preferred) | Principal engenheiro de software, Runtime (Seattle Preferred) | Docker | Ciência da Computação | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-principal-software-engineer-runtime-seattle-preferred-docker-1138559) |
+| Remoto | US Only | Public Sector Account Executive | Public Sector Account Executive | ClickHouse | Outros | US$ 300.000-340.000 | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-public-sector-account-executive-clickhouse-1138557) |
+| Remoto | Asia | Software Engineer, Developer Relations | Engenheiro de software, desenvolvedor Relations | Vultr | Ciência da Computação | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556) |
+| Remoto | US Only | Enterprise Account Executive | Enterprise Account Executive | Socket | Outros | US$ 300.000-300.000 | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-socket-1138555) |
+| Remoto | US Only | Commercial Account Executive | Commercial Account Executive | Socket | Outros | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-commercial-account-executive-socket-1138554) |
+| Remoto | Latin America | Business Development Representative | Business Development Representative | Oscilar | Outros | US$ 49.000-64.500 | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-business-development-representative-oscilar-1138553) |
+| Remoto | Canada Only | Gestionnaire de comptes techniques principal(e) - Approvisionnement voyage// Senior Technical Account Manager - Travel Supply | Gestionnaire de comptes techniques principal(e) - Approvisionnement voyage// sênior Technical Account gerente - Travel Supply | Hopper | Outros | US$ 120.000-170.000 | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-gestionnaire-de-comptes-techniques-principale-approvisionnement-voyage-senior-technical-account-manager-travel-supply-hopper-1138552) |
+| Remoto | US Only | Cloud Alliances Director | Cloud Alliances Director | Docker | Ciência da Computação | US$ 188.300-269.000 | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-cloud-alliances-director-docker-1138551) |
+| Remoto | Oceania | Strategic Account Executive - ANZ | Strategic Account Executive - ANZ | ClickHouse | Outros | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-strategic-account-executive-anz-clickhouse-1138550) |
+| Remoto | Worldwide | Staff Engineer, Mobile | Staff engenheiro, Mobile | Healthie | Ciência da Computação | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549) |
+| Remoto | US Only | Engineering Manager, Reddit Perspectives | Engineering gerente, Reddit Perspectives | Reddit | Ciência da Computação | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-engineering-manager-reddit-perspectives-reddit-1138548) |
+| Remoto | US Only | Senior Data Scientist, Platform | Sênior Data cientista, Platform | Coinbase | Ciência da Computação | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-data-scientist-platform-coinbase-1138547) |
+| Remoto | Canada Only | Sr DevOps Engineer | Sr DevOps engenheiro | BeyondTrust | Ciência da Computação | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-sr-devops-engineer-beyondtrust-1138546) |
+| Remoto | Worldwide | Member & Provider Care Specialist | Member & Provider Care especialista | Oscar Health | Outros | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-member-provider-care-specialist-oscar-health-1138545) |
+| Remoto | US Only | Senior Analyst, Sales Strategy & Operations - RubrikX | Sênior analista, Sales Strategy & Operations - RubrikX | Rubrik Job Board | Outros | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-analyst-sales-strategy-operations-rubrikx-rubrik-job-board-1138544) |
+| Remoto | UK Only | Senior Enterprise Account Executive II | Sênior Enterprise Account Executive II | Salsify | Outros | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-enterprise-account-executive-ii-salsify-1138542) |
+| Remoto | US Only | Commercial Account Executive, Named - East | Commercial Account Executive, Named - East | GitLab | Outros | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-commercial-account-executive-named-east-gitlab-1138538) |
+| Remoto | US Only | Sr. Manager, Strategic Program and Project Management | Sr. gerente, Strategic Program and Project Management | Coalfire | Ciência da Computação | US$ 104.000-173.000 | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-sr-manager-strategic-program-and-project-management-coalfire-1138536) |
+| Remoto | US Only | Mango Live - English Language Coach - Contract (Part-time) | Mango Live - English Language Coach - Contract (Part-time) | Mango Languages | Outros | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-mango-live-english-language-coach-contract-part-time-mango-languages-1138535) |
+| Remoto | US Only | Master Class - Business Consultant - Life Sciences Consulting | Master Class - Business Consultor - Life Sciences Consulting | Veeva Systems | Biotecnologia | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-master-class-business-consultant-life-sciences-consulting-veeva-systems-1138534) |
+| Remoto | US Only | Senior Backend Engineer, Core Engagement | Sênior Backend engenheiro, Core Engagement | Raya | Ciência da Computação | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-core-engagement-raya-1138533) |
+| Remoto | Toronto | Infrastructure Engineer | Infrastructure engenheiro | Maximum Technologies, Inc. | Ciência da Computação | não informado | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532) |
+| Remoto | Remoto | Technical Consultant Business Central Mid Market | Technical Consultor Business Central Mid Market | Ramp | Ciência da Computação | US$ 151.000-231.000 | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530) |
+| Remoto | Remoto | Technical Consultant S 4HANA Enterprise | Technical Consultor S 4HANA Enterprise | Ramp | Ciência da Computação | US$ 217.000-220.000 | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529) |
+| Remoto | US Only | Director, Outbound Operations & Growth Development | Director, Outbound Operations & Growth Development | Foodsmart | Outros | US$ 120.000-145.000 | 2026-12-04 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-director-outbound-operations-growth-development-foodsmart-1138528) |
+| Portugal | Aveiro | Business Analyst (QA) | Analista de negócios | Dellent | Outros | não informado | 03/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518376/business-analyst-qa) |
+| Portugal | Aveiro | QA Engineer - Manual Testing | QA engenheiro - Manual Testing | Dellent | Ciência da Computação | não informado | 03/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518824/qa-engineer-manual-testing) |
+| Portugal | Aveiro | QA Engineer - Test Automation | QA engenheiro - Test Automation | Withus | Ciência da Computação | não informado | 03/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519908/qa-engineer-test-automation) |
+| Portugal | Aveiro | QA Engineer | Engenheiro de qualidade | Withus | Ciência da Computação | não informado | 03/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518816/qa-engineer) |
+| Suécia | Solna | .NET Utvecklare | .NET Utvecklare | Deploja AB | Ciência da Computação | não informado | 2026-12-03 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31809273) |
+| Suécia | Södertälje | Senior DevOps Engineer | Sênior DevOps engenheiro | Agile Resources AB | Ciência da Computação | não informado | 2026-12-03 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31812765) |
+| Remoto | US Only | Senior Civil/Structural Forensic Engineer | Sênior Civil/Structural Forensic engenheiro | J.S. Held LLC | Ciência da Computação | não informado | 2026-12-03 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-civil-structural-forensic-engineer-j-s-held-llc-1138527) |
+| Remoto | UK Only | Technical Project Manager, Commercial Integrations | Technical Project gerente, Commercial Integrations | QIMA | Outros | não informado | 2026-12-03 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-technical-project-manager-commercial-integrations-qima-1138526) |
+| Remoto | US Only | Underground Transmission Engineer - U.S. Remote | Underground Transmission engenheiro - U.S. Remote | AECOM | Ciência da Computação | US$ 101.481-140.000 | 2026-12-03 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-underground-transmission-engineer-u-s-remote-aecom-1138524) |
+| Remoto | US Only | Applied Scientist | Applied cientista | ONE | Outros | US$ 210.000-260.000 | 2026-12-03 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-applied-scientist-one-1138515) |
+| Remoto | US Only | Product Partnerships Manager | Product Partnerships gerente | ONE | Outros | US$ 160.000-180.000 | 2026-12-03 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-product-partnerships-manager-one-1138514) |
+| Remoto | Europe | Commercial Account Executive - France | Commercial Account Executive - France | ClickHouse | Outros | não informado | 2026-12-03 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-commercial-account-executive-france-clickhouse-1138511) |
+| Estônia | US Only | Marketing Manager, Startup and Ecosystem | Marketing gerente, Startup and Ecosystem | ClickHouse | Outros | US$ 160.000-245.000 | 2026-12-03 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-marketing-manager-startup-and-ecosystem-clickhouse-1138510) |
+| Remoto | US Only | Capture Manager, US Law Enforcement | Capture gerente, US Law Enforcement | TRM Labs | Outros | não informado | 2026-12-03 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-capture-manager-us-law-enforcement-trm-labs-1138509) |
+| Remoto | US Only | Head of Integrated Marketing | Head of Integrated Marketing | ONE | Outros | US$ 240.000-270.000 | 2026-12-03 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-head-of-integrated-marketing-one-1138508) |
+| Remoto | US Only | Strategic Account Executive (Central) | Strategic Account Executive (Central) | Oscilar | Outros | US$ 300.000-350.000 | 2026-12-03 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-strategic-account-executive-central-oscilar-1138506) |
+| Remoto | US Only | Partnerships Operations Associate | Partnerships Operations Associate | TRM Labs | Outros | não informado | 2026-12-03 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-partnerships-operations-associate-trm-labs-1138505) |
+| Remoto | US Only | Engagement Manager - AMER | Engagement gerente - AMER | ClickHouse | Outros | US$ 140.000-234.000 | 2026-12-03 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-engagement-manager-amer-clickhouse-1138503) |
+| Remoto | US Only | Strategic Compensation & Total Rewards Analyst | Strategic Compensation & Total Rewards analista | Tailscale | Outros | não informado | 2026-12-03 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-strategic-compensation-total-rewards-analyst-tailscale-1138502) |
+| Remoto | US Only | Software Development Engineer 3 | Software Development engenheiro 3 | Twilio | Ciência da Computação | não informado | 2026-12-03 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-software-development-engineer-3-twilio-1138500) |
+| Remoto | Remoto | AI Marketer | AI Marketer | Sermo | Ciência da Computação | US$ 130.000-160.000 | 2026-12-03 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497) |
+| Remoto | Worldwide | Staff Software Engineer | Staff engenheiro de software | Freenome | Ciência da Computação | não informado | 2026-12-03 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-freenome-1138495) |
+| Portugal | Porto | Site Reliability Engineer (SRE) | Engenheiro de confiabilidade de sistemas | KWAN | Ciência da Computação | não informado | 02/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519417/site-reliability-engineer-sre) |
+| Portugal | Porto | Site Reliability Engineer | Engenheiro de confiabilidade de sistemas | KWAN | Ciência da Computação | não informado | 02/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518546/site-reliability-engineer) |
+| Portugal | Porto | Database Platform Engineer | Database Platform engenheiro | YellowIpe | Ciência da Computação | não informado | 02/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519186/database-platform-engineer) |
+| Portugal | Porto | Data Platform Engineer | Engenheiro de plataformas de dados | YellowIpe | Ciência da Computação | não informado | 02/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518916/data-platform-engineer) |
+| Portugal | Porto | Cloud e Data Platform Engineer | Cloud e Data Platform engenheiro | YellowIpe | Ciência da Computação | não informado | 02/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519734/cloud-e-data-platform-engineer) |
+| Espanha | Cataluña | Arquitecto/a de Redes e Infraestructura Cloud Azure (Remoto) | Arquitecto/a de Redes e Infraestructura Cloud Azure (Remoto) | Grupo Digital | Ciência da Computação | não informado | 2026-12-02 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/arquitecto-redes-infraestructura-cloud-azure-remoto/70845) |
+| Espanha | Madri | Consultor/a Finastra Essence (Híbrido Madrid) | Consultor/a Finastra Essence (Híbrido Madrid) | Grupo Digital | Outros | não informado | 2026-12-02 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/consultor-finastra-essence-hibrido-madrid/70846) |
+| Suécia | Solna | Junior mjukvaruutvecklare till SPAZA | Junior Desenvolvedor de software till SPAZA | Runius Design AB | Ciência da Computação | não informado | 2026-12-02 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31808164) |
+| Suécia | Estocolmo | DevOps Engineer | Engenheiro de DevOps | Eccera Professionals AB | Ciência da Computação | não informado | 2026-12-02 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31806796) |
+| Suécia | Estocolmo | DevOps Engineer | Engenheiro de DevOps | RaySearch Laboratories AB (publ) | Ciência da Computação | não informado | 2026-12-02 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31806650) |
+| Suécia | Kungsängen | Laboratorieingenjör till Brunna | Engenheiro de laboratório till Brunna | Fresenius Kabi AB | Biotecnologia | não informado | 2026-12-02 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31806097) |
+| Suécia | Gävle | Laboratorieingenjör till klinisk kemi och transfusionsmedicin | Engenheiro de laboratório till klinisk kemi och transfusionsmedicin | REGION GÄVLEBORG | Biotecnologia | não informado | 2026-12-02 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31805282) |
+| Suécia | Gotemburgo | Fullstack utvecklare | Fullstack utvecklare | Zcelero AB | Ciência da Computação | não informado | 2026-12-01 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31802099) |
+| Suécia | Umeå | Senior utvecklare | Sênior utvecklare | Skatteverket | Ciência da Computação | não informado | 2026-12-01 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31797800) |
+| Suécia | Södertälje | Integration Specialist / utvecklare | Integration especialista / utvecklare | NDP IT AB | Ciência da Computação | não informado | 2026-12-01 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31802866) |
+| Suécia | Estocolmo | Postdoktor i omställning av livsmedelssystemet | Postdoktor i omställning av livsmedelssystemet | Stockholms Universitet | Biotecnologia | não informado | 2026-12-01 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31801484) |
+| Suécia | Sala | Sommarvikarier till Laboratoriemedicins verksamheter, sommaren 2027 | Sommarvikarier till Laboratoriemedicins verksamheter, sommaren 2027 | REGION VÄSTMANLAND | Biotecnologia | não informado | 2026-12-01 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31798952) |
+| Suécia | Kalmar | Företagsläkare - uppdrag i Kalmar län | Företagsläkare - uppdrag i Kalmar län | Valora bemanning AB | Biotecnologia | não informado | 2026-12-01 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31799417) |
+| Portugal | Lisboa | Senior Python Developer | Sênior Python desenvolvedor | Neotalent Conclusion | Ciência da Computação | não informado | 30/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519416/senior-python-developer) |
+| Portugal | Lisboa | Engenheiro de AI/ML | Engenheiro de AI/ML | Visual Thinking | Outros | não informado | 30/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518883/engenheiro-de-ai-ml) |
+| Portugal | Lisboa | Senior Data Scientist | Sênior Data cientista | agap2IT | Ciência da Computação | não informado | 30/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519495/senior-data-scientist) |
+| Portugal | Lisboa | Data Analyst | Analista de dados | HOT | Ciência da Computação | não informado | 30/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519340/data-analyst) |
+| Espanha | Cataluña | Especialista Observabilidad y Monitorización IT - L'Hospitalet de Llobregat | Especialista Observabilidad y Monitorización IT - L'Hospitalet de Llobregat | Grupo Digital | Outros | não informado | 2026-11-30 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/especialista-observabilidad-monitorizacion-it-lhospitalet-llobregat/70842) |
+| Portugal | Lisboa | Machine Learning Engineer | Engenheiro de aprendizado de máquina | Neotalent Conclusion | Ciência da Computação | não informado | 30/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518921/machine-learning-engineer) |
 | Suécia | Västerås | Mjukvaruutvecklare C++/Python (ROS 2) | Desenvolvedor de software C++/Python (ROS 2) | Soros Consulting AB | Ciência da Computação | não informado | 2026-11-30 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31792167) |
-| Suécia | Södertälje | Data Engineer AWS | Engenheiro de dados AWS | Soros Consulting AB | Interseção | não informado | 2026-11-30 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31796519) |
 | Suécia | Estocolmo | Devops Engineer | Engenheiro de DevOps | Techrytera AB | Ciência da Computação | não informado | 2026-11-30 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31796515) |
 | Suécia | Solna | DevOps engineer | Engenheiro de DevOps | Deploja AB | Ciência da Computação | não informado | 2026-11-30 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31794831) |
 | Suécia | Kungsängen | 1:a Laboratorieingenjör till QC Support i Brunna | 1:a Engenheiro de laboratório till QC Support i Brunna | Fresenius Kabi AB | Biotecnologia | não informado | 2026-11-30 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31793219) |
 | Suécia | Kungsängen | Laboratorieingenjörer till Brunna | Engenheiros de laboratório till Brunna | Fresenius Kabi AB | Biotecnologia | não informado | 2026-11-30 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31793221) |
-| Suécia | Estocolmo | Mättekniker till globalt teknikföretag i Danderyd | Técnico de medição till globalt teknikföretag i Danderyd | Wrknest AB | Outros | não informado | 2026-11-30 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31796656) |
-| Suécia | Linköping | Bioinformatiker | Bioinformata | REGION ÖSTERGÖTLAND | Biotecnologia | não informado | 2026-11-30 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31794450) |
-| Irlanda | Ireland, Poland, UK | Candidate Experience Specialist, Contractor (EMEA) | Candidate Experience especialista, Contractor (EMEA) | GitLab | Interseção | não informado | 2026-11-30 | Jobicy | [Abrir vaga](https://jobicy.com/jobs/165084-candidate-experience-specialist-contractor-emea-2) |
-| Alemanha | Germany | Project Sceptrum - Multilingual AI Coding Evaluation Specialist - German | Especialista multilíngue em avaliação de código com IA (alemão) | Welo Global | Ciência da Computação | não informado | 2026-11-30 | Jobicy | [Abrir vaga](https://jobicy.com/jobs/164946-project-sceptrum-multilingual-ai-coding-evaluation-specialist-german) |
-| França | France | Project Sceptrum - Multilingual AI Coding Evaluation Specialist - French | Especialista multilíngue em avaliação de código com IA (francês) | Welo Global | Ciência da Computação | não informado | 2026-11-30 | Jobicy | [Abrir vaga](https://jobicy.com/jobs/164945-project-sceptrum-multilingual-ai-coding-evaluation-specialist-french) |
+| Suécia | Estocolmo | Mättekniker till globalt teknikföretag i Danderyd | Técnico de medição till globalt teknikföretag i Danderyd | Wrknest AB | Biotecnologia | não informado | 2026-11-30 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31796656) |
+| Suécia | Linköping | Bioinformatiker | Bioinformata | REGION ÖSTERGÖTLAND | Outros | não informado | 2026-11-30 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31794450) |
 | Portugal | Lisboa | Engenheiro Segurança Cloud | Engenheiro Segurança Cloud | YellowIpe | Ciência da Computação | não informado | 29/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519701/engenheiro-seguranca-cloud) |
 | Portugal | Lisboa | Engenheiro Dados Cloud | Engenheiro Dados Cloud | YellowIpe | Ciência da Computação | não informado | 29/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519702/engenheiro-dados-cloud) |
 | Portugal | Lisboa | Engenheiro IA Cloud | Engenheiro IA Cloud | YellowIpe | Ciência da Computação | não informado | 29/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519699/engenheiro-ia-cloud) |
@@ -710,169 +910,66 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Portugal | Lisboa | Cloud & Identity Engineer | Cloud & Identity engenheiro | Integer Consulting | Ciência da Computação | não informado | 29/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518781/cloud-identity-engineer) |
 | Portugal | Lisboa | AWS Senior Cloud Engineer | AWS sênior Cloud engenheiro | Integer Consulting | Ciência da Computação | não informado | 29/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519539/aws-senior-cloud-engineer) |
 | Portugal | Lisboa | Cloud Support Analyst | Analista de suporte em nuvem | HOT | Ciência da Computação | não informado | 29/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519764/cloud-support-analyst) |
-| Remoto | US Only | Leadership Recruiter, R&D | Leadership Recruiter, R&D | TRM Labs | Outros | não informado | 2026-11-29 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-leadership-recruiter-rd-trm-labs-1138347) |
-| Remoto | US Only | Fieldglass/Beeline/VNDLY Technology Consultant | Fieldglass/Beeline/VNDLY Technology Consultor | Allegis Global Solutions | Outros | não informado | 2026-11-29 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-fieldglass-beeline-vndly-technology-consultant-allegis-global-solutions-1138343) |
-| Remoto | US Only | Regional Payroll Director, Americas | Regional Payroll Director, Americas | NielsenIQ | Outros | US$ 132.000-182.000 | 2026-11-29 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-regional-payroll-director-americas-nielseniq-1138342) |
-| Remoto | UK Only | Data Analyst - Platform Migration | Data analista - Platform Migration | Veremark | Ciência da Computação | não informado | 2026-11-29 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-data-analyst-platform-migration-veremark-1138339) |
-| Remoto | US Only | Principal Backend Architect - Rust & Distributed Systems | Principal Backend arquiteto - Rust & Distributed Systems | Travoom | Ciência da Computação | não informado | 2026-11-29 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-principal-backend-architect-rust-distributed-systems-travoom-1138338) |
-| Remoto | Latin America | Senior Product Designer - Travel & Hospitality | Sênior Product designer - Travel & Hospitality | Truelogic Software | Outros | não informado | 2026-11-29 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-product-designer-travel-hospitality-truelogic-software-1138334) |
-| Remoto | Latin America | Senior Full-Stack Engineer (React/Next.js) - Media Production | Sênior Full-Stack engenheiro (React/Next.js) - Media Production | Truelogic Software | Ciência da Computação | não informado | 2026-11-29 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-next-js-media-production-truelogic-software-1138333) |
-| Remoto | Latin America | Senior Full-stack Engineer (Python/React) - Advertising | Sênior Full-stack engenheiro (Python/React) - Advertising | Truelogic Software | Ciência da Computação | não informado | 2026-11-29 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-python-react-advertising-truelogic-software-1138332) |
+| Suécia | Södertälje | Data Engineer AWS | Engenheiro de dados AWS | NDP IT AB | Ciência da Computação | não informado | 2026-11-29 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31790458) |
 | Portugal | Lisboa | Integration Platform Engineer Expert | Integration Platform engenheiro Expert | Olisipo | Ciência da Computação | não informado | 28/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518987/integration-platform-engineer-expert) |
-| Remoto | Remoto | Appointment Setter | Profissional de agendamento comercial | Convertros | Outros | não informado | 2026-11-28 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-appointment-setter-convertros-1138257) |
-| Remoto | UK Only | Account Manager | Gerente de contas | Veremark | Outros | não informado | 2026-11-28 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-account-manager-veremark-1138253) |
-| Remoto | US Only | Endoluminal Sales Representative | Endoluminal Sales Representative | Intuitive | Outros | não informado | 2026-11-28 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-endoluminal-sales-representative-intuitive-1138251) |
-| Remoto | US Only | Principal AI translation architect 200 languages Rust | Principal AI translation arquiteto 200 languages Rust | Travoom | Ciência da Computação | não informado | 2026-11-28 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-principal-ai-translation-architect-200-languages-rust-travoom-1138249) |
-| Remoto | US Only | Virtual Sales Representative - Dermatology - Remote | Virtual Sales Representative - Dermatology - Remote | EVERSANA | Outros | US$ 65.000-85.000 | 2026-11-28 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-virtual-sales-representative-dermatology-remote-eversana-1138248) |
-| Remoto | US Only | Pricing & Monetization Strategist / Manager | Pricing & Monetization Strategist / gerente | The Nielsen Company | Outros | US$ 105.600-196.240 | 2026-11-28 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-pricing-monetization-strategist-manager-the-nielsen-company-1138247) |
-| Remoto | US Only | Commercial Business Development Manager - Syringes | Commercial Business Development gerente - Syringes | Gerresheimer | Outros | não informado | 2026-11-28 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-commercial-business-development-manager-syringes-gerresheimer-1138246) |
-| Remoto | US Only | Senior Research Director, Customer Success | Sênior Research Director, Customer Success | NielsenIQ | Biotecnologia | não informado | 2026-11-28 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-research-director-customer-success-nielseniq-1138245) |
-| Remoto | UK Only | Senior Solution Engineer | Sênior Solution engenheiro | Snowflake | Ciência da Computação | não informado | 2026-11-28 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-snowflake-1138244) |
-| Remoto | Europe | Commercial Counsel - Germany | Commercial Counsel - Germany | ElevenLabs | Outros | não informado | 2026-11-28 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-commercial-counsel-germany-elevenlabs-1138243) |
-| Remoto | US Only | Talent Operations Specialist | Especialista em operações de talentos | TRM Labs | Outros | não informado | 2026-11-28 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-talent-operations-specialist-trm-labs-1138242) |
-| Remoto | US Only | Senior Product Manager, Custody | Sênior Product gerente, Custody | Paxos | Outros | US$ 216.000-247.650 | 2026-11-28 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-product-manager-custody-paxos-1138241) |
-| Remoto | US Only | Logistics Analyst | Analista de logística | Vultr | Outros | não informado | 2026-11-28 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-logistics-analyst-vultr-1138240) |
-| Remoto | US Only | Senior Software Engineer, Cloud Networking | Sênior engenheiro de software, Cloud Networking | Vultr | Ciência da Computação | não informado | 2026-11-28 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239) |
-| Remoto | Latin America | Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate - Brazil/Remote | Sênior Full-stack engenheiro (React/Node) (Backend-Focused) - Real Estate - Brazil/Remote | Truelogic Software | Ciência da Computação | não informado | 2026-11-28 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238) |
-| Remoto | Latin America | Senior Data Engineer - Real Estate | Sênior Data engenheiro - Real Estate | Truelogic Software | Ciência da Computação | não informado | 2026-11-28 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-truelogic-software-1138237) |
-| Remoto | Latin America | Senior Data Engineer - Real Estate - Brazil | Sênior Data engenheiro - Real Estate - Brazil | Truelogic Software | Ciência da Computação | não informado | 2026-11-28 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-brazil-truelogic-software-1138236) |
-| Remoto | US Only | Lead Product Manager, Financial Institutions | Líder Product gerente, Financial Institutions | TRM Labs | Outros | não informado | 2026-11-28 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-lead-product-manager-financial-institutions-trm-labs-1138235) |
-| Remoto | Canada Only | Senior Product Manager, Offers & Loyalty Partnerships | Sênior Product gerente, Offers & Loyalty Partnerships | Hopper | Outros | US$ 299.000-380.000 | 2026-11-28 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-product-manager-offers-loyalty-partnerships-hopper-1138234) |
-| Remoto | US Only | Threat Intelligence Analyst, Crypto (Transnational Crime Organizations) | Threat Intelligence analista, Crypto (Transnational Crime Organizations) | TRM Labs | Outros | US$ 85.770-168.333 | 2026-11-28 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-crypto-transnational-crime-organizations-trm-labs-1138233) |
 | Portugal | Lisboa | Mid-Level Microsoft BI Developer | Mid-Level Microsoft BI desenvolvedor | ITDS Portugal | Ciência da Computação | não informado | 27/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519729/mid-level-microsoft-bi-developer) |
+| Portugal | Lisboa | Expert Power BI Data Scientist | Expert Power BI Data cientista | ITDS Portugal | Ciência da Computação | não informado | 27/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518264/expert-power-bi-data-scientist) |
 | Portugal | Lisboa | Network Security Engineer | Engenheiro de segurança de redes | Neotalent Conclusion | Ciência da Computação | não informado | 27/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519479/network-security-engineer) |
-| Espanha | Madri | Especialista Senior en GitLab Enterprise ** Madrid | Especialista Senior en GitLab Enterprise ** Madrid | Grupo Digital | Biotecnologia | não informado | 2026-11-27 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/especialista-senior-gitlab-enterprise-madrid/70838) |
+| Espanha | Madri | Especialista Senior en GitLab Enterprise Madrid | Especialista Senior en GitLab Enterprise Madrid | Grupo Digital | Biotecnologia | não informado | 2026-11-27 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/especialista-senior-gitlab-enterprise-madrid/70838) |
 | Espanha | Cataluña | Salesforce Developer - Apex & LWC / Remoto | Salesforce desenvolvedor - Apex & LWC / Remoto | Grupo Digital | Ciência da Computação | não informado | 2026-11-27 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/salesforce-developer-apex-lwc-remoto/70836) |
 | Espanha | Cataluña | Salesforce Developer - Apex & LWC (Híbrido) | Salesforce desenvolvedor - Apex & LWC (Híbrido) | Grupo Digital | Ciência da Computação | não informado | 2026-11-27 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/salesforce-developer-apex-lwc-hibrido/70839) |
+| Espanha | Andalucía | Data Architect (AWS & Databricks) - Málaga / Híbrido | Data arquiteto (AWS & Databricks) - Málaga / Híbrido | Grupo Digital | Ciência da Computação | não informado | 2026-11-27 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/data-architect-aws-databricks-malaga-hibrido/70837) |
 | Suécia | Arboga | Mjukvaruutvecklare Aircraft Simulation | Desenvolvedor de software Aircraft Simulation | SAAB Aktiebolag | Ciência da Computação | não informado | 2026-11-27 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31785522) |
 | Suécia | LUND | Data Engineer | Engenheiro de dados | Truxco Energy AB | Ciência da Computação | não informado | 2026-11-27 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31786610) |
 | Suécia | Gotemburgo | DevOps Engineer | Engenheiro de DevOps | Alten Sverige Aktiebolag | Ciência da Computação | não informado | 2026-11-27 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31788858) |
 | Suécia | Upsália | Forskningsspecialist | Forskningsspecialist | Sveriges Lantbruksuniversitet | Interseção | não informado | 2026-11-27 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31788019) |
 | Suécia | Malmö | R&D Test Engineer - Materials & Surfaces | R&D Test engenheiro - Materials & Surfaces | Friday Väst AB | Interseção | não informado | 2026-11-27 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31788511) |
-| Remoto | UK Only | Data Scientist, Enterprise Analytics | Data cientista, Enterprise Analytics | GitLab | Ciência da Computação | não informado | 2026-11-27 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-data-scientist-enterprise-analytics-gitlab-1138232) |
-| Remoto | Remoto | Senior Data Engineer | Sênior Data engenheiro | Lemon.io | Ciência da Computação | US$ 50.000-140.000 | 2026-11-27 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229) |
-| Remoto | US Only | Demo Specialist I | Demo especialista I | HighLevel | Outros | não informado | 2026-11-27 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-demo-specialist-i-highlevel-1138228) |
-| Remoto | US Only | Account Manager II | Account gerente II | HighLevel | Outros | não informado | 2026-11-27 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-account-manager-ii-highlevel-1138227) |
-| Remoto | Canada Only | Area Sales Representative | Area Sales Representative | Intuitive | Outros | não informado | 2026-11-27 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-area-sales-representative-intuitive-1138226) |
-| Remoto | US Only | Strategic Account Manager - Louisiana and Mississippi | Strategic Account gerente - Louisiana and Mississippi | AbbVie | Outros | US$ 80.000-140.000 | 2026-11-27 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-strategic-account-manager-louisiana-and-mississippi-abbvie-1138225) |
-| Remoto | US Only | Diagnostic Specialist - Appalachia | Diagnostic especialista - Appalachia | EVERSANA | Biotecnologia | US$ 170.000-190.000 | 2026-11-27 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-diagnostic-specialist-appalachia-eversana-1138224) |
-| Remoto | UK Only | Social Systems Lead Auditor - North UK | Social Systems líder Auditor - North UK | SGS | Outros | não informado | 2026-11-27 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-social-systems-lead-auditor-north-uk-sgs-1138223) |
-| Remoto | UK Only | Senior Marketing Manager | Sênior Marketing gerente | Sibylline Ltd | Outros | não informado | 2026-11-27 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-marketing-manager-sibylline-ltd-1138222) |
-| Remoto | US Only | Director, Sales - Retail Merchandising Analytics | Director, Sales - Retail Merchandising Analytics | NielsenIQ | Outros | US$ 117.500-130.000 | 2026-11-27 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-director-sales-retail-merchandising-analytics-nielseniq-1138221) |
-| Remoto | US Only | Client Manager, Retail Collaboration | Client gerente, Retail Collaboration | NielsenIQ | Outros | US$ 83.700-95.000 | 2026-11-27 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-client-manager-retail-collaboration-nielseniq-1138220) |
-| Remoto | UK Only | Senior Microsoft Dynamics 365 Consultant | Senior Microsoft Dynamics 365 Consultor | Version 1 | Outros | não informado | 2026-11-27 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-microsoft-dynamics-365-consultant-version-1-1138219) |
-| Remoto | US Only | Account Manager, Financial Services Team | Account gerente, Financial Services Team | NielsenIQ | Outros | US$ 83.700-85.000 | 2026-11-27 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-account-manager-financial-services-team-nielseniq-1138218) |
-| Remoto | US Only | Bilingual Spanish Customer Support Specialist | Bilingual Spanish Customer Support especialista | Experian | Outros | não informado | 2026-11-27 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-bilingual-spanish-customer-support-specialist-experian-1138217) |
-| Remoto | Canada Only | Bilingual French Support Representative - Streaming Services | Bilingual French Support Representative - Streaming Services | Sutherland | Outros | não informado | 2026-11-27 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-bilingual-french-support-representative-streaming-services-sutherland-1138215) |
-| Remoto | US Only | Subsidiary General Ledger Accountant | Subsidiary General Ledger Accountant | Vultr | Outros | não informado | 2026-11-27 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-subsidiary-general-ledger-accountant-vultr-1138214) |
-| Remoto | Canada Only | Founding Engineer | Founding engenheiro | 3Y Health | Ciência da Computação | US$ 150.000-200.000 | 2026-11-27 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-founding-engineer-3y-health-1138213) |
-| Remoto | Canada Only | Senior Software Engineer | Engenheiro de software sênior | 3Y Health | Ciência da Computação | US$ 150.000-200.000 | 2026-11-27 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-3y-health-1138212) |
-| Remoto | Asia | Software Engineer - Backend | Engenheiro de software - Backend | Sardine | Ciência da Computação | US$ 3.000.000-5.000.000 | 2026-11-27 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-software-engineer-backend-sardine-1138211) |
-| Remoto | US Only | Manager, DC Commercial Diligence | Gerente, DC Commercial Diligence | Vultr | Outros | não informado | 2026-11-27 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-manager-dc-commercial-diligence-vultr-1138210) |
-| Remoto | US Only | Senior Forward Deployed Engineer (United States) | Sênior Forward Deployed engenheiro (United States) | Coder Technologies Inc. | Ciência da Computação | US$ 160.000-246.000 | 2026-11-27 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-united-states-coder-technologies-inc-1138209) |
-| Remoto | US Only | Associate, External Resource Management | Associate, External Resource Management | Snowflake | Outros | US$ 75.000-98.700 | 2026-11-27 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-associate-external-resource-management-snowflake-1138208) |
-| Remoto | US Only | Senior Account Executive (US West) | Sênior Account Executive (US West) | Coder Technologies Inc. | Outros | US$ 123.000-167.000 | 2026-11-27 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-account-executive-us-west-coder-technologies-inc-1138207) |
-| Remoto | US Only | VP of Brand and Communications | VP of Brand and Communications | Oscilar | Outros | US$ 293.500-329.600 | 2026-11-27 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-vp-of-brand-and-communications-oscilar-1138205) |
-| Remoto | Toronto | Senior Software Developer | Desenvolvedor de software sênior | Loopio Inc. | Ciência da Computação | US$ 125.300-167.000 | 2026-11-27 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202) |
 | Portugal | Lisboa | DevOps/Platform Engineer | DevOps/Platform engenheiro | Neotalent Conclusion | Ciência da Computação | não informado | 26/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519410/devops-platform-engineer) |
-| Suécia | Linköping | Mjukvaruutvecklare inom inbyggda system | Desenvolvedor de software inom inbyggda system | Sigma Technology Embedded Solutions AB | Ciência da Computação | não informado | 2026-11-26 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31780025) |
+| Suécia | Linköping | Mjukvaruutvecklare inom inbyggda system | Desenvolvedor de software inom inbyggda system | Sigma Technology Embedded Solutions AB | Interseção | não informado | 2026-11-26 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31780025) |
 | Suécia | Linköping | Junior DevOps Engineer/Linköping | Júnior DevOps engenheiro/Linköping | NXT Interim AB | Ciência da Computação | não informado | 2026-11-26 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31782152) |
 | Suécia | Umeå | Staff scientist inom tillämpning av in vitro- och in vivo-modeller | Staff cientista inom tillämpning av in vitro- och in vivo-modeller | Umeå Universitet | Biotecnologia | não informado | 2026-11-26 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31779841) |
-| Suécia | Estocolmo | Hardware Quality Assurance Engineer | Hardware Quality Assurance engenheiro | MultiMind Holding AB | Interseção | não informado | 2026-11-26 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31783731) |
-| Suécia | Lund | Projektassistent tidsbegränsad 100 % | Projektassistent tidsbegränsad 100 % | Lunds Universitet | Biotecnologia | não informado | 2026-11-26 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31780297) |
-| Remoto | Europe | Partner Sales Manager - EMEA Central (Eastern Europe) | Partner Sales gerente - EMEA Central (Eastern Europe) | Snowflake | Outros | não informado | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-partner-sales-manager-emea-central-eastern-europe-snowflake-1138198) |
-| Remoto | US Only | District Manager, Majors Financial Services | District gerente, Majors Financial Services | Snowflake | Outros | US$ 190.000-249.375 | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-district-manager-majors-financial-services-snowflake-1138196) |
-| Remoto | Europe | MSP Account Executive - DACH | MSP Account Executive - DACH | Rubrik Job Board | Outros | não informado | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-msp-account-executive-dach-rubrik-job-board-1138195) |
-| Remoto | Asia | Account Executive, Japan | Account Executive, Japan | Socket | Outros | não informado | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-account-executive-japan-socket-1138193) |
-| Remoto | US Only | Director, Demand Generation | Director, Demand Generation | ClickUp | Outros | US$ 235.000-302.000 | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-director-demand-generation-clickup-1138192) |
-| Remoto | US Only | Senior Service Delivery Manager | Sênior Service Delivery gerente | Vultr | Outros | US$ 150.000-160.000 | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-service-delivery-manager-vultr-1138191) |
-| Remoto | US Only | Service Delivery Manager | Service Delivery gerente | Vultr | Outros | US$ 135.000-150.000 | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-service-delivery-manager-vultr-1138190) |
-| Remoto | US Only | Customer Success Manager | Gerente de sucesso do cliente | Outmarket AI | Outros | não informado | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-customer-success-manager-outmarket-ai-1138189) |
-| Remoto | US Only | Support Operations Lead | Support Operations líder | Zip | Outros | não informado | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-support-operations-lead-zip-1138188) |
-| Remoto | Europe | Senior Frontend Engineer | Sênior Frontend engenheiro | LastPass | Ciência da Computação | não informado | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-lastpass-1138187) |
-| Remoto | US Only | Customer Service Representative | Customer Service Representative | Vultr | Outros | não informado | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-customer-service-representative-vultr-1138186) |
-| Remoto | US Only | Content Engineer, Developer Documentation | Content engenheiro, desenvolvedor Documentation | LiveKit | Ciência da Computação | US$ 170.000-230.000 | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-content-engineer-developer-documentation-livekit-1138185) |
-| Remoto | Europe | Enterprise Sales Engineer - Germany | Enterprise Sales engenheiro - Germany | Datadog | Ciência da Computação | não informado | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-germany-datadog-1138184) |
-| Remoto | US Only | Staff Compliance Engineer | Staff Compliance engenheiro | LiveKit | Ciência da Computação | US$ 230.000-275.000 | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-staff-compliance-engineer-livekit-1138183) |
-| Remoto | US Only | Sr Dynamics 365 App Developer (remote) | Sr Dynamics 365 App desenvolvedor (remote) | Protective Life | Ciência da Computação | US$ 84.000-125.000 | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-sr-dynamics-365-app-developer-remote-protective-life-1138182) |
-| Remoto | US Only | Senior Energy Markets Analyst, PJM | Sênior Energy Markets analista, PJM | Voltus | Outros | US$ 98.000-120.000 | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-energy-markets-analyst-pjm-voltus-1138181) |
-| Remoto | US Only | Sales Engineer | Sales engenheiro | Ethena | Ciência da Computação | US$ 125.000-150.000 | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-sales-engineer-ethena-1138178) |
-| Remoto | US Only | Senior Director, Client Service (FIT) | Sênior Director, Client Service (FIT) | Bounteous | Outros | não informado | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-director-client-service-fit-bounteous-1138177) |
-| Remoto | UK Only | Android Developer | Desenvolvedor Android | Airalo | Ciência da Computação | US$ 74.800-112.200 | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-android-developer-airalo-1138176) |
-| Remoto | US Only | Senior Accountant | Sênior Accountant | Ethena | Outros | US$ 115.000-135.000 | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-accountant-ethena-1138175) |
-| Remoto | US Only | Senior Engineering Manager - Agentic Products | Sênior Engineering gerente - Agentic Products | Spotify | Ciência da Computação | não informado | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-agentic-products-spotify-1138174) |
-| Remoto | Canada Only | Director of Software Engineering | Director of Software Engineering | Warner Music Group | Ciência da Computação | não informado | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-director-of-software-engineering-warner-music-group-1138173) |
-| Remoto | US Only | Partner Solution Architect, Partner Center of Excellence | Partner Solution arquiteto, Partner Center of Excellence | agiloft | Interseção | não informado | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-partner-solution-architect-partner-center-of-excellence-agiloft-1138172) |
-| Remoto | US Only | Head of Professional Services, NICE | Head of Professional Services, NICE | TTEC Digital | Outros | não informado | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-head-of-professional-services-nice-ttec-digital-1138171) |
-| Remoto | US Only | Developer Advocate - Network APIs | Desenvolvedor Advocate - Network APIs | aduna | Ciência da Computação | não informado | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-developer-advocate-network-apis-aduna-1138170) |
-| Remoto | US Only | Enterprise Account Executive - Western US | Enterprise Account Executive - Western US | agiloft | Outros | não informado | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-western-us-agiloft-1138169) |
-| Remoto | UK Only | Sales Director - Quality | Sales Director - Quality | Veeva Systems | Biotecnologia | não informado | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-sales-director-quality-veeva-systems-1138168) |
-| Remoto | US Only | Partner Director, Federal | Partner Director, Federal | Netomi | Outros | não informado | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-partner-director-federal-netomi-1138167) |
-| Remoto | US Only | Enterprise Account Executive - New York | Enterprise Account Executive - New York | zimperium | Outros | não informado | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-new-york-zimperium-1138166) |
-| Remoto | US Only | Paid Media Manager (Remote) | Paid Media gerente (Remote) | Silverback Strategies | Outros | US$ 80.000-90.000 | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-paid-media-manager-remote-silverback-strategies-1138165) |
-| Remoto | US Only | Account Executive - Chicago | Account Executive - Chicago | Saviynt | Outros | não informado | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-account-executive-chicago-saviynt-1138164) |
-| Remoto | US Only | Brazilian Subject Matter Expert in Games, Puzzles & Play | Brazilian Subject Matter Expert in Games, Puzzles & Play | Welo Data | Outros | não informado | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-brazilian-subject-matter-expert-in-games-puzzles-play-welo-data-1138162) |
-| Remoto | US Only | Sales Engineer, US East | Sales engenheiro, US East | Secure Code Warrior | Ciência da Computação | não informado | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-sales-engineer-us-east-secure-code-warrior-1138160) |
-| Remoto | US Only | Consultant - People Science | Consultor - People Science | Veeva Systems | Outros | não informado | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-consultant-people-science-veeva-systems-1138158) |
-| Remoto | US Only | Strategic Account Executive - NYC | Strategic Account Executive - NYC | Saviynt | Outros | US$ 180.000-200.000 | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-strategic-account-executive-nyc-saviynt-1138157) |
-| Remoto | US Only | Client Account Executive | Client Account Executive | Jobgether | Outros | não informado | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-client-account-executive-jobgether-1138156) |
-| Remoto | US Only | Product Marketing Manager - Ostro | Product Marketing gerente - Ostro | Veeva Systems | Outros | não informado | 2026-11-26 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-product-marketing-manager-ostro-veeva-systems-1138153) |
+| Suécia | Lund | Projektassistent tidsbegränsad 100 % | Projektassistent tidsbegränsad 100 % | Lunds Universitet | Outros | não informado | 2026-11-26 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31780297) |
 | Portugal | Lisboa | Frontend Developer - React | Frontend desenvolvedor - React | YellowIpe | Ciência da Computação | não informado | 25/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519384/frontend-developer-react) |
 | Portugal | Lisboa | Frontend Developer | Desenvolvedor frontend | YellowIpe | Ciência da Computação | não informado | 25/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519277/senior-frontend-developer) |
 | Portugal | Lisboa | Frontend Developer (Angular) | Desenvolvedor frontend | HOT | Ciência da Computação | não informado | 25/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518928/frontend-developer-angular) |
 | Portugal | Lisboa | SRE Engineer | SRE engenheiro | Neotalent Conclusion | Ciência da Computação | não informado | 25/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519535/sre-engineer) |
-| Espanha | Comunidad Valenciana | Desarrolladores/as Java, Angular, Oracle (Híbrido) | Desenvolvedores/as Java, Angular, Oracle (Híbrido) | Grupo Digital | Ciência da Computação | não informado | 2026-11-25 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/desarrolladores-as-java-angular-oracle-hibrido/70833) |
+| Espanha | Comunidad Valenciana | Desarrolladores/as Java, Angular, Oracle (Híbrido) | Desenvolvedores/as Java, Angular, Oracle (Híbrido) | Grupo Digital | Outros | não informado | 2026-11-25 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/desarrolladores-as-java-angular-oracle-hibrido/70833) |
 | Espanha | Andalucía | Security & Trust Architect - Málaga / Híbrido | Security & Trust arquiteto - Málaga / Híbrido | Grupo Digital | Ciência da Computação | não informado | 2026-11-25 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/security-trust-architect-malaga-hibrido/70827) |
 | Espanha | Madri | Técnico/a Nómina y SS (Peoplenet) Híbrido | Técnico/a Nómina y SS (Peoplenet) Híbrido | Grupo Digital | Outros | não informado | 2026-11-25 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/tecnico-nomina-ss-peoplenet-hibrido/70828) |
-| Suécia | Umeå | Utvecklare inom mjukvara till Umeå! | Utvecklare inom mjukvara till Umeå! | Academic Work Sweden AB | Ciência da Computação | não informado | 2026-11-25 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31778688) |
+| Portugal | Lisboa | Fullstack Angular/Java Developer | Fullstack Angular/Java desenvolvedor | Dellent | Ciência da Computação | não informado | 25/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518851/fullstack-angular-java-developer) |
+| Suécia | Gotemburgo | Senior Embedded Mjukvaruutvecklare C/C++ | Senior Embedded Desenvolvedor de software C/C++ | Capgemini Engineering Sverige AB | Ciência da Computação | não informado | 2026-11-25 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31776141) |
 | Suécia | Upsália | Forskare med inriktning mot det florala mikrobiomets roll | Forskare med inriktning mot det florala mikrobiomets roll | Sveriges Lantbruksuniversitet | Biotecnologia | não informado | 2026-11-25 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31778919) |
 | Suécia | Lysekil | Miljöanalysspecialist till SLU Aqua, Lysekil | Miljöanalysspecialist till SLU Aqua, Lysekil | Sveriges Lantbruksuniversitet | Interseção | não informado | 2026-11-25 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31777909) |
 | Suécia | Linköping | Semestervikariat BMA/biolog, laboratoriemedicin | Semestervikariat BMA/biolog, laboratoriemedicin | REGION ÖSTERGÖTLAND | Biotecnologia | não informado | 2026-11-25 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31778667) |
 | Suécia | Upsália | Laboratorieingenjör | Engenheiro de laboratório | Sveriges Lantbruksuniversitet | Biotecnologia | não informado | 2026-11-25 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31776976) |
 | Suécia | Upsália | Laboratory Engineer | Laboratory engenheiro | Sveriges Lantbruksuniversitet | Interseção | não informado | 2026-11-25 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31776987) |
-| Remoto | UK Only | Commercial Manager - Europe | Commercial gerente - Europe | Lyra Health | Outros | US$ 51.000-70.000 | 2026-11-25 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-commercial-manager-europe-lyra-health-1138149) |
-| Remoto | US Only | SEO - Manager | SEO - gerente | Bounteous | Outros | não informado | 2026-11-25 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-seo-manager-bounteous-1138148) |
-| Remoto | US Only | Manager, Account Managment | Gerente, Account Managment | agiloft | Outros | não informado | 2026-11-25 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-manager-account-managment-agiloft-1138147) |
-| Remoto | US Only | Creative Director | Creative Director | Luxury Presence | Outros | US$ 185.000-215.000 | 2026-11-25 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-creative-director-luxury-presence-1138146) |
-| Remoto | US Only | Account Executive | Account Executive | IDMWORKS | Outros | não informado | 2026-11-25 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-account-executive-idmworks-1138145) |
-| Remoto | US Only | Lifecycle Marketing Manager | Lifecycle Marketing gerente | Lifeforce | Outros | US$ 85.000-135.000 | 2026-11-25 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-lifecycle-marketing-manager-lifeforce-1138144) |
-| Remoto | US Only | Director of Sales, North America | Director of Sales, North America | Insider One | Outros | não informado | 2026-11-25 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-director-of-sales-north-america-insider-one-1138143) |
-| Remoto | Canada Only | Regional Sales Manager (Automotive Software Sales) | Regional Sales gerente (Automotive Software Sales) | Keyloop | Ciência da Computação | não informado | 2026-11-25 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-regional-sales-manager-automotive-software-sales-keyloop-1138142) |
-| Remoto | US Only | Enterprise Sales Executive | Enterprise Sales Executive | Loadsmart | Outros | US$ 127.000-150.000 | 2026-11-25 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-enterprise-sales-executive-loadsmart-1138141) |
-| Remoto | UK Only | English to Belarusian Review Lead for UI, Marketing & Product Content | English to Belarusian Review líder for UI, Marketing & Product Content | Welo Data | Outros | não informado | 2026-11-25 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-english-to-belarusian-review-lead-for-ui-marketing-product-content-welo-data-1138140) |
 | Espanha | Madri | Senior IBM FileNet Technical Consultant / SME | Senior IBM FileNet Technical Consultor / SME | Grupo Digital | Outros | não informado | 2026-11-24 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/senior-ibm-filenet-technical-consultant-sme/70824) |
+| Suécia | Linköping | Mjukvaruutvecklare till autonoma farkoster | Desenvolvedor de software till autonoma farkoster | SAAB Aktiebolag | Ciência da Computação | não informado | 2026-11-24 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31773739) |
 | Suécia | Estocolmo | Data Engineer | Engenheiro de dados | NORLA AB | Ciência da Computação | não informado | 2026-11-24 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31771348) |
 | Suécia | Lysekil | Två miljöanalysassistenter med mycket fälttjänstgöring, SLU Aqua Lysekil | Två miljöanalysassistenter med mycket fälttjänstgöring, SLU Aqua Lysekil | Sveriges Lantbruksuniversitet | Interseção | não informado | 2026-11-24 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31770789) |
 | Suécia | Upsália | Laboratorieingenjörer till Quality Control Mikrobiologi | Engenheiros de laboratório till Quality Control Mikrobiologi | Fresenius Kabi AB | Biotecnologia | não informado | 2026-11-24 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31773067) |
 | Suécia | Härnösand | Företagsläkare till Regionhälsan, Sundsvall | Företagsläkare till Regionhälsan, Sundsvall | REGION VÄSTERNORRLAND | Biotecnologia | não informado | 2026-11-24 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31773960) |
 | Portugal | Lisboa | Mid-Level Java/GCP Technical Lead | Mid-Level Java/GCP Technical líder | ITDS Portugal | Outros | não informado | 23/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518610/tech-lead-business-system-owner) |
 | Portugal | não informado | Tech Lead Frontend | Tech líder Frontend | Neotalent Conclusion | Ciência da Computação | não informado | 23/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519371/tech-lead-frontend) |
+| Suécia | Halmstad | Fullstack utvecklare | Fullstack utvecklare | Våning 18 AB | Ciência da Computação | não informado | 2026-11-23 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31765637) |
 | Suécia | Gotemburgo | Embedded utvecklare inom VHDL/FGPA | Embedded utvecklare inom VHDL/FGPA | Friday Väst AB | Ciência da Computação | não informado | 2026-11-23 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31767387) |
 | Suécia | Jönköping | Mjukvaruutvecklare C# | Desenvolvedor de software C# | Procruitment AB | Ciência da Computação | não informado | 2026-11-23 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31766492) |
-| Suécia | MALMÖ | Laboratorietekniker - Kvalitetskontroll (QC) Kimrök Kemiindustrin | Laboratorietekniker - Kvalitetskontroll (QC) Kimrök Kemiindustrin | Norcarb Engineered Carbons AB | Biotecnologia | não informado | 2026-11-23 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31766662) |
-| Suécia | Gotemburgo | Researcher in Bioinformatics | Pesquisador in Bioinformatics | Göteborgs Universitet | Biotecnologia | não informado | 2026-11-23 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31768357) |
+| Suécia | Gotemburgo | Researcher in Bioinformatics | Pesquisador in Bioinformatics | Göteborgs Universitet | Outros | não informado | 2026-11-23 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31768357) |
+| Portugal | Lisboa | Java Developer | Desenvolvedor Java | Olisipo | Ciência da Computação | não informado | 22/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518971/java-developer) |
 | Portugal | Lisboa | Software Engineer (Java) | Engenheiro de software | Devoteam | Ciência da Computação | não informado | 22/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518875/software-engineer-java) |
 | Portugal | não informado | AWS Cloud Engineer | AWS Cloud engenheiro | Neotalent Conclusion | Ciência da Computação | não informado | 22/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519282/aws-cloud-engineer) |
-| Suécia | GÖTEBORG | Forensisk tekniker - vapen till Nationellt Forensiskt Centrum | Forensisk tekniker - vapen till Nationellt Forensiskt Centrum | Polismyndigheten | Outros | não informado | 2026-11-21 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31762589) |
-| Suécia | Linköping | Junior utvecklare inom Embedded C/C++ | Júnior utvecklare inom Embedded C/C++ | AFRY AB | Ciência da Computação | não informado | 2026-11-20 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31758705) |
+| Portugal | Lisboa | Java Backend Engineer | Java Backend engenheiro | Neotalent Conclusion | Ciência da Computação | não informado | 22/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519600/java-backend-engineer) |
 | Suécia | Arboga | Senior mjukvaruutvecklare | Senior Desenvolvedor de software | SAAB Aktiebolag | Ciência da Computação | não informado | 2026-11-20 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31756053) |
 | Suécia | Estocolmo | Data Engineer | Engenheiro de dados | Cognizant Technology Solutions Sweden AB | Ciência da Computação | não informado | 2026-11-20 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31736619) |
-| Suécia | Upsália | Biolog med inriktning marina däggdjur - vikariat | Biolog med inriktning marina däggdjur - vikariat | Statens Veterinärmedicinska Anstalt | Biotecnologia | não informado | 2026-11-20 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31756958) |
 | Suécia | Sundsvall | Vi söker naturvärdesinventerare och entreprenörer till SCA Skog och Skötsel | Vi söker naturvärdesinventerare och entreprenörer till SCA Skog och Skötsel | SCA Forest Products Aktiebolag | Biotecnologia | não informado | 2026-11-20 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31758434) |
-| Suécia | Upsália | Laboratorietekniker Uppsala | Laboratorietekniker Uppsala | Jurek Recruitment & Consulting AB | Biotecnologia | não informado | 2026-11-20 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31760392) |
-| Portugal | Lisboa | Site Reliability Engineer (SRE) | Engenheiro de confiabilidade de sistemas | KWAN | Ciência da Computação | não informado | 19/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519417/site-reliability-engineer-sre) |
-| Portugal | Lisboa | Site Reliability Engineer | Engenheiro de confiabilidade de sistemas | KWAN | Ciência da Computação | não informado | 19/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518546/site-reliability-engineer) |
-| Portugal | Lisboa | Database Platform Engineer | Database Platform engenheiro | Sonae MC | Ciência da Computação | não informado | 19/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519186/database-platform-engineer) |
-| Portugal | Lisboa | Data Platform Engineer | Engenheiro de plataformas de dados | KCS IT | Ciência da Computação | não informado | 19/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518916/data-platform-engineer) |
 | Portugal | Lisboa | Platform Engineer | Engenheiro de plataformas | Sonae MC | Ciência da Computação | não informado | 19/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518779/platform-engineer) |
 | Portugal | Lisboa | Senior Platform Engineer | Sênior Platform engenheiro | Fyld | Ciência da Computação | não informado | 19/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519436/senior-platform-engineer) |
-| Portugal | Lisboa | Cloud e Data Platform Engineer | Cloud e Data Platform engenheiro | KCS IT | Ciência da Computação | não informado | 19/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519734/cloud-e-data-platform-engineer) |
 | Portugal | Porto | Android Developer | Desenvolvedor Android | Ebankit - Omnichannel Innovation | Ciência da Computação | não informado | 19/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519250/android-developer) |
 | Espanha | Madri | Solution Architect - Security & IAM / Remoto | Solution arquiteto - Security & IAM / Remoto | Grupo Digital | Ciência da Computação | não informado | 2026-11-19 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/solution-architect-security-iam-remoto/70820) |
 | Suécia | FINSPÅNG | Metallograf till Gränges | Metallograf till Gränges | DC Talents AB | Biotecnologia | não informado | 2026-11-19 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31754426) |
 | Espanha | Madri | DevOps Automation Engineer (Ansible) / remoto España | DevOps Automation engenheiro (Ansible) / remoto España | Grupo Digital | Ciência da Computação | não informado | 2026-11-18 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/devops-automation-engineer-ansible-remoto-espana/70819) |
 | Espanha | Madri | Consultor/a SAP SuccessFactors Learning (LMS) / Remoto | Consultor/a SAP SuccessFactors Learning (LMS) / Remoto | Grupo Digital | Outros | não informado | 2026-11-18 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/consultor-sap-successfactors-learning-lms-remoto/70818) |
-| Suécia | LUND | Bioinformatician with experience in eDNA and AI | Bioinformatician with experience in eDNA and AI | Microdentify Sweden AB | Interseção | não informado | 2026-11-18 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31747436) |
+| Suécia | LUND | Bioinformatician with experience in eDNA and AI | Bioinformatician with experience in eDNA and AI | Microdentify Sweden AB | Outros | não informado | 2026-11-18 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31747436) |
 | Suécia | Estocolmo | Företagsläkare - konsultuppdrag i hela Sverige | Företagsläkare - konsultuppdrag i hela Sverige | Medcura AB | Outros | não informado | 2026-11-18 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31750187) |
 | Portugal | Lisboa | SAP SD Consultant - Master Data & EDI | SAP SD Consultor - Master Data & EDI | YellowIpe | Ciência da Computação | não informado | 17/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519385/sap-sd-consultant-master-data-edi) |
 | Portugal | Lisboa | Backend Developer - .NET / Azure | Backend desenvolvedor - .NET / Azure | YellowIpe | Ciência da Computação | não informado | 17/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519342/backend-developer-net-azure) |
@@ -881,89 +978,63 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Portugal | Lisboa | Senior Java Backend Developer | Sênior Java Backend desenvolvedor | IT House - Global Business Solutions | Ciência da Computação | não informado | 17/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518879/senior-java-backend-developer) |
 | Portugal | Lisboa | Python Backend Engineer | Python Backend engenheiro | Neotalent Conclusion | Ciência da Computação | não informado | 17/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518231/python-backend-engineer) |
 | Portugal | Lisboa | Senior Backend Software Engineer | Sênior Backend engenheiro de software | HOT | Ciência da Computação | não informado | 17/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/517881/senior-backend-software-engineer) |
-| Portugal | Lisboa | Programador Mobile Flutter | Programador Mobile Flutter | B-Simple | Ciência da Computação | não informado | 17/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519744/programador-a-mobile-flutter) |
 | Espanha | Madri | Desarrollador/a WMB (WebSphere Message Broker) (Remoto) | Desenvolvedor/a WMB (WebSphere Message Broker) (Remoto) | Grupo Digital | Outros | não informado | 2026-11-17 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/desarrollador-wmb-websphere-message-broker-remoto/70813) |
 | Suécia | Karlskrona | Erfaren utvecklare till Softhouse | Erfaren utvecklare till Softhouse | Softhouse Nordic AB | Ciência da Computação | não informado | 2026-11-17 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31739333) |
 | Suécia | Estocolmo | Data Engineer | Engenheiro de dados | Charlie AB | Ciência da Computação | não informado | 2026-11-17 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31740564) |
-| Suécia | Malmö | Data Engineer | Engenheiro de dados | Sigma Industry Evolution AB | Ciência da Computação | não informado | 2026-11-17 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31741630) |
-| Suécia | Malmö | Data Engineer | Engenheiro de dados | IKEA IT Aktiebolag | Ciência da Computação | não informado | 2026-11-17 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31740446) |
 | Espanha | Madri | Analista Programador PHP / PHPRunner España | Analista Programador PHP / PHPRunner España | Grupo Digital | Outros | não informado | 2026-11-16 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/analista-programador-php-phprunner-espana/70811) |
 | Espanha | Madri | Consultor/a SAP SuccessFactors (ECP) Temporal | Consultor/a SAP SuccessFactors (ECP) Temporal | Grupo Digital | Outros | não informado | 2026-11-16 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/consultor-sap-successfactors-ecp-temporal/70810) |
 | Espanha | País Vasco | Técnico de Sistemas - Especialista en Microsoft | Técnico de Sistemas - Especialista en Microsoft | S&M Services | Outros | não informado | 2026-11-16 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/tecnico-sistemas-especialista-microsoft/70809) |
 | Suécia | Linköping | Utvecklare inom Embedded C/C++ | Utvecklare inom Embedded C/C++ | AFRY AB | Ciência da Computação | não informado | 2026-11-16 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31733418) |
 | Suécia | Estocolmo | IT-specialist DevOps | IT-especialista DevOps | Svenska Kraftnät | Ciência da Computação | não informado | 2026-11-16 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31737350) |
-| Suécia | Karlskrona (KARLS) | Laboratory Engineer | Laboratory engenheiro | NKT HV Cables AB | Interseção | não informado | 2026-11-16 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31736569) |
 | Portugal | Lisboa | Senior Fullstack Java & React Developer | Sênior Fullstack Java & React desenvolvedor | Dellent | Ciência da Computação | não informado | 13/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518348/senior-fullstack-java-react-developer) |
 | Espanha | Madri | Gestor Observabilidad " Eventos" Remoto España | Gestor observabilidade " Eventos" Remoto España | Grupo Digital | Outros | não informado | 2026-11-13 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/gestor-observabilidad-eventos-remoto-espana/70808) |
-| Suécia | Estocolmo | BI Utvecklare till Stockholms stad | BI Utvecklare till Stockholms stad | Stockholms kommun | Ciência da Computação | não informado | 2026-11-13 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31730003) |
-| Suécia | Linköping | Biolog/Biomedicinsk analytiker inom precisionsmedicin | Biolog/Biomedicinsk analytiker inom precisionsmedicin | REGION ÖSTERGÖTLAND | Biotecnologia | não informado | 2026-11-13 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31729695) |
 | Portugal | Lisboa | Senior Mobile Developer - React Native | Sênior Mobile desenvolvedor - React Native | YellowIpe | Ciência da Computação | não informado | 12/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518604/senior-mobile-developer-react-native) |
 | Suécia | Sundsvall | DevOps Engineer | Engenheiro de DevOps | Knightec Group Software and Cloud AB | Ciência da Computação | não informado | 2026-11-12 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31722801) |
-| Suécia | Gotemburgo | 1:e forskningsingenjör inom biofysik | 1:e forskningsingenjör inom biofysik | Göteborgs Universitet | Biotecnologia | não informado | 2026-11-12 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31723095) |
-| Suécia | Estocolmo | Avonova Hälsa söker nationell medicinsk ledningsansvarig företagsläkare | Avonova Hälsa söker nationell medicinsk ledningsansvarig företagsläkare | Avonova Hälsa AB | Biotecnologia | não informado | 2026-11-12 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31721554) |
 | Portugal | Lisboa | Data Analyst | Analista de dados | Neotalent Conclusion | Ciência da Computação | não informado | 11/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519311/data-analyst) |
 | Portugal | Lisboa | Data Engineer | Engenheiro de dados | FYRE | Ciência da Computação | não informado | 11/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519190/data-engineer) |
 | Portugal | Lisboa | Azure Data Engineer | Azure Data engenheiro | YellowIpe | Ciência da Computação | não informado | 11/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519598/azure-data-engineer) |
-| Portugal | Lisboa | AI Data Scientist | AI Data cientista | YellowIpe | Ciência da Computação | não informado | 11/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518564/ai-data-scientist) |
 | Portugal | Lisboa | Senior Data Engineer | Sênior Data engenheiro | FYRE | Ciência da Computação | não informado | 11/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518233/senior-data-engineer) |
-| Portugal | Lisboa | Data Quality Engineer | Data Quality engenheiro | YellowIpe | Interseção | não informado | 11/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518849/data-quality-engineer) |
 | Portugal | Lisboa | Big Data Hadoop Developer | Big Data Hadoop desenvolvedor | Dellent | Ciência da Computação | não informado | 11/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518792/big-data-hadoop-developer) |
 | Espanha | Madri | Ingeniero/a (SRE) / Observabilidad / Remoto España | Engenheiro/a (SRE) / Observabilidad / Remoto España | Grupo Digital | Ciência da Computação | não informado | 2026-11-11 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/ingeniero-sre-observabilidad-remoto-espana/70801) |
 | Espanha | Madri | Consultor/a Observabilidad / Dynatrace / Elastic / Remoto España | Consultor/a Observabilidad / Dynatrace / Elastic / Remoto España | Grupo Digital | Outros | não informado | 2026-11-11 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/consultor-observabilidad-dynatrace-elastic-remoto-espana/70804) |
-| Suécia | Estocolmo | Full Stack utvecklare | Full Stack utvecklare | ELKAB Studios AB | Ciência da Computação | não informado | 2026-11-11 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31715948) |
 | Suécia | Kiruna | Biolog | Biolog | AFRY AB | Biotecnologia | não informado | 2026-11-11 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31716606) |
 | Espanha | Madri | Consultor/a SAP Analytics, BW y Datasphere | Consultor/a SAP Analytics, BW y Datasphere | Grupo Digital | Ciência da Computação | não informado | 2026-11-10 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/consultor-sap-analytics-bw-datasphere/70797) |
 | Espanha | Madri | Consultor/a SAP FICA (CFM) Remoto (Horario 13:00 a 22:00 h) | Consultor/a SAP FICA (CFM) Remoto (Horario 13:00 a 22:00 h) | Grupo Digital | Outros | não informado | 2026-11-10 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/consultor-sap-fica-cfm-remoto-horario-1300-2200-h/70796) |
 | Espanha | Madri | Consultor/a SAP Ariba SLP España Remoto | Consultor/a SAP Ariba SLP España Remoto | Grupo Digital | Outros | não informado | 2026-11-10 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/consultor-sap-ariba-slp-espana-remoto/70800) |
-| Suécia | Linköping | Senior Mjukvaruutvecklare | Senior Desenvolvedor de software | Combitech Aktiebolag | Ciência da Computação | não informado | 2026-11-10 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31707665) |
 | Suécia | Bromma | Backend Utvecklare PL/SQL | Backend Utvecklare PL/SQL | Aktiebolaget Trav och Galopp | Ciência da Computação | não informado | 2026-11-09 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31706050) |
 | Suécia | Estocolmo | Data Engineer | Engenheiro de dados | Gears of Leo AB | Ciência da Computação | não informado | 2026-11-09 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31706295) |
-| Suécia | Umeå | Labchef till IVF-lab | Labchef till IVF-lab | Livio AB | Biotecnologia | não informado | 2026-11-09 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31704905) |
 | Suécia | Örebro | Mjukvaruutvecklare C/C++ | Desenvolvedor de software C/C++ | Krets Consulting Group AB | Ciência da Computação | não informado | 2026-11-06 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31698548) |
 | Suécia | Estocolmo | Senior mjukvaruutvecklare Embedded | Senior Desenvolvedor de software Embedded | AFRY AB | Ciência da Computação | não informado | 2026-11-06 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31696113) |
-| Suécia | Linköping | DevOps Engineer | Engenheiro de DevOps | Eccera Professionals AB | Ciência da Computação | não informado | 2026-11-06 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31694874) |
 | Portugal | Lisboa | Security Expert | Security Expert | YellowIpe | Ciência da Computação | não informado | 05/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518593/security-expert) |
 | Portugal | Lisboa | AWS Security Architect | AWS Security arquiteto | Integer Consulting | Ciência da Computação | não informado | 05/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518669/aws-security-architect) |
-| Portugal | Lisboa | Security Engineer | Engenheiro de segurança | HOT | Ciência da Computação | não informado | 05/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519132/security-engineer) |
-| Suécia | Linköping | IaC utvecklare Linux | IaC utvecklare Linux | NXT Interim Stockholm AB | Ciência da Computação | não informado | 2026-11-05 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31688848) |
+| Portugal | Lisboa | Security Engineer | Engenheiro de segurança | Wamos Portugal | Ciência da Computação | não informado | 05/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519132/security-engineer) |
+| Portugal | Lisboa | Product Security Expert | Product Security Expert | YellowIpe | Ciência da Computação | não informado | 05/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518869/product-security-expert) |
 | Suécia | Estocolmo | Laboratorieingenjör till diagnostikföretag i Stockholm | Engenheiro de laboratório till diagnostikföretag i Stockholm | Wrknest AB | Interseção | não informado | 2026-11-05 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31689343) |
 | Portugal | Lisboa | FullStack Developer | Desenvolvedor full stack | HOT | Ciência da Computação | não informado | 04/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518811/fullstack-developer) |
+| Portugal | Lisboa | Programador Mobile Flutter | Programador Mobile Flutter | HOT | Outros | não informado | 04/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519744/programador-a-mobile-flutter) |
 | Portugal | Lisboa | Mobile Solutions Architect | Mobile Solutions arquiteto | YellowIpe | Ciência da Computação | não informado | 04/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518697/mobile-solutions-architect) |
 | Portugal | Lisboa | Flutter Developer | Flutter desenvolvedor | YellowIpe | Ciência da Computação | não informado | 04/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518412/flutter-developer) |
 | Portugal | Lisboa | Senior .NET Developer | Sênior .NET desenvolvedor | Dellent | Ciência da Computação | não informado | 04/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/517835/senior-net-developer) |
-| Portugal | Lisboa | Deskside Support | Deskside Support | Olisipo | Ciência da Computação | não informado | 04/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/517766/deskside-support) |
-| Suécia | Gotemburgo | Data Engineer | Engenheiro de dados | Etraveli Group AB | Ciência da Computação | não informado | 2026-11-04 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31683144) |
-| Suécia | Gotemburgo | DevOps Engineer | Engenheiro de DevOps | Explipro Group AB | Ciência da Computação | não informado | 2026-11-04 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31686681) |
+| Portugal | Lisboa | Deskside Support | Deskside Support | Olisipo | Outros | não informado | 04/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/517766/deskside-support) |
 | Portugal | não informado | Ingénieur/ Ingénieure BI / Data | Ingénieur/ Ingénieure BI / Data | Dellent | Ciência da Computação | não informado | 03/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/517843/ingenieur-ingenieure-bi-data) |
-| Portugal | Lisboa | Senior Python Developer | Sênior Python desenvolvedor | Neotalent Conclusion | Ciência da Computação | não informado | 03/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519416/senior-python-developer) |
-| Portugal | Lisboa | Engenheiro de AI/ML | Engenheiro de AI/ML | HOT | Ciência da Computação | não informado | 03/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518883/engenheiro-de-ai-ml) |
-| Portugal | Lisboa | Senior Data Scientist | Sênior Data cientista | agap2IT | Ciência da Computação | não informado | 03/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519495/senior-data-scientist) |
-| Portugal | Lisboa | Data Analyst | Analista de dados | HOT | Ciência da Computação | não informado | 03/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519340/data-analyst) |
 | Espanha | Madri | Técnico/a de Redes y Seguridad Junior - (presencial) | Técnico/a de Redes y Seguridad Junior - (presencial) | Grupo Digital | Outros | não informado | 2026-11-03 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/tecnico-redes-seguridad-junior-presencial/70790) |
 | Suécia | Jönköping | Mjukvaruutvecklare inom testutrustning | Desenvolvedor de software inom testutrustning | Procruitment AB | Ciência da Computação | não informado | 2026-11-03 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31680588) |
 | Suécia | Gotemburgo | Data Engineer | Engenheiro de dados | Eccera Professionals AB | Ciência da Computação | não informado | 2026-11-03 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31679542) |
-| Suécia | Linköping | Senior utvecklare med AI-fokus | Sênior utvecklare med AI-fokus | Knowit Aktiebolag (publ) | Ciência da Computação | não informado | 2026-11-02 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31671833) |
-| Suécia | Linköping | Embedded Utvecklare - Försvarsindustri | Embedded Utvecklare - Försvarsindustri | Knowit Aktiebolag (publ) | Ciência da Computação | não informado | 2026-11-02 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31671806) |
-| Suécia | Gotemburgo | Mjukvaruutvecklare inom simuleringsteknik | Desenvolvedor de software inom simuleringsteknik | New Terms AB | Interseção | não informado | 2026-11-02 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31673961) |
 | Suécia | Estocolmo | Mjukvaruutvecklare inom försvarsindustri | Desenvolvedor de software inom försvarsindustri | Knowit Aktiebolag (publ) | Ciência da Computação | não informado | 2026-11-02 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31671756) |
-| Suécia | GÖTEBORG | Vi söker Marinbiolog | Vi söker Marinbiolog | VI SVENSKA FISKARE IDEELL FÖREN | Biotecnologia | não informado | 2026-11-02 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31673252) |
 | Portugal | Lisboa | QA Engineer | Engenheiro de qualidade | YellowIpe | Ciência da Computação | não informado | 29/10/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518633/qa-engineer) |
-| Portugal | Lisboa | Business Analyst (QA) | Analista de negócios | Dellent | Ciência da Computação | não informado | 29/10/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518376/business-analyst-qa) |
-| Portugal | Lisboa | QA Engineer - Manual Testing | QA engenheiro - Manual Testing | YellowIpe | Ciência da Computação | não informado | 29/10/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518824/qa-engineer-manual-testing) |
 | Espanha | Madri | Desarrollador/a de Aplicaciones Python y JavaScript / Torrejón de Ardoz / Híbrido | Desenvolvedor/a de Aplicaciones Python y JavaScript / Torrejón de Ardoz / Híbrido | Grupo Digital | Outros | não informado | 2026-10-28 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/desarrollador-aplicaciones-python-javascript-torrejon-ardoz-hibrido/70783) |
 | Espanha | Madri | Consultor/a SAP Logística (MM/SD) Temporal | Consultor/a SAP Logística (MM/SD) Temporal | Grupo Digital | Outros | não informado | 2026-10-28 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/consultor-sap-logistica-mm-sd-temporal/70781) |
-| Suécia | Jönköping | Senior utvecklare inom .NET | Sênior utvecklare inom .NET | AFRY AB | Ciência da Computação | não informado | 2026-10-28 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31656567) |
 | Suécia | Ljungby | Mjukvaruutvecklare Tecnau | Desenvolvedor de software Tecnau | Purple Rekrytering & Interim AB | Ciência da Computação | não informado | 2026-10-28 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31654495) |
-| Espanha | Madri | Técnico/a DevSecOps Junior 7:30-15:30h (Remoto 100 %) | Técnico/a DevSecOps Junior 7:30-15:30h (Remoto 100 %) | Grupo Digital | Ciência da Computação | não informado | 2026-10-26 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/tecnico-devsecops-junior-730-1530h-remoto-100/70777) |
+| Espanha | Madri | Técnico/a DevSecOps Junior 7:30-15:30h (Remoto 100 %) | Técnico/a DevSecOps Junior 7:30-15:30h (Remoto 100 %) | Grupo Digital | Outros | não informado | 2026-10-26 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/tecnico-devsecops-junior-730-1530h-remoto-100/70777) |
 | Espanha | Madri | Consultor/a SAP S/4Hana IIS & MM (Remoto) | Consultor/a SAP S/4Hana IIS & MM (Remoto) | Grupo Digital | Outros | não informado | 2026-10-26 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/consultor-sap-s-4hana-iis-mm-remoto/70776) |
 | Suécia | Gotemburgo | Junior .NET utvecklare | Júnior .NET utvecklare | CANEA Partner Group Aktiebolag | Ciência da Computação | não informado | 2026-10-26 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31642824) |
-| Espanha | Madri | Data & AI / Full-Stack Software Engineer ** ASPERA | Data & AI / Full-Stack engenheiro de software ** ASPERA | Grupo Digital | Ciência da Computação | não informado | 2026-10-23 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/data-ai-full-stack-software-engineer-aspera/70769) |
+| Espanha | Madri | Data & AI / Full-Stack Software Engineer - ASPERA | Data & AI / Full-Stack engenheiro de software - ASPERA | Grupo Digital | Ciência da Computação | não informado | 2026-10-23 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/data-ai-full-stack-software-engineer-aspera/70769) |
 | Espanha | Madri | Analista Programador/a Senior SAP HCM (Temporal) | Analista Programador/a Senior SAP HCM (Temporal) | Grupo Digital | Outros | não informado | 2026-10-13 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/analista-programador-senior-sap-hcm-temporal/70745) |
 | Espanha | Madri | Consultor/a SAP SuccessFactors (SFSF) Remoto | Consultor/a SAP SuccessFactors (SFSF) Remoto | Grupo Digital | Outros | não informado | 2026-10-13 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/consultor-sap-successfactors-sfsf-remoto/70746) |
 | Suécia | Estocolmo | Data Engineer | Engenheiro de dados | Newsec Property Asset Management Sweden AB | Ciência da Computação | não informado | 2026-10-13 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31588670) |
 | Suécia | Estocolmo | DevOps Engineer | Engenheiro de DevOps | AFRY AB | Ciência da Computação | não informado | 2026-10-13 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31588236) |
 | Suécia | GÖTEBORG | DevOps Engineer | Engenheiro de DevOps | Zool Engineering AB | Ciência da Computação | não informado | 2026-10-12 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31584759) |
-| Espanha | Madri | Desarrollador/a Senior Core Banking (Híbrido) | Desenvolvedor/a Senior Core Banking (Híbrido) | Grupo Digital | Ciência da Computação | não informado | 2026-10-09 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/desarrollador-senior-core-banking-hibrido/70742) |
+| Espanha | Madri | Desarrollador/a Senior Core Banking (Híbrido) | Desenvolvedor/a Senior Core Banking (Híbrido) | Grupo Digital | Outros | não informado | 2026-10-09 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/desarrollador-senior-core-banking-hibrido/70742) |
 | Suécia | Upsália | Labbingenjör inom frisättning till Uppsala | Labbingenjör inom frisättning till Uppsala | Wrknest AB | Biotecnologia | não informado | 2026-10-08 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31570122) |
 | Espanha | Andalucía | Especialistas / Arquitecto/a Datos, Grafos y Ontologías (Remoto) | Especialistas / Arquitecto/a Datos, Grafos y Ontologías (Remoto) | Grupo Digital | Outros | não informado | 2026-10-07 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/especialistas-arquitecto-datos-grafos-ontologias-remoto/70739) |
 | Espanha | Cataluña | Consultor/a Funcional SAP T&RM / FI-CA (Remoto) | Consultor/a Funcional SAP T&RM / FI-CA (Remoto) | Grupo Digital | Outros | não informado | 2026-10-05 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/consultor-funcional-sap-trm-fi-ca-remoto/70727) |
@@ -972,6 +1043,7 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Espanha | Andalucía | SAP PP Senior / Expert - Sevilla o Getafe - Presencial | SAP PP sênior / Expert - Sevilla o Getafe - Presencial | Grupo Digital | Outros | não informado | 2026-09-25 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/sap-pp-senior-expert-sevilla-getafe-presencial/70712) |
 | Espanha | Andalucía | Senior SEO & GEO Strategist - E-E-A-T & AI Search / 100 % Remoto | Sênior SEO & GEO Strategist - E-E-A-T & AI Search / 100 % Remoto | Grupo Digital | Ciência da Computação | não informado | 2026-09-25 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/senior-seo-geo-strategist-t-ai-search-100-remoto/70713) |
 | Espanha | Madri | Desarrollo WMS Gran Consumo / España / Remoto | Desarrollo WMS Gran Consumo / España / Remoto | Grupo Digital | Outros | não informado | 2026-09-24 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/desarrollo-wms-gran-consumo-espana-remoto/70708) |
+| Suécia | Lund | C# .NET Utvecklare | C# .NET Utvecklare | Sigma Technology Software Solutions AB | Ciência da Computação | não informado | 2026-09-18 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31493434) |
 | Espanha | Madri | Técnico/a de Contabilidad y Subvenciones (100% Remoto) | Técnico/a de Contabilidad y Subvenciones (100% Remoto) | Grupo Digital | Outros | não informado | 2026-09-16 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/tecnico-contabilidad-subvenciones-100-remoto/70694) |
 | Suécia | Gotemburgo | Senior Java utvecklare | Sênior Java utvecklare | Deverything AB | Ciência da Computação | não informado | 2026-09-16 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31484289) |
 | Suécia | não informado | Företagsläkare | Företagsläkare | HÄLSOLÄNKEN Aktiebolag | Biotecnologia | não informado | 2026-09-16 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31483094) |
@@ -979,7 +1051,6 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Espanha | Madri | Desarrollador/a Senior Drupal : España · Remoto | Desenvolvedor/a Senior Drupal : España · Remoto | Grupo Digital | Outros | não informado | 2026-09-14 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/desarrollador-senior-drupal-espana-remoto/70685) |
 | Espanha | Castilla y León | Técnico/a Comunicaciones En Servicio Emergencias Sector Público | Técnico/a Comunicaciones En Servicio Emergencias Sector Público | Telefónica Soluciones de Outsourcing | Outros | não informado | 2026-09-11 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/tecnico-comunicaciones-servicio-emergencias-sector-publico/60306) |
 | Suécia | Estocolmo | Erfaren DevOps Engineer | Erfaren DevOps engenheiro | Kumpan Sweden AB | Ciência da Computação | não informado | 2026-09-11 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31468441) |
-| Suécia | Estocolmo | DevOps Engineer | Engenheiro de DevOps | ConsultingIT Stockholm AB | Ciência da Computação | não informado | 2026-09-03 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31432585) |
 | Suécia | Luleå | Utvecklare med GIS-erfarenhet | Utvecklare med GIS-erfarenhet | Softhouse Nordic AB | Ciência da Computação | não informado | 2026-08-19 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31373251) |
 | Suécia | Estocolmo | Azure DevOps Specialist | Azure DevOps especialista | A Hub AB | Ciência da Computação | não informado | 2026-08-14 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31355669) |
 | Espanha | Galicia | Operador/a de Sistemas Distribuidos (Unix / Entornos Mixtos) 24x7 | Operador/a de Sistemas Distribuidos (Unix / Entornos Mixtos) 24x7 | ISS Profesionalia | Outros | não informado | 2026-08-10 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/operador-sistemas-distribuidos-unix-entornos-mixtos-24x7/70647) |
@@ -1050,7 +1121,7 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Alemanha | Frankfurt am Main | (Senior) Data Engineer (w/m/d) | Engenheiro de dados | Cofinpro AG | Ciência da Computação | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Senior-Data-Engineer-w-m-d-Frankfurt-am-Main-Cofinpro-AG--13820455-inline.html) |
 | Alemanha | Düsseldorf | Data Engineer Solution Architect (m/w/d) - Google BigQuery & Looker | Data engenheiro Solution arquiteto (m/w/d) - Google BigQuery & Looker | RHEINISCHE POST Medien GmbH | Ciência da Computação | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Data-Engineer-Solution-Architect-m-w-d-Google-BigQuery-Looker-Duesseldorf-RHEINISCHE-POST-Medien-GmbH--14519602-inline.html) |
 | Alemanha | Kleve | Data Engineer (m/w/d) (Mid-Senior) | Engenheiro de dados | scheufler.it GmbH | Ciência da Computação | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Data-Engineer-m-w-d-Mid-Senior-Kleve-scheufler-it-GmbH--14155937-inline.html) |
-| Alemanha | Massing | Senior Data Engineering Specialist (m/w/d) | Sênior Data Engineering especialista (m/w/d) | MjAMjAM Petfood GmbH | Ciência da Computação | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Senior-Data-Engineering-Specialist-m-w-d-Massing-MjAMjAM-Petfood-GmbH--14799782-inline.html) |
+| Alemanha | Massing | Senior Data Engineering Specialist (m/w/d) | Sênior Data Engineering especialista (m/w/d) | MjAMjAM Petfood GmbH | Interseção | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Senior-Data-Engineering-Specialist-m-w-d-Massing-MjAMjAM-Petfood-GmbH--14799782-inline.html) |
 | Alemanha | bundesweit, Berlin, Frankfurt, Hamburg, Köln, Leipzig, München | Senior Data Engineer (m/w/d) | Sênior Data engenheiro (m/w/d) | Sopra Steria | Ciência da Computação | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Senior-Data-Engineer-m-w-d-bundesweit-Berlin-Frankfurt-Hamburg-Koeln-Leipzig-Muenchen-Sopra-Steria--13547948-inline.html) |
 | Alemanha | Hannover | Senior Cloud Data Engineer (m/w/d) | Sênior Cloud Data engenheiro (m/w/d) | Swiss Life Deutschland Vertriebsservice GmbH | Ciência da Computação | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Senior-Cloud-Data-Engineer-m-w-d-Hannover-Swiss-Life-Deutschland-Vertriebsservice-GmbH--14708070-inline.html) |
 | Alemanha | Ochsenhausen | Data Engineer - Data & Analytics (m/w/d) | Data engenheiro - Data & Analytics (m/w/d) | Liebherr-Hausgeräte Ochsenhausen GmbH | Ciência da Computação | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Data-Engineer-Data-Analytics-m-w-d-Ochsenhausen-Liebherr-Hausgeraete-Ochsenhausen-GmbH--14764648-inline.html) |
@@ -1439,7 +1510,7 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Alemanha | Leipzig | Junior Regulatory Affairs Manager (m/w/d) Eigenmarken Apotheke | Júnior Regulatory Affairs gerente (m/w/d) Eigenmarken Apotheke | ELAC Elysée Apotheken Consulting GmbH | Outros | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Junior-Regulatory-Affairs-Manager-m-w-d-Eigenmarken-Apotheke-Leipzig-ELAC-Elysee-Apotheken-Consulting-GmbH--14750315-inline.html) |
 | Alemanha | Hamburg Eppendorf | Wissenschaftliche:r Angestellte:r (all genders) für Laborkoordination - Bereich Endokrinologie | Wissenschaftliche:r Angestellte:r (all genders) für Laborkoordination - Bereich Endokrinologie | Universitätsklinikum Hamburg-Eppendorf (UKE) | Outros | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Wissenschaftliche-r-Angestellte-r-all-genders-fuer-Laborkoordination-Bereich-Endokrinologie-Hamburg-Eppendorf-Universitaetsklinikum-Hamburg-Eppendorf-UKE--14817148-inline.html) |
 | Alemanha | Ravensburg | QA Specialist Sterility Assurance Mediafill (m/w/d) | QA especialista Sterility Assurance Mediafill (m/w/d) | Vetter Pharma-Fertigung GmbH & Co. KG | Biotecnologia | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--QA-Specialist-Sterility-Assurance-Mediafill-m-w-d-Ravensburg-Vetter-Pharma-Fertigung-GmbH-Co-KG--14815873-inline.html) |
-| Alemanha | Mainz | Biologe, Humanbiologe, Biomediziner, Bioinformatiker oder Informatiker für unser Befundsystem (m/w/d) | Biologe, Humanbiologe, Biomediziner, Bioinformata oder Informatiker für unser Befundsystem (m/w/d) | MVZ Ganzimmun GmbH | Biotecnologia | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Biologe-Humanbiologe-Biomediziner-Bioinformatiker-oder-Informatiker-fuer-unser-Befundsystem-m-w-d-Mainz-MVZ-Ganzimmun-GmbH--14764406-inline.html) |
+| Alemanha | Mainz | Biologe, Humanbiologe, Biomediziner, Bioinformatiker oder Informatiker für unser Befundsystem (m/w/d) | Biologe, Humanbiologe, Biomediziner, Bioinformata oder Informatiker für unser Befundsystem (m/w/d) | MVZ Ganzimmun GmbH | Outros | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Biologe-Humanbiologe-Biomediziner-Bioinformatiker-oder-Informatiker-fuer-unser-Befundsystem-m-w-d-Mainz-MVZ-Ganzimmun-GmbH--14764406-inline.html) |
 | Alemanha | Regensburg | Pharmareferent (m/w/d) | Pharmareferent (m/w/d) | Randstad Deutschland GmbH & Co. KG | Biotecnologia | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Pharmareferent-m-w-d-Regensburg-Randstad-Deutschland-GmbH-Co-KG--14704559-inline.html) |
 | Alemanha | Potsdam | Mediziner*in, Biolog*in, Chemiker*in, Pharmazeut*in | Mediziner*in, Biolog*in, Chemiker*in, Pharmazeut*in | +49 med GmbH | Biotecnologia | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Medizinerin-Biologin-Chemikerin-Pharmazeutin-Potsdam-49-med-GmbH--13762576-inline.html) |
 | Alemanha | Bochum | Technische Assistenz im Referat Humanbiomonitoring | Technische Assistenz im Referat Humanbiomonitoring | Deutsche Gesetzliche Unfallversicherung e.V. (DGUV) | Outros | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Technische-Assistenz-im-Referat-Humanbiomonitoring-Bochum-Deutsche-Gesetzliche-Unfallversicherung-e-V-DGUV--14750852-inline.html) |
@@ -1500,14 +1571,14 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Alemanha | Steinheim-Sandebeck | Mitarbeiter Qualitätssicherung / Labor (m/w/d) Laboratory assistant | Colaborador Qualitätssicherung / Labor (m/w/d) Laboratory assistant | KRONOSPAN GmbH | Biotecnologia | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Mitarbeiter-Qualitaetssicherung-Labor-m-w-d-Laboratory-assistant-Steinheim-Sandebeck-KRONOSPAN-GmbH--14287548-inline.html) |
 | Alemanha | Besigheim | Laborant Qualitätssicherung (m/w/d) | Técnico de laboratório Qualitätssicherung (m/w/d) | expertum GmbH | Outros | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Laborant-Qualitaetssicherung-m-w-d-Besigheim-expertum-GmbH--14817722-inline.html) |
 | Alemanha | 89231 Neu-Ulm | Biostatistiker (m/w/d) | Biostatistiker (m/w/d) | Nuvisan ICB GmbH | Outros | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Biostatistiker-m-w-d-89231-Neu-Ulm-Nuvisan-ICB-GmbH--14626360-inline.html) |
-| Alemanha | Münster | Bioinformatics & Data Assistant (m/f/d) | Bioinformatics & Data Assistant (m/f/d) | QIMA Testing (Germany) GmbH | Interseção | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Bioinformatics-Data-Assistant-m-f-d-Muenster-QIMA-Testing-Germany-GmbH--14630959-inline.html) |
+| Alemanha | Münster | Bioinformatics & Data Assistant (m/f/d) | Bioinformatics & Data Assistant (m/f/d) | QIMA Testing (Germany) GmbH | Outros | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Bioinformatics-Data-Assistant-m-f-d-Muenster-QIMA-Testing-Germany-GmbH--14630959-inline.html) |
 | Alemanha | 93053 Regensburg | Naturwissenschaftler/Bioingenieur (m/w/d) Produkt- und Projektmanagement POCT-Geräte | Naturwissenschaftler/BioEngenheiro (m/w/d) Produkt- und Projektmanagement POCT-Geräte | nal von minden GmbH | Biotecnologia | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Naturwissenschaftler-Bioingenieur-m-w-d-Produkt-und-Projektmanagement-POCT-Geraete-93053-Regensburg-nal-von-minden-GmbH--14753157-inline.html) |
 | Alemanha | 72636 Frickenhausen | Produktberater BioScience (m/w/d) für das Gebiet Nordrhein-Westfalen | ProduktConsultor BioScience (m/w/d) für das Gebiet Nordrhein-Westfalen | Greiner | Outros | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Produktberater-BioScience-m-w-d-fuer-das-Gebiet-Nordrhein-Westfalen-72636-Frickenhausen-Greiner--14630294-inline.html) |
-| Alemanha | 80336 München | (Senior) Naturwissenschaftler im Bereich humangenetische Diagnostik (m/w/d) für die Molekulargenetik | (sênior) Naturwissenschaftler im Bereich humangenetische Diagnostik (m/w/d) für die Molekulargenetik | MGZ - Medizinisch Genetisches Zentrum | Biotecnologia | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Senior-Naturwissenschaftler-im-Bereich-humangenetische-Diagnostik-m-w-d-fuer-die-Molekulargenetik-80336-Muenchen-MGZ-Medizinisch-Genetisches-Zentrum--14750758-inline.html) |
+| Alemanha | 80336 München | (Senior) Naturwissenschaftler im Bereich humangenetische Diagnostik (m/w/d) für die Molekulargenetik | (sênior) Naturwissenschaftler im Bereich humangenetische Diagnostik (m/w/d) für die Molekulargenetik | MGZ - Medizinisch Genetisches Zentrum | Outros | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Senior-Naturwissenschaftler-im-Bereich-humangenetische-Diagnostik-m-w-d-fuer-die-Molekulargenetik-80336-Muenchen-MGZ-Medizinisch-Genetisches-Zentrum--14750758-inline.html) |
 | Alemanha | Regensburg | Naturwissenschaftler/Bioingenieur (m/w/d) für Projektmanagement und technische Produktbetreuung | Naturwissenschaftler/BioEngenheiro (m/w/d) für Projektmanagement und technische Produktbetreuung | nal von minden GmbH | Biotecnologia | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Naturwissenschaftler-Bioingenieur-m-w-d-fuer-Projektmanagement-und-technische-Produktbetreuung-Regensburg-nal-von-minden-GmbH--14815305-inline.html) |
 | Alemanha | Teltow | Molekularbiologe, Stellvertretende Leitung (m/w/d) der Qualitätskontrolle | Molekularbiologe, Stellvertretende Leitung (m/w/d) der Qualitätskontrolle | co.don® AG | Biotecnologia | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Molekularbiologe-Stellvertretende-Leitung-m-w-d-der-Qualitaetskontrolle-Teltow-co-don®-AG--14813566-inline.html) |
 | Alemanha | Hamburgo | Technical Application Scientist (m/f/d) | Technical Application cientista (m/f/d) | revvity (Germany) GmbH | Outros | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Technical-Application-Scientist-m-f-d-Hamburg-revvity-Germany-GmbH--14625949-inline.html) |
-| Alemanha | Munique | Biologe (m/w/d) als stellvertretende Abteilungsleitung Pre-Analytics / Probeneingang | Biologe (m/w/d) als stellvertretende Abteilungsleitung Pre-Analytics / Probeneingang | MGZ - Medizinisch Genetisches Zentrum | Biotecnologia | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Biologe-m-w-d-als-stellvertretende-Abteilungsleitung-Pre-Analytics-Probeneingang-Muenchen-MGZ-Medizinisch-Genetisches-Zentrum--14815123-inline.html) |
+| Alemanha | Munique | Biologe (m/w/d) als stellvertretende Abteilungsleitung Pre-Analytics / Probeneingang | Biologe (m/w/d) als stellvertretende Abteilungsleitung Pre-Analytics / Probeneingang | MGZ - Medizinisch Genetisches Zentrum | Outros | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Biologe-m-w-d-als-stellvertretende-Abteilungsleitung-Pre-Analytics-Probeneingang-Muenchen-MGZ-Medizinisch-Genetisches-Zentrum--14815123-inline.html) |
 | Alemanha | Munique | Senior Research Scientist Biochemistry/Biophysics with focus SPR (gn) | Sênior Research cientista Biochemistry/Biophysics with focus SPR (gn) | Proteros Biostructures GmbH | Biotecnologia | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Senior-Research-Scientist-Biochemistry-Biophysics-with-focus-SPR-gn-Muenchen-Proteros-Biostructures-GmbH--14810992-inline.html) |
 | Alemanha | 60528 Frankfurt am Main | Sales Specialist Biopharma(m/w/d) | Sales especialista Biopharma(m/w/d) | Grifols Deutschland GmbH | Biotecnologia | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Sales-Specialist-Biopharmam-w-d-60528-Frankfurt-am-Main-Grifols-Deutschland-GmbH--14636979-inline.html) |
 | Alemanha | Friburgo | Application Scientist (m/f/d) Live Cell Imaging Product Development | Application cientista (m/f/d) Live Cell Imaging Product Development | cytena GmbH | Biotecnologia | não informado |  | StepStone (stepstone.de) | [Abrir vaga](https://www.stepstone.de/stellenangebote--Application-Scientist-m-f-d-Live-Cell-Imaging-Product-Development-Freiburg-cytena-GmbH--14759154-inline.html) |
@@ -1743,17 +1814,16 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Portugal | não informado | Senior Platform Engineer (Azure / AI Development) | Sênior Platform engenheiro (Azure / AI Development) | Integer Consulting | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519272/senior-platform-engineer-azure-ai-development) |
 | Portugal | Lisboa | Senior DevOps Engineer - Automation and Platform Engineering | Sênior DevOps engenheiro - Automation and Platform Engineering | ITDS Portugal | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/517889/senior-devops-engineer-automation-and-platform-engineering) |
 | Portugal | não informado | Técnico de Sistemas IT (Field) | Técnico de Sistemas IT (Field) | Lisboa - Presencial | Outros | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518918/tecnico-de-sistemas-it-field) |
-| Portugal | não informado | Junior Backend developer (Estágio +... | Júnior Backend desenvolvedor (Estágio +... | CustoJusto | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519426/junior-backend-developer-estagio-talento) |
+| Portugal | Porto | Junior Backend developer (Estágio + Talento) | Júnior Backend desenvolvedor (Estágio + Talento) | HOT | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519426/junior-backend-developer-estagio-talento) |
 | Portugal | não informado | Outsystems Developer | Outsystems desenvolvedor | HCCM Consulting | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518621/outsystems-developer) |
-| Portugal | não informado | Analista e Programador de Sistemas ... | Analista e Programador de Sistemas ... | Armasul | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519828/analista-e-programador-de-sistemas-corroios) |
-| Portugal | não informado | Técnico de Informática | Técnico de Informática | Celerbit | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519601/tecnico-de-informatica) |
-| Portugal | não informado | Helpdesk Support Specialist | Helpdesk Support especialista | Clan | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519579/helpdesk-support-specialist) |
+| Portugal | não informado | Analista e Programador de Sistemas ... | Analista e Programador de Sistemas ... | Armasul | Outros | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519828/analista-e-programador-de-sistemas-corroios) |
+| Portugal | não informado | Técnico de Informática | Técnico de Informática | Celerbit | Outros | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519601/tecnico-de-informatica) |
+| Portugal | não informado | Helpdesk Support Specialist | Helpdesk Support especialista | Clan | Outros | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519579/helpdesk-support-specialist) |
 | Portugal | não informado | Senior Java Spring Boot Developer - Payments Microservices | Sênior Java Spring Boot desenvolvedor - Payments Microservices | ITDS Portugal | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518572/senior-java-spring-boot-developer-payments-microservices) |
 | Portugal | Lisboa | Senior Java Full Stack Developer | Sênior Java Full Stack desenvolvedor | Neotalent Conclusion | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518872/senior-java-full-stack-developer) |
 | Portugal | não informado | Senior Fullstack Developer - Java (French Speaker) | Sênior Fullstack desenvolvedor - Java (French Speaker) | Neotalent Conclusion | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/517713/senior-fullstack-developer-java-french-speaker) |
-| Portugal | Lisboa | Java Developer | Desenvolvedor Java | Olisipo | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518971/java-developer) |
-| Portugal | Lisboa | Software Developer (Java) | Desenvolvedor de software | Devoteam | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519375/software-developer-java) |
-| Portugal | Lisboa | Senior Java Backend | Sênior Java Backend | Dellent | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518529/senior-java-backend) |
+| Portugal | Porto | Software Developer (Java) | Desenvolvedor de software | Devoteam | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519375/software-developer-java) |
+| Portugal | Porto | Senior Java Backend | Sênior Java Backend | Dellent | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518529/senior-java-backend) |
 | Portugal | não informado | Mid-Level Java & Angular Fullstack Developer - IT Risks Project | Mid-Level Java & Angular Fullstack desenvolvedor - IT Risks Project | não informado | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518266/mid-level-java-angular-fullstack-developer-it-risks-project) |
 | Portugal | não informado | Tech Lead Fullstack Java/Angular Developer (with GCP) | Tech líder Fullstack Java/Angular desenvolvedor (with GCP) | Dellent | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519281/tech-lead-fullstack-java-angular-developer-with-gcp) |
 | Portugal | não informado | Senior Java Full Stack Developer - KYC Referential and Onboarding | Sênior Java Full Stack desenvolvedor - KYC Referential and Onboarding | não informado | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518366/senior-full-stack-developer-kyc-referential) |
@@ -1763,6 +1833,8 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Portugal | não informado | FullStack Developer (Java + React) | Desenvolvedor full stack | Integer Consulting | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519480/fullstack-developer-java-react) |
 | Portugal | Lisboa | Senior Data Engineer / Solutions Architect | Sênior Data engenheiro / Solutions arquiteto | FYRE | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518924/senior-data-engineer-solutions-architect) |
 | Portugal | não informado | Solutions Architect for Data & Analytics | Solutions arquiteto for Data & Analytics | Neotalent Conclusion | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519534/solutions-architect-for-data-analytics) |
+| Portugal | não informado | AI Data Scientist | AI Data cientista | YellowIpe | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518564/ai-data-scientist) |
+| Portugal | não informado | Data Quality Engineer | Data Quality engenheiro | YellowIpe | Interseção | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518849/data-quality-engineer) |
 | Portugal | Porto | Data Engineer - SQL Server & Azure | Data engenheiro - SQL Server & Azure | HOT | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519842/data-engineer-sql-server-azure) |
 | Portugal | Lisboa | Senior Data Business Analyst - SQL & Architecture | Sênior Data Business analista - SQL & Architecture | ITDS Portugal | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518744/senior-business-analyst) |
 | Portugal | Lisboa | Data Architect | Data arquiteto | Integer Consulting | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519749/data-architect) |
@@ -1777,7 +1849,6 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Portugal | Lisboa | Operations Integration Engineer - Cloud & Infrastructure | Operations Integration engenheiro - Cloud & Infrastructure | ITDS Portugal | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518642/ops-integration-engineer) |
 | Portugal | não informado | Infrastructure Lead - Datacenter & Private Cloud | Infrastructure líder - Datacenter & Private Cloud | Dellent | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518804/infrastructure-lead-datacenter-private-cloud) |
 | Portugal | Porto | Senior Power BI Data Analyst - Enterprise Analytics | Sênior Power BI Data analista - Enterprise Analytics | ITDS Portugal | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518197/senior-power-bi-data-analyst-enterprise-analytics) |
-| Portugal | Porto | Expert Power BI Data Scientist | Expert Power BI Data cientista | ITDS Portugal | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518264/expert-power-bi-data-scientist) |
 | Portugal | Lisboa | Senior Power BI / Data & Reporting Specialist (FMCG) | Sênior Power BI / Data & Reporting especialista (FMCG) | Smollan Portugal | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518922/senior-power-bi-data-reporting-specialist-fmcg) |
 | Portugal | Lisboa | Senior Scrum Master - Agile Delivery | Sênior Scrum Master - Agile Delivery | ITDS Portugal | Outros | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518651/senior-scrum-master) |
 | Portugal | Lisboa | Data Analyst - Procurement Analytics | Data analista - Procurement Analytics | GRiT Solutions | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519422/data-analyst-procurement-analytics) |
@@ -1789,14 +1860,14 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Portugal | Lisboa | Data Engineer | Engenheiro de dados | Winprovit - Soluções Inteligentes | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519493/data-engineer-trofa) |
 | Portugal | Porto | Mid-Level QA Automation Engineer - Insurance | Mid-Level QA Automation engenheiro - Insurance | ITDS Portugal | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518812/mid-level-qa-automation-engineer-non-life-insurance-iard) |
 | Portugal | Lisboa | QA Engineer | Engenheiro de qualidade | KWAN | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519576/qa-engineer) |
-| Portugal | Lisboa | QA Tester (Manual/Automation) | QA Tester (Manual/Automation) | Dellent | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518800/qa-tester-manual-automation) |
+| Portugal | Lisboa | QA Tester (Manual/Automation) | QA Tester (Manual/Automation) | Dellent | Outros | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518800/qa-tester-manual-automation) |
 | Portugal | Lisboa | Senior QA Tester - Financial Instruments | Sênior QA Tester - Financial Instruments | ITDS Portugal | Outros | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518381/senior-qa-tester-financial-instruments) |
 | Portugal | não informado | QA Testeur Fonctionnel / Automaticien | QA Testeur Fonctionnel / Automaticien | Dellent | Outros | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/517921/qa-testeur-fonctionnel-automaticien) |
 | Portugal | Lisboa | Senior QA Automation Engineer - DevOps & Test Automation | Sênior QA Automation engenheiro - DevOps & Test Automation | ITDS Portugal | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/517898/senior-qa-automation-engineer-devops-test-automation) |
 | Portugal | Porto | Senior QA Engineer | Sênior QA engenheiro | IT House - Global Business Solutions | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518740/senior-qa-engineer) |
-| Portugal | Lisboa | QA Salesforce | QA Salesforce | KCS IT | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518912/qa-salesforce) |
+| Portugal | Lisboa | QA Salesforce | QA Salesforce | KCS IT | Outros | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518912/qa-salesforce) |
 | Portugal | Lisboa | QA Engineer - Mobile Testing & Appium | QA engenheiro - Mobile Testing & Appium | GRiT Solutions | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518859/qa-engineer-mobile-testing-appium) |
-| Portugal | Lisboa | Network/Security Engineer | Network/Security engenheiro | HOT | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519125/network-security-engineer) |
+| Portugal | Lisboa | Network/Security Engineer | Network/Security engenheiro | Wamos Portugal | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519125/network-security-engineer) |
 | Portugal | Porto | Senior Expert Information Security | Sênior Expert Information Security | Capgemini Portugal | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519780/senior-expert-information-security) |
 | Portugal | Lisboa | AI Security Architect | AI Security arquiteto | ITSector - Sistemas de Informação, SA | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519510/ai-security-architect) |
 | Portugal | Lisboa | OT Security Senior Consultant | OT Security Senior Consultor | Dellent | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518671/ot-security-senior-consultant) |
@@ -1816,14 +1887,13 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Portugal | Lisboa | Angular Developer (mid/senior) | Angular desenvolvedor (mid/sênior) | Integer Consulting | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519412/angular-developer-mid-senior) |
 | Portugal | Porto | Full-Stack Developer | Desenvolvedor full stack | HOT | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519445/full-stack-developer) |
 | Portugal | Lisboa | Senior Software Engineer Backend/Infrastructure | Sênior engenheiro de software Backend/Infrastructure | HOT | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518708/senior-software-engineer-backend-infrastructure) |
-| Portugal | Porto | Junior Backend developer (Estágio + Talento) | Júnior Backend desenvolvedor (Estágio + Talento) | HOT | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519426/junior-backend-developer-estagio-talento) |
 | Portugal | não informado | Junior Backend Developer | Júnior Backend desenvolvedor | HOT | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519217/junior-backend-developer) |
 | Portugal | não informado | Engenheiro de Dados & Backend Júnior (SQL / AI Scraping) : Estágio +Talento | Engenheiro de Dados & Backend Júnior (SQL / AI Scraping) : Estágio +Talento | HOT | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519484/engenheiro-a-de-dados-backend-junior-sql-ai-scraping-estagio-talento) |
 | Portugal | não informado | Backend Developer - Java | Backend desenvolvedor - Java | Growin - Know to grow | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518884/backend-developer-java) |
 | Portugal | Lisboa | Python Developer | Desenvolvedor Python | Neotalent Conclusion | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519599/python-developer) |
 | Portugal | Lisboa | Senior Python/PySpark Developer - Credit Risk | Sênior Python/PySpark desenvolvedor - Credit Risk | KCS IT | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519845/senior-python-pyspark-developer-credit-risk) |
 | Portugal | Porto | Senior Python Developer - Lead Infrastructure Projects | Sênior Python desenvolvedor - líder Infrastructure Projects | ITDS Portugal | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518013/senior-python-developer-lead-infrastructure-projects) |
-| Portugal | Lisboa | Developer Scripting (Python) | Desenvolvedor Scripting (Python) | HOT | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519582/developer-scripting-python) |
+| Portugal | Lisboa | Developer Scripting (Python) | Desenvolvedor Scripting (Python) | Mind Source | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519582/developer-scripting-python) |
 | Portugal | Lisboa | Senior Test Automation Tech Lead - Cypress & Python | Sênior Test Automation Tech líder - Cypress & Python | ITDS Portugal | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518750/senior-test-automation-tech-lead-cypress-python) |
 | Portugal | Faro | Generative AI Engineer | Generative AI engenheiro | HOT | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518729/generative-ai-engineer) |
 | Portugal | não informado | Machine Learning Engineer | Engenheiro de aprendizado de máquina | Neotalent Conclusion | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/517684/machine-learning-engineer) |
@@ -1834,8 +1904,8 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Portugal | Lisboa | Senior Technical Support Analyst - Finance IT Systems | Sênior Technical Support analista - Finance IT Systems | ITDS Portugal | Outros | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/517902/senior-technical-support-analyst-finance-it-systems) |
 | Portugal | Lisboa | Junior Application Support Engineer | Júnior Application Support engenheiro | ITDS Portugal | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/517876/junior-application-support-engineer) |
 | Espanha | não informado | Ingeniero/a DevOps AWS & Kubernetes | Engenheiro/a DevOps AWS & Kubernetes | não informado | Ciência da Computação | não informado |  | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/ingeniero-devops-aws-kubernetes/70795) |
-| Espanha | não informado | Fullstack IA & Microservicios ** Watson | Fullstack IA & Microservicios ** Watson | não informado | Ciência da Computação | não informado |  | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/fullstack-ia-microservicios-watson/70778) |
-| Espanha | não informado | DevOps & Unix/Linux SysAdmin ** Remoto | DevOps & Unix/Linux SysAdmin ** Remoto | não informado | Ciência da Computação | não informado |  | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/devops-unix-linux-sysadmin-remoto/70740) |
+| Espanha | não informado | Fullstack IA & Microservicios - Watson | Fullstack IA & Microservicios - Watson | não informado | Ciência da Computação | não informado |  | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/fullstack-ia-microservicios-watson/70778) |
+| Espanha | não informado | DevOps & Unix/Linux SysAdmin - Remoto | DevOps & Unix/Linux SysAdmin - Remoto | não informado | Ciência da Computação | não informado |  | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/devops-unix-linux-sysadmin-remoto/70740) |
 | Espanha | não informado | Java Developer Inglés Alto (Remoto) | Java desenvolvedor Inglés Alto (Remoto) | não informado | Ciência da Computação | não informado |  | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/java-developer-ingles-alto-remoto/70735) |
 | Espanha | não informado | C++ Software Engineer (Híbrido) | C++ engenheiro de software (Híbrido) | não informado | Ciência da Computação | não informado |  | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/c-software-engineer-hibrido/70830) |
 | Espanha | não informado | Consultor/a SR SAP CO (100% Remoto) | Consultor/a SR SAP CO (100% Remoto) | não informado | Outros | não informado |  | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/consultor-sr-sap-co-100-remoto/70817) |
@@ -1855,6 +1925,33 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Espanha | não informado | Consultor SAP PM Barcelona Remoto | Consultor SAP PM Barcelona Remoto | não informado | Outros | não informado |  | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/consultor-sap-pm-barcelona-remoto/70728) |
 | Espanha | não informado | Jefatura de Unidad de Informatica | Jefatura de Unidad de Informatica | não informado | Outros | não informado |  | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/jefatura-unidad-informatica/70671) |
 | Espanha | não informado | Especialista Mainframe Fujitsu GS21 | Especialista Mainframe Fujitsu GS21 | não informado | Outros | não informado |  | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/especialista-mainframe-fujitsu-gs21/70651) |
+| Portugal | Porto | Senior Platform Engineer | Sênior Platform engenheiro | ITDS Portugal | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518896/senior-azure-kubernetes-platform-engineer) |
+| Portugal | Porto | Platform Engineer | Engenheiro de plataformas | ITDS Portugal | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518848/platform-engineer) |
+| Portugal | não informado | Junior software developer | Júnior desenvolvedor de software | DGE Trading | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519963/junior-software-developer) |
+| Portugal | não informado | IT Project Manager | IT Project gerente | Rumos Consulting | Outros | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519879/it-project-manager) |
+| Portugal | não informado | Junior Systems Administrator | Júnior Systems Administrator | VTXRM Software Factory | Outros | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519438/junior-systems-administrator) |
+| Portugal | Lisboa | Senior Data Engineer | Sênior Data engenheiro | Winprovit - Soluções Inteligentes | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519952/senior-data-engineer) |
+| Portugal | Lisboa | Data Engineer | Engenheiro de dados | Winprovit - Soluções Inteligentes | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519195/data-engineer) |
+| Portugal | Lisboa | Data Engineer w/ DataStage - French Speaker | Data engenheiro w/ DataStage - French Speaker | Aubay | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519914/data-engineer-w-datastage-french-speaker) |
+| Portugal | Porto | Data Engineer - Tech Lead | Data engenheiro - Tech líder | GRiT Solutions | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519844/data-engineer-tech-lead) |
+| Portugal | Porto | Data Architect & Team Manager | Data arquiteto & Team gerente | GRiT Solutions | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519833/data-architect-team-manager) |
+| Portugal | Porto | Data Engineer Core Operations | Data engenheiro Core Operations | Capgemini Portugal | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519781/data-engineer-core-operations) |
+| Portugal | Porto | Senior Cloud Infrastructure DevOps Engineer | Sênior Cloud Infrastructure DevOps engenheiro | ITDS Portugal | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519238/senior-cloud-infrastructure-engineer-iac-kubernetes) |
+| Portugal | Lisboa | DevOps / Cloud Engineer (Azure) | DevOps / Cloud engenheiro (Azure) | Integer Consulting | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519688/devops-cloud-engineer-azure) |
+| Portugal | não informado | IT Cloud Infrastructure Administrator | IT Cloud Infrastructure Administrator | Neotalent Conclusion | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519639/it-cloud-infrastructure-administrator) |
+| Portugal | Lisboa | Cloud FinOps Engineer | Cloud FinOps engenheiro | Integer Consulting | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519763/cloud-finops-engineer) |
+| Portugal | Lisboa | Senior Application Support Engineer - Control-M & Cloud | Sênior Application Support engenheiro - Control-M & Cloud | ITDS Portugal | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518809/senior-application-support-engineer-control-m-cloud) |
+| Portugal | Porto | Senior Power Platform Automation Developer | Sênior Power Platform Automation desenvolvedor | Dellent | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519395/senior-power-platform-automation-developer) |
+| Portugal | Braga | QA Automation Engineer | Engenheiro de automação de qualidade | Madiff | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519945/qa-automation-engineer) |
+| Portugal | Braga | QA Engineer | Engenheiro de qualidade | Dellent | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519220/qa-engineer) |
+| Portugal | Braga | Manual QA Engineer | Manual QA engenheiro | Dellent | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519946/manual-qa-engineer) |
+| Portugal | Lisboa | Mid-Level Network Security Monitoring Engineer | Mid-Level Network Security Monitoring engenheiro | Olisipo | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/517756/mid-level-network-security-monitoring-engineer) |
+| Portugal | não informado | Senior Full-Stack Software Engineer | Sênior Full-Stack engenheiro de software | HOT | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519907/senior-full-stack-software-engineer-eu-based) |
+| Portugal | Lisboa | Engenheiro Software Sénior | Engenheiro Software Sénior | HOT | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519961/engenheiro-software-senior) |
+| Portugal | Braga | Full Stack Software Engineer (Go / TypeScript / Next.js) | Full Stack engenheiro de software (Go / TypeScript / Next.js) | HOT | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519944/full-stack-software-engineer-go-typescript-next-js) |
+| Portugal | não informado | Software Engineer - C++/Python | Engenheiro de software - C++/Python | Neotalent Conclusion | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519690/software-engineer-c-python) |
+| Portugal | não informado | Senior Fullstack Developer (i.e. React.js, Angular.js, Node.js) | Sênior Fullstack desenvolvedor (i.e. React.js, Angular.js, Node.js) | HOT | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519884/senior-fullstack-developer-i-e-react-js-angular-js-node-js) |
+| Espanha | não informado | Consultor/a SAP HCM - Nómina (Temporal) | Consultor/a SAP HCM - Nómina (Temporal) | não informado | Outros | não informado |  | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/consultor-sap-hcm-nomina-temporal/70847) |
 
 ### 10.3 Base de referência: vagas de referência por país
 
@@ -1864,130 +1961,126 @@ Complemento para países sem API pública acessível nesta edição.
 |---|---|---|---|---|---|---|
 | Portugal | Porto | Senior Software Engineer | Engenheiro de software sênior | Farfetch | Backend | Híbrido |
 | Portugal | Lisboa | Data Scientist | Cientista de dados | Feedzai | Dados | Presencial |
-| Portugal | Lisboa | Bioinformatics Analyst | Analista de bioinformática | Champalimaud Foundation | Bioinformática | Presencial |
 | Portugal | Lisboa | DevOps Engineer | Engenheiro de DevOps | Talkdesk | Infraestrutura | Remoto |
 | Portugal | Coimbra | Machine Learning Engineer | Engenheiro de aprendizado de máquina | Critical Software | Inteligência Artificial | Híbrido |
-| Portugal | Porto | Research Scientist (Biotecnologia) | Cientista de pesquisa | Bial | Pesquisa | Presencial |
-| Portugal | Lisboa | Quality Control Analyst | Quality Control analista | Medinfar | Laboratório | Presencial |
+| Portugal | Porto | Microbiologista de Alimentos | Microbiologista de Alimentos | Lactogal | Microbiologia | Presencial |
+| Portugal | Lisboa | Analista de Qualidade (Microbiologia) | Analista de Qualidade (Microbiologia) | Competro | Qualidade (controle de qualidade) | Presencial |
+| Portugal | Alcochete | Engenheiro de Processos de Alimentos | Engenheiro de Processos de Alimentos | Sumol+Compal | Alimentos | Presencial |
+| Portugal | Matosinhos | Especialista em Segurança Alimentar (HACCP) | Especialista em Segurança Alimentar (HACCP) | Sonae MC | Alimentos | Híbrido |
+| Portugal | Maia | Técnico de Laboratório de Microbiologia | Técnico de Laboratório de Microbiologia | Frulact | Microbiologia | Presencial |
 | Portugal | Lisboa | Customer Success Manager | Gerente de sucesso do cliente | Cloudflare | Geral (qualquer formação) | Híbrido |
-| Portugal | Coimbra | Technical Writer | Redator técnico | Feedzai | Geral (qualquer formação) | Remoto |
 | Espanha | Madri | Full Stack Developer | Desenvolvedor full stack | Cabify | Backend | Híbrido |
-| Espanha | Madri | HealthTech Product Engineer | Engenheiro de produto HealthTech | Sanitas | HealthTech | Presencial |
-| Espanha | Barcelona | QA Automation Engineer | Engenheiro de automação de qualidade | Glovo | Qualidade | Remoto |
-| Espanha | Barcelona | Bioinformatician | Bioinformata | Institut de Recerca Sant Joan de Déu | Bioinformática | Presencial |
+| Espanha | Barcelona | QA Automation Engineer | Engenheiro de automação de qualidade | Glovo | Qualidade (controle de qualidade) | Remoto |
 | Espanha | Barcelona | Platform Engineer | Engenheiro de plataformas | Typeform | Infraestrutura | Remoto |
-| Espanha | Barcelona | Regulatory Affairs Specialist (Biotecnologia) | Regulatory Affairs especialista (Biotecnologia) | Grifols | Pesquisa | Presencial |
-| Espanha | Barcelona | Process Development Scientist | Cientista de desenvolvimento de processos | Esteve | Bioprocessos | Presencial |
+| Espanha | Venta de Baños | Engenheiro de Processos de Alimentos | Engenheiro de Processos de Alimentos | Grupo Siro | Alimentos | Presencial |
+| Espanha | Aranda de Duero | Microbiologista de Alimentos | Microbiologista de Alimentos | Calidad Pascual | Microbiologia | Presencial |
+| Espanha | Granollers | Analista de Controle de Qualidade | Analista de Controle de Qualidade | Hero España | Qualidade (controle de qualidade) | Presencial |
+| Espanha | Sant Joan les Fonts | Especialista em Segurança Alimentar | Especialista em Segurança Alimentar | Gallina Blanca | Alimentos | Híbrido |
 | Espanha | Barcelona | Technical Writer | Redator técnico | Typeform | Geral (qualquer formação) | Remoto |
-| Espanha | Madri | Sales Development Representative | Representante de desenvolvimento de vendas | Glovo | Geral (qualquer formação) | Híbrido |
 | Alemanha | Berlim | Backend Engineer | Engenheiro de backend | Zalando | Backend | Híbrido |
-| Alemanha | Berlim | ML Engineer : Computational Biology | ML engenheiro : Computational Biology | Bayer | Inteligência Artificial | Presencial |
 | Alemanha | Erlangen | Data Engineer | Engenheiro de dados | Siemens Healthineers | Dados | Híbrido |
-| Alemanha | Mannheim | Engenheiro de Automação em Biomanufatura | Engenheiro de Automação em Biomanufatura | Roche Diagnostics | Bioprocessos | Presencial |
 | Alemanha | Walldorf | Site Reliability Engineer | Engenheiro de confiabilidade de sistemas | SAP | Infraestrutura | Híbrido |
-| Alemanha | Darmstadt | Process Development Scientist | Cientista de desenvolvimento de processos | Merck KGaA | Bioprocessos | Presencial |
-| Alemanha | Ingelheim | Quality Control Analyst | Quality Control analista | Boehringer Ingelheim | Laboratório | Presencial |
-| Alemanha | Wuppertal | Bioinformatics Engineer | Engenheiro de bioinformática | Bayer | Bioinformática | Híbrido |
+| Alemanha | Thalfang | Engenheiro de Bioprocessos (Fermentação) | Engenheiro de Bioprocessos (Fermentação) | Hochwald Foods | Bioprocessos | Presencial |
+| Alemanha | Bielefeld | Microbiologista de Alimentos | Microbiologista de Alimentos | Dr. Oetker | Microbiologia | Presencial |
+| Alemanha | Aretsried | Analista de Qualidade (Laboratório) | Analista de Qualidade (Laboratório) | Müller Group | Qualidade (controle de qualidade) | Presencial |
+| Alemanha | Mannheim | Engenheiro de Processos de Alimentos | Engenheiro de Processos de Alimentos | Südzucker | Alimentos | Híbrido |
 | Alemanha | Erlangen | HR Business Partner | Parceiro de recursos humanos | Siemens | Geral (qualquer formação) | Híbrido |
 | Países Baixos | Amesterdão | Senior Java Developer | Sênior Java desenvolvedor | Adyen | Backend | Híbrido |
-| Países Baixos | Leida | Bioinformatics Scientist | Cientista de bioinformática | Leiden University Medical Center | Bioinformática | Presencial |
 | Países Baixos | Amesterdão | Engineering Manager | Gerente de engenharia | Picnic | Gestão | Híbrido |
 | Países Baixos | Eindhoven | MedTech Software Engineer | Engenheiro de software para saúde digital | Philips | HealthTech | Híbrido |
 | Países Baixos | Amesterdão | Data Platform Engineer | Engenheiro de plataformas de dados | Booking.com | Dados | Remoto |
-| Países Baixos | Delft | Quality Control Analyst | Quality Control analista | DSM-Firmenich | Laboratório | Presencial |
-| Países Baixos | Wageningen | Genomics Scientist | Genomics cientista | Wageningen University | Bioinformática | Presencial |
+| Países Baixos | Amersfoort | Microbiologista de Alimentos | Microbiologista de Alimentos | FrieslandCampina | Microbiologia | Presencial |
+| Países Baixos | Boxtel | Analista de Qualidade (QC) | Analista de Qualidade (QC) | Vion Food Group | Qualidade (controle de qualidade) | Presencial |
+| Países Baixos | Roterdã | Especialista em Segurança Alimentar | Especialista em Segurança Alimentar | Refresco | Alimentos | Híbrido |
 | Países Baixos | Eindhoven | Scrum Master | Scrum Master | ASML | Geral (qualquer formação) | Híbrido |
-| Países Baixos | Amesterdão | Operations Analyst | Analista de operações | Adyen | Geral (qualquer formação) | Híbrido |
 | Irlanda | Dublin | Software Engineer | Engenheiro de software | Stripe | Backend | Híbrido |
-| Irlanda | Galway | Clinical Data Scientist | Cientista de dados clínicos | Medtronic | Dados | Presencial |
 | Irlanda | Dublin | Cybersecurity Analyst | Analista de segurança cibernética | Mastercard | Segurança | Híbrido |
-| Irlanda | Dundalk | Process Development Scientist | Cientista de desenvolvimento de processos | WuXi Biologics | Bioprocessos | Presencial |
 | Irlanda | Dublin | Frontend Engineer | Engenheiro de frontend | Workhuman | Frontend | Remoto |
-| Irlanda | Cork | Genomics Analyst | Analista genômico | Fujifilm Diosynth | Bioinformática | Presencial |
-| Irlanda | Dublin | Process Scientist (Biotecnologia) | Process cientista (Biotecnologia) | Pfizer | Bioprocessos | Presencial |
+| Irlanda | Kilkenny | Microbiologista de Alimentos | Microbiologista de Alimentos | Glanbia | Microbiologia | Presencial |
+| Irlanda | Tralee | Analista de Qualidade (Ingredientes) | Analista de Qualidade (Ingredientes) | Kerry Group | Qualidade (controle de qualidade) | Presencial |
+| Irlanda | Mitchelstown | Engenheiro de Processos de Alimentos | Engenheiro de Processos de Alimentos | Dairygold | Alimentos | Presencial |
 | Irlanda | Dublin | Operations Analyst | Analista de operações | Stripe | Geral (qualquer formação) | Híbrido |
-| Irlanda | Dublin | Customer Success Manager | Gerente de sucesso do cliente | Workhuman | Geral (qualquer formação) | Remoto |
 | França | Paris | Software Engineer | Engenheiro de software | Sanofi | Backend | Híbrido |
-| França | Paris | Bioinformatics Engineer | Engenheiro de bioinformática | Institut Pasteur | Bioinformática | Presencial |
 | França | Paris | DevSecOps Engineer | Engenheiro de DevSecOps | BNP Paribas | Segurança | Híbrido |
 | França | Paris | AI Research Engineer | AI Research engenheiro | Owkin | Inteligência Artificial | Híbrido |
-| França | Paris | Product Manager HealthTech | Product gerente HealthTech | Doctolib | Produto | Híbrido |
-| França | Lyon | Biotechnology Research Scientist | Biotechnology Research cientista | bioMérieux | Pesquisa | Presencial |
-| França | Paris | Bioinformatics Analyst (Genômica) | Analista de bioinformática | Institut Pasteur | Bioinformática | Presencial |
+| França | Laval | Microbiologista de Alimentos | Microbiologista de Alimentos | Lactalis | Microbiologia | Presencial |
+| França | Villeneuve-d'Ascq | Analista de Qualidade (Microbiologia) | Analista de Qualidade (Microbiologia) | Bonduelle | Qualidade (controle de qualidade) | Presencial |
+| França | Viroflay | Engenheiro de Processos de Alimentos | Engenheiro de Processos de Alimentos | Savencia Fromage & Dairy | Alimentos | Híbrido |
 | França | Paris | Sales Development Representative | Representante de desenvolvimento de vendas | Doctolib | Geral (qualquer formação) | Híbrido |
-| França | Nantes | Marketing Manager HealthTech | Gerente de marketing HealthTech | Lifen | Geral (qualquer formação) | Híbrido |
 | Suécia | Estocolmo | Backend Engineer | Engenheiro de backend | Spotify | Backend | Híbrido |
-| Suécia | Upsália | Bioinformatician | Bioinformata | SciLifeLab | Bioinformática | Presencial |
+| Suécia | Upsália | Cientista de Pesquisa em Alimentos | Cientista de Pesquisa em Alimentos | Lantmännen Research | Pesquisa | Presencial |
 | Suécia | Estocolmo | Site Reliability Engineer | Engenheiro de confiabilidade de sistemas | Klarna | Infraestrutura | Remoto |
-| Suécia | Upsália | Research Scientist (Bioprocessos) | Cientista de pesquisa | Cytiva | Pesquisa | Presencial |
-| Suécia | Upsália | Genomics Data Scientist | Genomics Data cientista | SciLifeLab | Dados | Presencial |
+| Suécia | Landskrona | Engenheiro de Processos de Alimentos (Bebidas vegetais) | Engenheiro de Processos de Alimentos (Bebidas vegetais) | Oatly | Alimentos | Presencial |
+| Suécia | Bjuv | Microbiologista de Alimentos | Microbiologista de Alimentos | Findus | Microbiologia | Presencial |
+| Suécia | Estocolmo | Analista de Qualidade (Laticínios) | Analista de Qualidade (Laticínios) | Lantmännen | Qualidade (controle de qualidade) | Híbrido |
 | Suécia | Estocolmo | Customer Success Manager | Gerente de sucesso do cliente | Spotify | Geral (qualquer formação) | Remoto |
 | Dinamarca | Copenhague | Software Engineer | Engenheiro de software | Lunar | Backend | Híbrido |
-| Dinamarca | Copenhague | Drug Discovery Data Scientist | Cientista de dados em descoberta de fármacos | Novo Nordisk | Dados | Presencial |
-| Dinamarca | Copenhague | Laboratory Scientist (Biotecnologia) | Laboratory cientista (Biotecnologia) | Novonesis | Laboratório | Presencial |
-| Dinamarca | Copenhague | Bioinformatics Scientist | Cientista de bioinformática | Novo Nordisk | Bioinformática | Híbrido |
+| Dinamarca | Viby | Microbiologista de Alimentos (Laticínios) | Microbiologista de Alimentos (Laticínios) | Arla Foods | Microbiologia | Presencial |
+| Dinamarca | Randers | Analista de Qualidade (Carne) | Analista de Qualidade (Carne) | Danish Crown | Qualidade (controle de qualidade) | Presencial |
+| Dinamarca | Copenhague | Especialista em Fermentação (Cervejaria) | Especialista em Fermentação (Cervejaria) | Carlsberg | Bioprocessos | Híbrido |
 | Dinamarca | Copenhague | Technical Writer | Redator técnico | Unity | Geral (qualquer formação) | Remoto |
 | Áustria | Viena | Software Engineer | Engenheiro de software | Bitmovin | Backend | Híbrido |
-| Áustria | Viena | Laboratory Analyst (Biotechnology) | Analista de laboratório | Boehringer Ingelheim | Laboratório | Presencial |
 | Áustria | Linz | Cloud Engineer | Engenheiro de nuvem | Dynatrace | Infraestrutura | Remoto |
-| Áustria | Kundl | Bioprocess Engineer | Engenheiro de bioprocessos | Novartis | Bioprocessos | Presencial |
-| Áustria | Viena | Bioinformatics Analyst | Analista de bioinformática | Boehringer Ingelheim RCV | Bioinformática | Híbrido |
+| Áustria | Viena | Laboratory Analyst (Biotechnology) | Analista de laboratório | Boehringer Ingelheim | Laboratório | Presencial |
+| Áustria | Tulln | Engenheiro de Processos de Alimentos | Engenheiro de Processos de Alimentos | Agrana | Alimentos | Presencial |
+| Áustria | Viena | Microbiologista de Alimentos | Microbiologista de Alimentos | Mautner Markhof | Microbiologia | Presencial |
+| Áustria | Attnang-Puchheim | Analista de Qualidade (Bebidas) | Analista de Qualidade (Bebidas) | Spitz | Qualidade (controle de qualidade) | Presencial |
 | Áustria | Graz | Financial Analyst | Analista financeiro | Andritz | Geral (qualquer formação) | Híbrido |
 | Bélgica | Bruxelas | RegTech Developer | Desenvolvedor RegTech | Epidemic | Backend | Híbrido |
-| Bélgica | Lovaina | Bioinformatics Data Analyst | Analista de dados de bioinformática | KU Leuven | Bioinformática | Presencial |
 | Bélgica | Gante | Data Engineer | Engenheiro de dados | NGDATA | Dados | Híbrido |
-| Bélgica | Bruxelas | Clinical Research Associate (Biotecnologia) | Associado de pesquisa clínica | UCB | Pesquisa | Presencial |
-| Bélgica | Beerse | Quality Control Analyst | Quality Control analista | Janssen Pharmaceutica | Laboratório | Presencial |
+| Bélgica | Groot-Bijgaarden | Microbiologista de Alimentos | Microbiologista de Alimentos | Puratos | Microbiologia | Presencial |
+| Bélgica | Lembeke | Analista de Qualidade (Padaria) | Analista de Qualidade (Padaria) | Lotus Bakeries | Qualidade (controle de qualidade) | Presencial |
+| Bélgica | Aubel | Engenheiro de Processos de Alimentos | Engenheiro de Processos de Alimentos | Meurens | Alimentos | Presencial |
 | Bélgica | Cortrique | Marketing Manager | Gerente de marketing | Barco | Geral (qualquer formação) | Híbrido |
 | Finlândia | Helsínquia | Software Engineer | Engenheiro de software | Reaktor | Backend | Híbrido |
-| Finlândia | Espoo | Biotech Researcher | Biotech pesquisador | VTT Technical Research Centre | Pesquisa | Presencial |
-| Finlândia | Espoo | Bioinformatics Analyst | Analista de bioinformática | VTT Technical Research Centre | Bioinformática | Presencial |
-| Finlândia | Espoo | Quality Control Analyst | Quality Control analista | Orion | Laboratório | Presencial |
+| Finlândia | Helsínquia | Microbiologista de Alimentos | Microbiologista de Alimentos | Valio | Microbiologia | Presencial |
+| Finlândia | Vantaa | Analista de Qualidade (Panificação) | Analista de Qualidade (Panificação) | Fazer | Qualidade (controle de qualidade) | Presencial |
+| Finlândia | Seinäjoki | Engenheiro de Processos de Alimentos | Engenheiro de Processos de Alimentos | Atria | Alimentos | Presencial |
 | Finlândia | Helsínquia | HR Business Partner | Parceiro de recursos humanos | Wärtsilä | Geral (qualquer formação) | Híbrido |
 | Itália | Milão | Full Stack Developer | Desenvolvedor full stack | Bending Spoons | Backend | Híbrido |
-| Itália | Gênova | Bioinformatics Specialist | Especialista em bioinformática | Istituto Italiano di Tecnologia | Bioinformática | Presencial |
 | Itália | Roma | Data Analyst | Analista de dados | Reply | Dados | Híbrido |
-| Itália | Parma | Process Scientist (Biotecnologia) | Process cientista (Biotecnologia) | Chiesi | Bioprocessos | Presencial |
-| Itália | Milão | Bioinformatics Analyst | Analista de bioinformática | Istituto Europeo di Oncologia | Bioinformática | Presencial |
+| Itália | Collecchio | Microbiologista de Alimentos | Microbiologista de Alimentos | Parmalat | Microbiologia | Presencial |
+| Itália | Parma | Analista de Qualidade (Massas) | Analista de Qualidade (Massas) | Barilla | Qualidade (controle de qualidade) | Presencial |
+| Itália | Bolonha | Engenheiro de Processos de Alimentos | Engenheiro de Processos de Alimentos | Granarolo | Alimentos | Híbrido |
 | Itália | Milão | Sales Development Representative | Representante de desenvolvimento de vendas | Bending Spoons | Geral (qualquer formação) | Híbrido |
 | Grécia | Atenas | Software Engineer | Engenheiro de software | Beat | Backend | Híbrido |
-| Grécia | Atenas | Biotechnology Laboratory Technician | Técnico de laboratório de biotecnologia | Hellenic Pasteur Institute | Laboratório | Presencial |
-| Grécia | Atenas | Bioinformatics Analyst | Analista de bioinformática | Biomedical Research Foundation | Bioinformática | Presencial |
-| Grécia | Atenas | Quality Control Analyst | Quality Control analista | Pharmathen | Laboratório | Presencial |
+| Grécia | Atenas | Microbiologista de Alimentos (Iogurte) | Microbiologista de Alimentos (Iogurte) | FAGE | Microbiologia | Presencial |
+| Grécia | Tessalônica | Analista de Qualidade (Bebidas) | Analista de Qualidade (Bebidas) | Kyknos | Qualidade (controle de qualidade) | Presencial |
+| Grécia | Atenas | Engenheiro de Processos de Alimentos | Engenheiro de Processos de Alimentos | Chipita | Alimentos | Híbrido |
 | Grécia | Atenas | Customer Success Manager | Gerente de sucesso do cliente | PeopleCert | Geral (qualquer formação) | Híbrido |
 | Croácia | Zagreb | Backend Developer | Desenvolvedor backend | Rimac Technology | Backend | Híbrido |
-| Croácia | Zagreb | Clinical Data Coordinator | Coordenador de dados clínicos | University Hospital Centre Zagreb | Dados | Presencial |
-| Croácia | Zagreb | Research Scientist (Biotecnologia) | Cientista de pesquisa | Ruđer Bošković Institute | Pesquisa | Presencial |
-| Croácia | Zagreb | Bioinformatics Analyst | Analista de bioinformática | University of Zagreb | Bioinformática | Presencial |
+| Croácia | Zagreb | Microbiologista de Alimentos | Microbiologista de Alimentos | Zvijezda | Microbiologia | Presencial |
+| Croácia | Koprivnica | Analista de Qualidade (Conservas) | Analista de Qualidade (Conservas) | Podravka | Qualidade (controle de qualidade) | Presencial |
+| Croácia | Zagreb | Engenheiro de Processos de Alimentos | Engenheiro de Processos de Alimentos | Vindija | Alimentos | Híbrido |
 | Croácia | Zagreb | Operations Analyst | Analista de operações | Rimac Technology | Geral (qualquer formação) | Híbrido |
 | Estônia | Tallinn | Software Engineer | Engenheiro de software | Bolt | Backend | Remoto |
-| Estônia | Tartu | Bioinformatics Analyst | Analista de bioinformática | University of Tartu | Bioinformática | Presencial |
 | Estônia | Tallinn | Cloud Engineer | Engenheiro de nuvem | Veriff | Infraestrutura | Híbrido |
-| Estônia | Tartu | Genomics Scientist | Genomics cientista | Estonian Genome Center | Bioinformática | Presencial |
-| Estônia | Tartu | Quality Control Analyst | Quality Control analista | University of Tartu | Laboratório | Presencial |
+| Estônia | Tartu | Microbiologista de Alimentos (Laticínios) | Microbiologista de Alimentos (Laticínios) | Tere | Microbiologia | Presencial |
+| Estônia | Tartu | Analista de Qualidade (Bebidas) | Analista de Qualidade (Bebidas) | A. Le Coq | Qualidade (controle de qualidade) | Presencial |
 | Estônia | Tallinn | Technical Writer | Redator técnico | Bolt | Geral (qualquer formação) | Remoto |
 | Letônia | Riga | Full Stack Developer | Desenvolvedor full stack | Printful | Backend | Remoto |
-| Letônia | Riga | Genomics Data Analyst | Analista de dados genômicos | Latvian Biomedical Research Centre | Bioinformática | Presencial |
-| Letônia | Riga | Quality Control Analyst (Biotecnologia) | Quality Control analista (Biotecnologia) | Latvian Biomedical Research Centre | Laboratório | Presencial |
-| Letônia | Riga | Bioinformatics Analyst | Analista de bioinformática | University of Latvia | Bioinformática | Presencial |
+| Letônia | Riga | Microbiologista de Alimentos | Microbiologista de Alimentos | Food Union | Microbiologia | Presencial |
+| Letônia | Riga | Analista de Qualidade (Sorvete) | Analista de Qualidade (Sorvete) | Food Union Riga | Qualidade (controle de qualidade) | Presencial |
 | Letônia | Riga | Customer Success Manager | Gerente de sucesso do cliente | Printful | Geral (qualquer formação) | Remoto |
 | Lituânia | Vilnius | Data Engineer | Engenheiro de dados | Vinted | Dados | Híbrido |
-| Lituânia | Vilnius | Biotech Quality Analyst | Biotech Quality analista | Thermo Fisher Scientific Lithuania | Laboratório | Presencial |
 | Lituânia | Vilnius | Backend Developer | Desenvolvedor backend | Tesonet | Backend | Remoto |
-| Lituânia | Vilnius | Genomics Analyst | Analista genômico | Vilnius University | Bioinformática | Presencial |
-| Lituânia | Vilnius | Fermentation Scientist (Biotecnologia) | Fermentation cientista (Biotecnologia) | Thermo Fisher Scientific Lithuania | Bioprocessos | Presencial |
+| Lituânia | Rokiškis | Microbiologista de Alimentos (Laticínios) | Microbiologista de Alimentos (Laticínios) | Rokiškio sūris | Microbiologia | Presencial |
+| Lituânia | Šiauliai | Analista de Qualidade (Laticínios) | Analista de Qualidade (Laticínios) | Žemaitijos pieninė | Qualidade (controle de qualidade) | Presencial |
 | Lituânia | Vilnius | Scrum Master | Scrum Master | Vinted | Geral (qualquer formação) | Híbrido |
 | Reino Unido | Londres | Software Engineer | Engenheiro de software | Revolut | Backend | Híbrido |
-| Reino Unido | Cambridge | Bioinformatics Scientist | Cientista de bioinformática | Wellcome Sanger Institute | Bioinformática | Presencial |
 | Reino Unido | Cambridge | Data Scientist | Cientista de dados | AstraZeneca | Dados | Híbrido |
-| Reino Unido | Londres | Clinical Trial Data Coordinator | Clinical Trial Data Coordinator | GSK | Pesquisa | Híbrido |
+| Reino Unido | Market Drayton | Microbiologista de Alimentos | Microbiologista de Alimentos | Müller UK | Microbiologia | Presencial |
+| Reino Unido | Leeds | Analista de Qualidade (Laticínios) | Analista de Qualidade (Laticínios) | Arla UK | Qualidade (controle de qualidade) | Híbrido |
+| Reino Unido | Northampton | Engenheiro de Processos de Alimentos | Engenheiro de Processos de Alimentos | Greencore | Alimentos | Presencial |
 | Reino Unido | Londres | Customer Success Manager | Gerente de sucesso do cliente | Google DeepMind | Geral (qualquer formação) | Híbrido |
 | Suíça | Zurique | Software Engineer | Engenheiro de software | Google Zurich | Backend | Híbrido |
-| Suíça | Zurique | Bioinformatics Scientist | Cientista de bioinformática | ETH Zürich | Bioinformática | Presencial |
-| Suíça | Basileia | Research Scientist (Biotecnologia) | Cientista de pesquisa | Roche | Pesquisa | Presencial |
+| Suíça | Lucerna | Microbiologista de Alimentos | Microbiologista de Alimentos | Emmi | Microbiologia | Presencial |
+| Suíça | Lenzburg | Analista de Qualidade (Biscoitos) | Analista de Qualidade (Biscoitos) | Hero Group | Qualidade (controle de qualidade) | Presencial |
+| Suíça | Dübendorf | Especialista em Chocolate e Cacau | Especialista em Chocolate e Cacau | Barry Callebaut | Alimentos | Presencial |
 | Suíça | Lausanne | Operations Analyst | Analista de operações | Nestlé | Geral (qualquer formação) | Híbrido |
 | Luxemburgo | Luxemburgo | Software Engineer | Engenheiro de software | Amazon Luxembourg | Backend | Presencial |
-| Luxemburgo | Luxemburgo | Bioinformatics Analyst | Analista de bioinformática | Luxembourg Institute of Health | Bioinformática | Presencial |
+| Luxemburgo | Roeser | Microbiologista de Alimentos | Microbiologista de Alimentos | Luxlait | Microbiologia | Presencial |
+| Luxemburgo | Bascharage | Analista de Qualidade (Laticínios) | Analista de Qualidade (Laticínios) | Groupe Cactus | Qualidade (controle de qualidade) | Presencial |
 | Luxemburgo | Luxemburgo | Financial Analyst | Analista financeiro | POST Luxembourg | Geral (qualquer formação) | Híbrido |
 
 
@@ -2003,19 +2096,20 @@ Complemento para países sem API pública acessível nesta edição.
 | Ciência da Computação | DevOps / SRE | € 2.500 | € 6.500 |
 | Ciência da Computação | Engenheiro de Segurança | € 2.500 | € 6.000 |
 | Ciência da Computação | Engenheiro de Plataforma | € 3.000 | € 7.000 |
-| Biotecnologia | Técnico de Biotecnologia | € 1.200 | € 2.500 |
-| Biotecnologia | Analista de Qualidade (QC) | € 2.000 | € 4.000 |
-| Biotecnologia | Bioinformático | € 2.500 | € 5.000 |
-| Biotecnologia | Cientista de Dados Clínicos | € 3.000 | € 4.500 |
-| Biotecnologia | Engenheiro de Bioprocessos | € 3.000 | € 6.000 |
-| Biotecnologia | Engenheiro de Software para Saúde | € 3.000 | € 6.500 |
+| Biotecnologia | Técnico de Laboratório (Microbiologia) | € 1.500 | € 2.800 |
+| Biotecnologia | Microbiologista de Alimentos | € 2.200 | € 4.200 |
+| Biotecnologia | Analista de Controle de Qualidade (QC) | € 2.000 | € 4.000 |
+| Biotecnologia | Especialista em Segurança Alimentar (HACCP) | € 2.800 | € 5.000 |
+| Biotecnologia | Engenheiro de Processos de Alimentos | € 3.000 | € 5.500 |
+| Biotecnologia | Engenheiro de Bioprocessos (Fermentação) | € 3.000 | € 6.000 |
 
 ## 12. EMPRESAS E INSTITUIÇÕES-ALVO
 
-**Indústria farmacêutica:** Roche, Novartis, Sanofi, Bayer, AstraZeneca, Novo Nordisk, GSK, Pfizer, Merck (MSD), AbbVie, Janssen, Biogen, Amgen
-**Diagnóstico e instrumentos:** Siemens Healthineers, Thermo Fisher Scientific, Danaher (Cytiva), Illumina, Agilent Technologies
-**HealthTech / IA em saúde:** Philips Healthcare, Medtronic, DeepMind, Insilico Medicine, BenevolentAI, Owkin
-**Investigação científica:** EMBL (Heidelberg), Francis Crick Institute (Londres), Max Planck Society, Institut Pasteur, Champalimaud Foundation (Lisboa), SciLifeLab (Suécia)
+**Alimentos, laticínios e bebidas:** Nestlé, Danone, Lactalis, Arla Foods, FrieslandCampina, Unilever, Dr. Oetker, Müller Group, Kerry Group, Glanbia, Barry Callebaut, Hero Group
+**Ingredientes e nutrição:** DSM-Firmenich, IFF (International Flavors & Fragrances), Givaudan, Puratos, Ajinomoto, Cargill
+**Indústria farmacêutica:** Roche, Novartis, Sanofi, Bayer, AstraZeneca, Novo Nordisk, GSK, Pfizer, Merck (MSD), Boehringer Ingelheim
+**Diagnóstico e instrumentos:** Siemens Healthineers, Thermo Fisher Scientific, Danaher (Cytiva), Agilent Technologies
+**Investigação em alimentos e agricultura:** Wageningen University & Research, INRAE (França), Agroscope (Suíça), Teagasc (Irlanda), Aarhus University (Dinamarca)
 
 ## 13. PLATAFORMAS DE BUSCA E PALAVRAS-CHAVE
 
@@ -2035,7 +2129,7 @@ Complemento para países sem API pública acessível nesta edição.
 | Perfil | Palavras-chave de busca |
 |---|---|
 | Ciência da Computação | EU Blue Card, Highly Skilled Migrant, Work permit sponsorship, Visa sponsorship, Software Engineer |
-| Biotecnologia | EU Blue Card, Researcher visa, PhD position, Postdoc position, Bioinformatics job, Biotech |
+| Biotecnologia | EU Blue Card, Food Scientist, Microbiologia, Microbiology, Quality Control (QC), Food Quality, HACCP, Engenheiro de Alimentos, Food Process Engineer |
 
 ## 14. SEGURANÇA: GOLPES E RED FLAGS
 

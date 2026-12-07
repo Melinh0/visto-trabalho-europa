@@ -55,10 +55,12 @@ TERMOS_TI = [
 ]
 
 TERMOS_BIO = [
-    "biolog", "bioinforma", "laborator", "lab ", "forskning", "research",
-    "pharma", "medicin", "genetik", "genomic", "klinisk", "clinical", "qc",
-    "quality", "mikrobiolog", "molekylär", "molekyl", "biotec", "diagnos",
-    "life science", "biotech", "analytical", "cell",
+    "biolog", "laborator", "lab ", "forskning", "research",
+    "pharma", "medicin", "klinisk", "clinical", "qc",
+    "quality", "mikrobiolog", "microbiolog", "molekyl", "biotec",
+    "diagnos", "life science", "biotech", "analytical", "cell",
+    "food", "livsmedel", "mejeri", "dairy", "kvalitet", "haccp",
+    "bryggeri", "processingenj", "matvare",
 ]
 
 PAISES_POR_CIDADE = {
@@ -87,6 +89,8 @@ PAISES_POR_CIDADE = {
 
 def _classificar(texto: str) -> tuple:
     t = f" {texto.lower()} "
+    if "bioinforma" in t or "genomic" in t or "genetik" in t:
+        return "Outros"
     ti = any(termo in t for termo in TERMOS_TI)
     bio = any(termo in t for termo in TERMOS_BIO)
     if ti and bio:

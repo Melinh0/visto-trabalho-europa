@@ -4,19 +4,9 @@
     "pais": "ES",
     "cargo": "Full Stack Developer",
     "empresa": "Cabify",
-    "cidade": "Madrid",
+    "cidade": "Madri",
     "area": "Backend",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "ES",
-    "cargo": "HealthTech Product Engineer",
-    "empresa": "Sanitas",
-    "cidade": "Madrid",
-    "area": "HealthTech",
-    "modalidade": "presencial",
     "perfil": "Ciencia da Computacao"
   },
   {
@@ -27,17 +17,7 @@
     "cidade": "Barcelona",
     "area": "Qualidade",
     "modalidade": "remoto",
-    "perfil": "Ciencia da Computacao"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "ES",
-    "cargo": "Bioinformatician",
-    "empresa": "Institut de Recerca Sant Joan de Déu",
-    "cidade": "Barcelona",
-    "area": "Bioinformatica",
-    "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Interseccao"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -52,21 +32,41 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "ES",
-    "cargo": "Regulatory Affairs Specialist (Biotecnologia)",
-    "empresa": "Grifols",
-    "cidade": "Barcelona",
-    "area": "Pesquisa",
+    "cargo": "Engenheiro de Processos de Alimentos",
+    "empresa": "Grupo Siro",
+    "cidade": "Venta de Baños",
+    "area": "Alimentos",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "ES",
-    "cargo": "Process Development Scientist",
-    "empresa": "Esteve",
-    "cidade": "Barcelona",
-    "area": "Bioprocessos",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Calidad Pascual",
+    "cidade": "Aranda de Duero",
+    "area": "Microbiologia",
     "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "ES",
+    "cargo": "Analista de Controle de Qualidade",
+    "empresa": "Hero España",
+    "cidade": "Granollers",
+    "area": "Qualidade",
+    "modalidade": "presencial",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "ES",
+    "cargo": "Especialista em Segurança Alimentar",
+    "empresa": "Gallina Blanca",
+    "cidade": "Sant Joan les Fonts",
+    "area": "Alimentos",
+    "modalidade": "hibrido",
     "perfil": "Biotecnologia"
   },
   {
@@ -77,16 +77,6 @@
     "cidade": "Barcelona",
     "area": "Geral",
     "modalidade": "remoto",
-    "perfil": "Geral"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "ES",
-    "cargo": "Sales Development Representative",
-    "empresa": "Glovo",
-    "cidade": "Madri",
-    "area": "Geral",
-    "modalidade": "hibrido",
     "perfil": "Geral"
   }
 ]

@@ -15,7 +15,7 @@ PLATAFORMAS = [
 
 PALAVRAS_CHAVE = {
     "Ciencia da Computacao": ["EU Blue Card", "Highly Skilled Migrant", "Work permit sponsorship", "Visa sponsorship", "Software Engineer"],
-    "Biotecnologia": ["EU Blue Card", "Researcher visa", "PhD position", "Postdoc position", "Bioinformatics job", "Biotech"],
+    "Biotecnologia": ["EU Blue Card", "Food Scientist", "Microbiologia", "Microbiology", "Quality Control (QC)", "Food Quality", "HACCP", "Engenheiro de Alimentos", "Food Process Engineer"],
 }
 
 

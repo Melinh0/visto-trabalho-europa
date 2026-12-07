@@ -12,12 +12,22 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "LU",
-    "cargo": "Bioinformatics Analyst",
-    "empresa": "Luxembourg Institute of Health",
-    "cidade": "Luxemburgo",
-    "area": "Bioinformatica",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Luxlait",
+    "cidade": "Roeser",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "LU",
+    "cargo": "Analista de Qualidade (Laticínios)",
+    "empresa": "Groupe Cactus",
+    "cidade": "Bascharage",
+    "area": "Qualidade",
+    "modalidade": "presencial",
+    "perfil": "Interseccao"
   },
   {
     "fonte": "EURES (base de referência)",

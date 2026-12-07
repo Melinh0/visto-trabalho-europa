@@ -12,10 +12,10 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "SE",
-    "cargo": "Bioinformatician",
-    "empresa": "SciLifeLab",
-    "cidade": "Uppsala",
-    "area": "Bioinformatica",
+    "cargo": "Cientista de Pesquisa em Alimentos",
+    "empresa": "Lantmännen Research",
+    "cidade": "Upsália",
+    "area": "Pesquisa",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
@@ -32,21 +32,31 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "SE",
-    "cargo": "Research Scientist (Bioprocessos)",
-    "empresa": "Cytiva",
-    "cidade": "Upsália",
-    "area": "Pesquisa",
+    "cargo": "Engenheiro de Processos de Alimentos (Bebidas vegetais)",
+    "empresa": "Oatly",
+    "cidade": "Landskrona",
+    "area": "Alimentos",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "SE",
-    "cargo": "Genomics Data Scientist",
-    "empresa": "SciLifeLab",
-    "cidade": "Upsália",
-    "area": "Dados",
+    "cargo": "Microbiologista de Alimentos",
+    "empresa": "Findus",
+    "cidade": "Bjuv",
+    "area": "Microbiologia",
     "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "SE",
+    "cargo": "Analista de Qualidade (Laticínios)",
+    "empresa": "Lantmännen",
+    "cidade": "Estocolmo",
+    "area": "Qualidade",
+    "modalidade": "hibrido",
     "perfil": "Interseccao"
   },
   {

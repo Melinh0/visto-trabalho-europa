@@ -12,31 +12,31 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "GR",
-    "cargo": "Biotechnology Laboratory Technician",
-    "empresa": "Hellenic Pasteur Institute",
+    "cargo": "Microbiologista de Alimentos (Iogurte)",
+    "empresa": "FAGE",
     "cidade": "Atenas",
-    "area": "Laboratorio",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "GR",
-    "cargo": "Bioinformatics Analyst",
-    "empresa": "Biomedical Research Foundation",
-    "cidade": "Atenas",
-    "area": "Bioinformatica",
+    "cargo": "Analista de Qualidade (Bebidas)",
+    "empresa": "Kyknos",
+    "cidade": "Tessalônica",
+    "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Interseccao"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "GR",
-    "cargo": "Quality Control Analyst",
-    "empresa": "Pharmathen",
+    "cargo": "Engenheiro de Processos de Alimentos",
+    "empresa": "Chipita",
     "cidade": "Atenas",
-    "area": "Laboratorio",
-    "modalidade": "presencial",
+    "area": "Alimentos",
+    "modalidade": "hibrido",
     "perfil": "Biotecnologia"
   },
   {

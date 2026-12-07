@@ -37,38 +37,38 @@
   },
   {
     "area": "Biotecnologia",
-    "cargo": "Técnico de Biotecnologia",
-    "salario_minimo_eur_mes": 1200,
-    "salario_maximo_eur_mes": 2500
+    "cargo": "Técnico de Laboratório (Microbiologia)",
+    "salario_minimo_eur_mes": 1500,
+    "salario_maximo_eur_mes": 2800
   },
   {
     "area": "Biotecnologia",
-    "cargo": "Analista de Qualidade (QC)",
+    "cargo": "Microbiologista de Alimentos",
+    "salario_minimo_eur_mes": 2200,
+    "salario_maximo_eur_mes": 4200
+  },
+  {
+    "area": "Biotecnologia",
+    "cargo": "Analista de Controle de Qualidade (QC)",
     "salario_minimo_eur_mes": 2000,
     "salario_maximo_eur_mes": 4000
   },
   {
     "area": "Biotecnologia",
-    "cargo": "Bioinformático",
-    "salario_minimo_eur_mes": 2500,
+    "cargo": "Especialista em Segurança Alimentar (HACCP)",
+    "salario_minimo_eur_mes": 2800,
     "salario_maximo_eur_mes": 5000
   },
   {
     "area": "Biotecnologia",
-    "cargo": "Cientista de Dados Clínicos",
+    "cargo": "Engenheiro de Processos de Alimentos",
     "salario_minimo_eur_mes": 3000,
-    "salario_maximo_eur_mes": 4500
+    "salario_maximo_eur_mes": 5500
   },
   {
     "area": "Biotecnologia",
-    "cargo": "Engenheiro de Bioprocessos",
+    "cargo": "Engenheiro de Bioprocessos (Fermentação)",
     "salario_minimo_eur_mes": 3000,
     "salario_maximo_eur_mes": 6000
-  },
-  {
-    "area": "Biotecnologia",
-    "cargo": "Engenheiro de Software para Saúde",
-    "salario_minimo_eur_mes": 3000,
-    "salario_maximo_eur_mes": 6500
   }
 ]

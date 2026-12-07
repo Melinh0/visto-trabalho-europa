@@ -7,17 +7,7 @@
     "cidade": "Vilnius",
     "area": "Dados",
     "modalidade": "hibrido",
-    "perfil": "Interseccao"
-  },
-  {
-    "fonte": "EURES (base de referência)",
-    "pais": "LT",
-    "cargo": "Biotech Quality Analyst",
-    "empresa": "Thermo Fisher Scientific Lithuania",
-    "cidade": "Vilnius",
-    "area": "Laboratorio",
-    "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Ciencia da Computacao"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -32,22 +22,22 @@
   {
     "fonte": "EURES (base de referência)",
     "pais": "LT",
-    "cargo": "Genomics Analyst",
-    "empresa": "Vilnius University",
-    "cidade": "Vilnius",
-    "area": "Bioinformatica",
+    "cargo": "Microbiologista de Alimentos (Laticínios)",
+    "empresa": "Rokiškio sūris",
+    "cidade": "Rokiškis",
+    "area": "Microbiologia",
     "modalidade": "presencial",
     "perfil": "Biotecnologia"
   },
   {
     "fonte": "EURES (base de referência)",
     "pais": "LT",
-    "cargo": "Fermentation Scientist (Biotecnologia)",
-    "empresa": "Thermo Fisher Scientific Lithuania",
-    "cidade": "Vilnius",
-    "area": "Bioprocessos",
+    "cargo": "Analista de Qualidade (Laticínios)",
+    "empresa": "Žemaitijos pieninė",
+    "cidade": "Šiauliai",
+    "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Interseccao"
   },
   {
     "fonte": "EURES (base de referência)",
