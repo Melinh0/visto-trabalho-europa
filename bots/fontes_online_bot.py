@@ -9,12 +9,12 @@ from utils import salvar_json, carregar_json, imprimir_resumo
 ARBETSFORMEDLINGEN_URL = "https://jobsearch.api.jobtechdev.se/search"
 REMOTEOK_URL = "https://remoteok.com/api"
 JOBICY_URL = "https://jobicy.com/api/v2/remote-jobs"
-ARBEITNOW_URL = "https://api.arbeitnow.com/api/job-openings"
+REMOTIVE_URL = "https://remotive.com/api/remote-jobs?limit=100"
 
 FONTE_AF = "Arbetsförmedlingen (JobSearch API)"
 FONTE_ROK = "Remote OK"
 FONTE_JOBICY = "Jobicy"
-FONTE_AN = "Arbeitnow"
+FONTE_AN = "Remotive"
 
 GEO_EUROPA = {
     "germany": "DE", "deutschland": "DE", "berlin": "DE", "munich": "DE",
@@ -304,22 +304,21 @@ def _coletar_jobicy(limite: int = 100) -> list:
     return vagas
 
 
-def _coletar_arbeitnow(limite: int = 60) -> list:
+def _coletar_remotive(limite: int = 100) -> list:
     vagas = []
     try:
-        r = requests.get(ARBEITNOW_URL, headers=HEADERS_JSON, timeout=25)
+        r = requests.get(REMOTIVE_URL, headers=HEADERS_JSON, timeout=25)
         if r.status_code != 200:
             return []
         dados = r.json()
     except Exception:
         return []
 
-    for item in dados.get("data", [])[:limite]:
-        local = (item.get("location") or "").strip()
+    for item in dados.get("jobs", [])[:limite]:
+        local = (item.get("candidate_required_location") or "").strip()
         pais = _inferir_pais_por_termo(local or (item.get("title") or ""))
-        if pais == "Remoto" and not item.get("remote"):
-            if not local:
-                continue
+        if pais == "Remoto" and not local:
+            continue
         titulo = (item.get("title") or "").strip()
         tags = item.get("tags") or []
         texto_base = " ".join([titulo] + [f" {t} " for t in tags])
@@ -327,15 +326,15 @@ def _coletar_arbeitnow(limite: int = 60) -> list:
         vagas.append(
             {
                 "fonte": FONTE_AN,
-                "fonte_url": "https://www.arbeitnow.com",
+                "fonte_url": "https://remotive.com",
                 "vaga_url": item.get("url", ""),
                 "pais": pais,
                 "cidade": local or "Remoto",
                 "cargo": titulo,
                 "empresa": item.get("company_name", "não informado"),
                 "tags": tags,
-                "remoto": bool(item.get("remote")),
-                "publicacao": (item.get("created_at") or "")[:10],
+                "remoto": True,
+                "publicacao": (item.get("publication_date") or "")[:10],
                 "perfil": _classificar(texto_base),
                 "area": _classificar(texto_base),
                 "origem": "online",
@@ -353,7 +352,7 @@ def coletar_vagas_online() -> list:
         (FONTE_AF, lambda: _coletar_arbetsformedlingen(TERMOS_AF)),
         (FONTE_ROK, _coletar_remoteok),
         (FONTE_JOBICY, _coletar_jobicy),
-        (FONTE_AN, _coletar_arbeitnow),
+        (FONTE_AN, _coletar_remotive),
     ]:
         try:
             lote = func()

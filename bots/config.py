@@ -45,6 +45,9 @@ NOMES_PAISES = {
     "GR": "Grécia", "HR": "Croácia", "EE": "Estônia", "AT": "Áustria",
     "BE": "Bélgica", "FI": "Finlândia", "IT": "Itália", "LV": "Letônia",
     "LT": "Lituânia", "CH": "Suíça", "UK": "Reino Unido", "LU": "Luxemburgo",
+    "NO": "Noruega", "PL": "Polônia", "CZ": "República Tcheca", "HU": "Hungria",
+    "SK": "Eslováquia", "SI": "Eslovênia", "RO": "Romênia", "BG": "Bulgária",
+    "RU": "Rússia",
 }
 
 

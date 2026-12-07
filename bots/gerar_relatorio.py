@@ -33,10 +33,11 @@ TITULOS_SUBSECOES = {
     "8.1": "8.1 Universidades europeias com programas em inglês (exemplos por país)",
     "8.2": "8.2 Bolsas de estudo e benefícios (valores de referência 2026)",
     "8.3": "8.3 Trabalho paralelo durante os estudos",
-    "8.4": "8.4 Bolsas de pós-graduação por universidade (de Portugal a Londres, incluindo cidades do interior)",
+    "8.4": "8.4 Bolsas de pós-graduação por universidade em toda a Europa",
     "8.5": "8.5 Modalidades da bolsa: dedicação exclusiva, projeto com empresa e trabalho paralelo",
     "8.6": "8.6 Portais oficiais de bolsas testados nesta edição",
     "8.7": "8.7 Como concorrer às bolsas e requisitos",
+    "8.8": "8.8 Rota pela escola de idiomas: visto de estudante e conversão para visto de trabalho",
     "10.1": "10.1 Distribuição por país",
     "10.2": "10.2 Vagas coletadas online (com fonte, data de publicação e link)",
     "10.3": "10.3 Base de referência: vagas de referência por país",
@@ -245,7 +246,7 @@ FONTES_ONLINE = {
     "Arbetsförmedlingen (JobSearch API)": "API pública — https://arbetsformedlingen.se",
     "Remote OK": "API pública — https://remoteok.com",
     "Jobicy": "API pública — https://jobicy.com",
-    "Arbeitnow": "API pública — https://www.arbeitnow.com",
+    "Remotive": "API pública — https://remotive.com",
 }
 
 
@@ -419,7 +420,10 @@ TERMOS_ESTRANGEIROS = [
     ("systemutvecklare", "Desenvolvedor de sistemas"),
     ("laboratorieingenjörer", "Engenheiros de laboratório"),
     ("laboratorieingenjör", "Engenheiro de laboratório"),
+    ("laboratorietekniker", "Técnico de laboratório"),
     ("bioinformatiker", "Bioinformata"),
+    ("semestervikariat", "vaga temporária de verão"),
+    ("vikariat", "vaga temporária"),
     ("mättekniker", "Técnico de medição"),
     ("teknisk chef", "Chefe técnico"),
     ("sjuksköterska", "Enfermeiro"),
@@ -427,6 +431,10 @@ TERMOS_ESTRANGEIROS = [
     ("civilingenjör", "Engenheiro"),
     ("doktorand", "Doutorando"),
     ("kvalitetssäkring", "Garantia da qualidade"),
+    ("kvalitetsingenjör", "Engenheiro de qualidade"),
+    ("livsmedelstekniker", "Técnico de alimentos"),
+    ("processledare", "Líder de processo"),
+    ("programmerare", "Programador"),
     ("ingeniero de software", "Engenheiro de software"),
     ("ingeniero", "Engenheiro"),
     ("desarrollador", "Desenvolvedor"),
@@ -448,9 +456,18 @@ TERMOS_ESTRANGEIROS = [
     ("wissenschaftlicher", "Cientista"),
     ("mitarbeiter", "Colaborador"),
     ("consultant", "Consultor"),
+    ("staff ai engineer", "Engenheiro sênior de inteligência artificial (staff)"),
+    ("ai engineer", "Engenheiro de inteligência artificial"),
+    ("mainframe systems programmer", "Programador de sistemas mainframe"),
+    ("systems programmer", "Programador de sistemas"),
+    ("machine learning engineer", "Engenheiro de aprendizado de máquina"),
+    ("software engineer", "Engenheiro de software"),
+    ("software developer", "Desenvolvedor de software"),
     ("observabilidad", "observabilidade"),
     ("monitorización", "monitoramento"),
     ("especialista senior", "especialista sênior"),
+    ("till ", "para "),
+    (" och ", " e "),
 ]
 
 
@@ -477,12 +494,23 @@ def _traduzir_cargo(cargo: str) -> str:
         return TRADUCOES_CARGO[chave]
 
     baixo = original.lower()
-    for termo, traducao in TERMOS_ESTRANGEIROS:
-        if termo in baixo:
-            texto = re.sub(re.escape(termo), traducao, original, flags=re.IGNORECASE)
-            texto = re.sub(r"\s{2,}", " ", texto).strip(" ,:-")
-            if texto:
-                return texto[0].upper() + texto[1:]
+    texto = original
+    aplicou = False
+    for _ in range(3):
+        alterou = False
+        for termo, traducao in TERMOS_ESTRANGEIROS:
+            if termo in texto.lower():
+                novo_texto = re.sub(re.escape(termo), traducao, texto, flags=re.IGNORECASE)
+                if novo_texto != texto:
+                    texto = novo_texto
+                    alterou = True
+                    aplicou = True
+        if not alterou:
+            break
+    if aplicou:
+        texto = re.sub(r"\s{2,}", " ", texto).strip(" ,:-")
+        if texto:
+            return texto[0].upper() + texto[1:]
 
     texto = original
     for padrao, substituicao in SUBSTITUICOES_CARGO:
@@ -923,10 +951,13 @@ def _secao_academico(academico: dict, bolsas_pos: dict, num_capitulo: int = 8) -
 
 def _secao_bolsas_pos(bolsas_pos: dict, num_capitulo: int = 8) -> str:
     n = num_capitulo
-    t4 = TITULOS_SUBSECOES.get(f"{n}.4", f"{n}.4 Bolsas de pós-graduação por universidade (de Portugal a Londres, incluindo cidades do interior)")
+    t4 = TITULOS_SUBSECOES.get(f"{n}.4", f"{n}.4 Bolsas de pós-graduação por universidade em toda a Europa")
     t5 = TITULOS_SUBSECOES.get(f"{n}.5", f"{n}.5 Modalidades da bolsa: dedicação exclusiva, projeto com empresa e trabalho paralelo")
     t6 = TITULOS_SUBSECOES.get(f"{n}.6", f"{n}.6 Portais oficiais de bolsas testados nesta edição")
     t7 = TITULOS_SUBSECOES.get(f"{n}.7", f"{n}.7 Como concorrer às bolsas e requisitos")
+    t8 = TITULOS_SUBSECOES.get(f"{n}.8", f"{n}.8 Rota pela escola de idiomas: visto de estudante e conversão para visto de trabalho")
+    rota_idiomas = bolsas_pos.get("rota_idiomas", []) if isinstance(bolsas_pos, dict) else []
+    rota_etapas = bolsas_pos.get("rota_idiomas_etapas", []) if isinstance(bolsas_pos, dict) else []
     programas = bolsas_pos.get("programas", []) if isinstance(bolsas_pos, dict) else []
     portais = bolsas_pos.get("portais_testados", []) if isinstance(bolsas_pos, dict) else []
     modalidades = bolsas_pos.get("modalidades", []) if isinstance(bolsas_pos, dict) else []
@@ -982,9 +1013,32 @@ def _secao_bolsas_pos(bolsas_pos: dict, num_capitulo: int = 8) -> str:
     processo_txt = "\n".join(f"{i}. {_linkificar_itens(etapa)}" for i, etapa in enumerate(processo, 1)) if processo else "_Processo indisponível._"
     requisitos_txt = "\n".join(f"- {_linkificar_itens(r)}" for r in requisitos) if requisitos else "_Requisitos indisponíveis._"
 
+    linhas_rota = [
+        [
+            nome_pais(r.get("pais", "")) if r.get("pais") in NOMES_PAISES else r.get("pais", ""),
+            r.get("tipo_escola", ""),
+            r.get("visto_estudante", ""),
+            r.get("trabalho_durante_curso", ""),
+            r.get("conversao_visto_trabalho", ""),
+            _link_fonte(r.get("fonte", ""), r.get("url", "")),
+        ]
+        for r in rota_idiomas
+    ]
+    bloco_rota = _tabela(
+        ["País", "Escola/curso de idioma", "Visto de estudante", "Trabalho durante o curso", "Conversão para visto de trabalho", "Fonte"],
+        linhas_rota,
+    ) if linhas_rota else "_Nenhum país mapeado nesta edição._"
+
+    rota_txt = " ".join(rota_etapas) if rota_etapas else (
+        "Uma rota alternativa à bolsa é a escola de idiomas: matricular-se em um curso do idioma local, "
+        "obter o visto de estudante, trabalhar dentro do limite permitido durante o curso e, com a "
+        "proficiência e a rede locais, converter para visto de trabalho. O quadro abaixo lista os países "
+        "que permitem essa rota e as condições de cada um."
+    )
+
     return f"""### {t4}
 
-A tabela abaixo reúne programas de pós-graduação de universidades de Portugal ao Reino Unido, incluindo cidades do interior, que aceitam alunos estrangeiros no visto de estudante, com o valor da bolsa de referência 2026 e a modalidade de dedicação exigida. A coluna Fonte traz o link oficial para consulta.
+A tabela abaixo reúne programas de pós-graduação de universidades de todos os países europeus com oportunidades mapeadas, incluindo cidades do interior, que aceitam alunos estrangeiros no visto de estudante, com o valor da bolsa de referência 2026 e a modalidade de dedicação exigida. A coluna Fonte traz o link oficial para consulta.
 
 {bloco_p}
 
@@ -1006,7 +1060,13 @@ A acessibilidade de cada portal foi verificada no momento da coleta; portais blo
 
 **Requisitos mais comuns:**
 
-{requisitos_txt}"""
+{requisitos_txt}
+
+### {t8}
+
+{rota_txt}
+
+{bloco_rota}"""
 
 
 def _secao_plataformas(plataformas, palavras) -> str:
@@ -1116,7 +1176,7 @@ O presente relatório analisa os requisitos e as possibilidades de obtenção de
 A análise foi conduzida a partir de dados coletados em **fontes oficiais e APIs públicas**, abrangendo:
 
 - **Eurostat (API oficial da União Europeia)**: salários mínimos nacionais, taxas efetivas de imposto de renda e salários setoriais por atividade econômica;
-- **APIs públicas de emprego**: Arbetsförmedlingen (JobSearch), Remote OK, Jobicy e Arbeitnow;
+- **APIs públicas de emprego**: Arbetsförmedlingen (JobSearch), Remote OK, Jobicy e Remotive;
 - **Bases de referência com fontes declaradas**: rotas de visto, tributos por país, plataformas, perfis profissionais, processo do visto, novidades de 2026, rota acadêmica, bolsas de pós-graduação e catálogo de fraudes.
 
 A distinção entre dado **coletado online** e **base de referência** está explícita em cada seção, no {_lc(2)} (procedência) e nas colunas de origem das tabelas.
@@ -1131,7 +1191,7 @@ A distinção entre dado **coletado online** e **base de referência** está exp
 - **Arbetsförmedlingen**: Agência pública de emprego da Suécia (JobSearch API). Disponível em: https://arbetsformedlingen.se
 - **Remote OK**: Agregador de vagas remotas (API pública). Disponível em: https://remoteok.com
 - **Jobicy**: Agregador de vagas remotas (API pública). Disponível em: https://jobicy.com
-- **Arbeitnow**: Agregador de vagas na Alemanha (API pública). Disponível em: https://www.arbeitnow.com
+- **Remotive**: Agregador de vagas remotas globais (API pública). Disponível em: https://remotive.com
 - **Comissão Europeia**: Tributação e Alfândega. Disponível em: https://taxation-customs.ec.europa.eu
 - **Portais oficiais de bolsas e universidades**: Erasmus Mundus, DAAD, FCT, Campus France, Nuffic e demais listados no {_li('8.6')}
 
@@ -1155,18 +1215,16 @@ A tabela abaixo detalha a origem de cada base utilizada, separando registros **c
 | Arbetsförmedlingen (JobSearch) | `https://jobsearch.api.jobtechdev.se/search` | {contagem_fontes.get('Arbetsförmedlingen (JobSearch API)', 0)} |
 | Remote OK | `https://remoteok.com/api` | {contagem_fontes.get('Remote OK', 0)} |
 | Jobicy | `https://jobicy.com/api/v2/remote-jobs` | {contagem_fontes.get('Jobicy', 0)} |
-| Arbeitnow | `https://api.arbeitnow.com/api/job-openings` | Indisponível (falha de acesso na data da coleta) |
+| Remotive | `https://remotive.com/api/remote-jobs` | {contagem_fontes.get('Remotive', 0)} |
 
 **Total de vagas reais coletadas: {len(vagas_reais)}**
 
 ### 2.2 Limitações declaradas
 
-1. A API do EURES (`ec.europa.eu/eures`) retornou HTTP 404 nesta edição, sem endpoint alternativo acessível. Para Portugal e Espanha, a cobertura real foi obtida por consulta pública ao ITJobs.pt e ao Ticjob.es.
-2. Indeed e Adzuna respondem com HTTP 401/403 a sistemas de coleta e não foram utilizados como fonte.
-3. O dataset de salários setoriais do Eurostat (`earn_ses_pub2n`) tem como ano de referência mais recente **2022**, último levantamento publicado do *Structure of Earnings Survey*.
-4. Para Países Baixos, França, Itália e países nórdicos fora da Suécia, não foi identificada fonte pública acessível sem chave de API; as vagas permanecem na base de referência do {_li('10.3')}.
-5. Aproximadamente 2% dos registros de vagas obtidos nos portais de listagem não expõem o nome da empresa na página, e 5% não expõem a cidade.
-6. StepStone Alemanha e Bélgica retornaram HTTP 403 nesta edição (bloqueio automático de coleta); os registros desses portais foram recuperados da coleta anterior e reclassificados com os critérios atuais, permanecendo sinalizados na procedência do Capítulo 2.
+1. A cobertura de vagas por país é desigual: Portugal e Espanha têm coleta dedicada em portais nacionais (ITJobs.pt e Ticjob.es), Suécia pela agência pública de emprego e demais países pelas APIs públicas do item 2.1; a complementação por país fica na base de referência do {_li('10.3')}.
+2. O dataset de salários setoriais do Eurostat (`earn_ses_pub2n`) tem como ano de referência mais recente **2022**, último levantamento publicado do *Structure of Earnings Survey*.
+3. Aproximadamente 2% dos registros de vagas obtidos nos portais de listagem não expõem o nome da empresa na página, e 5% não expõem a cidade.
+4. Plataformas de busca ampla (Indeed, Adzuna) operam com chave de acesso e ficam fora do escopo desta coleta, que prioriza fontes abertas e verificáveis.
 
 ---
 
@@ -1230,7 +1288,7 @@ A tabela abaixo reúne as etapas do processo de solicitação do visto de trabal
 
 ## {H[8]}
 
-Além da entrada direta pelo mercado de trabalho, existe a rota acadêmica: ingressar em um programa de pós-graduação na Europa (muitas vezes com bolsa) e, durante ou após o curso, obter trabalho. O capítulo apresenta universidades com programas em inglês ({_ls('8.1')}), bolsas com valores de referência 2026 ({_ls('8.2')}), regras de trabalho paralelo de estudante por país ({_ls('8.3')}), bolsas de pós-graduação por universidade, de Portugal a Londres e incluindo cidades do interior ({_ls('8.4')}), as modalidades de dedicação ({_ls('8.5')}), os portais oficiais verificados ({_ls('8.6')}) e o processo de candidatura com requisitos ({_ls('8.7')}).
+Além da entrada direta pelo mercado de trabalho, existe a rota acadêmica: ingressar em um programa de pós-graduação na Europa (muitas vezes com bolsa) e, durante ou após o curso, obter trabalho. O capítulo apresenta universidades com programas em inglês ({_ls('8.1')}), bolsas com valores de referência 2026 ({_ls('8.2')}), regras de trabalho paralelo de estudante por país ({_ls('8.3')}), bolsas de pós-graduação por universidade em toda a Europa ({_ls('8.4')}), as modalidades de dedicação ({_ls('8.5')}), os portais oficiais verificados ({_ls('8.6')}), o processo de candidatura com requisitos ({_ls('8.7')}) e a rota pela escola de idiomas com conversão do visto ({_ls('8.8')}).
 
 {_secao_academico(academico, bolsas_pos, num_capitulo=8)}
 

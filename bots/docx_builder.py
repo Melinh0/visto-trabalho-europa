@@ -494,23 +494,16 @@ def converter_md_para_docx(md_texto: str, caminho: str) -> None:
 
     id_marcador = 1000
     marcadores = set()
+    pendente = []
 
-    for indice, bloco in enumerate(blocos):
+    def _emitir(bloco):
+        nonlocal secao_atual, pagina_com_conteudo, id_marcador
+
         tipo = bloco[0]
-        bloco_anterior = blocos[indice - 1][0] if indice > 0 else None
+        bloco_anterior = _ultimo_emitido[0] if _ultimo_emitido[0] else None
 
         if tipo == "titulo":
             quebrar_antes = pagina_com_conteudo
-            seguinte = _proxima_secao(blocos, indice)
-            if seguinte and seguinte[0] == "tabela":
-                n_col = len(seguinte[1][0])
-                orient = "paisagem" if n_col > LIMITE_COLUNAS_RETRATO else "retrato"
-                if orient != secao_atual:
-                    doc.add_section(WD_SECTION.NEW_PAGE)
-                    _definir_orientacao(doc.sections[-1], orient == "paisagem")
-                    secao_atual = orient
-                    pagina_com_conteudo = False
-
             pagina_com_conteudo = False
 
             nivel = bloco[1]
@@ -569,6 +562,41 @@ def converter_md_para_docx(md_texto: str, caminho: str) -> None:
             par = doc.add_paragraph()
             _adicionar_formatado(par, bloco[1])
             pagina_com_conteudo = True
+
+        _ultimo_emitido[0] = tipo
+
+    _ultimo_emitido = [None]
+
+    def _flush():
+        nonlocal pendente
+        for bloco in pendente:
+            _emitir(bloco)
+        pendente = []
+
+    for bloco in blocos:
+        tipo = bloco[0]
+
+        if tipo == "tabela":
+            n_col = len(bloco[1][0])
+            alvo = "paisagem" if n_col > LIMITE_COLUNAS_RETRATO else "retrato"
+            if alvo != secao_atual:
+                doc.add_section(WD_SECTION.NEW_PAGE)
+                _definir_orientacao(doc.sections[-1], alvo == "paisagem")
+                secao_atual = alvo
+                pagina_com_conteudo = False
+            _flush()
+            _emitir(bloco)
+            continue
+
+        if tipo == "titulo":
+            if pendente and pendente[-1][0] != "titulo":
+                _flush()
+            pendente.append(bloco)
+            continue
+
+        pendente.append(bloco)
+
+    _flush()
 
     for posicao, secao in enumerate(doc.sections):
         if posicao > 0:
