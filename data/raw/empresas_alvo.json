@@ -1,0 +1,52 @@
+[
+  {
+    "setor": "Indústria farmacêutica",
+    "empresas": [
+      "Roche",
+      "Novartis",
+      "Sanofi",
+      "Bayer",
+      "AstraZeneca",
+      "Novo Nordisk",
+      "GSK",
+      "Pfizer",
+      "Merck (MSD)",
+      "AbbVie",
+      "Janssen",
+      "Biogen",
+      "Amgen"
+    ]
+  },
+  {
+    "setor": "Diagnóstico e instrumentos",
+    "empresas": [
+      "Siemens Healthineers",
+      "Thermo Fisher Scientific",
+      "Danaher (Cytiva)",
+      "Illumina",
+      "Agilent Technologies"
+    ]
+  },
+  {
+    "setor": "HealthTech / IA em saúde",
+    "empresas": [
+      "Philips Healthcare",
+      "Medtronic",
+      "DeepMind",
+      "Insilico Medicine",
+      "BenevolentAI",
+      "Owkin"
+    ]
+  },
+  {
+    "setor": "Investigação científica",
+    "empresas": [
+      "EMBL (Heidelberg)",
+      "Francis Crick Institute (Londres)",
+      "Max Planck Society",
+      "Institut Pasteur",
+      "Champalimaud Foundation (Lisboa)",
+      "SciLifeLab (Suécia)"
+    ]
+  }
+]

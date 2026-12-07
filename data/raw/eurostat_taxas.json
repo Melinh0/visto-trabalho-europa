@@ -1,0 +1,172 @@
+[
+  {
+    "pais": "AT",
+    "taxa_imposto_renda_efetiva_pct": 32.4,
+    "perfil_tributario": "Single person without children earning 100% of the average earning",
+    "ano": "2025",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_nt_taxrate",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "BE",
+    "taxa_imposto_renda_efetiva_pct": 38.8,
+    "perfil_tributario": "Single person without children earning 100% of the average earning",
+    "ano": "2025",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_nt_taxrate",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "DE",
+    "taxa_imposto_renda_efetiva_pct": 37.0,
+    "perfil_tributario": "Single person without children earning 100% of the average earning",
+    "ano": "2025",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_nt_taxrate",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "DK",
+    "taxa_imposto_renda_efetiva_pct": 36.6,
+    "perfil_tributario": "Single person without children earning 100% of the average earning",
+    "ano": "2025",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_nt_taxrate",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "EE",
+    "taxa_imposto_renda_efetiva_pct": 23.2,
+    "perfil_tributario": "Single person without children earning 100% of the average earning",
+    "ano": "2025",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_nt_taxrate",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "ES",
+    "taxa_imposto_renda_efetiva_pct": 22.9,
+    "perfil_tributario": "Single person without children earning 100% of the average earning",
+    "ano": "2025",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_nt_taxrate",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "FI",
+    "taxa_imposto_renda_efetiva_pct": 30.9,
+    "perfil_tributario": "Single person without children earning 100% of the average earning",
+    "ano": "2025",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_nt_taxrate",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "FR",
+    "taxa_imposto_renda_efetiva_pct": 27.1,
+    "perfil_tributario": "Single person without children earning 100% of the average earning",
+    "ano": "2025",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_nt_taxrate",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "GR",
+    "taxa_imposto_renda_efetiva_pct": 27.5,
+    "perfil_tributario": "Single person without children earning 100% of the average earning",
+    "ano": "2025",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_nt_taxrate",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "HR",
+    "taxa_imposto_renda_efetiva_pct": 31.4,
+    "perfil_tributario": "Single person without children earning 100% of the average earning",
+    "ano": "2025",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_nt_taxrate",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "IE",
+    "taxa_imposto_renda_efetiva_pct": 24.0,
+    "perfil_tributario": "Single person without children earning 100% of the average earning",
+    "ano": "2025",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_nt_taxrate",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "IT",
+    "taxa_imposto_renda_efetiva_pct": 31.1,
+    "perfil_tributario": "Single person without children earning 100% of the average earning",
+    "ano": "2025",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_nt_taxrate",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "LT",
+    "taxa_imposto_renda_efetiva_pct": 39.2,
+    "perfil_tributario": "Single person without children earning 100% of the average earning",
+    "ano": "2025",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_nt_taxrate",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "LV",
+    "taxa_imposto_renda_efetiva_pct": 27.4,
+    "perfil_tributario": "Single person without children earning 100% of the average earning",
+    "ano": "2025",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_nt_taxrate",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "NL",
+    "taxa_imposto_renda_efetiva_pct": 32.7,
+    "perfil_tributario": "Single person without children earning 100% of the average earning",
+    "ano": "2025",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_nt_taxrate",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "PT",
+    "taxa_imposto_renda_efetiva_pct": 22.8,
+    "perfil_tributario": "Single person without children earning 100% of the average earning",
+    "ano": "2025",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_nt_taxrate",
+    "coleta": "online",
+    "origem": "online"
+  },
+  {
+    "pais": "SE",
+    "taxa_imposto_renda_efetiva_pct": 23.0,
+    "perfil_tributario": "Single person without children earning 100% of the average earning",
+    "ano": "2025",
+    "fonte": "Eurostat (API oficial da União Europeia)",
+    "dataset": "earn_nt_taxrate",
+    "coleta": "online",
+    "origem": "online"
+  }
+]

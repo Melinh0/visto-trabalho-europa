@@ -1,0 +1,74 @@
+[
+  {
+    "area": "Ciencia da Computacao",
+    "cargo": "Desenvolvedor Full-Stack",
+    "salario_minimo_eur_mes": 2000,
+    "salario_maximo_eur_mes": 5500
+  },
+  {
+    "area": "Ciencia da Computacao",
+    "cargo": "Engenheiro de Dados",
+    "salario_minimo_eur_mes": 2500,
+    "salario_maximo_eur_mes": 5500
+  },
+  {
+    "area": "Ciencia da Computacao",
+    "cargo": "Machine Learning Engineer",
+    "salario_minimo_eur_mes": 3500,
+    "salario_maximo_eur_mes": 7000
+  },
+  {
+    "area": "Ciencia da Computacao",
+    "cargo": "DevOps / SRE",
+    "salario_minimo_eur_mes": 2500,
+    "salario_maximo_eur_mes": 6500
+  },
+  {
+    "area": "Ciencia da Computacao",
+    "cargo": "Engenheiro de Segurança",
+    "salario_minimo_eur_mes": 2500,
+    "salario_maximo_eur_mes": 6000
+  },
+  {
+    "area": "Ciencia da Computacao",
+    "cargo": "Engenheiro de Plataforma",
+    "salario_minimo_eur_mes": 3000,
+    "salario_maximo_eur_mes": 7000
+  },
+  {
+    "area": "Biotecnologia",
+    "cargo": "Técnico de Biotecnologia",
+    "salario_minimo_eur_mes": 1200,
+    "salario_maximo_eur_mes": 2500
+  },
+  {
+    "area": "Biotecnologia",
+    "cargo": "Analista de Qualidade (QC)",
+    "salario_minimo_eur_mes": 2000,
+    "salario_maximo_eur_mes": 4000
+  },
+  {
+    "area": "Biotecnologia",
+    "cargo": "Bioinformático",
+    "salario_minimo_eur_mes": 2500,
+    "salario_maximo_eur_mes": 5000
+  },
+  {
+    "area": "Biotecnologia",
+    "cargo": "Cientista de Dados Clínicos",
+    "salario_minimo_eur_mes": 3000,
+    "salario_maximo_eur_mes": 4500
+  },
+  {
+    "area": "Biotecnologia",
+    "cargo": "Engenheiro de Bioprocessos",
+    "salario_minimo_eur_mes": 3000,
+    "salario_maximo_eur_mes": 6000
+  },
+  {
+    "area": "Biotecnologia",
+    "cargo": "Engenheiro de Software para Saúde",
+    "salario_minimo_eur_mes": 3000,
+    "salario_maximo_eur_mes": 6500
+  }
+]

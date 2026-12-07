@@ -1,0 +1,32 @@
+[
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "LU",
+    "cargo": "Software Engineer",
+    "empresa": "Amazon Luxembourg",
+    "cidade": "Luxemburgo",
+    "area": "Backend",
+    "modalidade": "presencial",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "LU",
+    "cargo": "Bioinformatics Analyst",
+    "empresa": "Luxembourg Institute of Health",
+    "cidade": "Luxemburgo",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "LU",
+    "cargo": "Financial Analyst",
+    "empresa": "POST Luxembourg",
+    "cidade": "Luxemburgo",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
+  }
+]

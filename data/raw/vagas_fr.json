@@ -1,0 +1,92 @@
+[
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FR",
+    "cargo": "Software Engineer",
+    "empresa": "Sanofi",
+    "cidade": "Paris",
+    "area": "Backend",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FR",
+    "cargo": "Bioinformatics Engineer",
+    "empresa": "Institut Pasteur",
+    "cidade": "Paris",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FR",
+    "cargo": "DevSecOps Engineer",
+    "empresa": "BNP Paribas",
+    "cidade": "Paris",
+    "area": "Seguranca",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FR",
+    "cargo": "AI Research Engineer",
+    "empresa": "Owkin",
+    "cidade": "Paris",
+    "area": "IA",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FR",
+    "cargo": "Product Manager HealthTech",
+    "empresa": "Doctolib",
+    "cidade": "Paris",
+    "area": "Produto",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FR",
+    "cargo": "Biotechnology Research Scientist",
+    "empresa": "bioMérieux",
+    "cidade": "Lyon",
+    "area": "Pesquisa",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FR",
+    "cargo": "Bioinformatics Analyst (Genômica)",
+    "empresa": "Institut Pasteur",
+    "cidade": "Paris",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FR",
+    "cargo": "Sales Development Representative",
+    "empresa": "Doctolib",
+    "cidade": "Paris",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FR",
+    "cargo": "Marketing Manager HealthTech",
+    "empresa": "Lifen",
+    "cidade": "Nantes",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
+  }
+]

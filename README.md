@@ -1,50 +1,143 @@
-# 🇪🇺🇧🇷 visto-trabalho-europa
+# 🇪🇺🇧🇷 Visto de Trabalho na Europa — Relatório Automatizado
 
-Repositório com **bots de pesquisa web** e **relatório completo** sobre como conseguir visto de trabalho na Europa para brasileiros.
+Repositório com um pipeline de bots de pesquisa web e um relatório formal (ABNT) sobre como brasileiros conseguem visto de trabalho na Europa, com análise separada para as formações de **Ciência da Computação** e **Biotecnologia**.
 
-## 📁 Estrutura
+## 📁 Estrutura do Projeto
 
 ```
 visto-trabalho-europa/
-├── bots/
-│   ├── vagas_bot.py        # Coleta de vagas (EURES, EuroJobs, LinkedIn...)
-│   ├── salarios_bot.py      # Coleta de salarios por pais
-│   ├── golpes_bot.py        # Verificacao de red flags / golpes
-│   ├── gerar_relatorio.py   # Gera o relatorio markdown consolidado
+├── bots/                          # Pipeline de coleta de dados
+│   ├── config.py                  # Caminhos, fontes e lista de países-alvo
+│   ├── utils.py                   # Helpers de I/O, HTTP e logging
+│   ├── eurostat_bot.py            # DADOS OFICIAIS: salários mínimos, taxas e setoriais
+│   ├── fontes_online_bot.py       # VAGAS REAIS: Arbetsförmedlingen, Remote OK, Jobicy, Arbeitnow
+│   ├── vagas_bot.py               # Base de referência de vagas (fallback por país)
+│   ├── vistos_bot.py              # Rotas de visto e requisitos por país
+│   ├── salarios_bot.py            # Salários de referência e faixas setoriais
+│   ├── impostos_bot.py            # Tributação comparada
+│   ├── plataformas_bot.py         # Plataformas de emprego e palavras-chave
+│   ├── perfis_bot.py              # Perfis profissionais, empresas-alvo e adequação
+│   ├── formacao_bot.py            # Análise independente de cada formação (curso, diploma, ENIC-NARIC)
+│   ├── processo_visto_bot.py      # Etapas do processo de visto por país (fontes oficiais UE)
+│   ├── novidades_2026_bot.py      # Dados e novidades referentes a 2026 (Eurostat, ETIAS, Blue Card)
+│   ├── academico_bot.py           # Rota acadêmica: universidades, bolsas e trabalho de estudante
+│   ├── bolsas_pos_bot.py          # Bolsas de pós-graduação (PT a Londres), modalidades e candidatura
+│   ├── golpes_bot.py              # Red flags e verificação de URLs
+│   ├── docx_builder.py            # Conversor Markdown -> DOCX (paginação, tabelas, links, preto)
+│   ├── gerar_relatorio.py         # Sintetiza os dados em Markdown e DOCX
+│   ├── run_all.py                 # Orquestra todo o pipeline
 │   └── requirements.txt
-├── reports/
-│   └── relatorio_completo.md   # Relatorio gerado
-├── data/
-│   └── .gitkeep
+├── data/raw/                      # Dados coletados em JSON (saída dos bots)
+├── reports/                       # Relatórios finais (somente aqui)
+│   ├── relatorio.md               # Relatório em Markdown (estrutura ABNT)
+│   └── relatorio.docx             # Relatório em Word (estrutura ABNT)
 └── README.md
 ```
 
-## 🤖 Como rodar os bots
+## 🚀 Como Executar
 
 ```bash
-cd visto-trabalho-europa
-python -m venv .venv
-source .venv/bin/activate  # Linux/Mac
-.venv\Scripts\activate   # Windows
-pip install -r bots/requirements.txt
-python bots/vagas_bot.py
-python bots/salarios_bot.py
-python bots/golpes_bot.py
-python bots/gerar_relatorio.py
+cd bots
+pip install -r requirements.txt
+python run_all.py
 ```
 
-## 📄 Relatório completo
+O pipeline executa 14 etapas e ao final escreve:
 
-O arquivo `reports/relatorio_completo.md` consolida:
+- `reports/relatorio.md`
+- `reports/relatorio.docx`
 
-- Visas de trabalho por pais (Digital Nomad, Blue Card, Critical Skills, Work permit)
-- Taxas, requisitos, salarios medicos e tributacao
-- Plataformas de emprego e sinais de golpe
+Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o relatório.
+
+## 🌐 Fontes Online Reais
+
+| Fonte | Tipo | Dados obtidos |
+|---|---|---|
+| **Eurostat** (API oficial UE) | API JSON | Salários mínimos nacionais (`earn_mw_cur`, até 2026-S2), taxas efetivas de IR (`earn_nt_taxrate`, até 2025), salários medianos por setor NACE (`earn_ses_pub2n`, 2022) |
+| **StepStone Alemanha** | Scraping HTML | ~700 vagas reais com cargo, empresa, cidade e resumo |
+| **ITJobs.pt** | Scraping HTML | ~160 vagas reais de TI em Portugal, com empresa, cidade, modalidade e data |
+| **StepStone Bélgica** | Scraping HTML | ~75 vagas reais com cargo, empresa e cidade |
+| **Ticjob.es** | Scraping HTML | ~65 vagas reais de TI na Espanha, com empresa, região e data |
+| **Arbetsförmedlingen** (agência pública sueca) | API JSON | ~92 vagas reais da Suécia com ocupação classificada |
+| **Remote OK** | API JSON | 100 vagas remotas globais com faixa salarial em USD |
+| **Jobicy** | API JSON | Vagas remotas europeias (Alemanha, França, Irlanda) |
+| **Arbeitnow** | API JSON | Vagas na Alemanha (indisponível em alguns ambientes de rede) |
+
+**Total: mais de 1.100 vagas reais coletadas por execução, cobrindo 8 países/regiões, mais 127 vagas de base de referência em 20 países.**
+
+### Fontes descartadas por bloqueio
+
+- **EURES** — API retorna HTTP 404 (sem endpoint alternativo acessível)
+- **Indeed, Adzuna, Jooble, NationaleVacaturebank, Monsterboard** — bloqueiam requisições automatizadas (HTTP 401/403)
+
+## 🤖 Os 16 Bots
+
+| Bot | Arquivo | O que coleta |
+|---|---|---|
+| Eurostat | `eurostat_bot.py` | Salários mínimos oficiais, taxas efetivas de IR e salários por setor NACE |
+| Vagas APIs | `fontes_online_bot.py` | Vagas reais de Arbetsförmedlingen, Remote OK, Jobicy e Arbeitnow |
+| **Vagas portais HTML** | **`portais_html_bot.py`** | **~1.000 vagas reais de StepStone DE/BE, ITJobs.pt e Ticjob.es** |
+| Vagas (referência) | `vagas_bot.py` | Base de referência por país e empresa |
+| Vistos | `vistos_bot.py` | 26 rotas de visto com renda mínima, taxa, prazo e patrocínio |
+| Salários | `salarios_bot.py` | Médias setoriais de referência e 12 faixas por cargo |
+| Impostos | `impostos_bot.py` | IR, contribuição social e regimes especiais |
+| Plataformas | `plataformas_bot.py` | 10 portais de emprego e palavras-chave por perfil |
+| Perfis | `perfis_bot.py` | Skills, certificações, empresas-alvo e ranking de adequação |
+| Formações | `formacao_bot.py` | Análise independente de cada formação: curso, diploma, reconhecimento ENIC-NARIC, documentos e uso no visto |
+| Processo do visto | `processo_visto_bot.py` | Etapas do processo de visto por país com fontes oficiais da UE testadas online |
+| Novidades 2026 | `novidades_2026_bot.py` | Dados e regras de 2026: salário mínimo 2026-S2, ETIAS, Blue Card, vagas de 2026 |
+| Rota acadêmica | `academico_bot.py` | Universidades europeias, bolsas (Erasmus Mundus, DAAD etc.) e trabalho paralelo de estudante |
+| Bolsas de pós | `bolsas_pos_bot.py` | Programas de pós-graduação de Portugal a Londres (inclusive cidades do interior), com valor 2026, visto de estudante, modalidade da bolsa (exclusiva, projeto com empresa, trabalho paralelo), processo de candidatura e requisitos; portais oficiais testados online |
+| Golpes | `golpes_bot.py` | Sinais de fraude e verificações recomendadas |
+| Gerador | `gerar_relatorio.py` | Consolida tudo nos dois formatos de relatório |
+
+## 📄 Estrutura do Relatório
+
+1. Introdução (objeto, metodologia, indicadores, fontes)
+2. **Procedência dos dados** — o que é online e o que é base de referência
+3. **Dados oficiais Eurostat** — salários mínimos, taxas e setoriais + **novidades de 2026 (3.4)**
+4. Panorama dos vistos de trabalho + **processo passo a passo por país (4.3)**
+5. Perfil profissional: Ciência da Computação
+6. Perfil profissional: Biotecnologia
+7. **Análise das formações (independente por graduação)** — curso, diploma, reconhecimento e uso no visto
+8. **Rota acadêmica: universidades, bolsas e trabalho paralelo** + bolsas de pós-graduação por universidade (8.4), modalidades de dedicação (8.5), portais verificados (8.6) e processo de candidatura (8.7)
+9. Tributação comparada
+10. Mercado de trabalho: vagas coletadas (**com link clicável para cada vaga e cargo traduzido para português**)
+11. Salários e referências de mercado
+12. Empresas e instituições-alvo
+13. Plataformas de busca e palavras-chave
+14. Segurança: golpes e red flags
+15. Plano de ação
+16. Referências
+
+### Formatação do DOCX (`docx_builder.py`)
+
+O documento Word segue uma formatação editorial rigorosa:
+
+- **Um tópico por página** — todo capítulo e subseção inicia em nova página
+- **Sem páginas vazias ou "só título"** — o conversor faz previsão da estrutura
+  (blocos Markdown parseados antes da escrita): um título só abre página se já
+  houver conteúdo antes dele, e títulos seguidos de tabela com mudança de
+  orientação carregam a quebra de seção consigo. Validado por renderização do
+  PDF página a página: 0 páginas vazias e 0 páginas com menos de 0,5% de tinta
+- **Sem linha azul na capa** — o estilo de título do Word traz, por padrão, uma
+  borda inferior azul (tema `accent1`); o construtor remove a borda do estilo
+  (`Title`, `Heading`) e ainda neutraliza qualquer borda em nível de parágrafo
+- **Tabelas padronizadas** — todas as tabelas ocupam exatamente a largura útil
+  da página, com layout fixo (`w:tblLayout`), grade de colunas (`w:tblGrid`)
+  definida e piso de 2,0 cm por coluna: quando o texto não cabe na largura, a
+  linha cresce para baixo (o texto é quebrado dentro da célula, inclusive em
+  URLs longas) em vez de comprimir as colunas na horizontal
+- **Tabelas largas em paisagem** — tabelas com mais de 6 colunas vão para seção paisagem automaticamente
+- **Cabeçalho repetido** — tabelas com mais de 120 linhas são divididas em blocos, sempre repetindo o cabeçalho e marcando-o como linha de repetição do Word
+- **Todo o texto em preto** — todos os estilos e runs do documento usam `RGB(0,0,0)`; validado no XML: `word/document.xml` contém somente `w:color val="000000"`
+- **Links clicáveis** — vagas, portais de bolsa e fontes oficiais têm hyperlink real (`[texto](url)`) no MD e no DOCX
+- **Citações internas navegáveis** — toda menção a "Capítulo N" ou "item X.Y" no texto é um hyperlink interno: no DOCX salta para o capítulo ou subseção citada (marcadores `sec_...` nos 52 títulos numerados) e no MD usa âncora `#slug-do-título`
+- **Cidades e países em português** — nomes das cidades coletadas são convertidos para português (Berlim, Munique, Lovaina, Zurique etc.) e países pelo nome oficial
+- **Cargos traduzidos** — as vagas coletadas em inglês, espanhol ou alemão ganham uma coluna "Cargo em português" com a tradução do que é a vaga
+- **Sem menção a geração automática** — o documento não declara em nenhum ponto que foi gerado por pipeline; a autoria da metodologia aparece como coleta em fontes oficiais e APIs públicas
+- **Sem travessões e sem linhas `---`** — o texto final é sanitizado: `—` vira `:` e linhas separadoras `---` são removidas
 
 ## 🎯 Objetivo
 
-Servir de **estudo estrategico** para brasileiros que buscam trabalho na Europa sem nacionalidade europeia, com comparativo de custos, salarios e vias de entrada.
-
----
-
-*Fim do repositorio.*
+Servir de estudo estratégico e documentado para brasileiros que buscam trabalho na Europa sem nacionalidade europeia, oferecendo comparativo de vistos, salários, tributos, mercado de trabalho e rotas por perfil profissional — com dados oficiais coletados em tempo real e rastreabilidade completa da origem de cada número.

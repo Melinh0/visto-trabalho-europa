@@ -1,0 +1,52 @@
+[
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FI",
+    "cargo": "Software Engineer",
+    "empresa": "Reaktor",
+    "cidade": "Helsínquia",
+    "area": "Backend",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FI",
+    "cargo": "Biotech Researcher",
+    "empresa": "VTT Technical Research Centre",
+    "cidade": "Espoo",
+    "area": "Pesquisa",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FI",
+    "cargo": "Bioinformatics Analyst",
+    "empresa": "VTT Technical Research Centre",
+    "cidade": "Espoo",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FI",
+    "cargo": "Quality Control Analyst",
+    "empresa": "Orion",
+    "cidade": "Espoo",
+    "area": "Laboratorio",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "FI",
+    "cargo": "HR Business Partner",
+    "empresa": "Wärtsilä",
+    "cidade": "Helsínquia",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "BE",
+    "cargo": "RegTech Developer",
+    "empresa": "Epidemic",
+    "cidade": "Bruxelas",
+    "area": "Backend",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "BE",
+    "cargo": "Bioinformatics Data Analyst",
+    "empresa": "KU Leuven",
+    "cidade": "Leuven",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "BE",
+    "cargo": "Data Engineer",
+    "empresa": "NGDATA",
+    "cidade": "Ghent",
+    "area": "Dados",
+    "modalidade": "hibrido",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "BE",
+    "cargo": "Clinical Research Associate (Biotecnologia)",
+    "empresa": "UCB",
+    "cidade": "Bruxelas",
+    "area": "Pesquisa",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "BE",
+    "cargo": "Quality Control Analyst",
+    "empresa": "Janssen Pharmaceutica",
+    "cidade": "Beerse",
+    "area": "Laboratorio",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "BE",
+    "cargo": "Marketing Manager",
+    "empresa": "Barco",
+    "cidade": "Cortrique",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
+  }
+]

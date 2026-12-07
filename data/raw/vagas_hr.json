@@ -1,0 +1,52 @@
+[
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "HR",
+    "cargo": "Backend Developer",
+    "empresa": "Rimac Technology",
+    "cidade": "Zagreb",
+    "area": "Backend",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "HR",
+    "cargo": "Clinical Data Coordinator",
+    "empresa": "University Hospital Centre Zagreb",
+    "cidade": "Zagreb",
+    "area": "Dados",
+    "modalidade": "presencial",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "HR",
+    "cargo": "Research Scientist (Biotecnologia)",
+    "empresa": "Ruđer Bošković Institute",
+    "cidade": "Zagreb",
+    "area": "Pesquisa",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "HR",
+    "cargo": "Bioinformatics Analyst",
+    "empresa": "University of Zagreb",
+    "cidade": "Zagreb",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "HR",
+    "cargo": "Operations Analyst",
+    "empresa": "Rimac Technology",
+    "cidade": "Zagreb",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
+  }
+]

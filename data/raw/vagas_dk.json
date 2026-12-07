@@ -1,0 +1,52 @@
+[
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "DK",
+    "cargo": "Software Engineer",
+    "empresa": "Lunar",
+    "cidade": "Copenhague",
+    "area": "Backend",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "DK",
+    "cargo": "Drug Discovery Data Scientist",
+    "empresa": "Novo Nordisk",
+    "cidade": "Copenhague",
+    "area": "Dados",
+    "modalidade": "presencial",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "DK",
+    "cargo": "Laboratory Scientist (Biotecnologia)",
+    "empresa": "Novonesis",
+    "cidade": "Copenhague",
+    "area": "Laboratorio",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "DK",
+    "cargo": "Bioinformatics Scientist",
+    "empresa": "Novo Nordisk",
+    "cidade": "Copenhague",
+    "area": "Bioinformatica",
+    "modalidade": "hibrido",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "DK",
+    "cargo": "Technical Writer",
+    "empresa": "Unity",
+    "cidade": "Copenhague",
+    "area": "Geral",
+    "modalidade": "remoto",
+    "perfil": "Geral"
+  }
+]

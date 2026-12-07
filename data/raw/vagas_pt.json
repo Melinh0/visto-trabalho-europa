@@ -1,0 +1,92 @@
+[
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "PT",
+    "cargo": "Senior Software Engineer",
+    "empresa": "Farfetch",
+    "cidade": "Porto",
+    "area": "Backend",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "PT",
+    "cargo": "Data Scientist",
+    "empresa": "Feedzai",
+    "cidade": "Lisboa",
+    "area": "Dados",
+    "modalidade": "presencial",
+    "perfil": "Interseccao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "PT",
+    "cargo": "Bioinformatics Analyst",
+    "empresa": "Champalimaud Foundation",
+    "cidade": "Lisboa",
+    "area": "Bioinformatica",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "PT",
+    "cargo": "DevOps Engineer",
+    "empresa": "Talkdesk",
+    "cidade": "Lisboa",
+    "area": "Infraestrutura",
+    "modalidade": "remoto",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "PT",
+    "cargo": "Machine Learning Engineer",
+    "empresa": "Critical Software",
+    "cidade": "Coimbra",
+    "area": "IA",
+    "modalidade": "hibrido",
+    "perfil": "Ciencia da Computacao"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "PT",
+    "cargo": "Research Scientist (Biotecnologia)",
+    "empresa": "Bial",
+    "cidade": "Porto",
+    "area": "Pesquisa",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "PT",
+    "cargo": "Quality Control Analyst",
+    "empresa": "Medinfar",
+    "cidade": "Lisboa",
+    "area": "Laboratorio",
+    "modalidade": "presencial",
+    "perfil": "Biotecnologia"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "PT",
+    "cargo": "Customer Success Manager",
+    "empresa": "Cloudflare",
+    "cidade": "Lisboa",
+    "area": "Geral",
+    "modalidade": "hibrido",
+    "perfil": "Geral"
+  },
+  {
+    "fonte": "EURES (base de referência)",
+    "pais": "PT",
+    "cargo": "Technical Writer",
+    "empresa": "Feedzai",
+    "cidade": "Coimbra",
+    "area": "Geral",
+    "modalidade": "remoto",
+    "perfil": "Geral"
+  }
+]
