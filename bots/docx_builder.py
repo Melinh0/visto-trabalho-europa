@@ -203,10 +203,76 @@ def _add_hyperlink(paragraph, url: str, texto: str, tamanho: float = FONTE_CORPO
     paragraph._p.append(h)
 
 
+def _slug_titulo(titulo: str) -> str:
+    t = titulo.strip().lower()
+    t = re.sub(r"[^\w\s-]", "", t, flags=re.UNICODE)
+    t = re.sub(r"\s+", "-", t)
+    return t
+
+
+def _sem_acentos(texto: str) -> str:
+    import unicodedata
+
+    return "".join(c for c in unicodedata.normalize("NFKD", texto) if not unicodedata.combining(c))
+
+
+def _nome_marcador(anchor: str) -> str:
+    return "sec_" + _sem_acentos(anchor)
+
+
+def _adicionar_marcador(par, nome: str, identificador: int) -> None:
+    from docx.oxml import OxmlElement
+
+    inicio = OxmlElement("w:bookmarkStart")
+    inicio.set(qn("w:id"), str(identificador))
+    inicio.set(qn("w:name"), nome)
+    fim = OxmlElement("w:bookmarkEnd")
+    fim.set(qn("w:id"), str(identificador))
+    pPr = par._p.find(qn("w:pPr"))
+    if pPr is not None:
+        pPr.addnext(inicio)
+    else:
+        par._p.insert(0, inicio)
+    par._p.append(fim)
+
+
+def _add_internal_hyperlink(paragraph, anchor: str, texto: str, tamanho: float = FONTE_CORPO_PT) -> None:
+    from docx.oxml import OxmlElement
+
+    h = OxmlElement("w:hyperlink")
+    h.set(qn("w:anchor"), _nome_marcador(anchor))
+    run = OxmlElement("w:r")
+    rpr = OxmlElement("w:rPr")
+    rf = OxmlElement("w:rFonts")
+    rf.set(qn("w:ascii"), "Times New Roman")
+    rf.set(qn("w:hAnsi"), "Times New Roman")
+    rpr.append(rf)
+    sz = OxmlElement("w:sz")
+    sz.set(qn("w:val"), str(int(tamanho * 2)))
+    rpr.append(sz)
+    cor = OxmlElement("w:color")
+    cor.set(qn("w:val"), "000000")
+    rpr.append(cor)
+    u = OxmlElement("w:u")
+    u.set(qn("w:val"), "single")
+    rpr.append(u)
+    run.append(rpr)
+    t = OxmlElement("w:t")
+    t.set(qn("xml:space"), "preserve")
+    t.text = texto
+    run.append(t)
+    h.append(run)
+    paragraph._p.append(h)
+
+
 def _quebrar_celulas_texto(celula, texto: str) -> None:
     celula.text = ""
     par = celula.paragraphs[0]
     bruto = str(texto).strip()
+    m = re.fullmatch(r"\[(.+?)\]\((#[^)]+)\)", bruto)
+    if m:
+        _add_internal_hyperlink(par, m.group(2)[1:], m.group(1), FONTE_TABELA_PT)
+        return
     m = re.fullmatch(r"\[(.+?)\]\((https?://[^)]+)\)", bruto)
     if m:
         _add_hyperlink(par, m.group(2), m.group(1), FONTE_TABELA_PT)
@@ -292,26 +358,58 @@ def _escrever_bloco(doc, bloco: list, larguras: list) -> None:
     doc.add_paragraph("")
 
 
+def _limpar_realce(texto: str):
+    negrito = False
+    italico = False
+    t = texto
+    if t.startswith("**"):
+        negrito = True
+        t = t[2:]
+    elif t.startswith("*"):
+        italico = True
+        t = t[1:]
+    if t.endswith("**"):
+        negrito = True
+        t = t[:-2]
+    elif t.endswith("*"):
+        italico = True
+        t = t[:-1]
+    return t, negrito, italico
+
+
 def _adicionar_formatado(paragrafo, texto: str, tamanho: float = FONTE_CORPO_PT) -> None:
-    partes = re.split(r"(\[.+?\]\(https?://[^)]+\)|\*\*.+?\*\*|\*.+?\*)", texto)
-    for parte in partes:
-        if not parte:
+    padrao_link = r"\[[^\]]+\]\((?:https?://|#)[^)]+\)"
+    for parte in re.split(r"(" + padrao_link + r")", texto):
+        if not parte or parte in ("*", "**"):
+            continue
+        m = re.fullmatch(r"\[(.+?)\]\((#[^)]+)\)", parte)
+        if m:
+            _add_internal_hyperlink(paragrafo, m.group(2)[1:], m.group(1), tamanho)
             continue
         m = re.fullmatch(r"\[(.+?)\]\((https?://[^)]+)\)", parte)
         if m:
             _add_hyperlink(paragrafo, m.group(2), m.group(1), tamanho)
             continue
-        if parte.startswith("**") and parte.endswith("**") and len(parte) > 4:
-            run = paragrafo.add_run(parte[2:-2])
-            run.bold = True
-        elif parte.startswith("*") and parte.endswith("*") and len(parte) > 2:
-            run = paragrafo.add_run(parte[1:-1])
-            run.italic = True
-        else:
-            run = paragrafo.add_run(_quebrar_tokens_longo(parte))
-        run.font.size = Pt(tamanho)
-        run.font.name = "Times New Roman"
-        run.font.color.rgb = PRETO
+
+        limpo, negrito, italico = _limpar_realce(parte)
+        for pedaco in re.split(r"(\*\*.+?\*\*|\*[^*]+?\*)", limpo):
+            if not pedaco:
+                continue
+            b, i = negrito, italico
+            if pedaco.startswith("**") and pedaco.endswith("**") and len(pedaco) > 4:
+                pedaco = pedaco[2:-2]
+                b = True
+            elif pedaco.startswith("*") and pedaco.endswith("*") and len(pedaco) > 2:
+                pedaco = pedaco[1:-1]
+                i = True
+            if not pedaco:
+                continue
+            run = paragrafo.add_run(_quebrar_tokens_longo(pedaco))
+            run.font.size = Pt(tamanho)
+            run.font.name = "Times New Roman"
+            run.font.color.rgb = PRETO
+            run.bold = b
+            run.italic = i
 
 
 def _blocos_md(linhas: list) -> list:
@@ -388,6 +486,9 @@ def converter_md_para_docx(md_texto: str, caminho: str) -> None:
 
     blocos = _blocos_md(md_texto.split("\n"))
 
+    id_marcador = 1000
+    marcadores = set()
+
     for indice, bloco in enumerate(blocos):
         tipo = bloco[0]
 
@@ -411,6 +512,12 @@ def converter_md_para_docx(md_texto: str, caminho: str) -> None:
             _titulo_preto(par)
             if nivel == 0:
                 par.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            if re.match(r"^\d+(\.\d+)?[.\s]", bloco[2]):
+                nome = _nome_marcador(_slug_titulo(bloco[2]))
+                if nome not in marcadores:
+                    id_marcador += 1
+                    _adicionar_marcador(par, nome, id_marcador)
+                    marcadores.add(nome)
 
         elif tipo == "tabela":
             secao_atual = _criar_tabela(doc, secao_atual, bloco[1])

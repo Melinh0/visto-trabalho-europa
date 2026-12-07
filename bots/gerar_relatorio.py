@@ -8,6 +8,69 @@ from utils import carregar_json
 VERSAO = "3.0"
 DATA_DOC = "2026"
 
+TITULOS_CAPITULOS = {
+    1: "1. INTRODUÇÃO",
+    2: "2. PROCEDÊNCIA DOS DADOS",
+    3: "3. DADOS OFICIAIS EUROSTAT",
+    4: "4. PANORAMA DOS VISTOS DE TRABALHO",
+    5: "5. PERFIL PROFISSIONAL: CIÊNCIA DA COMPUTAÇÃO",
+    6: "6. PERFIL PROFISSIONAL: BIOTECNOLOGIA",
+    7: "7. ANÁLISE DAS FORMAÇÕES (INDEPENDENTE POR GRADUAÇÃO)",
+    8: "8. ROTA ACADÊMICA: UNIVERSIDADES, BOLSAS E TRABALHO PARALELO",
+    9: "9. TRIBUTAÇÃO COMPARADA",
+    10: "10. MERCADO DE TRABALHO: VAGAS COLETADAS",
+    11: "11. SALÁRIOS E REFERÊNCIAS DE MERCADO",
+    12: "12. EMPRESAS E INSTITUIÇÕES-ALVO",
+    13: "13. PLATAFORMAS DE BUSCA E PALAVRAS-CHAVE",
+    14: "14. SEGURANÇA: GOLPES E RED FLAGS",
+    15: "15. PLANO DE AÇÃO",
+    16: "16. REFERÊNCIAS",
+}
+
+TITULOS_SUBSECOES = {
+    "2.1": "2.1 Fontes online efetivamente consultadas",
+    "4.3": "4.3 Processo passo a passo para obter o visto de trabalho",
+    "8.1": "8.1 Universidades europeias com programas em inglês (exemplos por país)",
+    "8.2": "8.2 Bolsas de estudo e benefícios (valores de referência 2026)",
+    "8.3": "8.3 Trabalho paralelo durante os estudos",
+    "8.4": "8.4 Bolsas de pós-graduação por universidade (de Portugal a Londres, incluindo cidades do interior)",
+    "8.5": "8.5 Modalidades da bolsa: dedicação exclusiva, projeto com empresa e trabalho paralelo",
+    "8.6": "8.6 Portais oficiais de bolsas testados nesta edição",
+    "8.7": "8.7 Como concorrer às bolsas e requisitos",
+    "10.1": "10.1 Distribuição por país",
+    "10.2": "10.2 Vagas coletadas online (com fonte, data de publicação e link)",
+    "10.3": "10.3 Base de referência: vagas de referência por país",
+}
+
+
+def _slug(titulo: str) -> str:
+    t = titulo.strip().lower()
+    t = re.sub(r"[^\w\s-]", "", t, flags=re.UNICODE)
+    t = re.sub(r"\s+", "-", t)
+    return t
+
+
+def _lc(n: int) -> str:
+    return f"[Capítulo {n}](#{_slug(TITULOS_CAPITULOS[n])})"
+
+
+def _li(num: str) -> str:
+    return f"[item {num}](#{_slug(TITULOS_SUBSECOES[num])})"
+
+
+def _ls(num: str) -> str:
+    return f"[{num}](#{_slug(TITULOS_SUBSECOES[num])})"
+
+
+def _linkificar_itens(texto: str) -> str:
+    def _repl(m):
+        num = m.group(1)
+        if num in TITULOS_SUBSECOES:
+            return _li(num)
+        return m.group(0)
+
+    return re.sub(r"item (\d+\.\d+)", _repl, str(texto))
+
 PERFIS_EXIBICAO = {
     "Ciencia da Computacao": "Ciência da Computação",
     "Biotecnologia": "Biotecnologia",
@@ -748,6 +811,9 @@ def _secao_novidades_2026(novidades: dict, num_capitulo: int = 4) -> str:
 
 def _secao_academico(academico: dict, bolsas_pos: dict, num_capitulo: int = 8) -> str:
     n = num_capitulo
+    t1 = TITULOS_SUBSECOES.get(f"{n}.1", f"{n}.1 Universidades europeias com programas em inglês (exemplos por país)")
+    t2 = TITULOS_SUBSECOES.get(f"{n}.2", f"{n}.2 Bolsas de estudo e benefícios (valores de referência 2026)")
+    t3 = TITULOS_SUBSECOES.get(f"{n}.3", f"{n}.3 Trabalho paralelo durante os estudos")
     univ = academico.get("universidades", []) if isinstance(academico, dict) else []
     bolsas = academico.get("bolsas", []) if isinstance(academico, dict) else []
     trab = academico.get("trabalho_paralelo_estudante", []) if isinstance(academico, dict) else []
@@ -772,21 +838,25 @@ def _secao_academico(academico: dict, bolsas_pos: dict, num_capitulo: int = 8) -
     ]
     bloco_t = _tabela(["País", "Regra de trabalho paralelo", "Salário de referência", "Fonte"], linhas_t) if linhas_t else "_Sem regras._"
 
-    return f"""### {n}.1 Universidades europeias com programas em inglês (exemplos por país)
+    return f"""### {t1}
 
 {bloco_u}
 
-### {n}.2 Bolsas de estudo e benefícios (valores de referência 2026)
+### {t2}
 
 {bloco_b}
 
-### {n}.3 Trabalho paralelo durante os estudos
+### {t3}
 
 {bloco_t}"""
 
 
 def _secao_bolsas_pos(bolsas_pos: dict, num_capitulo: int = 8) -> str:
     n = num_capitulo
+    t4 = TITULOS_SUBSECOES.get(f"{n}.4", f"{n}.4 Bolsas de pós-graduação por universidade (de Portugal a Londres, incluindo cidades do interior)")
+    t5 = TITULOS_SUBSECOES.get(f"{n}.5", f"{n}.5 Modalidades da bolsa: dedicação exclusiva, projeto com empresa e trabalho paralelo")
+    t6 = TITULOS_SUBSECOES.get(f"{n}.6", f"{n}.6 Portais oficiais de bolsas testados nesta edição")
+    t7 = TITULOS_SUBSECOES.get(f"{n}.7", f"{n}.7 Como concorrer às bolsas e requisitos")
     programas = bolsas_pos.get("programas", []) if isinstance(bolsas_pos, dict) else []
     portais = bolsas_pos.get("portais_testados", []) if isinstance(bolsas_pos, dict) else []
     modalidades = bolsas_pos.get("modalidades", []) if isinstance(bolsas_pos, dict) else []
@@ -839,28 +909,28 @@ def _secao_bolsas_pos(bolsas_pos: dict, num_capitulo: int = 8) -> str:
     ]
     bloco_f = _tabela(["Portal oficial de bolsas", "Acessível nesta edição", "HTTP", "Observação"], linhas_f) if linhas_f else "_Sem portais testados._"
 
-    processo_txt = "\n".join(f"{i}. {etapa}" for i, etapa in enumerate(processo, 1)) if processo else "_Processo indisponível._"
-    requisitos_txt = "\n".join(f"- {r}" for r in requisitos) if requisitos else "_Requisitos indisponíveis._"
+    processo_txt = "\n".join(f"{i}. {_linkificar_itens(etapa)}" for i, etapa in enumerate(processo, 1)) if processo else "_Processo indisponível._"
+    requisitos_txt = "\n".join(f"- {_linkificar_itens(r)}" for r in requisitos) if requisitos else "_Requisitos indisponíveis._"
 
-    return f"""### {n}.4 Bolsas de pós-graduação por universidade (de Portugal a Londres, incluindo cidades do interior)
+    return f"""### {t4}
 
 A tabela abaixo reúne programas de pós-graduação de universidades de Portugal ao Reino Unido, incluindo cidades do interior, que aceitam alunos estrangeiros no visto de estudante, com o valor da bolsa de referência 2026 e a modalidade de dedicação exigida. A coluna Fonte traz o link oficial para consulta.
 
 {bloco_p}
 
-### {n}.5 Modalidades da bolsa: dedicação exclusiva, projeto com empresa e trabalho paralelo
+### {t5}
 
 As bolsas europeias não seguem um modelo único. O resumo abaixo explica as três modalidades mapeadas e quantos programas as adotam.
 
 {bloco_m}
 
-### {n}.6 Portais oficiais de bolsas testados nesta edição
+### {t6}
 
 A acessibilidade de cada portal foi verificada no momento da coleta; portais bloqueados ficam registrados como limitação declarada.
 
 {bloco_f}
 
-### {n}.7 Como concorrer às bolsas e requisitos
+### {t7}
 
 {processo_txt}
 
@@ -962,6 +1032,9 @@ def gerar_markdown() -> str:
         f"**{e.get('setor', '')}:** {', '.join(e.get('empresas', []))}" for e in empresas
     )
 
+    H = TITULOS_CAPITULOS
+    I = TITULOS_SUBSECOES
+
     md = f"""# RELATÓRIO DE ANÁLISE: VISTO DE TRABALHO NA EUROPA PARA BRASILEIROS
 
 **Data:** {DATA_DOC}
@@ -987,11 +1060,11 @@ def gerar_markdown() -> str:
 15. Plano de Ação
 16. Referências
 
-## 1. INTRODUÇÃO
+## {H[1]}
 
 ### 1.1 Objeto
 
-O presente relatório analisa os requisitos e as possibilidades de obtenção de visto de trabalho na União Europeia para profissionais brasileiros, com análise separada para duas formações distintas: **Ciência da Computação** e **Biotecnologia**. Cada formação é tratada de modo independente, inclusive no Capítulo 7, que analisa os aspectos da própria formação (curso, diploma, reconhecimento e uso no visto), e no Capítulo 8, que trata da entrada pela rota acadêmica.
+O presente relatório analisa os requisitos e as possibilidades de obtenção de visto de trabalho na União Europeia para profissionais brasileiros, com análise separada para duas formações distintas: **Ciência da Computação** e **Biotecnologia**. Cada formação é tratada de modo independente, inclusive no {_lc(7)}, que analisa os aspectos da própria formação (curso, diploma, reconhecimento e uso no visto), e no {_lc(8)}, que trata da entrada pela rota acadêmica.
 
 ### 1.2 Metodologia
 
@@ -1001,7 +1074,7 @@ A análise foi conduzida a partir de dados coletados em **fontes oficiais e APIs
 - **APIs públicas de emprego**: Arbetsförmedlingen (JobSearch), Remote OK, Jobicy e Arbeitnow;
 - **Bases de referência com fontes declaradas**: rotas de visto, tributos por país, plataformas, perfis profissionais, processo do visto, novidades de 2026, rota acadêmica, bolsas de pós-graduação e catálogo de fraudes.
 
-A distinção entre dado **coletado online** e **base de referência** está explícita em cada seção, no Capítulo 2 (procedência) e nas colunas de origem das tabelas.
+A distinção entre dado **coletado online** e **base de referência** está explícita em cada seção, no {_lc(2)} (procedência) e nas colunas de origem das tabelas.
 
 ### 1.3 Dados coletados e origem
 
@@ -1015,17 +1088,17 @@ A distinção entre dado **coletado online** e **base de referência** está exp
 - **Jobicy**: Agregador de vagas remotas (API pública). Disponível em: https://jobicy.com
 - **Arbeitnow**: Agregador de vagas na Alemanha (API pública). Disponível em: https://www.arbeitnow.com
 - **Comissão Europeia**: Tributação e Alfândega. Disponível em: https://taxation-customs.ec.europa.eu
-- **Portais oficiais de bolsas e universidades**: Erasmus Mundus, DAAD, FCT, Campus France, Nuffic e demais listados no item 8.6
+- **Portais oficiais de bolsas e universidades**: Erasmus Mundus, DAAD, FCT, Campus France, Nuffic e demais listados no {_li('8.6')}
 
 ---
 
-## 2. PROCEDÊNCIA DOS DADOS
+## {H[2]}
 
 A tabela abaixo detalha a origem de cada base utilizada, separando registros **coletados online nesta edição** daqueles oriundos de **base de referência** com fonte declarada.
 
 {_secao_procedencia(dados_procedencia)}
 
-### 2.1 Fontes online efetivamente consultadas
+### {I['2.1']}
 
 | Fonte | Endpoint | Vagas obtidas |
 |---|---|---|
@@ -1046,12 +1119,12 @@ A tabela abaixo detalha a origem de cada base utilizada, separando registros **c
 1. A API do EURES (`ec.europa.eu/eures`) retornou HTTP 404 nesta edição, sem endpoint alternativo acessível. Para Portugal e Espanha, a cobertura real foi obtida por consulta pública ao ITJobs.pt e ao Ticjob.es.
 2. Indeed e Adzuna respondem com HTTP 401/403 a sistemas de coleta e não foram utilizados como fonte.
 3. O dataset de salários setoriais do Eurostat (`earn_ses_pub2n`) tem como ano de referência mais recente **2022**, último levantamento publicado do *Structure of Earnings Survey*.
-4. Para Países Baixos, França, Itália e países nórdicos fora da Suécia, não foi identificada fonte pública acessível sem chave de API; as vagas permanecem na base de referência do item 10.3.
+4. Para Países Baixos, França, Itália e países nórdicos fora da Suécia, não foi identificada fonte pública acessível sem chave de API; as vagas permanecem na base de referência do {_li('10.3')}.
 5. Aproximadamente 2% dos registros de vagas obtidos nos portais de listagem não expõem o nome da empresa na página, e 5% não expõem a cidade.
 
 ---
 
-## 3. DADOS OFICIAIS EUROSTAT
+## {H[3]}
 
 ### 3.1 Salários mínimos nacionais
 
@@ -1079,7 +1152,7 @@ Esta subseção concentra os dados referentes ao ano corrente (2026) coletados n
 
 ---
 
-## 4. PANORAMA DOS VISTOS DE TRABALHO
+## {H[4]}
 
 ### 4.1 Tipos de visto disponíveis
 
@@ -1091,49 +1164,49 @@ A tabela a seguir apresenta as {len(vistos)} rotas de visto mapeadas a partir de
 
 A **Autorização Europeia de Viagem (ETIAS)**, prevista para vigorar em 2026, será obrigatória para brasileiros em viagens de curta duração ao espaço Schengen. Profissionais portadores de visto de trabalho de longa duração estão dispensados dessa exigência.
 
-### 4.3 Processo passo a passo para obter o visto de trabalho
+### {I['4.3']}
 
 A tabela abaixo reúne as etapas do processo de solicitação do visto de trabalho, obtidas a partir de fontes oficiais (Portal de Imigração da UE, consulados e órgãos nacionais), com o link oficial de cada fonte.
 
 {_secao_processo_visto(processo_visto, num_capitulo=4)}
 
-## 5. PERFIL PROFISSIONAL: CIÊNCIA DA COMPUTAÇÃO
+## {H[5]}
 
 {_secao_perfil("Ciencia da Computacao", perfis, vagas_reais, setores, num_capitulo=5)}
 
-## 6. PERFIL PROFISSIONAL: BIOTECNOLOGIA
+## {H[6]}
 
 {_secao_perfil("Biotecnologia", perfis, vagas_reais, setores, num_capitulo=6)}
 
-## 7. ANÁLISE DAS FORMAÇÕES (INDEPENDENTE POR GRADUAÇÃO)
+## {H[7]}
 
 {_secao_formacoes(formacoes, num_capitulo=7)}
 
-## 8. ROTA ACADÊMICA: UNIVERSIDADES, BOLSAS E TRABALHO PARALELO
+## {H[8]}
 
-Além da entrada direta pelo mercado de trabalho, existe a rota acadêmica: ingressar em um programa de pós-graduação na Europa (muitas vezes com bolsa) e, durante ou após o curso, obter trabalho. O capítulo apresenta universidades com programas em inglês (8.1), bolsas com valores de referência 2026 (8.2), regras de trabalho paralelo de estudante por país (8.3), bolsas de pós-graduação por universidade, de Portugal a Londres e incluindo cidades do interior (8.4), as modalidades de dedicação (8.5), os portais oficiais verificados (8.6) e o processo de candidatura com requisitos (8.7).
+Além da entrada direta pelo mercado de trabalho, existe a rota acadêmica: ingressar em um programa de pós-graduação na Europa (muitas vezes com bolsa) e, durante ou após o curso, obter trabalho. O capítulo apresenta universidades com programas em inglês ({_ls('8.1')}), bolsas com valores de referência 2026 ({_ls('8.2')}), regras de trabalho paralelo de estudante por país ({_ls('8.3')}), bolsas de pós-graduação por universidade, de Portugal a Londres e incluindo cidades do interior ({_ls('8.4')}), as modalidades de dedicação ({_ls('8.5')}), os portais oficiais verificados ({_ls('8.6')}) e o processo de candidatura com requisitos ({_ls('8.7')}).
 
 {_secao_academico(academico, bolsas_pos, num_capitulo=8)}
 
 {_secao_bolsas_pos(bolsas_pos, num_capitulo=8)}
 
-## 9. TRIBUTAÇÃO COMPARADA
+## {H[9]}
 
 A estrutura tributária determina o salário líquido efetivo do profissional. As taxas efetivas oficiais constam do item 3.2; a tabela abaixo apresenta as faixas legais e regimes especiais por país.
 
 {_secao_impostos(impostos)}
 
-## 10. MERCADO DE TRABALHO: VAGAS COLETADAS
+## {H[10]}
 
-### 10.1 Distribuição por país
+### {I['10.1']}
 
 {_secao_votos_por_pais(vagas_reais)}
 
-### 10.2 Vagas coletadas online (com fonte, data de publicação e link)
+### {I['10.2']}
 
 {_secao_vagas_online(vagas_reais)}
 
-### 10.3 Base de referência: vagas de referência por país
+### {I['10.3']}
 
 Complemento para países sem API pública acessível nesta edição.
 
@@ -1141,29 +1214,29 @@ Complemento para países sem API pública acessível nesta edição.
 
 ---
 
-## 11. SALÁRIOS E REFERÊNCIAS DE MERCADO
+## {H[11]}
 
 ### 11.1 Faixas salariais por cargo e área
 
 {_secao_faixas(faixas)}
 
-## 12. EMPRESAS E INSTITUIÇÕES-ALVO
+## {H[12]}
 
 {blocos_empresas}
 
-## 13. PLATAFORMAS DE BUSCA E PALAVRAS-CHAVE
+## {H[13]}
 
 {_secao_plataformas(plataformas, palavras)}
 
-## 14. SEGURANÇA: GOLPES E RED FLAGS
+## {H[14]}
 
 {_secao_golpes(red_flags, checks)}
 
-## 15. PLANO DE AÇÃO
+## {H[15]}
 
 ### Fase 1 — Preparação (0 a 30 dias)
 
-1. Definir o país-alvo com base nos salários oficiais do Capítulo 3 e no ranking de vagas do Capítulo 10.
+1. Definir o país-alvo com base nos salários oficiais do {_lc(3)} e no ranking de vagas do {_lc(10)}.
 2. Atualizar o currículo para o padrão europeu, em inglês.
 3. Solicitar o reconhecimento ENIC-NARIC dos diplomas.
 4. Criar/atualizar perfis no LinkedIn e GitHub (ou ResearchGate para o perfil científico).
@@ -1172,17 +1245,17 @@ Complemento para países sem API pública acessível nesta edição.
 
 1. Aplicar filtrando vagas com "visa sponsorship" e "EU Blue Card".
 2. Cadastrar alertas nas {len(plataformas)} plataformas mapeadas.
-3. Monitorar os portais das empresas-alvo do Capítulo 12.
-4. Acompanhar as APIs públicas listadas no item 2.1 para novas publicações.
+3. Monitorar os portais das empresas-alvo do {_lc(12)}.
+4. Acompanhar as APIs públicas listadas no {_li('2.1')} para novas publicações.
 
 ### Fase 3 — Oferta e visto (90 a 180 dias)
 
 1. Negociar contrato com patrocínio de visto.
-2. Reunir a documentação do Capítulo 4.
-3. Protocolar o pedido de visto e acompanhar o prazo indicado (ver etapas no item 4.3).
-4. Planejar a mudança conforme a carga tributária (Capítulo 9) e os salários do Capítulo 11.
+2. Reunir a documentação do {_lc(4)}.
+3. Protocolar o pedido de visto e acompanhar o prazo indicado (ver etapas no {_li('4.3')}).
+4. Planejar a mudança conforme a carga tributária ({_lc(9)}) e os salários do {_lc(11)}.
 
-## 16. REFERÊNCIAS
+## {H[16]}
 
 EUROSTAT. **Monthly minimum wages — bi-annual data** (`earn_mw_cur`). União Europeia. Disponível em: https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur. Acesso em: {DATA_DOC}.
 
@@ -1200,10 +1273,17 @@ COMISSÃO EUROPEIA. **EURES — Portal Europeu de Mobilidade Laboral**. Disponí
 
 ---
 
-*As fontes de cada dado estão declaradas nas tabelas, no Capítulo 2 (procedência) e no Capítulo 16 (referências).*
+*As fontes de cada dado estão declaradas nas tabelas, no {_lc(2)} (procedência) e no {_lc(16)} (referências).*
 """
     md = md.replace("—", ":").replace("–", "-")
     md = "\n".join(l for l in md.split("\n") if l.strip() != "---")
+
+    ancoras = set(re.findall(r"\]\(#([^)]+)\)", md))
+    destinos = {_slug(c) for c in re.findall(r"^#{2,3} (.+)$", md, re.M)}
+    faltando = sorted(a for a in ancoras if a not in destinos)
+    if faltando:
+        print(f"[aviso] ancoras internas sem destino no MD: {faltando}")
+
     return md
 
 

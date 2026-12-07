@@ -132,6 +132,7 @@ O documento Word segue uma formatação editorial rigorosa:
 - **Cabeçalho repetido** — tabelas com mais de 120 linhas são divididas em blocos, sempre repetindo o cabeçalho e marcando-o como linha de repetição do Word
 - **Todo o texto em preto** — todos os estilos e runs do documento usam `RGB(0,0,0)`; validado no XML: `word/document.xml` contém somente `w:color val="000000"`
 - **Links clicáveis** — vagas, portais de bolsa e fontes oficiais têm hyperlink real (`[texto](url)`) no MD e no DOCX
+- **Citações internas navegáveis** — toda menção a "Capítulo N" ou "item X.Y" no texto é um hyperlink interno: no DOCX salta para o capítulo ou subseção citada (marcadores `sec_...` nos 52 títulos numerados) e no MD usa âncora `#slug-do-título`
 - **Cidades e países em português** — nomes das cidades coletadas são convertidos para português (Berlim, Munique, Lovaina, Zurique etc.) e países pelo nome oficial
 - **Cargos traduzidos** — as vagas coletadas em inglês, espanhol ou alemão ganham uma coluna "Cargo em português" com a tradução do que é a vaga
 - **Sem menção a geração automática** — o documento não declara em nenhum ponto que foi gerado por pipeline; a autoria da metodologia aparece como coleta em fontes oficiais e APIs públicas

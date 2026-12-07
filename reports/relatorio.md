@@ -27,7 +27,7 @@
 
 ### 1.1 Objeto
 
-O presente relatório analisa os requisitos e as possibilidades de obtenção de visto de trabalho na União Europeia para profissionais brasileiros, com análise separada para duas formações distintas: **Ciência da Computação** e **Biotecnologia**. Cada formação é tratada de modo independente, inclusive no Capítulo 7, que analisa os aspectos da própria formação (curso, diploma, reconhecimento e uso no visto), e no Capítulo 8, que trata da entrada pela rota acadêmica.
+O presente relatório analisa os requisitos e as possibilidades de obtenção de visto de trabalho na União Europeia para profissionais brasileiros, com análise separada para duas formações distintas: **Ciência da Computação** e **Biotecnologia**. Cada formação é tratada de modo independente, inclusive no [Capítulo 7](#7-análise-das-formações-independente-por-graduação), que analisa os aspectos da própria formação (curso, diploma, reconhecimento e uso no visto), e no [Capítulo 8](#8-rota-acadêmica-universidades-bolsas-e-trabalho-paralelo), que trata da entrada pela rota acadêmica.
 
 ### 1.2 Metodologia
 
@@ -37,7 +37,7 @@ A análise foi conduzida a partir de dados coletados em **fontes oficiais e APIs
 - **APIs públicas de emprego**: Arbetsförmedlingen (JobSearch), Remote OK, Jobicy e Arbeitnow;
 - **Bases de referência com fontes declaradas**: rotas de visto, tributos por país, plataformas, perfis profissionais, processo do visto, novidades de 2026, rota acadêmica, bolsas de pós-graduação e catálogo de fraudes.
 
-A distinção entre dado **coletado online** e **base de referência** está explícita em cada seção, no Capítulo 2 (procedência) e nas colunas de origem das tabelas.
+A distinção entre dado **coletado online** e **base de referência** está explícita em cada seção, no [Capítulo 2](#2-procedência-dos-dados) (procedência) e nas colunas de origem das tabelas.
 
 ### 1.3 Dados coletados e origem
 
@@ -61,7 +61,7 @@ A distinção entre dado **coletado online** e **base de referência** está exp
 - **Jobicy**: Agregador de vagas remotas (API pública). Disponível em: https://jobicy.com
 - **Arbeitnow**: Agregador de vagas na Alemanha (API pública). Disponível em: https://www.arbeitnow.com
 - **Comissão Europeia**: Tributação e Alfândega. Disponível em: https://taxation-customs.ec.europa.eu
-- **Portais oficiais de bolsas e universidades**: Erasmus Mundus, DAAD, FCT, Campus France, Nuffic e demais listados no item 8.6
+- **Portais oficiais de bolsas e universidades**: Erasmus Mundus, DAAD, FCT, Campus France, Nuffic e demais listados no [item 8.6](#86-portais-oficiais-de-bolsas-testados-nesta-edição)
 
 
 ## 2. PROCEDÊNCIA DOS DADOS
@@ -111,7 +111,7 @@ A tabela abaixo detalha a origem de cada base utilizada, separando registros **c
 1. A API do EURES (`ec.europa.eu/eures`) retornou HTTP 404 nesta edição, sem endpoint alternativo acessível. Para Portugal e Espanha, a cobertura real foi obtida por consulta pública ao ITJobs.pt e ao Ticjob.es.
 2. Indeed e Adzuna respondem com HTTP 401/403 a sistemas de coleta e não foram utilizados como fonte.
 3. O dataset de salários setoriais do Eurostat (`earn_ses_pub2n`) tem como ano de referência mais recente **2022**, último levantamento publicado do *Structure of Earnings Survey*.
-4. Para Países Baixos, França, Itália e países nórdicos fora da Suécia, não foi identificada fonte pública acessível sem chave de API; as vagas permanecem na base de referência do item 10.3.
+4. Para Países Baixos, França, Itália e países nórdicos fora da Suécia, não foi identificada fonte pública acessível sem chave de API; as vagas permanecem na base de referência do [item 10.3](#103-base-de-referência-vagas-de-referência-por-país).
 5. Aproximadamente 2% dos registros de vagas obtidos nos portais de listagem não expõem o nome da empresa na página, e 5% não expõem a cidade.
 
 
@@ -500,7 +500,7 @@ Este capítulo analisa cada formação de modo **independente**: Ciência da Com
 
 ## 8. ROTA ACADÊMICA: UNIVERSIDADES, BOLSAS E TRABALHO PARALELO
 
-Além da entrada direta pelo mercado de trabalho, existe a rota acadêmica: ingressar em um programa de pós-graduação na Europa (muitas vezes com bolsa) e, durante ou após o curso, obter trabalho. O capítulo apresenta universidades com programas em inglês (8.1), bolsas com valores de referência 2026 (8.2), regras de trabalho paralelo de estudante por país (8.3), bolsas de pós-graduação por universidade, de Portugal a Londres e incluindo cidades do interior (8.4), as modalidades de dedicação (8.5), os portais oficiais verificados (8.6) e o processo de candidatura com requisitos (8.7).
+Além da entrada direta pelo mercado de trabalho, existe a rota acadêmica: ingressar em um programa de pós-graduação na Europa (muitas vezes com bolsa) e, durante ou após o curso, obter trabalho. O capítulo apresenta universidades com programas em inglês ([8.1](#81-universidades-europeias-com-programas-em-inglês-exemplos-por-país)), bolsas com valores de referência 2026 ([8.2](#82-bolsas-de-estudo-e-benefícios-valores-de-referência-2026)), regras de trabalho paralelo de estudante por país ([8.3](#83-trabalho-paralelo-durante-os-estudos)), bolsas de pós-graduação por universidade, de Portugal a Londres e incluindo cidades do interior ([8.4](#84-bolsas-de-pós-graduação-por-universidade-de-portugal-a-londres-incluindo-cidades-do-interior)), as modalidades de dedicação ([8.5](#85-modalidades-da-bolsa-dedicação-exclusiva-projeto-com-empresa-e-trabalho-paralelo)), os portais oficiais verificados ([8.6](#86-portais-oficiais-de-bolsas-testados-nesta-edição)) e o processo de candidatura com requisitos ([8.7](#87-como-concorrer-às-bolsas-e-requisitos)).
 
 ### 8.1 Universidades europeias com programas em inglês (exemplos por país)
 
@@ -631,7 +631,7 @@ A acessibilidade de cada portal foi verificada no momento da coleta; portais blo
 
 ### 8.7 Como concorrer às bolsas e requisitos
 
-1. Escolher o programa e o país com base no idioma de ensino (inglês), no prazo de inscrição e no valor da bolsa (item 8.4).
+1. Escolher o programa e o país com base no idioma de ensino (inglês), no prazo de inscrição e no valor da bolsa ([item 8.4](#84-bolsas-de-pós-graduação-por-universidade-de-portugal-a-londres-incluindo-cidades-do-interior)).
 2. Confirmar que o programa aceita candidaturas de estrangeiros e reunir os documentos exigidos no edital (diploma, histórico, currículo, carta de motivação, cartas de recomendação e comprovante de idioma).
 3. Verificar o reconhecimento do diploma de graduação na rede ENIC-NARIC quando exigido pelo programa ou pelo visto.
 4. Candidatar-se à bolsa pelo portal da universidade ou do financiador (Erasmus Mundus, DAAD, FCT, Campus France, Nuffic), sempre dentro do prazo do edital.
@@ -2062,7 +2062,7 @@ Complemento para países sem API pública acessível nesta edição.
 
 ### Fase 1 : Preparação (0 a 30 dias)
 
-1. Definir o país-alvo com base nos salários oficiais do Capítulo 3 e no ranking de vagas do Capítulo 10.
+1. Definir o país-alvo com base nos salários oficiais do [Capítulo 3](#3-dados-oficiais-eurostat) e no ranking de vagas do [Capítulo 10](#10-mercado-de-trabalho-vagas-coletadas).
 2. Atualizar o currículo para o padrão europeu, em inglês.
 3. Solicitar o reconhecimento ENIC-NARIC dos diplomas.
 4. Criar/atualizar perfis no LinkedIn e GitHub (ou ResearchGate para o perfil científico).
@@ -2071,15 +2071,15 @@ Complemento para países sem API pública acessível nesta edição.
 
 1. Aplicar filtrando vagas com "visa sponsorship" e "EU Blue Card".
 2. Cadastrar alertas nas 10 plataformas mapeadas.
-3. Monitorar os portais das empresas-alvo do Capítulo 12.
-4. Acompanhar as APIs públicas listadas no item 2.1 para novas publicações.
+3. Monitorar os portais das empresas-alvo do [Capítulo 12](#12-empresas-e-instituições-alvo).
+4. Acompanhar as APIs públicas listadas no [item 2.1](#21-fontes-online-efetivamente-consultadas) para novas publicações.
 
 ### Fase 3 : Oferta e visto (90 a 180 dias)
 
 1. Negociar contrato com patrocínio de visto.
-2. Reunir a documentação do Capítulo 4.
-3. Protocolar o pedido de visto e acompanhar o prazo indicado (ver etapas no item 4.3).
-4. Planejar a mudança conforme a carga tributária (Capítulo 9) e os salários do Capítulo 11.
+2. Reunir a documentação do [Capítulo 4](#4-panorama-dos-vistos-de-trabalho).
+3. Protocolar o pedido de visto e acompanhar o prazo indicado (ver etapas no [item 4.3](#43-processo-passo-a-passo-para-obter-o-visto-de-trabalho)).
+4. Planejar a mudança conforme a carga tributária ([Capítulo 9](#9-tributação-comparada)) e os salários do [Capítulo 11](#11-salários-e-referências-de-mercado).
 
 ## 16. REFERÊNCIAS
 
@@ -2098,4 +2098,4 @@ JOBICY. **Remote Jobs API**. Disponível em: https://jobicy.com/api/v2/remote-jo
 COMISSÃO EUROPEIA. **EURES : Portal Europeu de Mobilidade Laboral**. Disponível em: https://ec.europa.eu/eures. Acesso em: 2026.
 
 
-*As fontes de cada dado estão declaradas nas tabelas, no Capítulo 2 (procedência) e no Capítulo 16 (referências).*
+*As fontes de cada dado estão declaradas nas tabelas, no [Capítulo 2](#2-procedência-dos-dados) (procedência) e no [Capítulo 16](#16-referências) (referências).*
