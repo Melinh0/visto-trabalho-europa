@@ -38,6 +38,7 @@ TITULOS_SUBSECOES = {
     "8.6": "8.6 Portais oficiais de bolsas testados nesta edição",
     "8.7": "8.7 Como concorrer às bolsas e requisitos",
     "8.8": "8.8 Rota pela escola de idiomas: visto de estudante e conversão para visto de trabalho",
+    "8.9": "8.9 Catálogo de bolsas financiadas por país",
     "10.1": "10.1 Distribuição por país",
     "10.2": "10.2 Vagas coletadas online (com fonte, data de publicação e link)",
     "10.3": "10.3 Base de referência: vagas de referência por país",
@@ -607,6 +608,7 @@ def _secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plat
     paises_vagas = sorted({v.get("pais") for v in vagas_reais if v.get("pais")})
     programas = bolsas_pos.get("programas", []) if isinstance(bolsas_pos, dict) else bolsas_pos
     paises_bolsas = sorted({p.get("pais") for p in programas if p.get("pais")})
+    bolsas_catalogo_indic = bolsas_pos.get("programas_bolsa", []) if isinstance(bolsas_pos, dict) else []
     linhas = [
         ["Vagas reais coletadas online", f"{len(vagas_reais)}", "APIs públicas e portais nacionais de emprego"],
         ["Países/regiões com vagas online", f"{len(paises_vagas)} ({', '.join(nome_pais(p) if p in NOMES_PAISES else 'Remoto (global)' for p in paises_vagas)})", "APIs públicas de emprego"],
@@ -617,6 +619,7 @@ def _secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plat
         ["Plataformas de busca", f"{len(plataformas)}", "portais de emprego"],
         ["Perfis analisados", f"{len(perfis)}", "análise de perfis profissionais"],
         ["Programas de pós-graduação com bolsa", f"{len(programas)} programas em {len(paises_bolsas)} países", "portais oficiais de bolsas e universidades"],
+        ["Bolsas financiadas mapeadas", f"{len(bolsas_catalogo_indic)} programas de bolsa", "órgãos financiadores oficiais"],
     ]
     return _tabela(["Indicador", "Valor coletado", "Origem"], linhas)
 
@@ -956,6 +959,8 @@ def _secao_bolsas_pos(bolsas_pos: dict, num_capitulo: int = 8) -> str:
     t6 = TITULOS_SUBSECOES.get(f"{n}.6", f"{n}.6 Portais oficiais de bolsas testados nesta edição")
     t7 = TITULOS_SUBSECOES.get(f"{n}.7", f"{n}.7 Como concorrer às bolsas e requisitos")
     t8 = TITULOS_SUBSECOES.get(f"{n}.8", f"{n}.8 Rota pela escola de idiomas: visto de estudante e conversão para visto de trabalho")
+    t9 = TITULOS_SUBSECOES.get(f"{n}.9", f"{n}.9 Catálogo de bolsas financiadas por país")
+    bolsas_catalogo = bolsas_pos.get("programas_bolsa", []) if isinstance(bolsas_pos, dict) else []
     rota_idiomas = bolsas_pos.get("rota_idiomas", []) if isinstance(bolsas_pos, dict) else []
     rota_etapas = bolsas_pos.get("rota_idiomas_etapas", []) if isinstance(bolsas_pos, dict) else []
     programas = bolsas_pos.get("programas", []) if isinstance(bolsas_pos, dict) else []
@@ -1036,6 +1041,23 @@ def _secao_bolsas_pos(bolsas_pos: dict, num_capitulo: int = 8) -> str:
         "que permitem essa rota e as condições de cada um."
     )
 
+    linhas_cat = [
+        [
+            nome_pais(c.get("pais", "")) if c.get("pais") in NOMES_PAISES else c.get("pais", ""),
+            c.get("bolsa", ""),
+            c.get("financiador", ""),
+            c.get("elegivel_brasileiros", ""),
+            f"{c.get('valor_2026', '')}. {c.get('duracao', '')}",
+            c.get("modalidade", ""),
+            _link_fonte(c.get("fonte", ""), c.get("url", "")),
+        ]
+        for c in bolsas_catalogo
+    ]
+    bloco_catalogo = _tabela(
+        ["País/âmbito", "Bolsa financiada", "Financiador", "Elegível para brasileiros", "Valor 2026 e duração", "Modalidade", "Fonte"],
+        linhas_cat,
+    ) if linhas_cat else "_Nenhuma bolsa mapeada nesta edição._"
+
     return f"""### {t4}
 
 A tabela abaixo reúne programas de pós-graduação de universidades de todos os países europeus com oportunidades mapeadas, incluindo cidades do interior, que aceitam alunos estrangeiros no visto de estudante, com o valor da bolsa de referência 2026 e a modalidade de dedicação exigida. A coluna Fonte traz o link oficial para consulta.
@@ -1066,7 +1088,13 @@ A acessibilidade de cada portal foi verificada no momento da coleta; portais blo
 
 {rota_txt}
 
-{bloco_rota}"""
+{bloco_rota}
+
+### {t9}
+
+O catálogo abaixo reúne bolsas financiadas (mestrado, doutorado e mobilidade) de organismos oficiais, governos, regiões e universidades. Para cada uma consta o financiador, a elegibilidade para brasileiros, o valor de referência 2026, a duração e a modalidade de dedicação. A coluna Fonte traz o link oficial do edital.
+
+{bloco_catalogo}"""
 
 
 def _secao_plataformas(plataformas, palavras) -> str:
@@ -1288,7 +1316,7 @@ A tabela abaixo reúne as etapas do processo de solicitação do visto de trabal
 
 ## {H[8]}
 
-Além da entrada direta pelo mercado de trabalho, existe a rota acadêmica: ingressar em um programa de pós-graduação na Europa (muitas vezes com bolsa) e, durante ou após o curso, obter trabalho. O capítulo apresenta universidades com programas em inglês ({_ls('8.1')}), bolsas com valores de referência 2026 ({_ls('8.2')}), regras de trabalho paralelo de estudante por país ({_ls('8.3')}), bolsas de pós-graduação por universidade em toda a Europa ({_ls('8.4')}), as modalidades de dedicação ({_ls('8.5')}), os portais oficiais verificados ({_ls('8.6')}), o processo de candidatura com requisitos ({_ls('8.7')}) e a rota pela escola de idiomas com conversão do visto ({_ls('8.8')}).
+Além da entrada direta pelo mercado de trabalho, existe a rota acadêmica: ingressar em um programa de pós-graduação na Europa (muitas vezes com bolsa) e, durante ou após o curso, obter trabalho. O capítulo apresenta universidades com programas em inglês ({_ls('8.1')}), bolsas com valores de referência 2026 ({_ls('8.2')}), regras de trabalho paralelo de estudante por país ({_ls('8.3')}), bolsas de pós-graduação por universidade em toda a Europa ({_ls('8.4')}), as modalidades de dedicação ({_ls('8.5')}), os portais oficiais verificados ({_ls('8.6')}), o processo de candidatura com requisitos ({_ls('8.7')}), a rota pela escola de idiomas com conversão do visto ({_ls('8.8')}) e o catálogo de bolsas financiadas por país ({_ls('8.9')}).
 
 {_secao_academico(academico, bolsas_pos, num_capitulo=8)}
 

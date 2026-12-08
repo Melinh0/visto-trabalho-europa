@@ -47,18 +47,19 @@ Classificação: Documento técnico de apoio à decisão
 8.6 Portais oficiais de bolsas testados nesta edição .......... 53
 8.7 Como concorrer às bolsas e requisitos .......... 54
 8.8 Rota pela escola de idiomas: visto de estudante e conversão para visto de trabalho .......... 55
-9. TRIBUTAÇÃO COMPARADA .......... 56
-10. MERCADO DE TRABALHO: VAGAS COLETADAS .......... 57
-10.1 Distribuição por país .......... 57
-10.2 Vagas coletadas online (com fonte, data de publicação e link) .......... 58
-10.3 Base de referência: vagas de referência por país .......... 181
-11. SALÁRIOS E REFERÊNCIAS DE MERCADO .......... 185
-11.1 Faixas salariais por cargo e área .......... 185
-12. EMPRESAS E INSTITUIÇÕES-ALVO .......... 186
-13. PLATAFORMAS DE BUSCA E PALAVRAS-CHAVE .......... 187
-14. SEGURANÇA: GOLPES E RED FLAGS .......... 188
-15. PLANO DE AÇÃO .......... 190
-16. REFERÊNCIAS .......... 193
+8.9 Catálogo de bolsas financiadas por país .......... 56
+9. TRIBUTAÇÃO COMPARADA .......... 59
+10. MERCADO DE TRABALHO: VAGAS COLETADAS .......... 60
+10.1 Distribuição por país .......... 60
+10.2 Vagas coletadas online (com fonte, data de publicação e link) .......... 61
+10.3 Base de referência: vagas de referência por país .......... 184
+11. SALÁRIOS E REFERÊNCIAS DE MERCADO .......... 188
+11.1 Faixas salariais por cargo e área .......... 188
+12. EMPRESAS E INSTITUIÇÕES-ALVO .......... 189
+13. PLATAFORMAS DE BUSCA E PALAVRAS-CHAVE .......... 190
+14. SEGURANÇA: GOLPES E RED FLAGS .......... 191
+15. PLANO DE AÇÃO .......... 193
+16. REFERÊNCIAS .......... 196
 
 ## 1. INTRODUÇÃO
 
@@ -89,6 +90,7 @@ A distinção entre dado **coletado online** e **base de referência** está exp
 | Plataformas de busca | 10 | portais de emprego |
 | Perfis analisados | 2 | análise de perfis profissionais |
 | Programas de pós-graduação com bolsa | 92 programas em 29 países | portais oficiais de bolsas e universidades |
+| Bolsas financiadas mapeadas | 48 programas de bolsa | órgãos financiadores oficiais |
 
 ### 1.4 Fontes primárias
 
@@ -541,7 +543,7 @@ Este capítulo analisa cada formação de modo **independente**: Ciência da Com
 
 ## 8. ROTA ACADÊMICA: UNIVERSIDADES, BOLSAS E TRABALHO PARALELO
 
-Além da entrada direta pelo mercado de trabalho, existe a rota acadêmica: ingressar em um programa de pós-graduação na Europa (muitas vezes com bolsa) e, durante ou após o curso, obter trabalho. O capítulo apresenta universidades com programas em inglês ([8.1](#81-universidades-europeias-com-programas-em-inglês-exemplos-por-país)), bolsas com valores de referência 2026 ([8.2](#82-bolsas-de-estudo-e-benefícios-valores-de-referência-2026)), regras de trabalho paralelo de estudante por país ([8.3](#83-trabalho-paralelo-durante-os-estudos)), bolsas de pós-graduação por universidade em toda a Europa ([8.4](#84-bolsas-de-pós-graduação-por-universidade-em-toda-a-europa)), as modalidades de dedicação ([8.5](#85-modalidades-da-bolsa-dedicação-exclusiva-projeto-com-empresa-e-trabalho-paralelo)), os portais oficiais verificados ([8.6](#86-portais-oficiais-de-bolsas-testados-nesta-edição)), o processo de candidatura com requisitos ([8.7](#87-como-concorrer-às-bolsas-e-requisitos)) e a rota pela escola de idiomas com conversão do visto ([8.8](#88-rota-pela-escola-de-idiomas-visto-de-estudante-e-conversão-para-visto-de-trabalho)).
+Além da entrada direta pelo mercado de trabalho, existe a rota acadêmica: ingressar em um programa de pós-graduação na Europa (muitas vezes com bolsa) e, durante ou após o curso, obter trabalho. O capítulo apresenta universidades com programas em inglês ([8.1](#81-universidades-europeias-com-programas-em-inglês-exemplos-por-país)), bolsas com valores de referência 2026 ([8.2](#82-bolsas-de-estudo-e-benefícios-valores-de-referência-2026)), regras de trabalho paralelo de estudante por país ([8.3](#83-trabalho-paralelo-durante-os-estudos)), bolsas de pós-graduação por universidade em toda a Europa ([8.4](#84-bolsas-de-pós-graduação-por-universidade-em-toda-a-europa)), as modalidades de dedicação ([8.5](#85-modalidades-da-bolsa-dedicação-exclusiva-projeto-com-empresa-e-trabalho-paralelo)), os portais oficiais verificados ([8.6](#86-portais-oficiais-de-bolsas-testados-nesta-edição)), o processo de candidatura com requisitos ([8.7](#87-como-concorrer-às-bolsas-e-requisitos)), a rota pela escola de idiomas com conversão do visto ([8.8](#88-rota-pela-escola-de-idiomas-visto-de-estudante-e-conversão-para-visto-de-trabalho)) e o catálogo de bolsas financiadas por país ([8.9](#89-catálogo-de-bolsas-financiadas-por-país)).
 
 ### 8.1 Universidades europeias com programas em inglês (exemplos por país)
 
@@ -771,6 +773,61 @@ Matricular-se em curso de idioma acreditado (de 15 a 20 horas semanais, conforme
 | Polônia | Escolas de polaco para estrangeiros | Visto nacional de estudo | Permitido dentro do limite do visto | Sim: permissão de trabalho única após oferta | [gov.pl](https://www.gov.pl/) |
 | República Tcheca | Escolas de tcheco credenciadas | Visto de longa duração para estudo | Permitido sem autorização adicional em muitos casos | Sim: cartão de empregado ou cartão azul | [mvcr.cz](https://www.mvcr.cz/) |
 | Grécia | Escolas de grego para estrangeiros | Visto de estudo | Permitido dentro do limite do visto | Sim: autorização de residência para trabalho | [migration.gov.gr](https://www.migration.gov.gr/) |
+
+### 8.9 Catálogo de bolsas financiadas por país
+
+O catálogo abaixo reúne bolsas financiadas (mestrado, doutorado e mobilidade) de organismos oficiais, governos, regiões e universidades. Para cada uma consta o financiador, a elegibilidade para brasileiros, o valor de referência 2026, a duração e a modalidade de dedicação. A coluna Fonte traz o link oficial do edital.
+
+| País/âmbito | Bolsa financiada | Financiador | Elegível para brasileiros | Valor 2026 e duração | Modalidade | Fonte |
+|---|---|---|---|---|---|---|
+| UE (todos) | Erasmus Mundus Joint Masters (EMJM) | União Europeia (Erasmus+) | Sim | €1.400/mês + taxas + seguro + ajuda de instalação e viagem (até €4.000). 1 a 2 anos (até 24 meses) | Dedicação exclusiva | [erasmus-plus.ec.europa.eu](https://erasmus-plus.ec.europa.eu/opportunities/erasmus-mundus-joint-masters) |
+| UE (todos) | Marie Skłodowska-Curie (doutorado em projetos europeus) | União Europeia (Horizon Europe) | Sim | contrato de doutorado a partir de ~€4.600/mês bruto + subsídio de mobilidade. até 36 meses | Flexível: permite trabalho paralelo | [research-and-innovation.ec.europa.eu](https://research-and-innovation.ec.europa.eu/funding/funding-and-tenders) |
+| UE (todos) | Erasmus+ Mobilidade de crédito (um semestre ou ano) | União Europeia (Erasmus+) | Sim | de €850 a €1.050/mês conforme o país de destino. 3 a 12 meses | Dedicação exclusiva | [erasmus-plus.ec.europa.eu](https://erasmus-plus.ec.europa.eu/) |
+| Portugal | FCT Bolsa Individual de Doutoramento (BIPD) | Fundação para a Ciência e a Tecnologia | Sim | a partir de €2.118,65/mês (tabela FCT 2025-2026). até 48 meses | Dedicação exclusiva (atividades internas autorizadas) | [fct.pt](https://www.fct.pt/bolsas/) |
+| Portugal | FCT Bolsa de Pós-Doutoramento | Fundação para a Ciência e a Tecnologia | Sim | a partir de €2.662,03/mês (tabela FCT 2025-2026). até 24 meses | Dedicação exclusiva | [fct.pt](https://www.fct.pt/bolsas/) |
+| Portugal | Bolsas de estudo para estudantes internacionais (ensino superior público) | DGES / Governo de Portugal | Sim | conforme edital (isenção parcial ou integral da propina e subsídio mensal). 1 a 3 anos | Flexível: permite trabalho paralelo | [dges.gov.pt](https://www.dges.gov.pt/) |
+| Portugal | Bolsas CPLP (Comunidade de Países de Língua Portuguesa) | Camões, I.P. e universidades portuguesas | Sim (Brasil é membro da CPLP) | conforme acordo (isenção de propina e subsídio mensal). conforme acordo | Flexível: permite trabalho paralelo | [instituto-camoes.pt](https://www.instituto-camoes.pt/) |
+| Espanha | Becas MAEC-AECID (cooperação espanhola) | Agência Espanhola de Cooperação (AECID) | Sim (Brasil é país elegível) | de €1.500 a €2.000/mês mais matrícula e seguro. 1 a 2 anos | Dedicação exclusiva | [aecid.es](https://www.aecid.es/) |
+| Espanha | Becas Fundación Carolina (pós-graduação) | Fundación Carolina (Espanha) | Sim (latino-americanos) | €600 a €900/mês mais isenção parcial ou integral da matrícula. conforme edital | Dedicação exclusiva | [fundacioncarolina.es](https://www.fundacioncarolina.es/) |
+| Espanha | Becas de matrícula de honra e excelência acadêmica (universidades públicas) | Universidades públicas espanholas | Sim | isenção parcial ou integral da matrícula. 1 a 2 anos | Flexível: permite trabalho paralelo | [universidades.gob.es](https://www.universidades.gob.es/) |
+| Espanha | Becas Santander (pós-graduação e mobilidade) | Banco Santander (via universidades) | Sim | de €3.000 a €15.000 conforme programa. conforme programa | Flexível: permite trabalho paralelo | [santander.com](https://www.santander.com/en/becas) |
+| Itália | Investire nel tuo talento (mestrado para estrangeiros) | Governo italiano (Ministério das Relações Exteriores) | Sim (verificar lista de países do edital) | até ~€9.000/ano. até 2 anos | Dedicação exclusiva | [studiare-in-italia.it](https://www.studiare-in-italia.it/) |
+| Itália | Bolsas DSU (Diritto allo Studio Universitario, regionais) | Regiões e universidades italianas | Sim (por renda) | até ~€6.000/ano mais refeições e isenção de taxas. anual (renovável) | Flexível: permite trabalho paralelo | [mur.gov.it](https://www.mur.gov.it/) |
+| Itália | Bolsas de mérito das regiões (ex.: Lombardia, Lazio, Emilia-Romagna) | Regiões italianas | Sim | conforme edital (isenção parcial ou integral da propina). 1 a 2 anos | Flexível: permite trabalho paralelo | [unibo.it](https://www.unibo.it/) |
+| França | Bolsa Eiffel (mestrado e doutorado) | Governo francês (Campus France) | Sim | €1.181/mês (mestrado) ou €1.700/mês (doutorado) mais passagem. 12 a 36 meses | Dedicação exclusiva | [campusfrance.org](https://www.campusfrance.org/en) |
+| França | Bolsa Eiffel Excellence (pós-graduação) | Governo francês (Campus France) | Sim | conforme edital (até €1.700/mês mais benefícios). 12 a 36 meses | Dedicação exclusiva | [campusfrance.org](https://www.campusfrance.org/en/eiffel-excellence-scholarship-program) |
+| França | Bolsas das regiões francesas (ex.: Île-de-France, AURA, Bretanha) | Regiões francesas | Sim | de €500 a €1.000/mês conforme região. até 24 meses | Flexível: permite trabalho paralelo | [campusfrance.org](https://www.campusfrance.org/en) |
+| França | Contratos doutorais em universidades francesas | Universidades e laboratórios franceses | Sim | a partir de ~€2.100/mês bruto (remuneração legal do doutorando). 36 meses | Flexível: permite trabalho paralelo | [enseignementsup-recherche.gouv.fr](https://www.enseignementsup-recherche.gouv.fr/) |
+| Reino Unido | Chevening (mestrado, governo britânico) | Governo do Reino Unido (FCDO) | Sim | cobertura integral: taxas, ~£1.360/mês em Londres, passagem e visto. 1 ano | Dedicação exclusiva | [chevening.org](https://www.chevening.org/) |
+| Reino Unido | Commonwealth Shared Scholarships | Reino Unido (FCDO) com universidades | Sim (verificar lista de países) | cobertura integral de taxas mais subsídio mensal. 1 ano | Dedicação exclusiva | [cscuk.fcdo.gov.uk](https://cscuk.fcdo.gov.uk/) |
+| Reino Unido | GREAT Scholarships (parceria RU-Universidades) | British Council com universidades britânicas | Sim | £10.000 de redução da propina. 1 ano | Flexível: permite trabalho paralelo | [study-uk.britishcouncil.org](https://study-uk.britishcouncil.org/scholarships) |
+| Reino Unido | Bolsas de mérito departamentais (ex.: Imperial College, UCL, Edinburgh) | Universidades britânicas | Sim | conforme edital (de £5.000 a cobertura integral). 1 ano | Dedicação exclusiva | [ed.ac.uk](https://www.ed.ac.uk/studying/postgraduate/degrees/index.php) |
+| Irlanda | Government of Ireland International Education Scholarship | Governo da Irlanda (Higher Education Authority) | Sim | €10.000 de subsídio anual mais isenção da propina. 1 ano | Dedicação exclusiva | [educationinireland.com](https://www.educationinireland.com/en/) |
+| Irlanda | Irish Research Council Postgraduate Scholarship | Research Ireland (IRC) | Sim | subsídio anual de €22.000 mais contribuição de taxas. 1 a 4 anos | Flexível: permite trabalho paralelo | [research.ie](https://www.research.ie/funding/) |
+| Irlanda | Bolsas globais das universidades (ex.: UCD Global, UL) | Universidades irlandesas | Sim | até 50% de isenção das taxas. 1 a 2 anos | Flexível: permite trabalho paralelo | [ucd.ie](https://www.ucd.ie/) |
+| Alemanha | DAAD Study Scholarships (mestrado) | Serviço Alemão de Intercâmbio Acadêmico (DAAD) | Sim | a partir de €934/mês mais seguro e ajuda de custo. até 24 meses | Dedicação exclusiva | [daad.de](https://www.daad.de/en/) |
+| Alemanha | DAAD Research Grants / doutorado | DAAD | Sim | de €1.200 a €1.300/mês mais seguro e ajuda de custo. até 48 meses | Dedicação exclusiva | [daad.de](https://www.daad.de/en/) |
+| Alemanha | Deutschlandstipendium | Governo alemão e empresas privadas | Sim | €300/mês (metade empresa, metade governo). 1 ano (renovável) | Flexível: permite trabalho paralelo | [deutschlandstipendium.de](https://www.deutschlandstipendium.de/) |
+| Alemanha | Heinrich-Böll-Stiftung (bolsas de graduação e pós) | Fundação política Heinrich Böll | Sim | de €934 a €1.350/mês mais benefícios. conforme programa | Flexível: permite trabalho paralelo | [boell.de](https://www.boell.de/en/) |
+| Alemanha | Friedrich-Ebert-Stiftung (bolsas internacionais) | Fundação Friedrich Ebert | Sim | de €934 a €1.200/mês mais benefícios. conforme programa | Flexível: permite trabalho paralelo | [fes.de](https://www.fes.de/) |
+| Países Baixos | Radboud Scholarship Programme | Radboud University | Sim | cobertura das taxas mais subsídio mensal (~€1.350). 1 a 2 anos | Dedicação exclusiva | [ru.nl](https://www.ru.nl/) |
+| Países Baixos | Utrecht Excellence Scholarships | Utrecht University | Sim | cobertura das taxas mais subsídio de manutenção. 1 ano (renovável) | Dedicação exclusiva | [uu.nl](https://www.uu.nl/) |
+| Países Baixos | TU Delft Justus & Louise van Effen Excellence Scholarship | TU Delft | Sim | cobertura das taxas mais subsídio mensal. 2 anos | Dedicação exclusiva | [tudelft.nl](https://www.tudelft.nl/en/) |
+| Países Baixos | University of Twente Scholarship (UTS) | University of Twente | Sim | de €10.000 a €15.000/ano conforme programa. 2 anos | Flexível: permite trabalho paralelo | [utwente.nl](https://www.utwente.nl/en/) |
+| Bélgica | Master Mind Scholarships | Governo de Flandres | Sim | até €9.500/ano mais isenção das taxas. 1 a 2 anos | Flexível: permite trabalho paralelo | [studyinflanders.be](https://www.studyinflanders.be/) |
+| Bélgica | VLIR-UOS / ARES (cooperação para o desenvolvimento) | Governo da Bélgica e universidades | Sim (verificar lista de países do edital) | cobertura de taxas mais subsídio mensal. 1 a 4 anos | Dedicação exclusiva | [vliruos.be](https://www.vliruos.be/en/) |
+| Suíça | Swiss Government Excellence Scholarships | Confederação Suíça (swissuniversities) | Sim (Brasil é país elegível) | ~CHF 1.920/mês mais isenção de taxas e seguro. 1 a 3 anos | Dedicação exclusiva | [swissuniversities.ch](https://www.swissuniversities.ch/en/services/excellence-scholarships) |
+| Áustria | Ernst Mach Grant | OeAD (Áustria) | Sim | até €1.150/mês conforme nível. até 12 meses | Dedicação exclusiva | [oead.at](https://www.oead.at/en/) |
+| Suécia | Swedish Institute Scholarships for Global Professionals (SISGP) | Instituto Sueco (SI) | Sim (verificar lista de países) | cobertura de taxas mais ~SEK 12.000/mês (~€1.040), seguro e viagem. 1 a 2 anos | Dedicação exclusiva | [si.se](https://si.se/en/) |
+| Dinamarca | Danish Government Scholarships (ensino superior) | Agência Dinamarquesa de Ensino Superior | Sim | cobertura parcial ou integral das taxas conforme programa. 1 a 2 anos | Flexível: permite trabalho paralelo | [ufm.dk](https://ufm.dk/en/) |
+| Noruega | Quota Scheme (universidades norueguesas) | Universidades norueguesas | Sim (Brasil é país do esquema de cotas) | isenção de taxas mais subsídio mensal conforme universidade. conforme programa | Flexível: permite trabalho paralelo | [uhr.no](https://www.uhr.no/en/) |
+| Finlândia | Bolsas de destaque das universidades (ex.: Aalto, Helsinki) | Universidades finlandesas | Sim | até 100% de isenção das taxas mais subsídio mensal. 1 a 2 anos | Flexível: permite trabalho paralelo | [aalto.fi](https://www.aalto.fi/en/) |
+| Hungria | Stipendium Hungaricum | Governo da Hungria (Tempus Public Foundation) | Sim | isenção de taxas mais bolsa mensal, alojamento e seguro. 1 a 5 anos | Dedicação exclusiva | [stipendiumhungaricum.hu](https://stipendiumhungaricum.hu/) |
+| Polônia | Bolsas NAWA para estrangeiros | Agência Nacional de Intercâmbio Acadêmico da Polônia | Sim (verificar programas por país) | conforme edital (bolsa mensal e, em alguns programas, taxas). 1 a 4 anos | Flexível: permite trabalho paralelo | [nawa.gov.pl](https://nawa.gov.pl/en/) |
+| República Tcheca | Bolsas do governo tcheco para países em desenvolvimento | Ministério da Educação da República Tcheca | Sim (verificar lista de países do edital) | conforme edital (apoio mensal e isenção de taxas). 1 a 4 anos | Flexível: permite trabalho paralelo | [msmt.cz](https://www.msmt.cz/) |
+| Estônia | Bolsas estaduais para estudantes estrangeiros (Estônia) | Ministério da Educação e Ciência da Estônia | Sim (verificar edital anual) | conforme edital (apoio mensal e isenção parcial de taxas). 1 a 4 anos | Flexível: permite trabalho paralelo | [haridus.ee](https://www.haridus.ee/en) |
+| Luxemburgo | FNR AFR PhD (contratos de doutorado) | Fonds National de la Recherche (Luxemburgo) | Sim | contrato de doutorando (salário anual conforme tabela FNR). até 36 meses | Flexível: projeto com empresa | [fnr.lu](https://www.fnr.lu/) |
+| Rússia | Open Doors Olympic Scholarship (Rússia) | Governo russo (via Open Doors: Russian Scholarship Project) | Sim (verificar restrições de visto vigentes) | conforme edital (isenção de taxas e subsídio em programas com bolsa). 1 a 4 anos | Dedicação exclusiva | [opendoors.study](https://opendoors.study/) |
 
 ## 9. TRIBUTAÇÃO COMPARADA
 

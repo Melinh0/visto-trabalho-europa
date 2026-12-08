@@ -87,7 +87,7 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 | Processo do visto | `processo_visto_bot.py` | Etapas do processo de visto por país com fontes oficiais da UE testadas online |
 | Novidades 2026 | `novidades_2026_bot.py` | Dados e regras de 2026: salário mínimo 2026-S2, ETIAS, Blue Card, vagas de 2026 |
 | Rota acadêmica | `academico_bot.py` | Universidades europeias, bolsas (Erasmus Mundus, DAAD etc.) e trabalho paralelo de estudante |
-| Bolsas de pós | `bolsas_pos_bot.py` | Programas de pós-graduação de toda a Europa (29 países), com valor 2026, visto de estudante, modalidade da bolsa (exclusiva, projeto com empresa, trabalho paralelo), processo de candidatura, requisitos e rota pela escola de idiomas com conversão do visto; 92 programas, incluindo alimentos, microbiologia e qualidade; portais oficiais testados online |
+| Bolsas de pós | `bolsas_pos_bot.py` | Programas de pós-graduação de toda a Europa (29 países) e catálogo de bolsas financiadas por país, com valor 2026, visto de estudante, modalidade (exclusiva, projeto com empresa, trabalho paralelo), processo de candidatura, requisitos e rota pela escola de idiomas com conversão do visto; 92 programas e 45 bolsas financiadas (EMJM, MSCA, FCT, DGES, CPLP, MAEC-AECID, Eiffel, Chevening, GREAT, Commonwealth, DAAD, Radboud, Master Mind, Swiss Government, SISGP, Stipendium Hungaricum, Quota Scheme etc.) |
 | Golpes | `golpes_bot.py` | Sinais de fraude e verificações recomendadas |
 | Gerador | `gerar_relatorio.py` | Consolida tudo nos dois formatos de relatório |
 
@@ -100,7 +100,7 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 5. Perfil profissional: Ciência da Computação
 6. Perfil profissional: Biotecnologia
 7. **Análise das formações (independente por graduação)** — curso, diploma, reconhecimento e uso no visto
-8. **Rota acadêmica: universidades, bolsas e trabalho paralelo** + bolsas de pós-graduação por universidade em toda a Europa (8.4), modalidades de dedicação (8.5), portais verificados (8.6), processo de candidatura (8.7) e rota pela escola de idiomas com conversão do visto (8.8); perfil de Biotecnologia focado em alimentos, microbiologia e qualidade
+8. **Rota acadêmica: universidades, bolsas e trabalho paralelo** + bolsas de pós-graduação por universidade em toda a Europa (8.4), modalidades de dedicação (8.5), portais verificados (8.6), processo de candidatura (8.7), rota pela escola de idiomas com conversão do visto (8.8) e catálogo de bolsas financiadas por país (8.9); perfil de Biotecnologia focado em alimentos, microbiologia e qualidade
 9. Tributação comparada
 10. Mercado de trabalho: vagas coletadas (**com link clicável para cada vaga e cargo traduzido para português**)
 11. Salários e referências de mercado
