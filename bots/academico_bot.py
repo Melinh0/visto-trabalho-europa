@@ -43,10 +43,10 @@ BOLSAS = [
 ]
 
 TRABALHO_PARALELO = [
-    {"pais": "DE", "regra": "Estudante internacional pode trabalhar 120 dias por ano em período integral ou 240 meias jornadas; fora do período letivo, sem limite de horas", "salario_referencia": "salário mínimo 2026-S2 (ver Capítulo 3)", "fonte": "Migrationsverket equivalente alemão: make-it-in-germany.com", "ano": 2026},
+    {"pais": "DE", "regra": "Estudante internacional pode trabalhar até 140 dias cheios ou 280 dias de meio período por ano, ou até 20 horas por semana; tempo integral permitido nas férias", "salario_referencia": "salário mínimo 2026-S2 (ver Capítulo 3)", "fonte": "make-it-in-germany.com (BMWE)", "ano": 2026},
     {"pais": "NL", "regra": "Estudante não-UE com visto de estudante pode trabalhar até 16h/semana (ou full-time em junho/julho/agosto) com work permit do empregador", "salario_referencia": "salário mínimo por idade (2026)", "fonte": "ind.nl", "ano": 2026},
     {"pais": "PT", "regra": "Estudante pode trabalhar sem autorização adicional (comunicação prévia à AIMA); não pode exceder 50% do tempo parcial durante o período letivo", "salario_referencia": "salário mínimo nacional 2026", "fonte": "aima.gov.pt / sef.pt", "ano": 2026},
-    {"pais": "SE", "regra": "Estudante com residence permit pode trabalhar sem limite de horas durante o curso; trabalho durante recessos também permitido", "salario_referencia": "não há salário mínimo legal; média por setor no Capítulo 3", "fonte": "migrationsverket.se", "ano": 2026},
+    {"pais": "SE", "regra": "Regra em vigor desde 11/06/2026: até 15 horas por semana no período letivo e trabalho ilimitado em junho, julho e agosto; atividades ligadas à educação e estágio na universidade são isentas do limite", "salario_referencia": "não há salário mínimo legal; média por setor no Capítulo 3", "fonte": "migrationsverket.se (new rules for residence permits for studies, 25/05/2026)", "ano": 2026},
     {"pais": "IE", "regra": "Estudante full-time pode trabalhar até 20h/semana durante o período letivo e 40h/semana nas férias escolares", "salario_referencia": "salário mínimo nacional 2026", "fonte": "irishimmigration.ie", "ano": 2026},
     {"pais": "FR", "regra": "Estudante pode trabalhar até 964h/ano (~80h/mês) sem autorização extra", "salario_referencia": "SMIC horário 2026", "fonte": "service-public.fr / ofii.fr", "ano": 2026},
     {"pais": "ES", "regra": "Estudante pode trabalhar até 30h/semana com autorização de compatibilidade da Oficina de Extranjería", "salario_referencia": "SMI 2026", "fonte": "inclusion.gob.es", "ano": 2026},

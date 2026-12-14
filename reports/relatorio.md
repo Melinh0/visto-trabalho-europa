@@ -48,24 +48,42 @@ Classificação: Documento técnico de apoio à decisão
 8.7 Como concorrer às bolsas e requisitos .......... 54
 8.8 Rota pela escola de idiomas: visto de estudante e conversão para visto de trabalho .......... 55
 8.9 Catálogo de bolsas financiadas por país .......... 56
-9. TRIBUTAÇÃO COMPARADA .......... 59
-10. MERCADO DE TRABALHO: VAGAS COLETADAS .......... 60
-10.1 Distribuição por país .......... 60
-10.2 Vagas coletadas online (com fonte, data de publicação e link) .......... 61
-10.3 Base de referência: vagas de referência por país .......... 184
-11. SALÁRIOS E REFERÊNCIAS DE MERCADO .......... 188
-11.1 Faixas salariais por cargo e área .......... 188
-12. EMPRESAS E INSTITUIÇÕES-ALVO .......... 189
-13. PLATAFORMAS DE BUSCA E PALAVRAS-CHAVE .......... 190
-14. SEGURANÇA: GOLPES E RED FLAGS .......... 191
-15. PLANO DE AÇÃO .......... 193
-16. REFERÊNCIAS .......... 196
+9. TRANSFERÊNCIA DE CURSO E MUDANÇA DE UNIVERSIDADE .......... 59
+9.1 Processo oficial de transferência de curso na UPV .......... 59
+9.2 Transferência de curso em outros países .......... 62
+9.3 Etapas e checklist de documentos .......... 67
+10. INGRESSO DE GRADUADOS DE OUTROS CURSOS E VISTO DE ESTUDANTE .......... 69
+10.1 Rotas de ingresso de graduados de outros cursos .......... 69
+10.2 Universidades que aceitam graduados de outras áreas .......... 71
+10.3 Visto de estudante após a mudança de curso .......... 79
+11. CARGA HORÁRIA, TRABALHO DE ESTUDANTE E SALÁRIOS .......... 81
+11.1 Sistemas de créditos e carga horária .......... 81
+11.2 Limite de trabalho por país .......... 83
+11.3 Vagas para estudantes e tipos de trabalho .......... 85
+11.4 Salários de estudantes e renda com 15 horas por semana .......... 86
+12. CURSOS DE CIÊNCIA DA COMPUTAÇÃO E BIOTECNOLOGIA .......... 88
+12.1 Graus de Ciência da Computação e Biotecnologia na UPV .......... 88
+12.2 Mestrados oficiais de computação e biotecnologia .......... 90
+12.3 Rotas de conversão de graduação para esses cursos .......... 92
+12.4 Requisitos, prazos e custos de admissão .......... 94
+13. TRIBUTAÇÃO COMPARADA .......... 96
+14. MERCADO DE TRABALHO: VAGAS COLETADAS .......... 97
+14.1 Distribuição por país .......... 97
+14.2 Vagas coletadas online (com fonte, data de publicação e link) .......... 98
+14.3 Base de referência: vagas de referência por país .......... 221
+15. SALÁRIOS E REFERÊNCIAS DE MERCADO .......... 225
+15.1 Faixas salariais por cargo e área .......... 225
+16. EMPRESAS E INSTITUIÇÕES-ALVO .......... 226
+17. PLATAFORMAS DE BUSCA E PALAVRAS-CHAVE .......... 227
+18. SEGURANÇA: GOLPES E RED FLAGS .......... 228
+19. PLANO DE AÇÃO .......... 230
+20. REFERÊNCIAS .......... 234
 
 ## 1. INTRODUÇÃO
 
 ### 1.1 Objeto
 
-O presente relatório analisa os requisitos e as possibilidades de obtenção de visto de trabalho na União Europeia para profissionais brasileiros, com análise separada para duas formações distintas: **Ciência da Computação** e **Biotecnologia**. Cada formação é tratada de modo independente, inclusive no [Capítulo 7](#7-análise-das-formações-independente-por-graduação), que analisa os aspectos da própria formação (curso, diploma, reconhecimento e uso no visto), e no [Capítulo 8](#8-rota-acadêmica-universidades-bolsas-e-trabalho-paralelo), que trata da entrada pela rota acadêmica.
+O presente relatório analisa os requisitos e as possibilidades de obtenção de visto de trabalho na União Europeia para profissionais brasileiros, com análise separada para duas formações distintas: **Ciência da Computação** e **Biotecnologia**. Cada formação é tratada de modo independente, inclusive no [Capítulo 7](#7-análise-das-formações-independente-por-graduação), que analisa os aspectos da própria formação (curso, diploma, reconhecimento e uso no visto), e no [Capítulo 8](#8-rota-acadêmica-universidades-bolsas-e-trabalho-paralelo), que trata da entrada pela rota acadêmica. Os capítulos [Capítulo 9](#9-transferência-de-curso-e-mudança-de-universidade) (transferência de curso), [Capítulo 10](#10-ingresso-de-graduados-de-outros-cursos-e-visto-de-estudante) (ingresso de graduados de outras áreas), [Capítulo 11](#11-carga-horária-trabalho-de-estudante-e-salários) (carga horária, trabalho de estudante e salários) e [Capítulo 12](#12-cursos-de-ciência-da-computação-e-biotecnologia) (cursos de computação e biotecnologia) detalham as rotas de mudança de curso com visto de estudante.
 
 ### 1.2 Metodologia
 
@@ -74,6 +92,7 @@ A análise foi conduzida a partir de dados coletados em **fontes oficiais e APIs
 - **Eurostat (API oficial da União Europeia)**: salários mínimos nacionais, taxas efetivas de imposto de renda e salários setoriais por atividade econômica;
 - **APIs públicas de emprego**: Arbetsförmedlingen (JobSearch), Remote OK, Jobicy e Remotive;
 - **Bases de referência com fontes declaradas**: rotas de visto, tributos por país, plataformas, perfis profissionais, processo do visto, novidades de 2026, rota acadêmica, bolsas de pós-graduação e catálogo de fraudes.
+- **Fontes oficiais de universidades e de imigração**: documento de admissão da UPV, catálogos oficiais de cursos, portais de transferência de curso e de trabalho de estudante, utilizados nos capítulos 9 a 12.
 
 A distinção entre dado **coletado online** e **base de referência** está explícita em cada seção, no [Capítulo 2](#2-procedência-dos-dados) (procedência) e nas colunas de origem das tabelas.
 
@@ -91,6 +110,11 @@ A distinção entre dado **coletado online** e **base de referência** está exp
 | Perfis analisados | 2 | análise de perfis profissionais |
 | Programas de pós-graduação com bolsa | 92 programas em 29 países | portais oficiais de bolsas e universidades |
 | Bolsas financiadas mapeadas | 48 programas de bolsa | órgãos financiadores oficiais |
+| Documento oficial de transferência da UPV | 1 documento de 2026-2027 com 30 ECTS mínimos | Servicio de Estudiantes da UPV |
+| Transferência de curso por país | 23 procedimentos nacionais | portais oficiais de universidades e imigração |
+| Universidades que aceitam graduados de outras áreas | 38 programas em 28 países | portais de admissão das próprias universidades |
+| Países com regra de trabalho de estudante | 21 | órgãos de imigração e universidades |
+| Cursos de computação e biotecnologia mapeados | 17 titulações na UPV | catálogo oficial de estudos da UPV |
 
 ### 1.4 Fontes primárias
 
@@ -101,6 +125,7 @@ A distinção entre dado **coletado online** e **base de referência** está exp
 - **Remotive**: Agregador de vagas remotas globais (API pública). Disponível em: https://remotive.com
 - **Comissão Europeia**: Tributação e Alfândega. Disponível em: https://taxation-customs.ec.europa.eu
 - **Portais oficiais de bolsas e universidades**: Erasmus Mundus, DAAD, FCT, Campus France, Nuffic e demais listados no [item 8.6](#86-portais-oficiais-de-bolsas-testados-nesta-edição)
+- **Universitat Politècnica de València**: documento de admissão por mudança de universidade ou de estudos e catálogos oficiais de graus e mestrados. Disponível em: https://www.upv.es/entidades/SESTU/. Acesso em: 2026.
 
 
 ## 2. PROCEDÊNCIA DOS DADOS
@@ -125,6 +150,12 @@ A tabela abaixo detalha a origem de cada base utilizada, separando registros **c
 | Novidades 2026 | 5 | 0 | 5 | Eurostat : earn_mw_cur (API oficial UE) |
 | Rota acadêmica | 46 | 0 | 46 | tum.de |
 | Bolsas de pós-graduação | 92 | 0 | 92 | tecnico.ulisboa.pt |
+| Admissão e transferência na UPV | 1 | 1 | 0 | UPV Servicio de Estudiantes |
+| Transferência de curso (países) | 23 | 6 | 17 | UPV Servicio de Estudiantes |
+| Ingresso de graduados | 38 | 2 | 36 | UPV Servicio de Estudiantes |
+| Carga horária e trabalho de estudante | 21 | 3 | 18 | Make it in Germany (BMWE) |
+| Salários de estudantes | 26 | 12 | 14 | Jornada legal nacional, sem salário mínimo nacional |
+| Cursos de computação e biotecnologia | 17 | 0 | 17 | base de referência |
 | Empresas-alvo | 5 | 0 | 5 | base de referência |
 | Red flags | 8 | 0 | 8 | curated fraud database |
 | Vagas (base de referência) | 123 | 0 | 123 | EURES (base de referência) |
@@ -147,7 +178,7 @@ A tabela abaixo detalha a origem de cada base utilizada, separando registros **c
 
 ### 2.2 Limitações declaradas
 
-1. A cobertura de vagas por país é desigual: Portugal e Espanha têm coleta dedicada em portais nacionais (ITJobs.pt e Ticjob.es), Suécia pela agência pública de emprego e demais países pelas APIs públicas do item 2.1; a complementação por país fica na base de referência do [item 10.3](#103-base-de-referência-vagas-de-referência-por-país).
+1. A cobertura de vagas por país é desigual: Portugal e Espanha têm coleta dedicada em portais nacionais (ITJobs.pt e Ticjob.es), Suécia pela agência pública de emprego e demais países pelas APIs públicas do item 2.1; a complementação por país fica na base de referência do [item 14.3](#143-base-de-referência-vagas-de-referência-por-país).
 2. O dataset de salários setoriais do Eurostat (`earn_ses_pub2n`) tem como ano de referência mais recente **2022**, último levantamento publicado do *Structure of Earnings Survey*.
 3. Aproximadamente 2% dos registros de vagas obtidos nos portais de listagem não expõem o nome da empresa na página, e 5% não expõem a cidade.
 4. Plataformas de busca ampla (Indeed, Adzuna) operam com chave de acesso e ficam fora do escopo desta coleta, que prioriza fontes abertas e verificáveis.
@@ -543,7 +574,7 @@ Este capítulo analisa cada formação de modo **independente**: Ciência da Com
 
 ## 8. ROTA ACADÊMICA: UNIVERSIDADES, BOLSAS E TRABALHO PARALELO
 
-Além da entrada direta pelo mercado de trabalho, existe a rota acadêmica: ingressar em um programa de pós-graduação na Europa (muitas vezes com bolsa) e, durante ou após o curso, obter trabalho. O capítulo apresenta universidades com programas em inglês ([8.1](#81-universidades-europeias-com-programas-em-inglês-exemplos-por-país)), bolsas com valores de referência 2026 ([8.2](#82-bolsas-de-estudo-e-benefícios-valores-de-referência-2026)), regras de trabalho paralelo de estudante por país ([8.3](#83-trabalho-paralelo-durante-os-estudos)), bolsas de pós-graduação por universidade em toda a Europa ([8.4](#84-bolsas-de-pós-graduação-por-universidade-em-toda-a-europa)), as modalidades de dedicação ([8.5](#85-modalidades-da-bolsa-dedicação-exclusiva-projeto-com-empresa-e-trabalho-paralelo)), os portais oficiais verificados ([8.6](#86-portais-oficiais-de-bolsas-testados-nesta-edição)), o processo de candidatura com requisitos ([8.7](#87-como-concorrer-às-bolsas-e-requisitos)), a rota pela escola de idiomas com conversão do visto ([8.8](#88-rota-pela-escola-de-idiomas-visto-de-estudante-e-conversão-para-visto-de-trabalho)) e o catálogo de bolsas financiadas por país ([8.9](#89-catálogo-de-bolsas-financiadas-por-país)).
+Além da entrada direta pelo mercado de trabalho, existe a rota acadêmica: ingressar em um programa de pós-graduação na Europa (muitas vezes com bolsa) e, durante ou após o curso, obter trabalho. O capítulo apresenta universidades com programas em inglês ([8.1](#81-universidades-europeias-com-programas-em-inglês-exemplos-por-país)), bolsas com valores de referência 2026 ([8.2](#82-bolsas-de-estudo-e-benefícios-valores-de-referência-2026)), regras de trabalho paralelo de estudante por país ([8.3](#83-trabalho-paralelo-durante-os-estudos)), bolsas de pós-graduação por universidade em toda a Europa ([8.4](#84-bolsas-de-pós-graduação-por-universidade-em-toda-a-europa)), as modalidades de dedicação ([8.5](#85-modalidades-da-bolsa-dedicação-exclusiva-projeto-com-empresa-e-trabalho-paralelo)), os portais oficiais verificados ([8.6](#86-portais-oficiais-de-bolsas-testados-nesta-edição)), o processo de candidatura com requisitos ([8.7](#87-como-concorrer-às-bolsas-e-requisitos)), a rota pela escola de idiomas com conversão do visto ([8.8](#88-rota-pela-escola-de-idiomas-visto-de-estudante-e-conversão-para-visto-de-trabalho)) e o catálogo de bolsas financiadas por país ([8.9](#89-catálogo-de-bolsas-financiadas-por-país)). Os capítulos seguintes completam a rota acadêmica com a transferência de curso ([Capítulo 9](#9-transferência-de-curso-e-mudança-de-universidade)), o ingresso de graduados de outras áreas ([Capítulo 10](#10-ingresso-de-graduados-de-outros-cursos-e-visto-de-estudante)), a carga horária e o trabalho de estudante ([Capítulo 11](#11-carga-horária-trabalho-de-estudante-e-salários)) e os cursos de computação e biotecnologia ([Capítulo 12](#12-cursos-de-ciência-da-computação-e-biotecnologia)).
 
 ### 8.1 Universidades europeias com programas em inglês (exemplos por país)
 
@@ -595,10 +626,10 @@ Além da entrada direta pelo mercado de trabalho, existe a rota acadêmica: ingr
 
 | País | Regra de trabalho paralelo | Salário de referência | Fonte |
 |---|---|---|---|
-| Alemanha | Estudante internacional pode trabalhar 120 dias por ano em período integral ou 240 meias jornadas; fora do período letivo, sem limite de horas | salário mínimo 2026-S2 (ver Capítulo 3) | Migrationsverket equivalente alemão: make-it-in-germany.com |
+| Alemanha | Estudante internacional pode trabalhar até 140 dias cheios ou 280 dias de meio período por ano, ou até 20 horas por semana; tempo integral permitido nas férias | salário mínimo 2026-S2 (ver Capítulo 3) | make-it-in-germany.com (BMWE) |
 | Países Baixos | Estudante não-UE com visto de estudante pode trabalhar até 16h/semana (ou full-time em junho/julho/agosto) com work permit do empregador | salário mínimo por idade (2026) | [ind.nl](https://ind.nl) |
 | Portugal | Estudante pode trabalhar sem autorização adicional (comunicação prévia à AIMA); não pode exceder 50% do tempo parcial durante o período letivo | salário mínimo nacional 2026 | aima.gov.pt / sef.pt |
-| Suécia | Estudante com residence permit pode trabalhar sem limite de horas durante o curso; trabalho durante recessos também permitido | não há salário mínimo legal; média por setor no Capítulo 3 | [migrationsverket.se](https://migrationsverket.se) |
+| Suécia | Regra em vigor desde 11/06/2026: até 15 horas por semana no período letivo e trabalho ilimitado em junho, julho e agosto; atividades ligadas à educação e estágio na universidade são isentas do limite | não há salário mínimo legal; média por setor no Capítulo 3 | migrationsverket.se (new rules for residence permits for studies, 25/05/2026) |
 | Irlanda | Estudante full-time pode trabalhar até 20h/semana durante o período letivo e 40h/semana nas férias escolares | salário mínimo nacional 2026 | [irishimmigration.ie](https://irishimmigration.ie) |
 | França | Estudante pode trabalhar até 964h/ano (~80h/mês) sem autorização extra | SMIC horário 2026 | service-public.fr / ofii.fr |
 | Espanha | Estudante pode trabalhar até 30h/semana com autorização de compatibilidade da Oficina de Extranjería | SMI 2026 | [inclusion.gob.es](https://inclusion.gob.es) |
@@ -829,7 +860,492 @@ O catálogo abaixo reúne bolsas financiadas (mestrado, doutorado e mobilidade) 
 | Luxemburgo | FNR AFR PhD (contratos de doutorado) | Fonds National de la Recherche (Luxemburgo) | Sim | contrato de doutorando (salário anual conforme tabela FNR). até 36 meses | Flexível: projeto com empresa | [fnr.lu](https://www.fnr.lu/) |
 | Rússia | Open Doors Olympic Scholarship (Rússia) | Governo russo (via Open Doors: Russian Scholarship Project) | Sim (verificar restrições de visto vigentes) | conforme edital (isenção de taxas e subsídio em programas com bolsa). 1 a 4 anos | Dedicação exclusiva | [opendoors.study](https://opendoors.study/) |
 
-## 9. TRIBUTAÇÃO COMPARADA
+## 9. TRANSFERÊNCIA DE CURSO E MUDANÇA DE UNIVERSIDADE
+
+### 9.1 Processo oficial de transferência de curso na UPV
+
+A Universitat Politècnica de València publica documento oficial próprio para quem quer mudar de universidade ou de estudos e continuar a graduação, com prazos, taxas e exigências do curso 2026-2027. Os valores abaixo foram extraídos diretamente do PDF oficial do Servicio de Estudiantes.
+
+| Campo | Valor oficial (2026-2027) |
+|---|---|
+| Documento oficial | Admisión por cambio de universidad o de estudios, desde estudios oficiales españoles parciales de Grado Universitario o de Grado en Enseñanzas Artísticas Superiores, o desde estudios universitarios extranjeros parciales o totales |
+| Unidade responsável | Unidad de Grado, Servicio de Estudiantes |
+| Curso acadêmico | 2026-2027 |
+| Prazo de solicitação | 23 de febrero al 6 de marzo de 2026 |
+| Prazo de resolução | 29 de mayo de 2026, a través de la intranet que ya tendrás habilitada (tras el proceso de registro indicado en el Apartado 4 |
+| Matrícula | 27 de julio de 2026 |
+| Taxa de reconhecimento de estudos estrangeiros | 143.73 € por titulação |
+| Créditos mínimos a reconhecer | 30 ECTS |
+| Pagamento dos créditos reconhecidos | 25% do valor do crédito |
+| Requisito linguístico | Titulações com docência em espanhol exigem certificado de nível B2 de espanhol para estudantes de países não hispanofones, conforme a tabela de certificados reconhecidos pela ACLES; países hispanofones e quem cursou estudos em sistema com espanhol como língua veicular são isentos. |
+| Condição de não residente | Estudante estrangeiro sem condição de residente, excluídos nacionais da União Europeia e titulares do regime comunitário, paga o dobro dos preços públicos na matrícula; quem tem permissão de residência por estadia de estudos é considerado não residente para esse efeito. |
+| Requisito mínimo | Reconhecimento de pelo menos 30 créditos ECTS na titulação desejada na UPV; sem esse reconhecimento, o acesso ocorre pelas mesmas condições que estudantes sem estudos universitários, pelo procedimento geral de pré-inscrição universitária. |
+| Contato | sestu.grado@upv.es |
+| Fonte oficial | [UPV Servicio de Estudiantes](https://www.upv.es/entidades/SESTU/ciclos/U0985513.pdf) |
+
+**Etapas da solicitação na UPV:**
+
+1. Obter a chave de acesso no formulário eletrônico de solicitação de admissão; quem já é estudante UPV usa a chave da intranet.
+2. Preencher a Solicitud de Admisión dentro do prazo, com o nome completo constante dos documentos.
+3. Dar continuidade ao segundo passo obrigatório: a Solicitud de Reconocimiento de créditos no mesmo aplicativo, sem o qual a solicitação não é admitida a trámite.
+4. Anexar cada documento em arquivo separado, podendo legalização e tradução no mesmo arquivo do documento correspondente.
+5. Pagar a taxa de estudo de reconhecimento por estudos estrangeiros, gerada três dias após a confirmação da solicitação de reconhecimento.
+6. Aguardar a resolução e a notificação pela intranet e pelo e-mail institucional.
+7. Em caso de admissão, formalizar a matrícula na data fixada; a não matrícula na data atribuída implica renúncia à vaga e passagem para a lista de espera.
+8. Após a matrícula, os créditos reconhecidos são incorporados ao expediente e pode-se pedir reconhecimento de outros méritos (estudos superiores, outros estudos universitários, títulos próprios ou experiência profissional).
+
+**Documentação para estudantes de universidades estrangeiras:**
+
+- Documento de identificação: DNI, passaporte ou NIE.
+- Título universitário oficial de graduação, quando houver (exige legalização).
+- Certificado Acadêmico Oficial de notas com duração oficial em anos letivos, disciplinas aprovadas, notas e carga horária de cada uma, com média em base 10 (exige legalização).
+- Documento de equivalência de médias quando a escala não for a espanhola; sem nota em base 10, é atribuída nota de acesso 5.
+- Programas das disciplinas cursadas e aprovadas, carimbados ou com código de verificação (não exige legalização).
+- Cópia do plano de estudos cursado (não exige legalização).
+- Comprovante da nota de acesso pela primeira vez e justificativa da solicitação, quando o baremo ponderar esses critérios (não exige legalização).
+- Certificado de nível B2 de espanhol para os cursos com requisito linguístico, quando o estudante vem de país não hispanofone (isento quem estudou em sistema com espanhol como língua veicular).
+- Documentação traduzida e devidamente legalizada conforme os apartados de tradução e legalização.
+- Declaração responsável (documento obrigatório).
+
+**Documentos complementares para estudos realizados em Espanha:**
+- Documento de identificação: DNI (espanhóis), passaporte (estrangeiros), NIE (residentes em Espanha).
+- Certificado Acadêmico Oficial de notas com disciplinas, créditos, curso acadêmico e convocatória em que foram aprovadas e notas em base 10 (RD 1125/2003).
+- Programas das disciplinas cursadas e aprovadas apresentadas para reconhecimento, carimbados pela universidade de origem ou com código de verificação.
+- Cópia do plano de estudos cursado.
+- Comprovante da nota de acesso à universidade pela primeira vez, quando o baremo de priorização da titulação ponderar esse critério.
+- Justificativa do motivo da solicitação de admissão (mudança de trabalho, mudança de residência familiar, desportista de alto nível etc.), quando exigido pelo baremo.
+- Declaração responsável (documento obrigatório).
+
+**Tradução e legalização:**
+- Documentos em idioma diferente do espanhol: tradução oficial por representação diplomática ou consular da Espanha, pela representação do país de origem ou por tradutor jurado inscrito na Espanha.
+- Documentos de Estados membros da União Europeia, do EEE (Islândia, Liechtenstein e Noruega) e da Suíça não exigem legalização.
+- Documentos de países signatários da Convenção de Haia de 1961 exigem apenas apostila da autoridade competente do país de origem.
+- Demais países: legalização em três etapas, Ministério da Educação do país de origem, Ministério das Relações Exteriores do país de origem e representação diplomática ou consular da Espanha.
+- A legalização é feita no país que emitiu o documento e é imprescindível para que o documento tenha efeitos em Espanha.
+
+- RD 534/2024, de 11 de junho: requisitos de acesso ao Grado, prova de acesso e procedimentos de admissão.
+- RD 889/2022, de 18 de outubro, art. 24.4: profissão regulamentada e impossibilidade de convalidação junto com homologação.
+- RD 1125/2003: escala de notas em base 10 nos certificados acadêmicos.
+- Decreto 101/2024, de 2 de agosto (DOGV 12/08/2024): preços públicos de serviços acadêmicos da Comunitat Valenciana.
+
+| Fonte oficial consultada | HTTP | Acessível | Observação |
+|---|---|---|---|
+| [Documentos e formulários de graduação da UPV](http://www.upv.es/entidades/SESTU/ciclos/409012normali.html) | 200 | Sim | Formulário de admissão por continuação de estudos (U0981953.pdf), aluno visitante, reconhecimento de disciplinas de mobilidade e renúncia a homologação. |
+| [Informação para estudantes estrangeiros da UPV](http://www.upv.es/entidades/SESTU/general/694425normali.html) | 200 | Sim | Acesso por estudos secundários estrangeiros, por estudos universitários parciais, por título concluído, como aluno visitante, doutorado e bolsas. |
+| [Serviços de Estudantes da UPV](https://www.upv.es/entidades/SESTU/) | 200 | Sim | Portal do Servicio de Estudiantes: pré-inscrição, matrícula, reconhecimento de créditos, bolsas e graus. |
+| [Formulários de mestrados oficiais da UPV](http://www.upv.es/entidades/SESTU/mastersoficiales/479093normali.html) | 200 | Sim | Reconhecimento de créditos em mestrados oficiais, permanência na titulação e modificação de matrícula. |
+| [Formulário de solicitação de admissão por continuação de estudos](https://www.upv.es/entidades/SESTU/ciclos/U0981953.pdf) | 200 | Sim | Desde março de 2011 a solicitação é feita exclusivamente pelo site, pelo link Continuação de Estudos. |
+| [Normativa de reconhecimento de créditos da UPV](http://www.upv.es/entidades/SA/menu_urlc.html?/entidades/SA/ciclos/U0734473.pdf) | 200 | Sim | Procedimento de solicitação de reconhecimento de créditos citado no documento informativo. |
+
+### 9.2 Transferência de curso em outros países
+
+Procedimentos de transferência de curso e de mudança de universidade mapeados em portais oficiais. Cada linha indica o que a legislação nacional exige, o prazo, a taxa e o efeito sobre os créditos já cursados.
+
+| País | Procedimento | Nome local | Quem pode solicitar | Requisito mínimo | Prazo | Taxa | Efeito dos créditos | Visto | Fonte |
+|---|---|---|---|---|---|---|---|---|---|
+| Espanha | Admisión por mudança de universidade ou de estudos (continuação de estudos) | Admisión por cambio de universidad o de estudios | Estudantes parciais espanhóis (na própria UPV ou em outra universidade espanhola), estudantes de Ensino Artístico Superior e estudantes com estudos estrangeiros parciais ou concluídos sem homologação. | Reconhecimento de pelo menos 30 créditos ECTS na titulação de destino (regra da UPV para 2026-2027); sem reconhecimento, acesso pelo procedimento geral de pré-inscrição. | Solicitação de 23 de fevereiro a 6 de março de 2026; resolução até 29 de maio de 2026; matrícula em 27 de julho de 2026. | € 143,73 por titulação pela análise de reconhecimento de estudos estrangeiros; estudante não residente paga o dobro na matrícula. | Créditos reconhecidos incorporados ao expediente; paga-se 25% do valor do crédito, exceto créditos básicos cursados na própria UPV. | Visto de estudo espanhol; a carta de admissão é documento obrigatório do pedido de visto. | [UPV Servicio de Estudiantes](https://www.upv.es/entidades/SESTU/ciclos/U0985513.pdf) |
+| Espanha | Acesso com estudos universitários estrangeiros concluídos: homologação ou equivalência | Homologación / declaración de equivalencia | Titulados com diploma estrangeiro; a homologação é feita pelo Ministério da Educação espanhol e dá acesso à pré-inscrição nas mesmas condições que titulados espanhóis. | Título estrangeiro oficial, histórico com média convertida para base 10 e, quando a profissão for regulamentada, homologação do título correspondente. | Conforme calendário do Ministério da Educação; a UPV recebe pedidos de reconhecimento de estudos ao longo do processo de admissão. | Taxas estatais de homologação conforme regra vigente; na UPV, € 143,73 pela análise de reconhecimento de estudos estrangeiros. | Com homologação, o estudante concorre à pré-inscrição como detentor de título oficial; sem ela, mantém-se a via de reconhecimento de créditos por titulação. | Visto de estudo ou visto de investigador; a homologação não é condição para o visto de estudante, mas para o exercício de profissão regulamentada. | [UPV Servicio de Estudiantes](http://www.upv.es/entidades/SESTU/general/694425normali.html) |
+| Espanha | Aluno visitante (estudos pontuais sem reconhecimento) | Solicitud de alumno visitante | Qualquer estudante, estrangeiro ou nacional, autorizado a cursar disciplinas sem reconhecimento prévio de estudos anteriores. | Autorização prévia da instituição de destino e comprovação de cobertura de meios e seguro. | Durante o período de matrícula da instituição de destino. | Conforme preços públicos de disciplinas avulsas da instituição. | Disciplinas cursadas sem reconhecimento automático; podem ser reconhecidas posteriormente em titulação própria. | Visto de estudo de curta ou longa duração, conforme a duração do período de estudos. | [UPV Servicio de Estudiantes](https://www.upv.es/entidades/SESTU/ciclos/U0981947.doc) |
+| Portugal | Mudança de curso com aproveitamento de disciplinas | Mudança de curso / transição de curso | Estudantes de graduação portuguesa que concluíram o primeiro ano e concorrem a vaga em outra titulação, com aproveitamento das disciplinas equivalentes. | Conclusão do primeiro ano, média mínima exigida pelo regulamento e existência de vagas na titulação de destino. | Ordinariamente no verão, conforme calendário de cada universidade; fora do período, por transferência entre instituições com protocolo. | Gratuita nas universidades públicas para mudança interna; equivalência entre instituições segue o protocolo de mobilidade. | Reconhecimento de disciplinas por equivalência de programa; créditos restantes matriculados na titulação de destino. | Titulares de visto de estudante em Portugal devem comunicar a mudança de curso à AIMA dentro do prazo. | [DGES](https://www.dges.gov.pt/) |
+| Portugal | Transferência internacional de estudante para universidade portuguesa | Transferência de estudante internacional | Estudantes estrangeiros com estudos universitários parciais concluídos no exterior que desejam concluir a graduação em Portugal. | Reconhecimento dos estudos parciais pela instituição de destino, comprovando carga horária e notas. | Conforme calendário da instituição, geralmente em duas fases (julho e setembro). | Análise de credenciais conforme tabela da instituição; isenção possível para titulares de bolsa. | Créditos reconhecidos por equivalência de programas; matrícula apenas nas disciplinas restantes. | Visto de estudante (residência para estudo) com comprovação de matrícula e meios; atualização do título na AIMA. | [DGES](https://www.dges.gov.pt/) |
+| Alemanha | Mudança de universidade e de curso (Hochschulwechsel / Studienplatzwechsel) | Wechsel des Studiengangs | Estudantes com estudos parciais em universidade alemã ou estrangeira; após o exame intermediário a mudança costuma ser irrestrita em muitos estados federais. | Frequentemente exigem-se ao menos dois semestres concluídos, média mínima (numerosus clausus) e, em alguns casos, verificação de módulos equivalentes. | Semestre de inverno: solicitação até 15 de julho; semestre de verão: até 15 de janeiro (prazos típicos). | Gratuita na maioria das universidades públicas; sem propina, apenas contribuição semestral de ~€ 150 a € 320. | Reconhecimento por equivalência de módulos (Modulleistungsnachweis); créditos transferidos pelo transcripts of records. | Visto de estudante (§16b AufenthG): transferência deve ser comunicada à autoridade de estrangeiros; permanência válida por até 2 anos, prorrogável. | [Make it in Germany (BMWE)](https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying) |
+| Alemanha | Reconhecimento de estudos estrangeiros para acesso a graduação (Zeugnisanerkennung) | Anerkennung ausländischer Zeugnisse | Titulados de sistemas estrangeiros: o acesso é feito via uni-assist, Studienkolleg ou reconhecimento direto pelo estado federal. | Equivalência do diploma de ensino médio (Abitur), exame de idioma e, quando necessário, curso preparatório (Studienkolleg) com exame final. | uni-assist: até 15 de julho para o semestre de inverno e 15 de janeiro para o de verão. | € 75 pela primeira solicitação em uni-assist e € 30 por titulação adicional. | Sem aproveitamento automático em graduação; em mestrado, os créditos do curso anterior são avaliados pelo colegiado. | Viso para procurar vaga de estudo (§17(2) AufenthG): até 9 meses, com trabalho permitido de até 20 horas por semana. | [Make it in Germany (BMWE)](https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying) |
+| Itália | Transferência entre cursos e entre universidades (trasferimento) | Trasferimento di corso o di ateneo | Estudantes italianos ou estrangeiros com matrícula ativa em graduação; o acesso ao curso de destino depende de avaliação do dossiê (voto di diploma, plano de estudos e plano de carreira). | Plano de estudos compatível, cumprimento dos créditos já obtidos e, quando houver limite de acesso (numerosus clausus), aprovação no teste específico. | Ordinariamente entre julho e setembro, com janela de transferência internacional entre fevereiro e março. | Imposta de bollo de ~€ 16 por ano e taxas da universidade conforme renda; transferência em si é gratuita. | Reconhecimento de créditos (CFU) já obtidos; matrícula nas disciplinas restantes. | Permesso di soggiorno per studio: a mudança de curso deve ser comunicada à questura dentro do prazo. | [Università di Bologna](https://www.unibo.it/en/study/enrolment-transfer-and-graduation) |
+| França | Reorientação e mudança de percurso (réorientation / réinscription en master) | Réorientation (L1, L2, L3) e admission en master sur dossier | Estudantes reorientados após o primeiro ano e candidatos com diploma de outra área; a admissão em master é feita por comissão com avaliação do dossiê. | Licenciatura (ou 180 ECTS) para o master; em reorientação, avaliação de média (parcoursup/eCandidat) e disponibilidade de vagas. | eCandidat: de maio a julho para o ano seguinte; transferências entre instituições no mesmo ano acadêmico. | Taxa de registro de ~€ 15 a € 30; contribuição universal de ~€ 100 (CVEC) e taxa nacional de ~€ 243 por ano em 2026. | Reconhecimento de ECTS por comissão pedagógica; matrícula no semestre correspondente. | VLS-TS étudiant: a admissão em instituição de ensino superior é requisito do visto; renovação anual com comprovante de progresso nos estudos. | [Campus France](https://www.campusfrance.org/en) |
+| Países Baixos | Mudança de programa de estudo (studiewijziging) e pre-master | Studiewijziging / premaster | Estudantes de universidade ou universidade de ciências aplicadas que trocam de programa; em muitos casos é exigido percurso de pre-master antes do master. | Bacharel ou graduação equivalente; créditos prévios avaliados pelo programa, com pre-master obrigatório quando a área de origem difere. | Mudança de programa até o fim do primeiro ano; admissões de master com prazos por instituição (em geral entre janeiro e abril). | Contribuição legal de ~€ 2.530 por ano em instituições públicas para não-UE (2026), com valores diferenciados por programa. | Reconhecimento de ECTS do programa anterior; pre-master complementa as deficiências de área. | MVV e autorização de residência para estudo, solicitada pela instituição de ensino; o estudante pode trabalhar até 16 horas por semana ou período integral em junho, julho e agosto. | [Study in NL](https://www.studyinnl.nl/) |
+| Reino Unido | Entrada em módulos avançados e transferência entre instituições | Transfer / advanced standing entry | Estudantes com estudos superiores concluídos no exterior ou em outra instituição britânica; a entrada direta no segundo ou terceiro ano depende de equivalência de créditos. | Prova de conteúdo equivalente aos módulos do primeiro ano (transcrições detalhadas) e proficiência em inglês (IELTS/TOEFL). | Ciclo de candidaturas UCAS: outubro a janeiro para graduação; prazos por instituição para pós-graduação. | Propina internacional de graduação a partir de ~£ 17.000 por ano; pós-graduação a partir de ~£ 20.000 por ano. | Advanced standing concede crédito pelos módulos já aprovados; matrícula reduzida nos anos seguintes. | Student visa com patrocínio do provedor licenciado: taxa de £ 558 e health surcharge; Graduate visa de 2 anos (até 31/12/2026) ou 18 meses (a partir de 01/01/2027). | [GOV.UK](https://www.gov.uk/student-visa) |
+| Irlanda | Transferência de créditos e entrada em ano avançado (credit transfer) | Transfer / entry with advanced standing | Estudantes com estudos parciais ou concluídos no exterior; muitas universidades exigem avaliação colegial dos créditos apresentados. | Transcrições oficiais, descrição dos módulos e, em muitos casos, proficiência em inglês (IELTS 6,5). | Candidaturas para o ano acadêmico seguinte entre dezembro e junho, conforme instituição. | Contribuição de estudante da UE/EEE; não-UE a partir de ~€ 15.000 por ano em graduação. | Reconhecimento parcial dos créditos; entrada em ano superior com matrícula nas disciplinas restantes. | Study permission: até 20 horas por semana no período letivo e 40 nas férias, com permissão emitida pela autoridade de imigração. | [Education in Ireland](https://www.educationinireland.com/en/) |
+| Suécia | Nova admissão com aproveitamento de créditos (antagning med bevakning) | Antagning till annan utbildning | Estudantes com estudos parciais suecos ou estrangeiros; a admissão se dá pelo sistema nacional de admissão, com reavaliação dos créditos concluídos. | Requisitos específicos de entrada do programa (curso de nível superior na área) e proficiência em sueco ou inglês conforme o programa. | Rodadas de admissão em janeiro e abril; admissão para o outono encerra em abril. | Gratuita em universidades públicas para cidadãos da UE/EEE; não-UE paga taxa de aplicação e propina em programas de língua sueca. | Reconhecimento de créditos (hp) mediante avaliação do programa de destino. | Residence permit para estudo; desde 11 de junho de 2026 o trabalho paralelo é limitado a 15 horas por semana no período letivo, com trabalho livre em junho, julho e agosto. | [Migrationsverket](https://www.migrationsverket.se/en/news/2026-05-25-new-rules-for-residence-permits-for-studies-in-higher-education.html) |
+| Finlândia | Transferência de estudante e mudança de programa (siirtohaku) | Siirtohaku / opinto-oikeuden siirto | Estudantes com créditos concluídos na Finlândia ou no exterior; a transferência é decidida pelo destino, com base em vagas disponíveis. | Créditos concluídos em programa de graduação, plano de estudos compatível e, em alguns casos, entrevista. | Transferências entre instituições em janeiro e julho; admissões anuais em janeiro e março. | Gratuita para cidadãos da UE/EEE em instituições públicas; não-UE paga propina de € 10.000 a € 18.000 por ano. | Reconhecimento de ECTS conforme plano de estudos do destino. | Residence permit para estudo com comprovação de fundos de € 800 por mês; trabalho permitido sem limite legal de horas, compatível com os estudos. | [Study in Finland](https://www.studyinfinland.fi/) |
+| Áustria | Mudança de curso e universidade (Studienwechsel) | Studienwechsel | Estudantes com estudos parciais na Áustria ou no exterior; o novo curso pode exigir a prova de aptidão (Aufnahmeprüfung). | Reconhecimento dos créditos concluídos e cumprimento dos requisitos de entrada do curso de destino. | Pré-inscrição entre fevereiro e abril para o semestre de inverno; taxas de inscrição até setembro. | Contribuição de estudante de ~€ 20 por semestre em instituições públicas; propina para não-UE de ~€ 726,72 por semestre (2026). | Reconhecimento de créditos mediante avaliação do colegiado do curso. | Autorização de residência para estudo (§61 AufenthG) e limite de trabalho de até 20 horas por semana durante o período letivo. | [OeAD](https://www.oead.at/en/) |
+| Bélgica | Mudança de programa com aproveitamento (overstap / passerelle) | Studiewijziging e programa de transição (schakelprogramma) | Estudantes de graduação e bacharéis de outra área que ingressam em master; programas de transição cobrem as deficiências de conteúdo. | Bacharel ou graduação equivalente; em programas regulados, verificação de créditos específicos por comissão. | Admissões de setembro (candidaturas de março a maio) e, em algumas instituições, entrada em fevereiro. | Contribuição flandresa de ~€ 1.100 por ano para cidadãos da UE/EEE, com suplemento institucional para não-UE (em geral € 6.000 a € 12.000 por ano); comunidade francesa conforme escala de renda. | Reconhecimento de créditos e, quando necessário, matrícula em programa de transição antes do master. | Visto de estudante com permissão de trabalho de até 20 horas por semana no período letivo e tempo integral nas férias. | [Study in Flanders](https://www.studyinflanders.be/) |
+| Dinamarca | Admissão a kandidat com bacharel de outra área (karakterberegning og meritvurdering) | Meritvurdering (avaliação de mérito) | Bacharéis dinamarqueses ou estrangeiros; quando a área difere, a comissão de admissão avalia os créditos e pode exigir módulos complementares. | Bacharel (180 ECTS) e requisitos específicos do programa; avaliação de mérito para créditos equivalentes. | Candidaturas entre 1 de fevereiro e 15 de março para o outono. | Gratuita para cidadãos da UE/EEE; não-UE paga propina de DKK 70.000 a 100.000 por ano em programas de master. | Meritvurdering reconhece créditos equivalentes e reduz a carga do programa. | Study residence permit; trabalho permitido durante o período letivo conforme as condições do permit. | [Study in Denmark](https://studyindenmark.dk/) |
+| Polônia | Transferência de estudante e reconhecimento de estudos estrangeiros | Przeniesienie / nostryfikacja | Estudantes poloneses e estrangeiros com estudos parciais; nostryfikacja é exigida apenas para o exercício de profissões regulamentadas. | Transcrições com carga horária e notas; em alguns cursos, prova de conhecimentos específicos. | Transferências no início de cada semestre; nostryfikacja junto à universidade ao longo do ano. | Gratuita na maioria das universidades públicas; custo de nostryfikacja conforme instituição. | Reconhecimento de créditos por equivalência de plano de estudos. | Visto nacional de estudo com comprovação de matrícula; trabalho permitido sem autorização adicional durante os estudos. | [Ministério da Educação e Ciência da Polônia](https://www.gov.pl/en/) |
+| Hungria | Mudança de curso e equivalência de créditos (kreditátvétel) | Kreditátvétel és átiratkozás | Estudantes húngaros e estrangeiros matriculados; a mudança de curso depende de vaga e avaliação dos créditos concluídos. | Créditos concluídos, média mínima do programa e, quando aplicável, teste de admissão. | Mudanças de curso no início de cada semestre; admissões de mestrado entre janeiro e junho. | Gratuita para programas em húngaro; programas em inglês com propina de € 2.500 a € 7.000 por ano. | Reconhecimento de créditos (kredit) mediante avaliação do colegiado. | Residence permit para estudo com comprovação de meios; trabalho permitido dentro do limite do permit. | [Tempus Public Foundation](https://www.stipendiumhungaricum.hu/) |
+| República Tcheca | Transferência de estudante e reconhecimento de estudos estrangeiros | Převod studia / uznání zahraničního vzdělání | Estudantes tchecos e estrangeiros; o reconhecimento de diploma estrangeiro é feito pela universidade ou pelo Ministério da Educação para fins de acesso. | Transcrições com carga horária e notas, plano de estudos e, para profissões regulamentadas, nostryfikace. | Transferências no início do semestre; reconhecimento ao longo do ano letivo. | Gratuita na maioria dos programas em tcheco; programas em inglês com propina de € 2.000 a € 8.000 por ano. | Reconhecimento de créditos por equivalência de disciplinas. | Visto de longa duração para estudo; trabalho permitido sem autorização adicional em muitos casos. | [Ministério da Educação da República Tcheca](https://www.msmt.cz/) |
+| Noruega | Transferência de estudante e mudança de programa | Overføring og skifte av studieprogram | Estudantes com estudos parciais na Noruega ou no exterior; a admissão se dá por nota de ensino médio e requisitos específicos. | Requisitos de entrada do programa (geralmente GSK: matemática, física e química) e proficiência em inglês ou norueguês. | Candidaturas entre 1 de fevereiro e 1 de março (soknadsfrist). | Gratuita em instituições públicas para todos os estudantes; taxa semestral de NOK 600. | Reconhecimento de créditos mediante avaliação do programa de destino. | Study permit; trabalho permitido de até 20 horas por semana durante o período letivo. | [Diretório de Educação Superior da Noruega](https://www.uhr.no/en/) |
+| Grécia | Mudança de curso e reconhecimento de créditos (μεταγραφή) | Μεταγραφή φοιτητή | Estudantes gregos e estrangeiros com estudos parciais; a transferência exige aprovação em disciplinas do primeiro ano na instituição de origem. | Créditos concluídos no primeiro ano e vagas disponíveis na instituição de destino. | Janela de transferência no início do ano acadêmico, conforme calendário de cada universidade. | Gratuita nas universidades públicas; propina de ~€ 1.500 a € 3.000 por ano para não-UE em algumas instituições. | Reconhecimento de créditos (ECTS) por equivalência de disciplinas. | Visto de estudo com renovação anual; trabalho permitido mediante autorização de trabalho compatível com os estudos. | [Ministério de Migração e Asilo da Grécia](https://www.migration.gov.gr/) |
+| Luxemburgo | Transferência e reconhecimento de créditos em universidade luxemburguesa | Transfert et reconnaissance des crédits | Estudantes com estudos parciais em universidade luxemburguesa ou estrangeira; a comissão pedagógica avalia a equivalência. | Transcrições com ECTS e plano de estudos compatível com o programa de destino. | Admissões para setembro com candidaturas entre fevereiro e abril. | Taxa de € 800 por ano em programas de graduação para não-UE (2026). | Reconhecimento parcial de ECTS; matrícula nas disciplinas restantes. | Autorização de residência de estudante com comprovação de meios; trabalho permitido dentro do limite do título. | [University of Luxembourg](https://www.uni.lu/en/) |
+
+### 9.3 Etapas e checklist de documentos
+
+Sequência geral aplicável a qualquer país, seguida do checklist de documentos que costuma ser exigido.
+
+1. Identificar a titulação de destino e o prazo de solicitação publicado no calendário acadêmico da instituição.
+2. Solicitar a documentação acadêmica na instituição de origem: certificado de notas com disciplinas, créditos e carga horária.
+3. Reunir os programas das disciplinas aprovadas e o plano de estudos vigente, carimbados ou com código de verificação.
+4. Verificar o mínimo de créditos reconhecidos exigido pela instituição de destino antes de protocolar a solicitação.
+5. Protocolar a solicitação de admissão ou de transferência dentro do prazo, na plataforma indicada pela instituição de destino.
+6. Protocolar, em separado ou no mesmo fluxo, a solicitação de reconhecimento de créditos, sem a qual a admissão não é analisada.
+7. Traduzir e legalizar documentos estrangeiros conforme o país (apostila de Haia ou legalização diplomática).
+8. Pagar a taxa de análise de reconhecimento, quando aplicável, para que a análise seja iniciada.
+9. Aguardar a resolução, confirmar a vaga e formalizar a matrícula na data fixada, sob pena de perder a vaga.
+10. Após a matrícula, solicitar reconhecimento adicional de outros méritos (pós-graduação, títulos próprios, experiência profissional), quando permitido.
+
+**Checklist de documentos:**
+
+- Documento de identificação válido (passaporte ou documento nacional).
+- Certificado acadêmico oficial de notas, com disciplinas, créditos, carga horária, ano letivo e notas na escala exigida.
+- Programas das disciplinas aprovadas, carimbados pela instituição de origem ou com código de verificação.
+- Cópia do plano de estudos ou grade curricular vigente na época da matrícula.
+- Comprovante da nota de acesso ao ensino superior, quando o critério de ordenação ponderar esse dado.
+- Justificativa do pedido (mudança de trabalho, mudança de residência familiar, desempenho desportivo etc.), quando exigida.
+- Certificado de idioma no nível exigido pela titulação (por exemplo, B2 de espanhol na UPV).
+- Título de graduação, quando houver, com tradução oficial e legalização.
+- Declaração responsável assinada pelo solicitante.
+- Comprovante de pagamento da taxa de análise de reconhecimento.
+
+| Fonte | Link | HTTP | Acessível |
+|---|---|---|---|
+| UPV: admissão por mudança de universidade ou de estudos | [UPV: admissão por mudança de universidade ou de estudos](https://www.upv.es/entidades/SESTU/ciclos/U0985513.pdf) | 200 | Sim |
+| UPV: formulário de admissão por continuação de estudos | [UPV: formulário de admissão por continuação de estudos](https://www.upv.es/entidades/SESTU/ciclos/U0981953.pdf) | 200 | Sim |
+| UPV: documentos e formulários de graduação | [UPV: documentos e formulários de graduação](http://www.upv.es/entidades/SESTU/ciclos/409012normali.html) | 200 | Sim |
+| UPV: acesso com estudos de sistema educativo diferente | [UPV: acesso com estudos de sistema educativo diferente](http://www.upv.es/entidades/SESTU/general/694425normali.html) | 200 | Sim |
+| Espanha: Universidades Públicas (admissão e mudança de estudos) | [Espanha: Universidades Públicas (admissão e mudança de estudos)](https://www.universidades.gob.es/) | HTTPSConnectionPool(host='www.universidades.gob.es', port=44 | Não |
+| Portugal: Direcção-Geral do Ensino Superior | [Portugal: Direcção-Geral do Ensino Superior](https://www.dges.gov.pt/) | HTTPSConnectionPool(host='www.dges.gov.pt', port=443): Max r | Não |
+| Alemanha: Mudança de curso e reconhecimento de créditos (DAAD) | [Alemanha: Mudança de curso e reconhecimento de créditos (DAAD)](https://www.daad.de/en/) | 403 | Não |
+| Itália: Università di Bologna (trasferimento) | [Itália: Università di Bologna (trasferimento)](https://www.unibo.it/en/study/enrolment-transfer-and-graduation) | 404 | Não |
+| França: Campus France (réorientation) | [França: Campus France (réorientation)](https://www.campusfrance.org/en) | 200 | Sim |
+| Países Baixos: Study in NL (mudança de programa) | [Países Baixos: Study in NL (mudança de programa)](https://www.studyinnl.nl/) | 200 | Sim |
+| Irlanda: Education in Ireland | [Irlanda: Education in Ireland](https://www.educationinireland.com/en/) | 200 | Sim |
+| Reino Unido: UCAS (transferência e entrada em módulos avançados) | [Reino Unido: UCAS (transferência e entrada em módulos avançados)](https://www.ucas.com/) | 200 | Sim |
+
+## 10. INGRESSO DE GRADUADOS DE OUTROS CURSOS E VISTO DE ESTUDANTE
+
+### 10.1 Rotas de ingresso de graduados de outros cursos
+
+Rotas pelas quais um graduado de uma área entra em um curso de outra área, com o visto de estudante correspondente. São as opções mais usadas por quem já tem diploma e quer mudar de campo sem refazer a graduação inteira.
+
+| Rota de conversão | Como funciona | Exemplos de destino | Duração | Visto | Fonte |
+|---|---|---|---|---|---|
+| Mestrado de conversão no Reino Unido | Programas de um ano desenhados para graduados sem formação prévia na área: começam do zero em programação, estruturas de dados e sistemas, e terminam com projeto e estágio. | MSc Computer Science, MSc Software Development e MSc Data Science (conversion) em universidades britânicas | 12 meses (full-time) ou 24 meses (part-time) | Student visa com patrocínio do provedor licenciado, £ 558 de taxa e Graduate visa de 2 anos após a conclusão (até 31/12/2026) ou 18 meses (a partir de 01/01/2027) | [GOV.UK](https://www.gov.uk/student-visa) |
+| Pre-master nos Países Baixos | Percurso de 30 ECTS que cobre as deficiências de conteúdo entre o bacharelado de origem e o mestrado; é exigido quando a área de origem não é relacionada. | Pre-master em Business Administration, Computer Science e Engenharia em universidades de pesquisa e de ciências aplicadas | 6 meses a 1 ano (30 a 60 ECTS) | MVV e autorização de residência para estudo solicitados pela instituição; trabalho de até 16 horas por semana ou tempo integral em junho, julho e agosto | [Study in NL](https://www.studyinnl.nl/) |
+| Higher Diploma em Irlanda | Pós-graduação de um ano (Higher Diploma) para graduados de qualquer área, com conteúdo introdutório de computação; muitas instituições encaminham para o mestrado em seguida. | Higher Diploma in Computer Science e Higher Diploma in Data Analytics | 12 meses | Study permission com trabalho de até 20 horas por semana no período letivo e 40 nas férias | [Education in Ireland](https://www.educationinireland.com/en/) |
+| Módulos de complementação (Auflagen) na Alemanha | A comissão de admissão avalia o transcript e impõe módulos obrigatórios de matemática, programação ou estatística a cumprir no primeiro semestre do mestrado. | M.Sc. Data Science, M.Sc. Computer Science e M.Sc. Bioinformatics em universidades federais | Módulos cumpridos nos primeiros 1 a 2 semestres do mestrado | Visto de estudante §16b AufenthG com conta bloqueada de € 11.904 em 2026 e trabalho de até 140 dias cheios, 280 dias meio período ou 20 horas por semana | [Make it in Germany (BMWE)](https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying) |
+| Programa de transição (schakelprogramma) na Bélgica | Programa de 30 a 60 ECTS entre o bacharelado de outra área e o master regulado, com avaliação de créditos prévios. | Schakelprogramma em Ciência da Computação e Engenharia em universidades flamengas | 6 meses a 1 ano | Visto de estudante com permissão de trabalho de até 20 horas por semana no período letivo | [Study in Flanders](https://www.studyinflanders.be/) |
+| Mestrado por avaliação de dossiê na Itália e na França | Comissão pedagógica avalia plano de estudos, média e carta de motivação; a França usa o eCandidat e a Itália a valutazione del percorso formativo, com entrevista quando necessário. | Laurea magistrale em Informática e Master Informatique / Data Science | 2 anos (Itália) ou 1 a 2 anos (França) | Permesso di soggiorno per studio (Itália) e VLS-TS étudiant (França), com renovação anual mediante progresso nos estudos | [Campus France](https://www.campusfrance.org/en) |
+| Mudança de estudos na Espanha (continuação de estudos) | O estudante com estudos parciais solicita admissão a outro grau e o reconhecimento de pelo menos 30 créditos ECTS; a partir da matrícula pode reconhecer outros méritos. | Admissão por cambio de universidad o de estudios na UPV para o curso 2026-2027 | Análise dentro do calendário acadêmico; matrícula em 27 de julho de 2026 na UPV | Visto de estudo espanhol com carta de admissão e comprovação de meios | [UPV Servicio de Estudiantes](https://www.upv.es/entidades/SESTU/ciclos/U0985513.pdf) |
+| Trilha de abertura de universidade (avoin yliopisto) na Finlândia | Trilhas de 30 a 60 ECTS em universidade aberta que dão acesso a mestrado em área nova, com direito a crédito e, em muitos casos, isenção parcial de propina. | Trilhas em Ciência da Computação e em Ciência dos Alimentos | 1 a 2 anos, compatível com trabalho | Residence permit para estudo com € 800 por mês comprovados; trabalho permitido sem limite legal de horas | [Study in Finland](https://www.studyinfinland.fi/) |
+| Prova de capacidade científica em Portugal | Quando o regulamento do mestrado permite, o licenciado de outra área presta prova de capacidade científica ou entrevista que comprova prerrequisitos da área. | Mestrados em Engenharia Informática, Ciência de Dados e Biotecnologia | Avaliação no processo de candidatura, sem curso prévio obrigatório | Visto de estudante com matrícula confirmada e comprovação de meios; trabalho permitido com comunicação prévia à AIMA | [DGES](https://www.dges.gov.pt/) |
+| Reavaliação de pré-requisitos na Suécia, Dinamarca e Noruega | O colegiado avalia se o graduado de outra área cumpre os créditos exigidos (em regra 30 ECTS na área) e pode exigir cursos complementares antes da matrícula. | Programas de mestrado em inglês com requisitos específicos de entrada | Complemento antes ou durante o primeiro ano do mestrado | Residence permit ou study permit de estudante, com regras de trabalho específicas por país | [Migrationsverket](https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html) |
+
+### 10.2 Universidades que aceitam graduados de outras áreas
+
+Universidades que aceitam explicitamente graduados de outras áreas, com a condição de ingresso, o prazo, o idioma do curso e o visto de estudante correspondente. A coluna Fonte traz o portal oficial de admissão.
+
+| País | Universidade | Programa | Nível | Área de origem aceita | Condição de ingresso | Prazo | Idioma | Mensalidade | Visto de estudante | Fonte |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Espanha | Universitat Politècnica de València | Admissão por mudança de universidade ou de estudos (graduação) e mestrados oficiais com fase 0 para títulos estrangeiros | Graduação e mestrado | Qualquer graduação parcial ou concluída, espanhola ou estrangeira, mediante reconhecimento de créditos | Reconhecimento de pelo menos 30 créditos ECTS na titulação de destino; título estrangeiro sem homologação é elegível; mestrados com títulos estrangeiros usam pré-inscrição fase 0 de 16/11/2026 a 12/02/2027 | Graduação: 23/02 a 06/03/2026, resolução até 29/05/2026 e matrícula em 27/07/2026; mestrado fase 0: 16/11/2026 a 12/02/2027 | Espanhol; certificado B2 para os cursos da lista de requisito linguístico | Preço público por crédito; estudante não residente paga o dobro na matrícula; taxa de € 143,73 por titulação pela análise de estudos estrangeiros | Visto de estudo espanhol com carta de admissão, apólice de seguro e comprovação de meios | [UPV Servicio de Estudiantes](https://www.upv.es/entidades/SESTU/ciclos/U0985513.pdf) |
+| Espanha | Universidad Politécnica de Madrid e demais universidades públicas espanholas | Acceso a grado por cambio de estudios e másteres oficiales con acceso por titulación | Graduação e mestrado | Estudantes parciais espanhóis e estrangeiros; mestrados oficiais exigem qualquer licenciatura de 180 ECTS | Reconhecimento mínimo de créditos na titulação de destino e, no mestrado, avaliação do expediente pela comissão do programa | Calendário de cada comunidade autônoma; mestrados com janelas entre fevereiro e junho | Espanhol ou inglês conforme programa | € 2.500 a € 5.000 por ano em mestrados de universidades públicas | Visto de estudo espanhol | [universidades.gob.es](https://www.universidades.gob.es/) |
+| Reino Unido | University of Glasgow | MSc Software Development (curso de conversão) | Mestrado | Graduados de qualquer área; desenhado para quem não tem formação prévia em computação | Bom diploma de graduação (2:1 ou equivalente), carta de motivação e demonstração de interesse pela área; sem exigência de módulos prévios de computação | Candidaturas de outubro a junho, com decisões contínuas | Inglês (IELTS 6,5) | ~£ 27.000 por ano para não residentes no Reino Unido | Student visa com patrocínio do provedor licenciado; £ 558 de taxa e Graduate visa após a conclusão | [University of Glasgow](https://www.gla.ac.uk/) |
+| Reino Unido | University of Leicester | MSc Computer Science (conversão) | Mestrado | Graduados de qualquer disciplina, inclusive humanas, saúde e negócios | Diploma de graduação em qualquer área e proficiência em inglês; matrícula começa com fundamentos de programação | Candidaturas ao longo do ano, com entrada em setembro | Inglês (IELTS 6,0) | ~£ 25.000 por ano para não residentes | Student visa com patrocínio do provedor licenciado | [University of Leicester](https://www.le.ac.uk/) |
+| Reino Unido | City, University of London | MSc Computer Science | Mestrado | Graduados de qualquer área, com foco em candidatos sem formação em computação | Diploma de graduação (2:2 ou equivalente) em qualquer disciplina, inglês no nível exigido e motivação para a transição de carreira | Candidaturas de setembro a agosto, com entrada em setembro e em janeiro | Inglês (IELTS 6,5) | ~£ 12.000 a £ 22.000 por ano para não residentes | Student visa com patrocínio do provedor licenciado | [City, University of London](https://www.citystgeorges.ac.uk/) |
+| Reino Unido | Birkbeck, University of London | MSc Computer Science (aulas noturnas) | Mestrado | Graduados de qualquer área; formato noturno compatível com trabalho em tempo integral | Diploma de graduação em qualquer área; candidatos sem graduação podem ingressar por experiência profissional com avaliação individual | Candidaturas de outubro a julho, entrada em setembro | Inglês (IELTS 6,5) | ~£ 12.000 a £ 18.000 por ano para não residentes | Student visa em formato part-time, com limitação de trabalho compatível com o visto | [Birkbeck, University of London](https://www.bbk.ac.uk/) |
+| Reino Unido | University of Westminster | MSc Computer Science | Mestrado | Graduados de qualquer área; aceita também candidatos com experiência profissional relevante | Diploma de graduação (2:2) em qualquer disciplina ou experiência equivalente avaliada individualmente | Candidaturas de outubro a junho | Inglês (IELTS 6,5) | ~£ 15.000 a £ 22.000 por ano para não residentes | Student visa com patrocínio do provedor licenciado | [University of Westminster](https://www.westminster.ac.uk/) |
+| Irlanda | University College Cork | Higher Diploma in Computer Science / Higher Diploma in Data Analytics | Pós-graduação (HDip) | Graduados de qualquer área, inclusive artes, humanas e administração | Diploma de graduação em qualquer disciplina e proficiência em inglês; ingresso direto em mestrado após o HDip | Candidaturas de novembro a junho, entrada em setembro | Inglês (IELTS 6,5) | ~€ 16.000 a € 22.000 por ano para não residentes | Study permission com trabalho de até 20 horas por semana no período letivo | [University College Cork](https://www.ucc.ie/) |
+| Irlanda | Dublin City University | Higher Diploma in Computer Science | Pós-graduação (HDip) | Graduados de qualquer área com interesse em transição para tecnologia | Diploma de graduação em qualquer área, inglês no nível exigido e carta de motivação | Candidaturas de dezembro a julho, entrada em setembro | Inglês (IELTS 6,5) | ~€ 15.000 a € 20.000 por ano para não residentes | Study permission com trabalho de até 20 horas por semana no período letivo | [Dublin City University](https://www.dcu.ie/) |
+| Países Baixos | Universidades de pesquisa e de ciências aplicadas dos Países Baixos | Pre-master e mestrados com percurso de compensação | Pre-master e mestrado | Bacharéis de áreas não relacionadas mediante pre-master de 30 ECTS | Diploma de bacharel ou graduação equivalente; o colegiado define os módulos de complementação antes da admissão ao mestrado | Mudança de programa até o fim do primeiro ano; admissões de mestrado em geral de janeiro a abril | Inglês (IELTS 6,5) ou neerlandês | € 2.530 por ano de contribuição legal em instituições públicas; € 16.000 a € 22.000 por ano de propina para não-UE | MVV e autorização de residência para estudo, com trabalho de até 16 horas por semana | [Study in NL](https://www.studyinnl.nl/) |
+| Países Baixos | TU Delft | M.Sc. Computer Science (com percurso prévio quando necessário) | Mestrado | Bacharéis em ciências da computação, matemática, engenharia ou áreas técnicas afins; outras áreas com pre-master | Programa de bacharel compatível com os módulos exigidos; candidatos de outras áreas realizam percurso de compensação definido pela comissão | Candidaturas de outubro a 1 de abril | Inglês (IELTS 6,5) | ~€ 22.000 por ano para não-UE | MVV e autorização de residência para estudo, com trabalho de até 16 horas por semana | [TU Delft](https://www.tudelft.nl/) |
+| Alemanha | Universidades federais alemãs (mestrados em inglês) | M.Sc. Computer Science, Data Science e Bioinformatics com módulos de complementação | Mestrado | Graduados de áreas técnicas afins; outras áreas com Auflagen (módulos obrigatórios de matemática e programação) | Bom diploma de graduação, módulos de matemática e computação avaliados individualmente pela comissão de admissão | Inverno: até 15 de julho; verão: até 15 de janeiro | Inglês (IELTS 6,5) ou alemão (B2) | Sem propina; contribuição semestral de € 150 a € 320 | §16b AufenthG com conta bloqueada de € 11.904 em 2026 e trabalho de até 140 dias cheios ou 280 meio período por ano | [Make it in Germany (BMWE)](https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying) |
+| Alemanha | Universität Hohenheim e universidades com foco em alimentos | M.Sc. Food Science and Biotechnology | Mestrado | Graduados em biotecnologia, química, engenharia de alimentos, ciências agrárias e biológicas | Avaliação de módulos de biologia, química e matemática; módulos complementares quando a formação prévia é insuficiente | Candidaturas de maio a julho para o semestre de inverno | Inglês (IELTS 6,5) | Sem propina; contribuição semestral de ~€ 190 | §16b AufenthG com conta bloqueada de € 11.904 em 2026 | [Universität Hohenheim](https://www.uni-hohenheim.de/) |
+| Itália | Università di Bologna e demais universidades italianas | Laurea magistrale em Informática, Data Science e Biotecnologia | Mestrado | Qualquer laurea ou graduação estrangeira, com avaliação do percurso formativo pela comissão | Avaliação de dossiê (média, plano de estudos e carta de motivação), entrevista e, em cursos com numerus clausus, teste específico | Candidaturas de julho a setembro para o ano seguinte | Inglês ou italiano conforme programa (IELTS 6,5 ou C1) | € 1.100 a € 4.000 por ano conforme renda e instituição | Permesso di soggiorno per studio com trabalho de até 20 horas por semana e 1.040 horas por ano | [Università di Bologna](https://www.unibo.it/en) |
+| França | Universidades francesas (eCandidat e admission sur titre) | Master Informatique, Master Data Science e Master Science et Technologie des Aliments | Mestrado (M1 e M2) | Graduados de qualquer área com avaliação do dossiê; admissão sur titre para profissionais com experiência | Bacharel ou equivalente, média, carta de motivação e, quando exigido, entrevista ou portfolio | eCandidat de maio a julho; admissões internacionais de janeiro a junho | Francês (B2) ou inglês (IELTS 6,5) | € 243 de taxa nacional + CVEC de ~€ 100 por ano | VLS-TS étudiant com renovação anual mediante progresso nos estudos | [Campus France](https://www.campusfrance.org/en) |
+| Portugal | Universidades portuguesas públicas e privadas | Mestrados em Engenharia Informática, Ciência de Dados e Biotecnologia | Mestrado | Licenciados de áreas distintas quando o regulamento do mestrado prevê prova de capacidade científica ou entrevista | Licenciatura (180 ECTS) em qualquer área, avaliação de prerrequisitos e, quando aplicável, prova de capacidade científica | Duas fases anuais, em geral em julho e setembro; algumas instituições com candidaturas de janeiro a junho | Português ou inglês (IELTS 6,0) | € 2.500 a € 7.000 por ano para estudantes internacionais | Visto de estudante com matrícula confirmada e comprovação de meios; trabalho com comunicação prévia à AIMA | [DGES](https://www.dges.gov.pt/) |
+| Portugal | Universidade Católica Portuguesa (Escola Superior de Biotecnologia) | Mestrado em Ciência e Tecnologia dos Alimentos e Mestrado em Microbiologia Aplicada | Mestrado | Licenciados em biotecnologia, biologia, química, engenharia de alimentos e áreas da saúde | Avaliação do expediente e entrevista; candidatos de áreas afins têm prioridade na colocação de prerrequisitos | Candidaturas de fevereiro a setembro, com duas fases | Português ou inglês | € 4.000 a € 6.000 por ano | Visto de estudante português | [Escola Superior de Biotecnologia](https://www.esb.ucp.pt/) |
+| Suécia | Universidades suecas (KTH, SLU, Universidade de Estocolmo) | M.Sc. Computer Science, Data Science e Food Science | Mestrado | Graduados com os créditos específicos exigidos; programas genéricos aceitam áreas próximas com avaliação de módulos | Bacharel com 180 ECTS, requisitos específicos de entrada (em regra 30 ECTS na área) e inglês no nível exigido | Rodadas de admissão em janeiro e abril | Inglês (IELTS 6,5) ou sueco | Gratuita para cidadãos da UE/EEE; propina e taxa de aplicação para não-UE em programas em sueco | Residence permit para estudo; desde 11/06/2026 limite de 15 horas por semana de trabalho no período letivo | [Migrationsverket](https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html) |
+| Finlândia | Universidades finlandesas (Aalto, Helsinqui, Turku) | M.Sc. Computer Science, Data Science e Food Science and Nutrition | Mestrado | Graduados de áreas afins; transições de área viabilizadas por trilhas de universidade aberta (avoin yliopisto) | Bacharel com 180 ECTS, requisitos de entrada do programa e, muitas vezes, entrevista ou portfólio | Admissões em janeiro e março | Inglês (IELTS 6,5) ou finlandês | € 10.000 a € 18.000 por ano para não-UE em instituições públicas | Residence permit com € 800 por mês comprovados e trabalho sem limite legal de horas | [Study in Finland](https://www.studyinfinland.fi/) |
+| Dinamarca | Universidades dinamarquesas (Aarhus, Copenhague, DTU) | M.Sc. Computer Science, Data Science e Food Science | Mestrado | Bacharéis de área diferente mediante avaliação de mérito (meritvurdering) dos créditos | Bacharel de 180 ECTS, requisitos específicos do programa e avaliação colegial; módulos complementares podem ser exigidos | Candidaturas de 1 de fevereiro a 15 de março para o outono | Inglês (IELTS 6,5) ou dinamarquês | Gratuita para UE/EEE; não-UE de DKK 70.000 a 100.000 por ano | Study residence permit com trabalho durante o período letivo conforme as condições do permit | [Study in Denmark](https://studyindenmark.dk/) |
+| Noruega | Universidades norueguesas (Oslo, Bergen, NTNU) | M.Sc. Computer Science e M.Sc. in Food Science | Mestrado | Graduados com os pré-requisitos específicos; cursos de complementação (forkurs) disponíveis quando a base é insuficiente | Bacharel de 180 ECTS, requisitos de entrada do programa (matemática, física ou química conforme o curso) e inglês no nível exigido | Candidaturas de 1 de fevereiro a 1 de março | Inglês (IELTS 6,5) ou norueguês | Gratuita; taxa semestral de NOK 600 | Study permit com trabalho de até 20 horas por semana no período letivo | [Diretório de Educação Superior da Noruega](https://www.uhr.no/en/) |
+| Áustria | TU Wien, BOKU Viena e universidades austríacas | M.Sc. Computer Science, M.Sc. Food Science and Technology | Mestrado | Graduados de áreas técnicas afins; outras áreas mediante prova de aptidão e módulos de complementação | Bacharel compatível com o perfil do mestrado, avaliação de créditos e, quando exigido, aufnahmeprüfung | Pré-inscrição de fevereiro a abril para o semestre de inverno | Inglês (IELTS 6,5) ou alemão (B2) | € 726,72 por semestre para não-UE em 2026; contribuição de ~€ 20 por semestre para cidadãos da UE | Autorização de residência para estudo com trabalho de até 20 horas por semana | [OeAD](https://www.oead.at/en/) |
+| Bélgica | KU Leuven e Ghent University | M.Sc. Computer Science e M.Sc. Food Technology | Mestrado | Graduados de áreas próximas; outras áreas com schakelprogramma (programa de transição) | Bacharel com os créditos exigidos, avaliação colegial e, quando necessário, programa de transição de 30 a 60 ECTS | Admissões de setembro com candidaturas de março a maio | Inglês (IELTS 6,5) ou neerlandês/francês | € 6.000 a € 12.000 por ano para não-UE | Visto de estudante com permissão de trabalho de até 20 horas por semana | [Study in Flanders](https://www.studyinflanders.be/) |
+| Polônia | Universidades polonesas (Varsóvia, Breslávia, Cracóvia) | M.Sc. Computer Science, Data Science e Food Science and Technology | Mestrado | Graduados de área relacionada em sentido amplo; várias instituições aceitam qualquer graduação com prova de conhecimentos | Licenciatura de 180 ECTS, prova de conhecimentos em alguns cursos e inglês no nível exigido | Candidaturas de maio a julho, com entrada em outubro | Inglês (IELTS 6,0) ou polonês | € 2.000 a € 4.000 por ano para não-UE | Visto nacional de estudo; trabalho permitido sem autorização adicional | [Ministério da Educação e Ciência da Polônia](https://www.gov.pl/en/) |
+| República Tcheca | Charles University e Czech Technical University | M.Sc. Computer Science e M.Sc. Food Science and Technology | Mestrado | Graduados de área relacionada com avaliação de créditos; alguns programas de inglês aceitam áreas mais amplas | Bacharel de 180 ECTS, entrada condicionada (vstupní zkouška) em alguns programas e inglês no nível exigido | Candidaturas de fevereiro a abril | Inglês (IELTS 6,5) ou tcheco | Gratuita em tcheco; € 4.000 a € 8.000 por ano em inglês | Visto de longa duração para estudo, com trabalho permitido em muitos casos sem autorização adicional | [Ministério da Educação da República Tcheca](https://www.msmt.cz/) |
+| Hungria | Universidades húngaras (Budapeste, Szeged, Gödöllő) | M.Sc. Computer Science, Data Science e Food Science and Technology | Mestrado | Graduados de área relacionada; programas em inglês com ampla margem de avaliação de prerrequisitos | Bacharel de 180 ECTS, exame de admissão em alguns cursos e inglês no nível exigido | Candidaturas entre janeiro e junho | Inglês (IELTS 6,0) ou húngaro | € 2.500 a € 7.000 por ano em programas em inglês | Residence permit para estudo com comprovação de meios | [Tempus Public Foundation](https://www.stipendiumhungaricum.hu/) |
+| Eslováquia | Universidades eslovacas (Bratislava, Nitra) | M.Sc. Computer Science e M.Sc. Food Science and Technology | Mestrado | Graduados de área relacionada, com avaliação de equivalência dos créditos | Bacharel de 180 ECTS na área ou afim e inglês no nível exigido | Candidaturas de fevereiro a março e de maio a junho | Inglês (IELTS 6,0) ou eslovaco | € 3.000 a € 6.000 por ano em programas em inglês | Visto nacional de estudo com comprovação de meios | [Ministério da Educação da Eslováquia](https://www.minedu.sk/) |
+| Eslovênia | University of Ljubljana e University of Maribor | M.Sc. Computer Science e M.Sc. Food Science and Technology | Mestrado | Graduados de área relacionada; comissão avalia créditos e plano de estudos | Bacharel de 180 ECTS na área exigida e inglês no nível exigido | Candidaturas de fevereiro a março | Inglês ou esloveno | € 3.000 a € 5.000 por ano para não-UE | Residence permit para estudo | [Universidade de Ljubljana](https://www.uni-lj.si/en/) |
+| Grécia | Universidades gregas (Atenas, Salônica) | M.Sc. Computer Science e M.Sc. Food Science and Technology | Mestrado | Graduados de área relacionada com avaliação de créditos; alguns programas em inglês admitem áreas amplas | Licenciatura de 180 ECTS e requisitos específicos do programa | Candidaturas de maio a julho | Inglês (IELTS 6,5) ou grego | € 1.500 a € 4.000 por ano | Visto de estudo com renovação anual | [Ministério de Migração e Asilo da Grécia](https://www.migration.gov.gr/) |
+| Romênia | Universidades romenas (Bucareste, Cluj-Napoca) | M.Sc. Computer Science e M.Sc. Food Science and Engineering | Mestrado | Graduados de área relacionada em sentido amplo, com avaliação de equivalência | Bacharel de 180 ECTS e, em alguns cursos, prova de admissão | Candidaturas de junho a julho | Inglês (IELTS 6,0) ou romeno | € 2.000 a € 5.000 por ano | Visto de longa duração para estudo | [Ministério da Educação da Romênia](https://www.mec.gov.ro/) |
+| Bulgária | University of Food Technologies e Sofia University | M.Sc. Food Technology e M.Sc. Computer Science | Mestrado | Graduados de área relacionada, com ampla aceitação de áreas próximas | Licenciatura de 180 ECTS na área ou afim | Candidaturas de junho a setembro | Inglês ou búlgaro | € 2.000 a € 4.500 por ano | Visto de longa duração para estudo | [Ministério da Educação e Ciência da Bulgária](https://www.mgov.bg/) |
+| Croácia | University of Zagreb | M.Sc. Food Technology and Biotechnology e M.Sc. Computer Science | Mestrado | Graduados de área relacionada, com avaliação de créditos e entrevista | Bacharel de 180 ECTS na área exigida | Candidaturas de junho a setembro | Inglês ou croata | € 2.500 a € 4.500 por ano | Visto de estudante com renovação anual | [Universidade de Zagreb](https://www.unizg.hr/en/) |
+| Estônia | University of Tartu e Estonian University of Life Sciences | M.Sc. Computer Science e M.Sc. Food Science and Technology | Mestrado | Graduados de área relacionada; programas em inglês avaliam prerrequisitos individualmente | Bacharel de 180 ECTS, inglês no nível exigido e, em alguns casos, entrevista | Candidaturas de janeiro a março | Inglês (IELTS 6,5) | € 4.000 a € 11.000 por ano conforme programa | Residence permit para estudo | [Ministério da Educação e Ciência da Estônia](https://www.haridus.ee/en) |
+| Letônia | Latvia University of Life Sciences and Technologies | M.Sc. Food Science and Technology | Mestrado | Graduados em biotecnologia, química, biologia, engenharia de alimentos e áreas afins | Licenciatura de 180 ECTS na área ou afim e inglês no nível exigido | Candidaturas de janeiro a junho | Inglês ou letão | € 4.000 a € 8.000 por ano | Residence permit para estudo | [Universidade da Letônia de Ciências da Vida e Tecnologias](https://www.llu.lv/en/) |
+| Lituânia | Kaunas University of Technology | M.Sc. Food Science and Technology e M.Sc. Computer Science | Mestrado | Graduados de área relacionada, com avaliação de prerrequisitos | Bacharel de 180 ECTS e inglês no nível exigido | Candidaturas de janeiro a julho | Inglês ou lituano | € 3.500 a € 7.000 por ano | Residence permit para estudo | [Kaunas University of Technology](https://en.ktu.edu/) |
+| Luxemburgo | University of Luxembourg | M.Sc. in Computer Science | Mestrado | Graduados em computação e áreas técnicas afins; outras áreas mediante avaliação do dossiê | Bacharel de 180 ECTS, inglês no nível exigido e carta de motivação | Candidaturas de fevereiro a abril | Inglês | € 800 por ano para não-UE | Autorização de residência de estudante com comprovação de meios | [University of Luxembourg](https://www.uni.lu/en/) |
+| Suíça | ETH Zürich e EPFL | M.Sc. Computer Science e M.Sc. in Life Sciences Engineering | Mestrado | Graduados de áreas técnicas relacionadas; a EPFL exige admissão direta apenas com bacharel compatível | Bacharel compatível com o perfil do mestrado, média elevada e inglês no nível exigido; módulos de complementação podem ser exigidos | Candidaturas de novembro a dezembro para o semestre de verão | Inglês (IELTS 7,0) ou alemão/francês | CHF 730 por semestre de taxa universitária | Autorização de residência de estudante com comprovação de CHF 2.100 por mês | [ETH Zürich](https://ethz.ch/en.html) |
+| Noruega | Universidades norueguesas (via esquema de cotas) | Quota Scheme para estudantes de países em desenvolvimento | Mestrado | Graduados de qualquer área elegível com prerrequisitos do programa; o Brasil é país do esquema de cotas | Bacharel com bom desempenho, inglês no nível exigido e candidatura à cota da universidade | Candidaturas de dezembro a janeiro, paralelas ao calendário de admissão | Inglês | Isenção de taxas mais subsídio mensal conforme a universidade | Study permit com trabalho de até 20 horas por semana no período letivo | [Diretório de Educação Superior da Noruega](https://www.uhr.no/en/) |
+
+### 10.3 Visto de estudante após a mudança de curso
+
+Sequência prática para converter a própria formação em uma nova graduação ou mestrado com visto de estudante.
+
+1. Escolher o programa que aceita a própria formação de origem, conferindo a coluna de condição de ingresso e o prazo de candidatura.
+2. Conferir se o programa exige créditos específicos (em regra 30 ECTS na área) ou oferece percurso de compensação (pre-master, schakelprogramma, Auflagen ou forkurs).
+3. Reunir diploma, histórico com carga horária, plano de estudos, carta de motivação, cartas de recomendação e comprovação de idioma.
+4. Protocolar a candidatura pela plataforma oficial da instituição dentro do prazo.
+5. Receber a carta de aceite (oferta condicional ou irretratável) e confirmar a matrícula mediante pagamento da taxa de inscrição.
+6. Abrir a conta bloqueada ou comprovar meios conforme o país (€ 11.904 na Alemanha, € 800 por mês na Finlândia, CHF 2.100 por mês na Suíça).
+7. Contratar seguro-saúde internacional e agendar o pedido de visto de estudante no consulado com a carta de aceite.
+8. Chegar ao país, registrar a residência e, quando houver, solicitar o NIE, o cartão de residente ou o registro no município.
+9. Iniciar as aulas respeitando o limite legal de trabalho e o progresso mínimo nos créditos exigido para renovação do visto.
+10. Após a conclusão, usar a via de transição para visto de trabalho (Graduate visa no Reino Unido, 18 meses de busca de trabalho na Alemanha, visto de procura de trabalho na Suécia).
+
+**Portais de admissão testados nesta edição:**
+
+| Portal de admissão | Link | HTTP | Acessível |
+|---|---|---|---|
+| UPV: admissão por mudança de estudos | [UPV: admissão por mudança de estudos](https://www.upv.es/entidades/SESTU/ciclos/U0985513.pdf) | 200 | Sim |
+| UPV: formulário de admissão por continuação de estudos | [UPV: formulário de admissão por continuação de estudos](https://www.upv.es/entidades/SESTU/ciclos/U0981953.pdf) | 200 | Sim |
+| GOV.UK: Student visa | [GOV.UK: Student visa](https://www.gov.uk/student-visa) | 200 | Sim |
+| Make it in Germany: visto de estudo | [Make it in Germany: visto de estudo](https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying) | 200 | Sim |
+| Migrationsverket: estudo no ensino superior | [Migrationsverket: estudo no ensino superior](https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html) | 200 | Sim |
+| Study in NL | [Study in NL](https://www.studyinnl.nl/) | 200 | Sim |
+| Campus France | [Campus France](https://www.campusfrance.org/en) | 200 | Sim |
+| DGES Portugal | [DGES Portugal](https://www.dges.gov.pt/) | HTTPSConnectionPool(host='www.dges.gov.pt', port=443): Max r | Não |
+| Education in Ireland | [Education in Ireland](https://www.educationinireland.com/en/) | 200 | Sim |
+| Study in Denmark | [Study in Denmark](https://studyindenmark.dk/) | 200 | Sim |
+| Study in Flanders | [Study in Flanders](https://www.studyinflanders.be/) | 200 | Sim |
+| Study in Finland | [Study in Finland](https://www.studyinfinland.fi/) | 200 | Sim |
+| OeAD Áustria | [OeAD Áustria](https://www.oead.at/en/) | 200 | Sim |
+| Universidades.gob.es | [Universidades.gob.es](https://www.universidades.gob.es/) | HTTPSConnectionPool(host='www.universidades.gob.es', port=44 | Não |
+| Università di Bologna | [Università di Bologna](https://www.unibo.it/en) | 200 | Sim |
+| Diretório de Educação Superior da Noruega | [Diretório de Educação Superior da Noruega](https://www.uhr.no/en/) | 200 | Sim |
+| Tempus Public Foundation Hungria | [Tempus Public Foundation Hungria](https://www.stipendiumhungaricum.hu/) | HTTPSConnectionPool(host='www.stipendiumhungaricum.hu', port | Não |
+| University of Luxembourg | [University of Luxembourg](https://www.uni.lu/en/) | 202 | Não |
+
+## 11. CARGA HORÁRIA, TRABALHO DE ESTUDANTE E SALÁRIOS
+
+### 11.1 Sistemas de créditos e carga horária
+
+No sistema ECTS, 1 crédito equivale a 25 a 30 horas de trabalho total do estudante (aula, estudo autônomo, laboratório e avaliação). O tempo integral equivale a 60 créditos por ano, o que corresponde a 1.500 a 1.800 horas de trabalho acadêmico por ano; o tempo parcial equivale a 30 créditos.
+
+| País | Sistema | Unidade | Ano integral | Graduação | Mestrado | Período parcial | Carga horária de aula | Fonte |
+|---|---|---|---|---|---|---|---|---|
+| Portugal | Sistema de créditos ECTS | Crédito ECTS (1 crédito = 25 a 30 horas de trabalho do estudante) | 60 ECTS | 180 ECTS (licenciatura, 3 anos) ou 240 ECTS (mestrado integrado) | 120 ECTS | 30 ECTS por ano (tempo parcial regulamentado) | 15 a 20 horas semanais de aula, complementadas por estudo autônomo e trabalhos | [DGES](https://www.dges.gov.pt/) |
+| Espanha | Sistema de créditos ECTS | Crédito ECTS (25 a 30 horas) | 60 ECTS | 240 ECTS (grado, 4 anos) | 60 a 120 ECTS (máster, 1 ou 2 anos) | 30 ECTS por ano | 20 a 25 horas semanais no primeiro ano, com forte componente de laboratório e projeto | [Universidades.gob.es](https://www.universidades.gob.es/) |
+| França | Sistema de créditos ECTS | Crédito ECTS (25 a 30 horas) | 60 ECTS | 180 ECTS (licence, 3 anos) | 120 ECTS (master, 2 anos) | 30 ECTS por ano (contrat d'études) | 18 a 22 horas semanais de aula mais trabalho dirigido | [Campus France](https://www.campusfrance.org/en) |
+| Alemanha | Sistema de créditos ECTS | Crédito ECTS (25 a 30 horas) | 60 ECTS | 180 ECTS (Bachelor, 3 anos) | 90 a 120 ECTS (Master, 1,5 a 2 anos) | 30 ECTS por ano | 18 a 20 horas semanais de aula, com ampla carga de estudo autônomo e laboratório | [Make it in Germany (BMWE)](https://www.make-it-in-germany.com/en/study-vocational-training/studying-in-germany) |
+| Itália | Sistema de créditos CFU/CFU | CFU (1 crédito = 25 horas) | 60 CFU | 180 CFU (laurea, 3 anos) | 120 CFU (laurea magistrale, 2 anos) | 30 CFU por ano | 20 a 24 horas semanais de aula mais laboratório | [Università di Bologna](https://www.unibo.it/en) |
+| Países Baixos | Sistema de créditos ECTS | Crédito ECTS (25 a 30 horas) | 60 ECTS | 180 ECTS (bachelor, 3 anos) | 60 a 120 ECTS (master, 1 a 2 anos) | 30 ECTS por ano (parttime) | 16 a 20 horas semanais de aula mais projetos em grupo | [Study in NL](https://www.studyinnl.nl/) |
+| Bélgica | Sistema de créditos ECTS | Crédito ECTS (25 a 30 horas) | 60 ECTS | 180 ECTS (bachelier, 3 anos) | 120 ECTS (master, 2 anos) ou 60 ECTS após schakelprogramma | 30 ECTS por ano | 18 a 22 horas semanais de aula | [Study in Flanders](https://www.studyinflanders.be/) |
+| Áustria | Sistema de créditos ECTS | Crédito ECTS (25 a 30 horas) | 60 ECTS | 180 ECTS (Bachelor, 3 anos) | 120 ECTS (Master, 2 anos) | 30 ECTS por ano | 18 a 20 horas semanais de aula | [OeAD](https://www.oead.at/en/) |
+| Irlanda | Créditos nacionais (ECTS na transferência) | Crédito equivalente a 10 horas de aprendizagem | 60 ECTS | 180 ECTS (honours degree, 4 anos) | 90 a 120 ECTS (1 a 2 anos) | 30 ECTS por ano | 20 a 24 horas semanais de aula e laboratório | [Education in Ireland](https://www.educationinireland.com/en/) |
+| Suécia | Sistema de créditos sueco (hp) | 1 crédito (hp) = cerca de 1 hora de aula por semana no semestre | 60 hp por ano acadêmico | 180 hp (kandidat, 3 anos) | 120 hp (master, 2 anos) | 30 hp por ano | 20 a 25 horas semanais no total de aula e estudo | [Migrationsverket](https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html) |
+| Dinamarca | Sistema de créditos ECTS | Crédito ECTS (25 a 30 horas) | 60 ECTS | 180 ECTS (bachelor, 3 anos) | 120 ECTS (kandidat, 2 anos) | 30 ECTS por ano | 20 a 24 horas semanais de aula e projeto | [Study in Denmark](https://studyindenmark.dk/) |
+| Finlândia | Sistema de créditos ECTS | Crédito ECTS (25 a 30 horas) | 60 ECTS | 180 ECTS (kandidaatti, 3 anos) | 120 ECTS (maisteri, 2 anos) | 30 ECTS por ano | 20 a 25 horas semanais de aula e estudo guiado | [Study in Finland](https://www.studyinfinland.fi/) |
+| Noruega | Sistema de créditos ECTS | Crédito ECTS (25 a 30 horas) | 60 ECTS | 180 ECTS (bachelor, 3 anos) | 120 ECTS (master, 2 anos) | 30 ECTS por ano | 20 horas semanais de aula mais trabalho autônomo | [Diretório de Educação Superior da Noruega](https://www.uhr.no/en/) |
+| Polônia | Sistema de créditos ECTS | Crédito ECTS (25 a 30 horas) | 60 ECTS | 180 ECTS (licencjat, 3 anos) | 90 a 120 ECTS (magister, 2 anos) | 30 ECTS por ano | 20 a 26 horas semanais de aula | [Ministério da Educação da Polônia](https://www.gov.pl/en/) |
+| República Tcheca | Sistema de créditos ECTS | Crédito ECTS (25 a 30 horas) | 60 ECTS | 180 ECTS (bakalář, 3 anos) | 120 ECTS (magistr, 2 anos) | 30 ECTS por ano | 20 a 25 horas semanais de aula e laboratório | [Ministério da Educação da República Tcheca](https://www.msmt.cz/) |
+| Hungria | Sistema de créditos ECTS | Crédito ECTS (25 a 30 horas) | 60 ECTS | 180 ECTS (alapfokozat, 3 anos) | 120 ECTS (mesterfokozat, 2 anos) | 30 ECTS por ano | 20 a 24 horas semanais de aula | [Tempus Public Foundation](https://www.stipendiumhungaricum.hu/) |
+| Grécia | Sistema de créditos ECTS | Crédito ECTS (25 a 30 horas) | 60 ECTS | 180 ECTS (ptychio, 4 anos) | 90 a 120 ECTS (2 anos) | 30 ECTS por ano | 20 a 25 horas semanais de aula | [Ministério de Migração e Asilo da Grécia](https://www.migration.gov.gr/) |
+| Romênia | Sistema de créditos ECTS | Crédito ECTS (25 a 30 horas) | 60 ECTS | 180 ECTS (licență, 3 anos) | 120 ECTS (master, 2 anos) | 30 ECTS por ano | 20 a 26 horas semanais de aula | [Ministério da Educação da Romênia](https://www.mec.gov.ro/) |
+| Bulgária | Sistema de créditos ECTS | Crédito ECTS (25 a 30 horas) | 60 ECTS | 180 ECTS (бакалавър, 3 anos) | 120 ECTS (магистър, 2 anos) | 30 ECTS por ano | 20 a 26 horas semanais de aula | [Ministério da Educação da Bulgária](https://www.mgov.bg/) |
+| Reino Unido | Créditos CATS (120 créditos por ano acadêmico) | CATS: 10 a 12 horas de aprendizagem por crédito | 120 créditos por ano (360 créditos na graduação) | 360 créditos (graduação, 3 anos em geral) | 180 créditos (MSc, 1 ano) | 60 créditos por ano (part-time) | 20 a 25 horas semanais de aula, seminário e projeto | [GOV.UK](https://www.gov.uk/student-visa) |
+
+### 11.2 Limite de trabalho por país
+
+Limite legal de trabalho durante o curso em cada país, com a exigência de autorização, o período de férias e o progresso acadêmico mínimo mantido para o visto continuar válido.
+
+| País | Limite de horas | Férias | Autorização | Progresso acadêmico mínimo | Fonte |
+|---|---|---|---|---|---|
+| Alemanha | Até 140 dias cheios ou 280 dias de meio período por ano, ou até 20 horas por semana | Trabalho em tempo integral permitido nas férias, sem limite de dias | Sem autorização adicional dentro do limite; acima disso, é necessária autorização da agência de emprego | Renovação do visto exige progresso adequado nos estudos | [Make it in Germany (BMWE)](https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying) |
+| Suécia | Até 15 horas por semana no período letivo (regra em vigor desde 11 de junho de 2026) | Trabalho ilimitado em junho, julho e agosto | Sem autorização adicional; trabalho ligado à educação, representação estudantil, administração, estágio ou pesquisa na universidade é isento do limite | 37,5 créditos no primeiro ano e 45 créditos por ano a partir do segundo ano | [Migrationsverket](https://www.migrationsverket.se/en/news/2026-05-25-new-rules-for-residence-permits-for-studies-in-higher-education.html) |
+| Reino Unido | Até 20 horas por semana no período letivo para cursos de nível superior | Tempo integral nas férias acadêmicas | Inscrito no Student visa do patrocinador; proibido trabalho autônomo e determinadas funções | O patrocinador informa a imigração em caso de abandono do curso | [GOV.UK](https://www.gov.uk/student-visa) |
+| Países Baixos | Até 16 horas por semana no período acadêmico, ou tempo integral em junho, julho e agosto | Tempo integral em junho, julho e agosto | Permissão de trabalho (TWV) solicitada pela instituição de ensino; estudantes de UE são isentos | Renovação exige progresso nos estudos conforme o diploma | [IND](https://www.ind.nl/en/residence-permits/study) |
+| Irlanda | Até 20 horas por semana no período letivo | 40 horas por semana em junho, julho e agosto e em períodos de férias reconhecidos | Permissão de estudo com autorização de trabalho automática para programas de nível superior | Renovação exige progresso acadêmico comprovado | [Irish Immigration Service](https://www.irishimmigration.ie/) |
+| França | Até 964 horas por ano (60% da carga legal de um tempo integral) | Incluído no limite anual de horas | Sem autorização adicional; declarado na folha de pagamento como atividade secundária | Renovação do VLS-TS exige comprovação de progresso nos estudos | [Service-public.fr](https://www.service-public.fr/) |
+| Espanha | Até 30 horas por semana quando compatível com o horário de estudos | Compatibilidade de trabalho com os estudos reconhecida pela Oficina de Estrangeiros | Autorização de compatibilidade com estudos, com validade de até 3 anos e renovação automática se não houver oposição | Renovação da autorização de residência exige matrícula ativa e progresso | [Ministério para a Inclusão, Segurança Social e Migrações](https://www.inclusion.gob.es/) |
+| Portugal | Trabalho compatível com os estudos, sem limite fixado em lei para o período letivo | Permitido em tempo integral nas férias | Comunicação prévia à AIMA para manutenção do título de residência; vínculo de trabalho comum | Renovação do título exige matrícula ativa e meios suficientes | [AIMA](https://www.aima.gov.pt/) |
+| Bélgica | Até 20 horas por semana no período letivo, com contrato de trabalho de estudante | Tempo integral nas férias escolares | Empregador solicita a autorização de trabalho; estudantes de UE são isentos | Renovação do visto exige matrícula ativa | [Belgium.be](https://www.belgium.be/) |
+| Áustria | Até 20 horas por semana no período letivo | Tempo integral nas férias, mediante autorização | Autorização de trabalho do AMS (agência de emprego) durante o período letivo | Renovação do visto exige progresso nos estudos | [AMS Áustria](https://www.ams.at/) |
+| Itália | Até 20 horas por semana e 1.040 horas por ano | Incluído no limite anual | Trabalho subordinado compatível com os estudos, com anotação no permesso di soggiorno | Renovação do permesso exige matrícula ativa e progresso | [Ministério do Trabalho da Itália](https://www.lavoro.gov.it/) |
+| Finlândia | Até 30 horas por semana no período letivo | Sem limite nas férias | Sem autorização adicional se a renda for compatível com os estudos | Renovação exige progresso nos estudos | [Migri (Finlândia)](https://migri.fi/) |
+| Dinamarca | Trabalho permitido nas condições do residence permit de estudante; regra por programa e nacionalidade | Períodos de férias com trabalho em tempo integral | Incluído no permit emitido para estudo | Renovação exige progresso acadêmico | [Study in Denmark](https://studyindenmark.dk/) |
+| Noruega | Até 20 horas por semana no período letivo | Tempo integral nas férias | Study permit com autorização de trabalho automática dentro do limite | Renovação exige progresso nos estudos | [Diretório de Educação Superior da Noruega](https://www.uhr.no/en/) |
+| Polônia | Sem limite legal de horas para estudantes com visto de estudo | Trabalho em tempo integral permitido | Dispensa de autorização de trabalho enquanto vigente o visto de estudo | Renovação do visto exige matrícula ativa | [Governo da Polônia](https://www.gov.pl/en/) |
+| República Tcheca | Sem limite legal de horas para estudantes com visto de longa duração para estudo | Trabalho em tempo integral permitido | Dispensa de autorização de trabalho para estudantes com visto de estudo | Renovação do visto exige matrícula ativa | [Ministério do Interior da República Tcheca](https://www.mvcr.cz/) |
+| Hungria | Sem limite legal de horas para estudantes com residence permit de estudo | Trabalho em tempo integral permitido | Dispensa de autorização de trabalho para residentes por estudo | Renovação exige matrícula ativa | [Tempus Public Foundation](https://www.stipendiumhungaricum.hu/) |
+| Grécia | Trabalho compatível com os estudos mediante autorização de trabalho | Tempo integral nas férias | Autorização de trabalho compatível com o visto de estudo | Renovação do visto exige matrícula ativa | [Ministério de Migração e Asilo da Grécia](https://www.migration.gov.gr/) |
+| Romênia | Sem limite legal de horas para estudantes com visto de longa duração para estudo | Trabalho em tempo integral permitido | Dispensa de autorização de trabalho para residentes por estudo | Renovação do visto exige matrícula ativa | [Ministério da Educação da Romênia](https://www.mec.gov.ro/) |
+| Bulgária | Sem limite legal de horas para estudantes com visto de longa duração para estudo | Trabalho em tempo integral permitido | Dispensa de autorização de trabalho para residentes por estudo | Renovação do visto exige matrícula ativa | [Ministério da Educação da Bulgária](https://www.mgov.bg/) |
+| Suíça | Até 15 horas por semana no período letivo e tempo integral nas férias | Tempo integral nas férias | Autorização de trabalho vinculada à autorização de residência de estudante | Renovação exige progresso nos estudos | [Estado do Cântono de Zurique](https://www.zh.ch/en/) |
+
+### 11.3 Vagas para estudantes e tipos de trabalho
+
+Tipos de vaga mais comuns para estudante, com a remuneração habitual e a carga horária compatível com a rotina de aulas.
+
+| Tipo de vaga | Onde | Remuneração | Requisitos | Horas |
+|---|---|---|---|---|
+| Assistente de pesquisa (HiWi / student assistant) | Grupos de pesquisa universitários, laboratórios de ciência da computação e de biotecnologia | € 12 a € 18 por hora na Alemanha; € 13 a € 20 por hora em outros países com piso alto | Vínculo estudantil ativo, conhecimento da área e, em muitos casos, professor responsável como referência | 10 a 20 horas por semana, compatível com o limite do visto |
+| Monitor ou tutor (tutorium / moniteur) | Disciplinas de graduação: programação, matemática, química e laboratório | € 12 a € 20 por hora, ou bolsa interna da universidade | Ter aprovado a disciplina com boa nota e proficiência no idioma de ensino | 5 a 10 horas por semana |
+| Estágio remunerado (prácticas / stage) | Empresas de tecnologia, indústria de alimentos, laboratórios e institutos de pesquisa | € 600 a € 1.500 por mês, conforme país e setor | Matrícula ativa, convênio de estágio da universidade e seguro-saúde | 20 a 40 horas por semana conforme o acordo |
+| Trabalho em campus | Bibliotecas, cantinas, laboratórios de informática e serviços de estudantes | € 11 a € 16 por hora | Matrícula ativa e disponibilidade de horário; em geral sem exigência de idioma local | 8 a 16 horas por semana |
+| Trabalho em hospitalidade e varejo | Restaurantes, hotéis, supermercados e eventos | Piso legal por hora ou salário mínimo mensal proporcional | Idioma local em nível de conversação e disponibilidade em fim de semana | 10 a 20 horas por semana, mais turnos nas férias |
+| Trabalho remoto para empresa do próprio país | Plataformas de trabalho remoto e empresas brasileiras com operação na Europa | € 800 a € 2.500 por mês conforme função | Conectividade, fuso compatível e, para não-UE, verificação da compatibilidade com o visto de estudante | 10 a 20 horas por semana |
+| Atividade assistencial na própria universidade | Representação estudantil, administração, estágio pedagógico e pesquisa artística | Função remunerada conforme tabela da instituição | Vínculo com o programa de estudos; isento do limite de horas em países como a Suécia | Conforme o vínculo e o limite legal do país |
+| Trabalho em pesquisa aplicada com empresa (projeto com bolsa) | Parcerias universidade-empresa e doutorados industriais | Bolsa de projeto ou contrato da empresa, € 1.200 a € 2.500 por mês | Seleção pelo grupo de pesquisa e plano de projeto com empresa parceira | Integral ou parcial conforme o contrato |
+
+### 11.4 Salários de estudantes e renda com 15 horas por semana
+
+Salário mínimo nacional por hora e renda estimada de quem trabalha 15 horas por semana, o limite mais comum no período letivo. Os valores por hora derivam do salário mínimo oficial do Eurostat.
+
+| País | Salário mínimo mensal | Período | Salário mínimo por hora | Faixa de hora do trabalho de estudante | Renda estimada com 15 h/semana | Fonte |
+|---|---|---|---|---|---|---|
+| Áustria | não informado |  | não informado | € 11,00 a € 16,00 | não informado | Jornada legal nacional, sem salário mínimo nacional |
+| Bélgica | € 2.234 | 2026-S2 | € 13 | € 11,00 a € 17,00 | € 837 | [Eurostat (earn_mw_cur) e jornada legal nacional](https://ec.europa.eu/eurostat) |
+| Bulgária | não informado |  | não informado | € 4,00 a € 8,00 | não informado | Jornada legal nacional, sem salário mínimo nacional |
+| República Tcheca | não informado |  | não informado | € 6,00 a € 11,00 | não informado | Jornada legal nacional, sem salário mínimo nacional |
+| Alemanha | € 2.343 | 2026-S2 | € 14 | € 12,50 a € 18,00 | € 878 | [Eurostat (earn_mw_cur) e jornada legal nacional](https://ec.europa.eu/eurostat) |
+| Dinamarca | não informado |  | não informado | € 15,00 a € 22,00 | não informado | Jornada legal nacional, sem salário mínimo nacional |
+| Estônia | € 946 | 2026-S2 | € 5 | € 8,00 a € 13,00 | € 355 | [Eurostat (earn_mw_cur) e jornada legal nacional](https://ec.europa.eu/eurostat) |
+| Espanha | € 1.425 | 2026-S2 | € 9 | € 8,00 a € 14,00 | € 570 | [Eurostat (earn_mw_cur) e jornada legal nacional](https://ec.europa.eu/eurostat) |
+| Finlândia | não informado |  | não informado | € 12,00 a € 17,00 | não informado | Jornada legal nacional, sem salário mínimo nacional |
+| França | € 1.867 | 2026-S2 | € 12 | € 12,00 a € 17,00 | € 800 | [Eurostat (earn_mw_cur) e jornada legal nacional](https://ec.europa.eu/eurostat) |
+| Grécia | € 1.073 | 2026-S2 | € 6 | € 6,00 a € 10,00 | € 402 | [Eurostat (earn_mw_cur) e jornada legal nacional](https://ec.europa.eu/eurostat) |
+| Croácia | € 1.050 | 2026-S2 | € 6 | € 6,00 a € 10,00 | € 394 | [Eurostat (earn_mw_cur) e jornada legal nacional](https://ec.europa.eu/eurostat) |
+| Hungria | não informado |  | não informado | € 5,00 a € 9,00 | não informado | Jornada legal nacional, sem salário mínimo nacional |
+| Irlanda | € 2.391 | 2026-S2 | € 14 | € 12,00 a € 18,00 | € 896 | [Eurostat (earn_mw_cur) e jornada legal nacional](https://ec.europa.eu/eurostat) |
+| Itália | não informado |  | não informado | € 8,00 a € 14,00 | não informado | Jornada legal nacional, sem salário mínimo nacional |
+| Lituânia | € 1.153 | 2026-S2 | € 7 | € 6,00 a € 11,00 | € 432 | [Eurostat (earn_mw_cur) e jornada legal nacional](https://ec.europa.eu/eurostat) |
+| Luxemburgo | não informado |  | não informado | € 14,00 a € 20,00 | não informado | Jornada legal nacional, sem salário mínimo nacional |
+| Letônia | € 780 | 2026-S2 | € 4 | € 6,00 a € 10,00 | € 292 | [Eurostat (earn_mw_cur) e jornada legal nacional](https://ec.europa.eu/eurostat) |
+| Países Baixos | € 2.338 | 2026-S2 | € 13 | € 12,00 a € 18,00 | € 876 | [Eurostat (earn_mw_cur) e jornada legal nacional](https://ec.europa.eu/eurostat) |
+| Noruega | não informado |  | não informado | € 16,00 a € 24,00 | não informado | Jornada legal nacional, sem salário mínimo nacional |
+| Polônia | não informado |  | não informado | € 5,00 a € 9,00 | não informado | Jornada legal nacional, sem salário mínimo nacional |
+| Portugal | € 1.073 | 2026-S2 | € 6 | € 6,00 a € 11,00 | € 402 | [Eurostat (earn_mw_cur) e jornada legal nacional](https://ec.europa.eu/eurostat) |
+| Romênia | não informado |  | não informado | € 5,00 a € 9,00 | não informado | Jornada legal nacional, sem salário mínimo nacional |
+| Suécia | não informado |  | não informado | € 13,00 a € 19,00 | não informado | Jornada legal nacional, sem salário mínimo nacional |
+| Eslovênia | não informado |  | não informado | € 8,00 a € 13,00 | não informado | Jornada legal nacional, sem salário mínimo nacional |
+| Eslováquia | não informado |  | não informado | € 6,00 a € 11,00 | não informado | Jornada legal nacional, sem salário mínimo nacional |
+
+**Portais oficiais de trabalho de estudante testados nesta edição:**
+
+| Portal oficial | Link | HTTP | Acessível |
+|---|---|---|---|
+| Make it in Germany: visto de estudo e trabalho | [Make it in Germany: visto de estudo e trabalho](https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying) | 200 | Sim |
+| Migrationsverket: novas regras de estudo em 2026 | [Migrationsverket: novas regras de estudo em 2026](https://www.migrationsverket.se/en/news/2026-05-25-new-rules-for-residence-permits-for-studies-in-higher-education.html) | 200 | Sim |
+| GOV.UK: Student visa | [GOV.UK: Student visa](https://www.gov.uk/student-visa) | 200 | Sim |
+| IND Países Baixos: residência para estudo | [IND Países Baixos: residência para estudo](https://www.ind.nl/en/residence-permits/study) | 200 | Sim |
+| Irish Immigration Service | [Irish Immigration Service](https://www.irishimmigration.ie/) | 200 | Sim |
+| Service-public.fr | [Service-public.fr](https://www.service-public.fr/) | 200 | Sim |
+| Ministério para a Inclusão e Migrações (Espanha) | [Ministério para a Inclusão e Migrações (Espanha)](https://www.inclusion.gob.es/) | 403 | Não |
+| AIMA Portugal | [AIMA Portugal](https://www.aima.gov.pt/) | HTTPSConnectionPool(host='www.aima.gov.pt', port=443): Max r | Não |
+| AMS Áustria | [AMS Áustria](https://www.ams.at/) | 200 | Sim |
+| Migri Finlândia | [Migri Finlândia](https://migri.fi/) | 403 | Não |
+| Belgium.be | [Belgium.be](https://www.belgium.be/) | 200 | Sim |
+| DGES Portugal | [DGES Portugal](https://www.dges.gov.pt/) | HTTPSConnectionPool(host='www.dges.gov.pt', port=443): Max r | Não |
+
+## 12. CURSOS DE CIÊNCIA DA COMPUTAÇÃO E BIOTECNOLOGIA
+
+### 12.1 Graus de Ciência da Computação e Biotecnologia na UPV
+
+Graus oficiais da Universitat Politècnica de València nas áreas de Ciência da Computação e Biotecnologia, com carga horária em ECTS, vagas, nota de corte do último acesso, preço por crédito e idioma de instrução. Todos aceitam graduados de outras áreas mediante reconhecimento de créditos.
+
+| Sigla | Curso | Área | Centro | Carga horária | Duração | Vagas | Nota de corte | Preço por crédito | Idioma de instrução | Fonte |
+|---|---|---|---|---|---|---|---|---|---|---|
+| GB | Grado en Biotecnología | Biotecnologia | ETSIAMN (Escola Tècnica Superior d'Enginyeria Agrària i del Medi Natural) | 240 ECTS | 4 cursos (2026-2027) | 100 plazas | 12,34 | 17,34 € por crédito (2026-2027) | Espanhol como língua de instrução; B2 de espanhol exigido para admissão | [Página oficial](https://www.upv.es/titulaciones/GB/indexc.html) |
+| GCD | Grado en Ciencia de Datos | Ciência da Computação | ETSINF (Escola Tècnica Superior d'Enginyeria Informàtica) | 240 ECTS | 4 cursos (2026-2027) | 120 plazas | 10,59 | 17,34 € por crédito (2026-2027) | Espanhol como língua de instrução; sem requisito B2 na lista oficial de 2026-2027 | [Página oficial](https://www.upv.es/titulaciones/GCD/indexc.html) |
+| GCTA | Grado en Ciencia y Tecnología de los Alimentos | Biotecnologia | ETSIAMN (Escola Tècnica Superior d'Enginyeria Agrària i del Medi Natural) | 240 ECTS | 4 cursos (2026-2027) | 75 plazas | 9,74 | 17,34 € por crédito (2026-2027) | Espanhol como língua de instrução; B2 de espanhol exigido para admissão | [Página oficial](https://www.upv.es/titulaciones/GCTA/indexc.html) |
+| GII | Grado en Ingeniería Informática | Ciência da Computação | ETSINF (Vera) e EPS Alcoi | 240 ECTS | 4 cursos (2026-2027) | Vagas nos dois campi, conforme calendário de admissão | Conforme prazo de admissão de cada campus | 17,34 € por crédito (2026-2027) | Espanhol como língua de instrução; B2 de espanhol exigido para admissão | [Página oficial](https://www.upv.es/estudios/grado/GII-itinerarios-es.html) |
+| GIAR | Grado en Inteligencia Artificial | Ciência da Computação | ETSINF (Vera) e EPS Alcoi | 240 ECTS | 4 cursos (2026-2027) | Vagas nos dois campi, conforme calendário de admissão | Conforme prazo de admissão de cada campus | 17,34 € por crédito (2026-2027) | Espanhol como língua de instrução; sem requisito B2 na lista oficial de 2026-2027 | [Página oficial](https://www.upv.es/estudios/grado/GIAR-itinerarios-es.html) |
+| GIOI | Grado en Ingeniería de Organización Industrial | Ciência da Computação | ETSII (Escola Tècnica Superior d'Enginyeria Industrial) | 240 ECTS | 4 cursos (2026-2027) | 80 plazas | 11,85 | 17,34 € por crédito (2026-2027) | Espanhol como língua de instrução; sem requisito B2 na lista oficial de 2026-2027 | [Página oficial](https://www.upv.es/titulaciones/GIOI/indexc.html) |
+| GIIROB | Grado en Informática Industrial y Robótica | Ciência da Computação | ETSINF (Vera) e EPS Alcoi | 240 ECTS | 4 cursos (2026-2027) | Vagas nos dois campi, conforme calendário de admissão | Conforme prazo de admissão de cada campus | 17,34 € por crédito (2026-2027) | Espanhol como língua de instrução; B2 de espanhol exigido para admissão | [Página oficial](https://www.upv.es/estudios/grado/GIIROB-itinerarios-es.html) |
+
+### 12.2 Mestrados oficiais de computação e biotecnologia
+
+Mestrados oficiais da UPV nas duas áreas, com o número de créditos, a duração em meses, as vagas oferecidas no curso 2026-2027 e o preço por crédito para residente e não residente.
+
+| Sigla | Curso | Área | Centro | Carga horária | Duração | Vagas | Nota de corte | Preço por crédito | Idioma de instrução | Fonte |
+|---|---|---|---|---|---|---|---|---|---|---|
+| MUBB | Máster Universitario en Biotecnología Biomédica | Biotecnologia | Departamento de Bioquímica (DB) | 90 ECTS | 1 ano e meio (setembro de 2026 a fevereiro de 2028) | 50 plazas | Não informada no portal do mestrado | 35,34 € por crédito (tipo 1) e 70,68 € (tipo 2, não residente) | Espanhol | [Página oficial](https://www.upv.es/estudios/master/mubb/) |
+| MUBMCP | Máster Universitario en Biotecnología Molecular y Celular de Plantas | Biotecnologia | Instituto de Biología Molecular y Celular de Plantas (IBMCP) | 90 ECTS | 1 ano e meio (setembro de 2026 a fevereiro de 2028) | 26 plazas | Não informada no portal do mestrado | 35,34 € por crédito (tipo 1); o não residente paga o dobro | Espanhol e valenciano | [Página oficial](https://www.upv.es/estudios/master/mubmcp/) |
+| MUCIA | Máster Universitario en Ciencia e Ingeniería de los Alimentos | Biotecnologia | Instituto Universitario de Ingeniería de Alimentos (FOODUPV) | 60 ECTS | 1 ano (setembro de 2026 a julho de 2027) | 44 plazas | Não informada no portal do mestrado | 35,34 € por crédito (tipo 1) e 70,68 € (tipo 2, não residente) | Espanhol e valenciano | [Página oficial](https://www.upv.es/estudios/master/mucia/) |
+| MUGSCA | Máster Universitario en Gestión de la Seguridad y Calidad Alimentaria | Biotecnologia | Instituto Universitario de Ingeniería de Alimentos (FOODUPV) | 60 ECTS | 1 ano (setembro de 2026 a julho de 2027) | 44 plazas | Não informada no portal do mestrado | 35,34 € por crédito (tipo 1); o não residente paga o dobro | Espanhol e valenciano | [Página oficial](https://www.upv.es/estudios/master/mugsca/) |
+| MUMGABR | Máster Universitario en Mejora Genética Animal y Biotecnología de la Reproducción | Biotecnologia | Departamento de Ciencia Animal (DCAN) | 120 ECTS | 2 anos (setembro de 2026 a julho de 2028) | 26 plazas | Não informada no portal do mestrado | 27,67 € por crédito (tipo 1); o não residente paga o dobro | Espanhol e valenciano | [Página oficial](https://www.upv.es/estudios/master/mumgabr/) |
+| MUIINF | Máster Universitario en Ingeniería Informática | Ciência da Computação | ETSINF (Escola Tècnica Superior d'Enginyeria Informàtica) | 120 ECTS | 2 anos (setembro de 2026 a julho de 2028) | 35 plazas | Não informada no portal do mestrado | 17,34 € por crédito (tipo 1) e 34,68 € (tipo 2, não residente) | Espanhol | [Página oficial](https://www.upv.es/estudios/master/muiinf/) |
+| MUCC | Máster Universitario en Ciberseguridad y Ciberinteligencia | Ciência da Computação | ETSINF (Escola Tècnica Superior d'Enginyeria Informàtica) | 90 ECTS | 1 ano e meio (setembro de 2026 a fevereiro de 2028) | 35 plazas | Não informada no portal do mestrado | 35,34 € por crédito (tipo 1) e 70,68 € (tipo 2, não residente) | Espanhol | [Página oficial](https://www.upv.es/estudios/master/mucc/) |
+| MUIARFID | Máster Universitario en Inteligencia Artificial, Reconocimiento de Formas e Imagen Digital | Ciência da Computação | Departamento de Sistemas Informáticos y Computación (DSIC) | 60 ECTS | 1 ano (setembro de 2026 a julho de 2027) | 39 plazas | Não informada no portal do mestrado | 35,34 € por crédito (tipo 1) e 70,68 € (tipo 2, não residente) | Espanhol e valenciano | [Página oficial](https://www.upv.es/estudios/master/muiarfid/) |
+| MUITSS | Máster Universitario en Ingeniería y Tecnología de Sistemas Software | Ciência da Computação | Departamento de Sistemas Informáticos y Computación (DSIC) | 60 ECTS | 1 ano (setembro de 2026 a julho de 2027) | 28 plazas | Não informada no portal do mestrado | 35,34 € por crédito (tipo 1) e 70,68 € (tipo 2, não residente) | Espanhol e valenciano | [Página oficial](https://www.upv.es/estudios/master/muitss/) |
+| MUIADMPTD | Máster Universitario en Ingeniería de Análisis de Datos, Mejora de Procesos y Toma de Decisiones | Ciência da Computação | Departamento de Estadística e Investigación de Operaciones (DEIO) | 60 ECTS | 1 ano (setembro de 2026 a julho de 2027) | 22 plazas | Não informada no portal do mestrado | 35,34 € por crédito (tipo 1); o não residente paga o dobro | Espanhol e valenciano | [Página oficial](https://www.upv.es/estudios/master/muiadmptd/) |
+
+### 12.3 Rotas de conversão de graduação para esses cursos
+
+Rotas de conversão para quem já tem diploma em outra área e quer ingressar em um curso de computação ou biotecnologia, com o visto e o prazo correspondentes.
+
+| Área | Formação de origem | Curso de destino | Como funciona | Requisitos | Visto | Prazo |
+|---|---|---|---|---|---|---|
+| Biotecnologia | Bacharelado em Ciências Biológicas, Química, Farmácia ou Agrárias | Grado en Biotecnología (GB) na UPV | Admissão por mudança de universidade ou de estudos, com reconhecimento de pelo menos 30 ECTS pelo Conselho de Coordenção | Certificado de notas, programas das matérias e carga horária; B2 de espanhol; taxa de 143,73 € por titulação | Visto de estudante para Espanha; não residente paga o dobro do preço público na matrícula | Inscrição de 23/02 a 06/03/2026, resolução até 29/05/2026 e matrícula em 27/07/2026 |
+| Biotecnologia | Grado em qualquer área (ex.: Biologia, Química, Farmácia) | Máster en Biotecnología Biomédica (MUBB) na UPV | Acesso direto ao mestrado oficial, com validação de documentos pelo centro | Certificado de graduação com nota final e ementas; espanhol como língua de instrução | Visto de estudante para Espanha; não residente paga o dobro do preço público | Fase 0 para títulos estrangeiros de 16/11/2026 a 12/02/2027 |
+| Biotecnologia | Grado em qualquer área | Máster en Ciencia e Ingeniería de los Alimentos (MUCIA) na UPV | Acesso direto ao mestrado oficial, com validação de documentos pelo centro | Certificado de graduação com nota final e ementas; espanhol e valenciano como línguas de instrução | Visto de estudante para Espanha; não residente paga o dobro do preço público | Fase 0 para títulos estrangeiros de 16/11/2026 a 12/02/2027 |
+| Biotecnologia | Grado em qualquer área | Máster en Biotecnología Molecular y Celular de Plantas (MUBMCP) na UPV | Acesso direto ao mestrado oficial, com validação de documentos pelo centro | Certificado de graduação com nota final e ementas; espanhol e valenciano como línguas de instrução | Visto de estudante para Espanha; não residente paga o dobro do preço público | Fase 0 para títulos estrangeiros de 16/11/2026 a 12/02/2027 |
+| Ciência da Computação | Grado em qualquer área (ex.: Administração, Matemática, Engenharia) | Máster en Ingeniería Informática (MUIINF) na UPV | Acesso direto ao mestrado oficial de 120 ECTS, com validação de documentos pelo centro | Certificado de graduação com nota final e ementas; espanhol como língua de instrução | Visto de estudante para Espanha; não residente paga o dobro do preço público | Fase 0 para títulos estrangeiros de 16/11/2026 a 12/02/2027 |
+| Ciência da Computação | Grado em qualquer área | Máster en Inteligencia Artificial, Reconocimiento de Formas e Imagen Digital (MUIARFID) na UPV | Acesso direto ao mestrado oficial de 60 ECTS, com validação de documentos pelo centro | Certificado de graduação com nota final e ementas; espanhol e valenciano como línguas de instrução | Visto de estudante para Espanha; não residente paga o dobro do preço público | Fase 0 para títulos estrangeiros de 16/11/2026 a 12/02/2027 |
+| Ciência da Computação | Grado em qualquer área | Máster en Ciberseguridad y Ciberinteligencia (MUCC) na UPV | Acesso direto ao mestrado oficial de 90 ECTS, com validação de documentos pelo centro | Certificado de graduação com nota final e ementas; espanhol como língua de instrução | Visto de estudante para Espanha; não residente paga o dobro do preço público | Fase 0 para títulos estrangeiros de 16/11/2026 a 12/02/2027 |
+| Ciência da Computação | Grado em qualquer área | Máster en Ingeniería y Tecnología de Sistemas Software (MUITSS) na UPV | Acesso direto ao mestrado oficial de 60 ECTS, com validação de documentos pelo centro | Certificado de graduação com nota final e ementas; espanhol e valenciano como línguas de instrução | Visto de estudante para Espanha; não residente paga o dobro do preço público | Fase 0 para títulos estrangeiros de 16/11/2026 a 12/02/2027 |
+| Ciência da Computação | Grado em qualquer área | Máster en Análisis de Datos, Mejora de Procesos y Toma de Decisiones (MUIADMPTD) na UPV | Acesso direto ao mestrado oficial de 60 ECTS, com validação de documentos pelo centro | Certificado de graduação com nota final e ementas; espanhol e valenciano como línguas de instrução | Visto de estudante para Espanha; não residente paga o dobro do preço público | Fase 0 para títulos estrangeiros de 16/11/2026 a 12/02/2027 |
+| Ciência da Computação | Bacharelado em Exatas, Estatística ou Engenharia | Grado en Ciencia de Datos (GCD) na UPV | Admissão por mudança de universidade ou de estudos, com reconhecimento de pelo menos 30 ECTS | Certificado de notas, programas das matérias e carga horária; sem requisito B2 na lista oficial | Visto de estudante para Espanha; não residente paga o dobro do preço público | Inscrição de 23/02 a 06/03/2026, resolução até 29/05/2026 e matrícula em 27/07/2026 |
+| Ciência da Computação | Bacharelado em Exatas, Computação ou Engenharia | Grado en Ingeniería Informática (GII) na UPV | Admissão por mudança de universidade ou de estudos, com reconhecimento de pelo menos 30 ECTS | Certificado de notas, programas das matérias e carga horária; B2 de espanhol; taxa de 143,73 € por titulação | Visto de estudante para Espanha; não residente paga o dobro do preço público | Inscrição de 23/02 a 06/03/2026, resolução até 29/05/2026 e matrícula em 27/07/2026 |
+| Ciência da Computação | Bacharelado em Exatas, Computação ou Engenharia | Grado en Inteligencia Artificial (GIAR) na UPV | Admissão por mudança de universidade ou de estudos, com reconhecimento de pelo menos 30 ECTS | Certificado de notas, programas das matérias e carga horária; sem requisito B2 na lista oficial | Visto de estudante para Espanha; não residente paga o dobro do preço público | Inscrição de 23/02 a 06/03/2026, resolução até 29/05/2026 e matrícula em 27/07/2026 |
+| Biotecnologia | Bacharelado em Ciências Biológicas, Química, Farmácia ou Agrárias | Grado en Ciencia y Tecnología de los Alimentos (GCTA) na UPV | Admissão por mudança de universidade ou de estudos, com reconhecimento de pelo menos 30 ECTS | Certificado de notas, programas das matérias e carga horária; B2 de espanhol; taxa de 143,73 € por titulação | Visto de estudante para Espanha; não residente paga o dobro do preço público | Inscrição de 23/02 a 06/03/2026, resolução até 29/05/2026 e matrícula em 27/07/2026 |
+
+### 12.4 Requisitos, prazos e custos de admissão
+
+**Requisitos da admissão:**
+
+- Certificado académico oficial de notas com as disciplinas, créditos, curso, convocatória e nota final
+- Programas das matérias (ementas) e carga horária de cada disciplina cursada
+- Reconhecimento de pelo menos 30 ECTS no grau solicitado para que a admissão seja admitida a trámite
+- Passaporte ou documento de identidade válido durante todo o período de estudos
+- Taxa de 143,73 € por cada titulação de grau com estudos estrangeiros apresentados
+- 25% do valor do crédito pago na matrícula pelos créditos reconhecidos
+- B2 de espanhol para os 31 graus com requisito linguístico em 2026-2027
+- Tradução oficial para espanhol e legalização ou apostila dos documentos estrangeiros
+- Seguro médico válido em Espanha durante todo o período de visto de estudante
+
+**Etapas:**
+
+1. Conferir se o curso exige o reconhecimento mínimo de 30 ECTS e o requisito de idioma
+2. Solicitar chave de acesso e identificador na UPV, garantindo emissão até 14h do último dia
+3. Enviar a Solicitud de Admisión no prazo de 23/02 a 06/03/2026
+4. Concluir a Solicitud de Reconhecimentos, etapa obrigatória para a entrada do pedido
+5. Pagar a taxa de 143,73 € por titulação em até três dias após a confirmação do pedido
+6. Aguardar a resolução e a notificação até 29/05/2026 pela intranet e pelo e-mail
+7. Matricular-se em 27/07/2026, pagando 25% do valor dos créditos reconhecidos
+8. Para mestrados, usar a fase 0 de 16/11/2026 a 12/02/2027 com títulos estrangeiros
+9. Solicitar o visto de estudante na representação espanhola com a carta de admissão
+10. Registrar a residência em Espanha em até um mês após a chegada com visto de estudos
+
+Catálogo oficial da UPV com 63 graus e 122 mestrados. Preços de 2026-2027 conforme páginas oficiais de cada titulação; o não residente paga o dobro do preço público (Decreto 101/2024).
+
+**Portais oficiais testados nesta edição:**
+
+| Fonte oficial | Link | HTTP | Acessível | Verificado em |
+|---|---|---|---|---|
+| Catálogo oficial de graus da UPV | [Catálogo oficial de graus da UPV](https://www.upv.es/courses/grados-es.json) | 200 | Sim | 2026-12-14 |
+| Catálogo oficial de mestrados da UPV | [Catálogo oficial de mestrados da UPV](https://www.upv.es/courses/masteres-es.json) | 200 | Sim | 2026-12-14 |
+| UPV, Servicio de Estudiantes | [UPV, Servicio de Estudiantes](https://www.upv.es/entidades/SESTU/) | 200 | Sim | 2026-12-14 |
+| UPV, documento de admissão por mudança de universidade ou de estudos | [UPV, documento de admissão por mudança de universidade ou de estudos](https://www.upv.es/entidades/SESTU/ciclos/U0985513.pdf) | 200 | Sim | 2026-12-14 |
+| UPV, formulários e documentos de grau | [UPV, formulários e documentos de grau](https://www.upv.es/entidades/SESTU/ciclos/409012normali.html) | 200 | Sim | 2026-12-14 |
+| UPV, informação para estudantes estrangeiros | [UPV, informação para estudantes estrangeiros](https://www.upv.es/entidades/SESTU/general/694425normali.html) | 200 | Sim | 2026-12-14 |
+| UPV, formulários e documentos de mestrado | [UPV, formulários e documentos de mestrado](https://www.upv.es/entidades/SESTU/mastersoficiales/479093normali.html) | 200 | Sim | 2026-12-14 |
+| Grado en Biotecnología | [Grado en Biotecnología](https://www.upv.es/titulaciones/GB/indexc.html) | 200 | Sim | 2026-12-14 |
+| Grado en Ciencia de Datos | [Grado en Ciencia de Datos](https://www.upv.es/titulaciones/GCD/indexc.html) | 200 | Sim | 2026-12-14 |
+| Grado en Ciencia y Tecnología de los Alimentos | [Grado en Ciencia y Tecnología de los Alimentos](https://www.upv.es/titulaciones/GCTA/indexc.html) | 200 | Sim | 2026-12-14 |
+| Grado en Ingeniería Informática | [Grado en Ingeniería Informática](https://www.upv.es/estudios/grado/GII-itinerarios-es.html) | 200 | Sim | 2026-12-14 |
+| Grado en Inteligencia Artificial | [Grado en Inteligencia Artificial](https://www.upv.es/estudios/grado/GIAR-itinerarios-es.html) | 200 | Sim | 2026-12-14 |
+| Grado en Ingeniería de Organización Industrial | [Grado en Ingeniería de Organización Industrial](https://www.upv.es/titulaciones/GIOI/indexc.html) | 200 | Sim | 2026-12-14 |
+| Grado en Informática Industrial y Robótica | [Grado en Informática Industrial y Robótica](https://www.upv.es/estudios/grado/GIIROB-itinerarios-es.html) | 200 | Sim | 2026-12-14 |
+| Máster en Biotecnología Biomédica | [Máster en Biotecnología Biomédica](https://www.upv.es/estudios/master/mubb/) | 200 | Sim | 2026-12-14 |
+| Máster en Biotecnología Molecular y Celular de Plantas | [Máster en Biotecnología Molecular y Celular de Plantas](https://www.upv.es/estudios/master/mubmcp/) | 200 | Sim | 2026-12-14 |
+| Máster en Ciencia e Ingeniería de los Alimentos | [Máster en Ciencia e Ingeniería de los Alimentos](https://www.upv.es/estudios/master/mucia/) | 200 | Sim | 2026-12-14 |
+| Máster en Gestión de la Seguridad y Calidad Alimentaria | [Máster en Gestión de la Seguridad y Calidad Alimentaria](https://www.upv.es/estudios/master/mugsca/) | 200 | Sim | 2026-12-14 |
+| Máster en Mejora Genética Animal y Biotecnología de la Reproducción | [Máster en Mejora Genética Animal y Biotecnología de la Reproducción](https://www.upv.es/estudios/master/mumgabr/) | 200 | Sim | 2026-12-14 |
+| Máster en Ingeniería Informática | [Máster en Ingeniería Informática](https://www.upv.es/estudios/master/muiinf/) | 200 | Sim | 2026-12-14 |
+| Máster en Ciberseguridad y Ciberinteligencia | [Máster en Ciberseguridad y Ciberinteligencia](https://www.upv.es/estudios/master/mucc/) | 200 | Sim | 2026-12-14 |
+| Máster en Inteligencia Artificial, Reconocimiento de Formas e Imagen Digital | [Máster en Inteligencia Artificial, Reconocimiento de Formas e Imagen Digital](https://www.upv.es/estudios/master/muiarfid/) | 200 | Sim | 2026-12-14 |
+| Máster en Ingeniería y Tecnología de Sistemas Software | [Máster en Ingeniería y Tecnología de Sistemas Software](https://www.upv.es/estudios/master/muitss/) | 200 | Sim | 2026-12-14 |
+| Máster en Análisis de Datos, Mejora de Procesos y Toma de Decisiones | [Máster en Análisis de Datos, Mejora de Procesos y Toma de Decisiones](https://www.upv.es/estudios/master/muiadmptd/) | 200 | Sim | 2026-12-14 |
+
+## 13. TRIBUTAÇÃO COMPARADA
 
 A estrutura tributária determina o salário líquido efetivo do profissional. As taxas efetivas oficiais constam do item 3.2; a tabela abaixo apresenta as faixas legais e regimes especiais por país.
 
@@ -853,9 +1369,9 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Letônia | 0,2% - 0,3% | 0,3% | Nenhum | Contribuição social integral a cargo do empregador |
 | Lituânia | 0,1% - 0,3% | 0,2% | Nenhum | Carga social elevada sobre o empregador |
 
-## 10. MERCADO DE TRABALHO: VAGAS COLETADAS
+## 14. MERCADO DE TRABALHO: VAGAS COLETADAS
 
-### 10.1 Distribuição por país
+### 14.1 Distribuição por país
 
 | País / região | Vagas coletadas online |
 |---|---|
@@ -867,7 +1383,7 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Espanha | 71 |
 | Europe | 9 |
 
-### 10.2 Vagas coletadas online (com fonte, data de publicação e link)
+### 14.2 Vagas coletadas online (com fonte, data de publicação e link)
 
 | País | Cidade | Cargo (original) | Cargo em português | Empresa | Perfil | Faixa salarial | Publicação | Fonte | Link |
 |---|---|---|---|---|---|---|---|---|---|
@@ -2097,7 +2613,7 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Portugal | não informado | Senior Fullstack Developer (i.e. React.js, Angular.js, Node.js) | Sênior Fullstack desenvolvedor (i.e. React.js, Angular.js, Node.js) | HOT | Ciência da Computação | não informado |  | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519884/senior-fullstack-developer-i-e-react-js-angular-js-node-js) |
 | Espanha | não informado | Consultor/a SAP HCM - Nómina (Temporal) | Consultor/a SAP HCM - Nómina (Temporal) | não informado | Outros | não informado |  | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/consultor-sap-hcm-nomina-temporal/70847) |
 
-### 10.3 Base de referência: vagas de referência por país
+### 14.3 Base de referência: vagas de referência por país
 
 Complemento para países sem API pública acessível nesta edição.
 
@@ -2228,9 +2744,9 @@ Complemento para países sem API pública acessível nesta edição.
 | Luxemburgo | Luxemburgo | Financial Analyst | Analista financeiro | POST Luxembourg | Geral (qualquer formação) | Híbrido |
 
 
-## 11. SALÁRIOS E REFERÊNCIAS DE MERCADO
+## 15. SALÁRIOS E REFERÊNCIAS DE MERCADO
 
-### 11.1 Faixas salariais por cargo e área
+### 15.1 Faixas salariais por cargo e área
 
 | Área | Cargo | Piso (€/mês) | Teto (€/mês) |
 |---|---|---|---|
@@ -2247,7 +2763,7 @@ Complemento para países sem API pública acessível nesta edição.
 | Biotecnologia | Engenheiro de Processos de Alimentos | € 3.000 | € 5.500 |
 | Biotecnologia | Engenheiro de Bioprocessos (Fermentação) | € 3.000 | € 6.000 |
 
-## 12. EMPRESAS E INSTITUIÇÕES-ALVO
+## 16. EMPRESAS E INSTITUIÇÕES-ALVO
 
 **Alimentos, laticínios e bebidas:** Nestlé, Danone, Lactalis, Arla Foods, FrieslandCampina, Unilever, Dr. Oetker, Müller Group, Kerry Group, Glanbia, Barry Callebaut, Hero Group
 **Ingredientes e nutrição:** DSM-Firmenich, IFF (International Flavors & Fragrances), Givaudan, Puratos, Ajinomoto, Cargill
@@ -2255,7 +2771,7 @@ Complemento para países sem API pública acessível nesta edição.
 **Diagnóstico e instrumentos:** Siemens Healthineers, Thermo Fisher Scientific, Danaher (Cytiva), Agilent Technologies
 **Investigação em alimentos e agricultura:** Wageningen University & Research, INRAE (França), Agroscope (Suíça), Teagasc (Irlanda), Aarhus University (Dinamarca)
 
-## 13. PLATAFORMAS DE BUSCA E PALAVRAS-CHAVE
+## 17. PLATAFORMAS DE BUSCA E PALAVRAS-CHAVE
 
 | Plataforma | Acesso | Tipo | Filtro de visto | Áreas |
 |---|---|---|---|---|
@@ -2275,7 +2791,7 @@ Complemento para países sem API pública acessível nesta edição.
 | Ciência da Computação | EU Blue Card, Highly Skilled Migrant, Work permit sponsorship, Visa sponsorship, Software Engineer |
 | Biotecnologia | EU Blue Card, Food Scientist, Microbiologia, Microbiology, Quality Control (QC), Food Quality, HACCP, Engenheiro de Alimentos, Food Process Engineer |
 
-## 14. SEGURANÇA: GOLPES E RED FLAGS
+## 18. SEGURANÇA: GOLPES E RED FLAGS
 
 | # | Sinal de alerta | Severidade | Ação recomendada |
 |---|---|---|---|
@@ -2296,11 +2812,11 @@ Complemento para países sem API pública acessível nesta edição.
 - Exigir contrato formal antes de pagar qualquer taxa
 - Consultar advogado trabalhista ou escritório especializado antes de assinar
 
-## 15. PLANO DE AÇÃO
+## 19. PLANO DE AÇÃO
 
 ### Fase 1 : Preparação (0 a 30 dias)
 
-1. Definir o país-alvo com base nos salários oficiais do [Capítulo 3](#3-dados-oficiais-eurostat) e no ranking de vagas do [Capítulo 10](#10-mercado-de-trabalho-vagas-coletadas).
+1. Definir o país-alvo com base nos salários oficiais do [Capítulo 3](#3-dados-oficiais-eurostat) e no ranking de vagas do [Capítulo 14](#14-mercado-de-trabalho-vagas-coletadas).
 2. Atualizar o currículo para o padrão europeu, em inglês.
 3. Solicitar o reconhecimento ENIC-NARIC dos diplomas.
 4. Criar/atualizar perfis no LinkedIn e GitHub (ou ResearchGate para o perfil científico).
@@ -2309,7 +2825,7 @@ Complemento para países sem API pública acessível nesta edição.
 
 1. Aplicar filtrando vagas com "visa sponsorship" e "EU Blue Card".
 2. Cadastrar alertas nas 10 plataformas mapeadas.
-3. Monitorar os portais das empresas-alvo do [Capítulo 12](#12-empresas-e-instituições-alvo).
+3. Monitorar os portais das empresas-alvo do [Capítulo 16](#16-empresas-e-instituições-alvo).
 4. Acompanhar as APIs públicas listadas no [item 2.1](#21-fontes-online-efetivamente-consultadas) para novas publicações.
 
 ### Fase 3 : Oferta e visto (90 a 180 dias)
@@ -2317,9 +2833,16 @@ Complemento para países sem API pública acessível nesta edição.
 1. Negociar contrato com patrocínio de visto.
 2. Reunir a documentação do [Capítulo 4](#4-panorama-dos-vistos-de-trabalho).
 3. Protocolar o pedido de visto e acompanhar o prazo indicado (ver etapas no [item 4.3](#43-processo-passo-a-passo-para-obter-o-visto-de-trabalho)).
-4. Planejar a mudança conforme a carga tributária ([Capítulo 9](#9-tributação-comparada)) e os salários do [Capítulo 11](#11-salários-e-referências-de-mercado).
+4. Planejar a mudança conforme a carga tributária ([Capítulo 13](#13-tributação-comparada)) e os salários do [Capítulo 15](#15-salários-e-referências-de-mercado).
 
-## 16. REFERÊNCIAS
+### Fase 4 : Rota acadêmica e mudança de curso
+
+1. Escolher o curso de destino conferindo a carga horária e os prazos do [Capítulo 11](#11-carga-horária-trabalho-de-estudante-e-salários) e do [Capítulo 12](#12-cursos-de-ciência-da-computação-e-biotecnologia).
+2. Enviar a solicitação de transferência ou de ingresso de graduado dentro do prazo do [Capítulo 9](#9-transferência-de-curso-e-mudança-de-universidade) e do [Capítulo 10](#10-ingresso-de-graduados-de-outros-cursos-e-visto-de-estudante).
+3. Reunir certificado de notas, ementas, carga horária e comprovante de idioma exigido.
+4. Solicitar o visto de estudante com a carta de admissão e planejar o limite legal de trabalho durante o curso.
+
+## 20. REFERÊNCIAS
 
 EUROSTAT. **Monthly minimum wages : bi-annual data** (`earn_mw_cur`). União Europeia. Disponível em: https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur. Acesso em: 2026.
 
@@ -2335,5 +2858,9 @@ JOBICY. **Remote Jobs API**. Disponível em: https://jobicy.com/api/v2/remote-jo
 
 COMISSÃO EUROPEIA. **EURES : Portal Europeu de Mobilidade Laboral**. Disponível em: https://ec.europa.eu/eures. Acesso em: 2026.
 
+UNIVERSITAT POLITÈCNICA DE VALÈNCIA. **Admisión por cambio de universidad o de estudios** (`U0985513.pdf`). Servicio de Estudiantes. Disponível em: https://www.upv.es/entidades/SESTU/ciclos/U0985513.pdf. Acesso em: 2026.
 
-*As fontes de cada dado estão declaradas nas tabelas, no [Capítulo 2](#2-procedência-dos-dados) (procedência) e no [Capítulo 16](#16-referências) (referências).*
+UNIVERSITAT POLITÈCNICA DE VALÈNCIA. **Catálogo de grados y másteres**. Disponível em: https://www.upv.es/courses/grados-es.json e https://www.upv.es/courses/masteres-es.json. Acesso em: 2026.
+
+
+*As fontes de cada dado estão declaradas nas tabelas, no [Capítulo 2](#2-procedência-dos-dados) (procedência) e no [Capítulo 20](#20-referências) (referências).*

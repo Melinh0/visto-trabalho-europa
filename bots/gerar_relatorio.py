@@ -17,14 +17,18 @@ TITULOS_CAPITULOS = {
     6: "6. PERFIL PROFISSIONAL: BIOTECNOLOGIA",
     7: "7. ANÁLISE DAS FORMAÇÕES (INDEPENDENTE POR GRADUAÇÃO)",
     8: "8. ROTA ACADÊMICA: UNIVERSIDADES, BOLSAS E TRABALHO PARALELO",
-    9: "9. TRIBUTAÇÃO COMPARADA",
-    10: "10. MERCADO DE TRABALHO: VAGAS COLETADAS",
-    11: "11. SALÁRIOS E REFERÊNCIAS DE MERCADO",
-    12: "12. EMPRESAS E INSTITUIÇÕES-ALVO",
-    13: "13. PLATAFORMAS DE BUSCA E PALAVRAS-CHAVE",
-    14: "14. SEGURANÇA: GOLPES E RED FLAGS",
-    15: "15. PLANO DE AÇÃO",
-    16: "16. REFERÊNCIAS",
+    9: "9. TRANSFERÊNCIA DE CURSO E MUDANÇA DE UNIVERSIDADE",
+    10: "10. INGRESSO DE GRADUADOS DE OUTROS CURSOS E VISTO DE ESTUDANTE",
+    11: "11. CARGA HORÁRIA, TRABALHO DE ESTUDANTE E SALÁRIOS",
+    12: "12. CURSOS DE CIÊNCIA DA COMPUTAÇÃO E BIOTECNOLOGIA",
+    13: "13. TRIBUTAÇÃO COMPARADA",
+    14: "14. MERCADO DE TRABALHO: VAGAS COLETADAS",
+    15: "15. SALÁRIOS E REFERÊNCIAS DE MERCADO",
+    16: "16. EMPRESAS E INSTITUIÇÕES-ALVO",
+    17: "17. PLATAFORMAS DE BUSCA E PALAVRAS-CHAVE",
+    18: "18. SEGURANÇA: GOLPES E RED FLAGS",
+    19: "19. PLANO DE AÇÃO",
+    20: "20. REFERÊNCIAS",
 }
 
 TITULOS_SUBSECOES = {
@@ -39,9 +43,23 @@ TITULOS_SUBSECOES = {
     "8.7": "8.7 Como concorrer às bolsas e requisitos",
     "8.8": "8.8 Rota pela escola de idiomas: visto de estudante e conversão para visto de trabalho",
     "8.9": "8.9 Catálogo de bolsas financiadas por país",
-    "10.1": "10.1 Distribuição por país",
-    "10.2": "10.2 Vagas coletadas online (com fonte, data de publicação e link)",
-    "10.3": "10.3 Base de referência: vagas de referência por país",
+    "9.1": "9.1 Processo oficial de transferência de curso na UPV",
+    "9.2": "9.2 Transferência de curso em outros países",
+    "9.3": "9.3 Etapas e checklist de documentos",
+    "10.1": "10.1 Rotas de ingresso de graduados de outros cursos",
+    "10.2": "10.2 Universidades que aceitam graduados de outras áreas",
+    "10.3": "10.3 Visto de estudante após a mudança de curso",
+    "11.1": "11.1 Sistemas de créditos e carga horária",
+    "11.2": "11.2 Limite de trabalho por país",
+    "11.3": "11.3 Vagas para estudantes e tipos de trabalho",
+    "11.4": "11.4 Salários de estudantes e renda com 15 horas por semana",
+    "12.1": "12.1 Graus de Ciência da Computação e Biotecnologia na UPV",
+    "12.2": "12.2 Mestrados oficiais de computação e biotecnologia",
+    "12.3": "12.3 Rotas de conversão de graduação para esses cursos",
+    "12.4": "12.4 Requisitos, prazos e custos de admissão",
+    "14.1": "14.1 Distribuição por país",
+    "14.2": "14.2 Vagas coletadas online (com fonte, data de publicação e link)",
+    "14.3": "14.3 Base de referência: vagas de referência por país",
 }
 
 
@@ -60,7 +78,9 @@ def _bloco_sumario(titulos: list) -> str:
 
 
 def _exportar_pdf(caminho_docx: str, caminho_pdf: str) -> bool:
+    import shutil
     import subprocess
+    import tempfile
 
     script = (
         "$word = New-Object -ComObject Word.Application; "
@@ -76,9 +96,39 @@ def _exportar_pdf(caminho_docx: str, caminho_pdf: str) -> bool:
             capture_output=True,
             timeout=900,
         )
+        return os.path.exists(caminho_pdf)
+    except Exception:
+        pass
+    if not shutil.which("soffice"):
+        return False
+    saida_dir = tempfile.mkdtemp(prefix="relatorio_pdf_")
+    try:
+        subprocess.run(
+            [
+                "soffice",
+                "--headless",
+                "--norestore",
+                "-env:UserInstallation=file://" + os.path.join(saida_dir, "perfil"),
+                "--convert-to",
+                "pdf",
+                "--outdir",
+                saida_dir,
+                caminho_docx,
+            ],
+            check=True,
+            capture_output=True,
+            timeout=900,
+        )
+        base = os.path.splitext(os.path.basename(caminho_docx))[0] + ".pdf"
+        gerado = os.path.join(saida_dir, base)
+        if not os.path.exists(gerado):
+            return False
+        shutil.move(gerado, caminho_pdf)
+        return os.path.exists(caminho_pdf)
     except Exception:
         return False
-    return os.path.exists(caminho_pdf)
+    finally:
+        shutil.rmtree(saida_dir, ignore_errors=True)
 
 
 def _medir_paginas(caminho_pdf: str) -> dict:
@@ -96,7 +146,9 @@ def _medir_paginas(caminho_pdf: str) -> dict:
 
 
 def gerar_com_paginacao(max_tentativas: int = 4) -> dict:
-    caminho_pdf = os.path.join(os.environ.get("TEMP", "."), "relatorio_sumar.pdf")
+    import tempfile
+
+    caminho_pdf = os.path.join(tempfile.gettempdir(), "relatorio_sumar.pdf")
     medidas_anteriores = None
     resultado = {}
     for _ in range(max_tentativas):
@@ -604,11 +656,16 @@ def _secao_procedencia(dados: dict) -> str:
     )
 
 
-def _secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plataformas, perfis, bolsas_pos) -> str:
+def _secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plataformas, perfis, bolsas_pos, upv, transferencia, ingresso, carga, cursos) -> str:
     paises_vagas = sorted({v.get("pais") for v in vagas_reais if v.get("pais")})
     programas = bolsas_pos.get("programas", []) if isinstance(bolsas_pos, dict) else bolsas_pos
     paises_bolsas = sorted({p.get("pais") for p in programas if p.get("pais")})
     bolsas_catalogo_indic = bolsas_pos.get("programas_bolsa", []) if isinstance(bolsas_pos, dict) else []
+    paises_transferencia = transferencia.get("paises", []) if isinstance(transferencia, dict) else []
+    universidades_ingresso = ingresso.get("universidades", []) if isinstance(ingresso, dict) else []
+    paises_ingresso = sorted({u.get("pais") for u in universidades_ingresso if u.get("pais")})
+    limite_trabalho = carga.get("trabalho_estudante", []) if isinstance(carga, dict) else []
+    cursos_upv = cursos.get("cursos", []) if isinstance(cursos, dict) else []
     linhas = [
         ["Vagas reais coletadas online", f"{len(vagas_reais)}", "APIs públicas e portais nacionais de emprego"],
         ["Países/regiões com vagas online", f"{len(paises_vagas)} ({', '.join(nome_pais(p) if p in NOMES_PAISES else 'Remoto (global)' for p in paises_vagas)})", "APIs públicas de emprego"],
@@ -620,6 +677,11 @@ def _secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plat
         ["Perfis analisados", f"{len(perfis)}", "análise de perfis profissionais"],
         ["Programas de pós-graduação com bolsa", f"{len(programas)} programas em {len(paises_bolsas)} países", "portais oficiais de bolsas e universidades"],
         ["Bolsas financiadas mapeadas", f"{len(bolsas_catalogo_indic)} programas de bolsa", "órgãos financiadores oficiais"],
+        ["Documento oficial de transferência da UPV", f"1 documento de {upv.get('curso_academico', '2026-2027')} com {upv.get('min_creditos_ects', 30)} ECTS mínimos", "Servicio de Estudiantes da UPV"],
+        ["Transferência de curso por país", f"{len(paises_transferencia)} procedimentos nacionais", "portais oficiais de universidades e imigração"],
+        ["Universidades que aceitam graduados de outras áreas", f"{len(universidades_ingresso)} programas em {len(paises_ingresso)} países", "portais de admissão das próprias universidades"],
+        ["Países com regra de trabalho de estudante", f"{len(limite_trabalho)}", "órgãos de imigração e universidades"],
+        ["Cursos de computação e biotecnologia mapeados", f"{len(cursos_upv)} titulações na UPV", "catálogo oficial de estudos da UPV"],
     ]
     return _tabela(["Indicador", "Valor coletado", "Origem"], linhas)
 
@@ -1097,6 +1159,419 @@ O catálogo abaixo reúne bolsas financiadas (mestrado, doutorado e mobilidade) 
 {bloco_catalogo}"""
 
 
+def _secao_transferencia(upv: dict, transferencia: dict, num_capitulo: int = 9) -> str:
+    n = num_capitulo
+    t1 = TITULOS_SUBSECOES[f"{n}.1"]
+    t2 = TITULOS_SUBSECOES[f"{n}.2"]
+    t3 = TITULOS_SUBSECOES[f"{n}.3"]
+    campos = upv.get("campos_extraidos", {}) if isinstance(upv, dict) else {}
+    paises = transferencia.get("paises", []) if isinstance(transferencia, dict) else []
+    etapas = transferencia.get("etapas_processo", []) if isinstance(transferencia, dict) else []
+    checklist = transferencia.get("checklist_documentos", []) if isinstance(transferencia, dict) else []
+    fontes_upv = upv.get("fontes_complementares", []) if isinstance(upv, dict) else []
+    fontes_paises = transferencia.get("fontes_testadas", []) if isinstance(transferencia, dict) else []
+
+    linhas_upv = [
+        ["Documento oficial", upv.get("documento", "")],
+        ["Unidade responsável", upv.get("unidade", "")],
+        ["Curso acadêmico", upv.get("curso_academico", "")],
+        ["Prazo de solicitação", upv.get("prazo_solicitacao", "")],
+        ["Prazo de resolução", upv.get("prazo_resolucao", "")],
+        ["Matrícula", upv.get("data_matricula", "")],
+        ["Taxa de reconhecimento de estudos estrangeiros", f"{upv.get('taxa_reconhecimento_eur', '')} € por titulação"],
+        ["Créditos mínimos a reconhecer", f"{upv.get('min_creditos_ects', '')} ECTS"],
+        ["Pagamento dos créditos reconhecidos", f"{upv.get('pagamento_creditos_reconhecidos_pct', '')}% do valor do crédito"],
+        ["Requisito linguístico", upv.get("requisito_linguistico", "")],
+        ["Condição de não residente", upv.get("estudante_nao_residente", "")],
+        ["Requisito mínimo", upv.get("requisito_minimo", "")],
+        ["Contato", campos.get("contato", upv.get("contato", ""))],
+        ["Fonte oficial", _link_fonte(upv.get("fonte", ""), upv.get("url", ""))],
+    ]
+    bloco_upv = _tabela(["Campo", "Valor oficial (2026-2027)"], linhas_upv)
+
+    etapas_upv = upv.get("etapas_solicitacao", []) if isinstance(upv, dict) else []
+    bloco_etapas_upv = "\n".join(f"{i}. {e}" for i, e in enumerate(etapas_upv, 1)) if etapas_upv else "_Etapas indisponíveis._"
+
+    docs_ext = upv.get("documentos_estrangeiros", []) if isinstance(upv, dict) else []
+    docs_esp = upv.get("documentos_espanha", []) if isinstance(upv, dict) else []
+    trad = upv.get("traducao_e_legalizacao", []) if isinstance(upv, dict) else []
+    normativa = upv.get("normativa", []) if isinstance(upv, dict) else []
+    bloco_docs = "\n".join(
+        [f"- {d}" for d in docs_ext]
+        + ["", "**Documentos complementares para estudos realizados em Espanha:**"]
+        + [f"- {d}" for d in docs_esp]
+        + ["", "**Tradução e legalização:**"]
+        + [f"- {d}" for d in trad]
+    ) if docs_ext else "_Documentos indisponíveis._"
+
+    bloco_normativa = "\n".join(f"- {x}" for x in normativa) if normativa else ""
+
+    linhas_fonte_upv = [
+        [_link_fonte(f.get("nome", ""), f.get("url", "")), str(f.get("status_http", "")), "Sim" if f.get("acessivel") else "Não", f.get("observacao", "")]
+        for f in fontes_upv
+    ]
+    bloco_fontes_upv = _tabela(["Fonte oficial consultada", "HTTP", "Acessível", "Observação"], linhas_fonte_upv) if linhas_fonte_upv else ""
+
+    linhas_paises = [
+        [
+            nome_pais(p.get("pais", "")) if p.get("pais") in NOMES_PAISES else p.get("pais", ""),
+            p.get("procedimento", ""),
+            p.get("nome_local", ""),
+            p.get("quem_pode", ""),
+            p.get("requisito_minimo", ""),
+            p.get("prazo", ""),
+            p.get("taxa", ""),
+            p.get("efeito_creditos", ""),
+            p.get("visto", ""),
+            _link_fonte(p.get("fonte", ""), p.get("url", "")),
+        ]
+        for p in paises
+    ]
+    bloco_paises = _tabela(
+        [
+            "País", "Procedimento", "Nome local", "Quem pode solicitar", "Requisito mínimo",
+            "Prazo", "Taxa", "Efeito dos créditos", "Visto", "Fonte",
+        ],
+        linhas_paises,
+    ) if linhas_paises else "_Sem procedimentos mapeados._"
+
+    bloco_etapas = "\n".join(f"{i}. {_linkificar_itens(e)}" for i, e in enumerate(etapas, 1)) if etapas else "_Etapas indisponíveis._"
+    bloco_checklist = "\n".join(f"- {_linkificar_itens(c)}" for c in checklist) if checklist else "_Checklist indisponível._"
+
+    linhas_fonte_paises = [
+        [f.get("fonte", ""), _link_fonte(f.get("fonte", ""), f.get("url", "")), str(f.get("status_http", "")), "Sim" if f.get("acessivel") else "Não"]
+        for f in fontes_paises
+    ]
+    bloco_fontes_paises = _tabela(["Fonte", "Link", "HTTP", "Acessível"], linhas_fonte_paises) if linhas_fonte_paises else ""
+
+    return f"""### {t1}
+
+A Universitat Politècnica de València publica documento oficial próprio para quem quer mudar de universidade ou de estudos e continuar a graduação, com prazos, taxas e exigências do curso 2026-2027. Os valores abaixo foram extraídos diretamente do PDF oficial do Servicio de Estudiantes.
+
+{bloco_upv}
+
+**Etapas da solicitação na UPV:**
+
+{bloco_etapas_upv}
+
+**Documentação para estudantes de universidades estrangeiras:**
+
+{bloco_docs}
+
+{bloco_normativa}
+
+{bloco_fontes_upv}
+
+### {t2}
+
+Procedimentos de transferência de curso e de mudança de universidade mapeados em portais oficiais. Cada linha indica o que a legislação nacional exige, o prazo, a taxa e o efeito sobre os créditos já cursados.
+
+{bloco_paises}
+
+### {t3}
+
+Sequência geral aplicável a qualquer país, seguida do checklist de documentos que costuma ser exigido.
+
+{bloco_etapas}
+
+**Checklist de documentos:**
+
+{bloco_checklist}
+
+{bloco_fontes_paises}"""
+
+
+def _secao_ingresso_graduados(ingresso: dict, num_capitulo: int = 10) -> str:
+    n = num_capitulo
+    t1 = TITULOS_SUBSECOES[f"{n}.1"]
+    t2 = TITULOS_SUBSECOES[f"{n}.2"]
+    t3 = TITULOS_SUBSECOES[f"{n}.3"]
+    rotas = ingresso.get("rotas_conversao", []) if isinstance(ingresso, dict) else []
+    universidades = ingresso.get("universidades", []) if isinstance(ingresso, dict) else []
+    etapas = ingresso.get("etapas", []) if isinstance(ingresso, dict) else []
+    portais = ingresso.get("portais_testados", []) if isinstance(ingresso, dict) else []
+
+    linhas_rotas = [
+        [
+            r.get("rota", ""),
+            r.get("como_funciona", ""),
+            r.get("exemplos", ""),
+            r.get("duracao", ""),
+            r.get("visto", ""),
+            _link_fonte(r.get("fonte", ""), r.get("url", "")),
+        ]
+        for r in rotas
+    ]
+    bloco_rotas = _tabela(
+        ["Rota de conversão", "Como funciona", "Exemplos de destino", "Duração", "Visto", "Fonte"],
+        linhas_rotas,
+    ) if linhas_rotas else "_Sem rotas mapeadas._"
+
+    linhas_univ = [
+        [
+            nome_pais(u.get("pais", "")) if u.get("pais") in NOMES_PAISES else u.get("pais", ""),
+            u.get("universidade", ""),
+            u.get("programa", ""),
+            u.get("nivel", ""),
+            u.get("area_origem_aceita", ""),
+            u.get("condicao_ingresso", ""),
+            u.get("prazo", ""),
+            u.get("idioma", ""),
+            u.get("mensalidade", ""),
+            u.get("visto_estudante", ""),
+            _link_fonte(u.get("fonte", ""), u.get("url", "")),
+        ]
+        for u in universidades
+    ]
+    bloco_univ = _tabela(
+        [
+            "País", "Universidade", "Programa", "Nível", "Área de origem aceita",
+            "Condição de ingresso", "Prazo", "Idioma", "Mensalidade", "Visto de estudante", "Fonte",
+        ],
+        linhas_univ,
+    ) if linhas_univ else "_Sem universidades mapeadas._"
+
+    bloco_etapas = "\n".join(f"{i}. {_linkificar_itens(e)}" for i, e in enumerate(etapas, 1)) if etapas else "_Etapas indisponíveis._"
+
+    linhas_portais = [
+        [p.get("portal", ""), _link_fonte(p.get("portal", ""), p.get("url", "")), str(p.get("status_http", "")), "Sim" if p.get("acessivel") else "Não"]
+        for p in portais
+    ]
+    bloco_portais = _tabela(["Portal de admissão", "Link", "HTTP", "Acessível"], linhas_portais) if linhas_portais else ""
+
+    return f"""### {t1}
+
+Rotas pelas quais um graduado de uma área entra em um curso de outra área, com o visto de estudante correspondente. São as opções mais usadas por quem já tem diploma e quer mudar de campo sem refazer a graduação inteira.
+
+{bloco_rotas}
+
+### {t2}
+
+Universidades que aceitam explicitamente graduados de outras áreas, com a condição de ingresso, o prazo, o idioma do curso e o visto de estudante correspondente. A coluna Fonte traz o portal oficial de admissão.
+
+{bloco_univ}
+
+### {t3}
+
+Sequência prática para converter a própria formação em uma nova graduação ou mestrado com visto de estudante.
+
+{bloco_etapas}
+
+**Portais de admissão testados nesta edição:**
+
+{bloco_portais}"""
+
+
+def _secao_carga_horaria(carga: dict, num_capitulo: int = 11) -> str:
+    n = num_capitulo
+    t1 = TITULOS_SUBSECOES[f"{n}.1"]
+    t2 = TITULOS_SUBSECOES[f"{n}.2"]
+    t3 = TITULOS_SUBSECOES[f"{n}.3"]
+    t4 = TITULOS_SUBSECOES[f"{n}.4"]
+    sistemas = carga.get("sistema_creditos", []) if isinstance(carga, dict) else []
+    trabalho = carga.get("trabalho_estudante", []) if isinstance(carga, dict) else []
+    tipos = carga.get("tipos_vaga", []) if isinstance(carga, dict) else []
+    salarios = carga.get("salarios_estudante", []) if isinstance(carga, dict) else []
+    portais = carga.get("portais_testados", []) if isinstance(carga, dict) else []
+    regra = carga.get("regra_ects", "") if isinstance(carga, dict) else ""
+
+    linhas_sistemas = [
+        [
+            nome_pais(s.get("pais", "")) if s.get("pais") in NOMES_PAISES else s.get("pais", ""),
+            s.get("sistema", ""),
+            s.get("unidade", ""),
+            s.get("ano_integral", ""),
+            s.get("graduacao", ""),
+            s.get("mestrado", ""),
+            s.get("parcial", ""),
+            s.get("carga_horaria_aula", ""),
+            _link_fonte(s.get("fonte", ""), s.get("url", "")),
+        ]
+        for s in sistemas
+    ]
+    bloco_sistemas = _tabela(
+        [
+            "País", "Sistema", "Unidade", "Ano integral", "Graduação", "Mestrado",
+            "Período parcial", "Carga horária de aula", "Fonte",
+        ],
+        linhas_sistemas,
+    ) if linhas_sistemas else "_Sem sistemas mapeados._"
+
+    linhas_trabalho = [
+        [
+            nome_pais(t.get("pais", "")) if t.get("pais") in NOMES_PAISES else t.get("pais", ""),
+            t.get("limite_horas", ""),
+            t.get("ferias", ""),
+            t.get("autorizacao", ""),
+            t.get("progresso_minimo", ""),
+            _link_fonte(t.get("fonte", ""), t.get("url", "")),
+        ]
+        for t in trabalho
+    ]
+    bloco_trabalho = _tabela(
+        ["País", "Limite de horas", "Férias", "Autorização", "Progresso acadêmico mínimo", "Fonte"],
+        linhas_trabalho,
+    ) if linhas_trabalho else "_Sem regras mapeadas._"
+
+    linhas_tipos = [
+        [t.get("tipo", ""), t.get("onde", ""), t.get("remuneracao", ""), t.get("requisitos", ""), t.get("horas", "")]
+        for t in tipos
+    ]
+    bloco_tipos = _tabela(["Tipo de vaga", "Onde", "Remuneração", "Requisitos", "Horas"], linhas_tipos) if linhas_tipos else "_Sem tipos mapeados._"
+
+    linhas_salarios = [
+        [
+            nome_pais(s.get("pais", "")) if s.get("pais") in NOMES_PAISES else s.get("pais", ""),
+            _fmt_eur(s.get("salario_minimo_mes_eur")),
+            s.get("periodo", ""),
+            _fmt_eur(s.get("salario_minimo_hora_eur")),
+            s.get("faixa_hora_trabalho_estudante", ""),
+            _fmt_eur(s.get("renda_estimada_15h_semana_eur")),
+            _link_fonte(s.get("fonte", ""), s.get("url", "")),
+        ]
+        for s in salarios
+    ]
+    bloco_salarios = _tabela(
+        [
+            "País", "Salário mínimo mensal", "Período", "Salário mínimo por hora",
+            "Faixa de hora do trabalho de estudante", "Renda estimada com 15 h/semana", "Fonte",
+        ],
+        linhas_salarios,
+    ) if linhas_salarios else "_Sem salários mapeados._"
+
+    linhas_portais = [
+        [p.get("portal", ""), _link_fonte(p.get("portal", ""), p.get("url", "")), str(p.get("status_http", "")), "Sim" if p.get("acessivel") else "Não"]
+        for p in portais
+    ]
+    bloco_portais = _tabela(["Portal oficial", "Link", "HTTP", "Acessível"], linhas_portais) if linhas_portais else ""
+
+    return f"""### {t1}
+
+{regra}
+
+{bloco_sistemas}
+
+### {t2}
+
+Limite legal de trabalho durante o curso em cada país, com a exigência de autorização, o período de férias e o progresso acadêmico mínimo mantido para o visto continuar válido.
+
+{bloco_trabalho}
+
+### {t3}
+
+Tipos de vaga mais comuns para estudante, com a remuneração habitual e a carga horária compatível com a rotina de aulas.
+
+{bloco_tipos}
+
+### {t4}
+
+Salário mínimo nacional por hora e renda estimada de quem trabalha 15 horas por semana, o limite mais comum no período letivo. Os valores por hora derivam do salário mínimo oficial do Eurostat.
+
+{bloco_salarios}
+
+**Portais oficiais de trabalho de estudante testados nesta edição:**
+
+{bloco_portais}"""
+
+
+def _secao_cursos_stem(cursos: dict, num_capitulo: int = 12) -> str:
+    n = num_capitulo
+    t1 = TITULOS_SUBSECOES[f"{n}.1"]
+    t2 = TITULOS_SUBSECOES[f"{n}.2"]
+    t3 = TITULOS_SUBSECOES[f"{n}.3"]
+    t4 = TITULOS_SUBSECOES[f"{n}.4"]
+    lista = cursos.get("cursos", []) if isinstance(cursos, dict) else []
+    rotas = cursos.get("rotas", []) if isinstance(cursos, dict) else []
+    requisitos = cursos.get("requisitos", []) if isinstance(cursos, dict) else []
+    etapas = cursos.get("etapas", []) if isinstance(cursos, dict) else []
+    portais = cursos.get("portais_testados", []) if isinstance(cursos, dict) else []
+
+    graus = [c for c in lista if c.get("tipo") == "Grau"]
+    mestrados = [c for c in lista if c.get("tipo") != "Grau"]
+
+    def _linha(c: dict) -> list:
+        return [
+            c.get("sigla", ""),
+            c.get("curso", ""),
+            c.get("area", ""),
+            c.get("centro", ""),
+            c.get("ects", ""),
+            c.get("duracao", ""),
+            c.get("plazas", ""),
+            c.get("nota_corte", ""),
+            c.get("preco_credito", ""),
+            c.get("idioma", ""),
+            _link_fonte("Página oficial", c.get("url", "")),
+        ]
+
+    cabecalho = [
+        "Sigla", "Curso", "Área", "Centro", "Carga horária", "Duração",
+        "Vagas", "Nota de corte", "Preço por crédito", "Idioma de instrução", "Fonte",
+    ]
+    bloco_graus = _tabela(cabecalho, [_linha(c) for c in graus]) if graus else "_Sem graus mapeados._"
+    bloco_mestrados = _tabela(cabecalho, [_linha(c) for c in mestrados]) if mestrados else "_Sem mestrados mapeados._"
+
+    linhas_rotas = [
+        [
+            r.get("area", ""),
+            r.get("origem", ""),
+            r.get("destino", ""),
+            r.get("como", ""),
+            r.get("requisitos", ""),
+            r.get("visto", ""),
+            r.get("tempo", ""),
+        ]
+        for r in rotas
+    ]
+    bloco_rotas = _tabela(
+        ["Área", "Formação de origem", "Curso de destino", "Como funciona", "Requisitos", "Visto", "Prazo"],
+        linhas_rotas,
+    ) if linhas_rotas else "_Sem rotas mapeadas._"
+
+    bloco_requisitos = "\n".join(f"- {r}" for r in requisitos) if requisitos else "_Requisitos indisponíveis._"
+    bloco_etapas = "\n".join(f"{i}. {e}" for i, e in enumerate(etapas, 1)) if etapas else "_Etapas indisponíveis._"
+
+    linhas_portais = [
+        [p.get("nome", ""), _link_fonte(p.get("nome", ""), p.get("url", "")), str(p.get("http", "")), "Sim" if p.get("online") else "Não", p.get("verificado", "")]
+        for p in portais
+    ]
+    bloco_portais = _tabela(["Fonte oficial", "Link", "HTTP", "Acessível", "Verificado em"], linhas_portais) if linhas_portais else ""
+
+    return f"""### {t1}
+
+Graus oficiais da Universitat Politècnica de València nas áreas de Ciência da Computação e Biotecnologia, com carga horária em ECTS, vagas, nota de corte do último acesso, preço por crédito e idioma de instrução. Todos aceitam graduados de outras áreas mediante reconhecimento de créditos.
+
+{bloco_graus}
+
+### {t2}
+
+Mestrados oficiais da UPV nas duas áreas, com o número de créditos, a duração em meses, as vagas oferecidas no curso 2026-2027 e o preço por crédito para residente e não residente.
+
+{bloco_mestrados}
+
+### {t3}
+
+Rotas de conversão para quem já tem diploma em outra área e quer ingressar em um curso de computação ou biotecnologia, com o visto e o prazo correspondentes.
+
+{bloco_rotas}
+
+### {t4}
+
+**Requisitos da admissão:**
+
+{bloco_requisitos}
+
+**Etapas:**
+
+{bloco_etapas}
+
+{cursos.get("observacao", "")}
+
+**Portais oficiais testados nesta edição:**
+
+{bloco_portais}"""
+
+
 def _secao_plataformas(plataformas, palavras) -> str:
     linhas = [
         [
@@ -1150,6 +1625,11 @@ def gerar_markdown() -> str:
     empresas = carregar_json("empresas_alvo.json")
     red_flags = carregar_json("red_flags.json")
     checks = carregar_json("verificacoes_recomendadas.json")
+    upv = carregar_json("upv_admissao.json") or {}
+    transferencia = carregar_json("transferencia_curso.json") or {}
+    ingresso = carregar_json("ingresso_graduados.json") or {}
+    carga = carregar_json("carga_horaria.json") or {}
+    cursos = carregar_json("cursos_stem.json") or {}
 
     vagas_reais = []
     for v in vagas_html:
@@ -1181,6 +1661,12 @@ def gerar_markdown() -> str:
         "Novidades 2026": novidades.get("novidades", []) if isinstance(novidades, dict) else novidades,
         "Rota acadêmica": (academico.get("universidades", []) + academico.get("bolsas", []) + academico.get("trabalho_paralelo_estudante", [])) if isinstance(academico, dict) else academico,
         "Bolsas de pós-graduação": bolsas_pos.get("programas", []) if isinstance(bolsas_pos, dict) else bolsas_pos,
+        "Admissão e transferência na UPV": [upv] if upv else [],
+        "Transferência de curso (países)": transferencia.get("paises", []) if isinstance(transferencia, dict) else transferencia,
+        "Ingresso de graduados": ingresso.get("universidades", []) if isinstance(ingresso, dict) else ingresso,
+        "Carga horária e trabalho de estudante": carga.get("trabalho_estudante", []) if isinstance(carga, dict) else carga,
+        "Salários de estudantes": carga.get("salarios_estudante", []) if isinstance(carga, dict) else [],
+        "Cursos de computação e biotecnologia": cursos.get("cursos", []) if isinstance(cursos, dict) else cursos,
         "Empresas-alvo": empresas,
         "Red flags": red_flags,
         "Vagas (base de referência)": vagas_curadas,
@@ -1197,7 +1683,7 @@ def gerar_markdown() -> str:
 
 ### 1.1 Objeto
 
-O presente relatório analisa os requisitos e as possibilidades de obtenção de visto de trabalho na União Europeia para profissionais brasileiros, com análise separada para duas formações distintas: **Ciência da Computação** e **Biotecnologia**. Cada formação é tratada de modo independente, inclusive no {_lc(7)}, que analisa os aspectos da própria formação (curso, diploma, reconhecimento e uso no visto), e no {_lc(8)}, que trata da entrada pela rota acadêmica.
+O presente relatório analisa os requisitos e as possibilidades de obtenção de visto de trabalho na União Europeia para profissionais brasileiros, com análise separada para duas formações distintas: **Ciência da Computação** e **Biotecnologia**. Cada formação é tratada de modo independente, inclusive no {_lc(7)}, que analisa os aspectos da própria formação (curso, diploma, reconhecimento e uso no visto), e no {_lc(8)}, que trata da entrada pela rota acadêmica. Os capítulos {_lc(9)} (transferência de curso), {_lc(10)} (ingresso de graduados de outras áreas), {_lc(11)} (carga horária, trabalho de estudante e salários) e {_lc(12)} (cursos de computação e biotecnologia) detalham as rotas de mudança de curso com visto de estudante.
 
 ### 1.2 Metodologia
 
@@ -1206,12 +1692,13 @@ A análise foi conduzida a partir de dados coletados em **fontes oficiais e APIs
 - **Eurostat (API oficial da União Europeia)**: salários mínimos nacionais, taxas efetivas de imposto de renda e salários setoriais por atividade econômica;
 - **APIs públicas de emprego**: Arbetsförmedlingen (JobSearch), Remote OK, Jobicy e Remotive;
 - **Bases de referência com fontes declaradas**: rotas de visto, tributos por país, plataformas, perfis profissionais, processo do visto, novidades de 2026, rota acadêmica, bolsas de pós-graduação e catálogo de fraudes.
+- **Fontes oficiais de universidades e de imigração**: documento de admissão da UPV, catálogos oficiais de cursos, portais de transferência de curso e de trabalho de estudante, utilizados nos capítulos 9 a 12.
 
 A distinção entre dado **coletado online** e **base de referência** está explícita em cada seção, no {_lc(2)} (procedência) e nas colunas de origem das tabelas.
 
 ### 1.3 Dados coletados e origem
 
-{_secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plataformas, perfis, bolsas_pos)}
+{_secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plataformas, perfis, bolsas_pos, upv, transferencia, ingresso, carga, cursos)}
 
 ### 1.4 Fontes primárias
 
@@ -1222,6 +1709,7 @@ A distinção entre dado **coletado online** e **base de referência** está exp
 - **Remotive**: Agregador de vagas remotas globais (API pública). Disponível em: https://remotive.com
 - **Comissão Europeia**: Tributação e Alfândega. Disponível em: https://taxation-customs.ec.europa.eu
 - **Portais oficiais de bolsas e universidades**: Erasmus Mundus, DAAD, FCT, Campus France, Nuffic e demais listados no {_li('8.6')}
+- **Universitat Politècnica de València**: documento de admissão por mudança de universidade ou de estudos e catálogos oficiais de graus e mestrados. Disponível em: https://www.upv.es/entidades/SESTU/. Acesso em: {DATA_DOC}.
 
 ---
 
@@ -1249,7 +1737,7 @@ A tabela abaixo detalha a origem de cada base utilizada, separando registros **c
 
 ### 2.2 Limitações declaradas
 
-1. A cobertura de vagas por país é desigual: Portugal e Espanha têm coleta dedicada em portais nacionais (ITJobs.pt e Ticjob.es), Suécia pela agência pública de emprego e demais países pelas APIs públicas do item 2.1; a complementação por país fica na base de referência do {_li('10.3')}.
+1. A cobertura de vagas por país é desigual: Portugal e Espanha têm coleta dedicada em portais nacionais (ITJobs.pt e Ticjob.es), Suécia pela agência pública de emprego e demais países pelas APIs públicas do item 2.1; a complementação por país fica na base de referência do {_li('14.3')}.
 2. O dataset de salários setoriais do Eurostat (`earn_ses_pub2n`) tem como ano de referência mais recente **2022**, último levantamento publicado do *Structure of Earnings Survey*.
 3. Aproximadamente 2% dos registros de vagas obtidos nos portais de listagem não expõem o nome da empresa na página, e 5% não expõem a cidade.
 4. Plataformas de busca ampla (Indeed, Adzuna) operam com chave de acesso e ficam fora do escopo desta coleta, que prioriza fontes abertas e verificáveis.
@@ -1316,7 +1804,7 @@ A tabela abaixo reúne as etapas do processo de solicitação do visto de trabal
 
 ## {H[8]}
 
-Além da entrada direta pelo mercado de trabalho, existe a rota acadêmica: ingressar em um programa de pós-graduação na Europa (muitas vezes com bolsa) e, durante ou após o curso, obter trabalho. O capítulo apresenta universidades com programas em inglês ({_ls('8.1')}), bolsas com valores de referência 2026 ({_ls('8.2')}), regras de trabalho paralelo de estudante por país ({_ls('8.3')}), bolsas de pós-graduação por universidade em toda a Europa ({_ls('8.4')}), as modalidades de dedicação ({_ls('8.5')}), os portais oficiais verificados ({_ls('8.6')}), o processo de candidatura com requisitos ({_ls('8.7')}), a rota pela escola de idiomas com conversão do visto ({_ls('8.8')}) e o catálogo de bolsas financiadas por país ({_ls('8.9')}).
+Além da entrada direta pelo mercado de trabalho, existe a rota acadêmica: ingressar em um programa de pós-graduação na Europa (muitas vezes com bolsa) e, durante ou após o curso, obter trabalho. O capítulo apresenta universidades com programas em inglês ({_ls('8.1')}), bolsas com valores de referência 2026 ({_ls('8.2')}), regras de trabalho paralelo de estudante por país ({_ls('8.3')}), bolsas de pós-graduação por universidade em toda a Europa ({_ls('8.4')}), as modalidades de dedicação ({_ls('8.5')}), os portais oficiais verificados ({_ls('8.6')}), o processo de candidatura com requisitos ({_ls('8.7')}), a rota pela escola de idiomas com conversão do visto ({_ls('8.8')}) e o catálogo de bolsas financiadas por país ({_ls('8.9')}). Os capítulos seguintes completam a rota acadêmica com a transferência de curso ({_lc(9)}), o ingresso de graduados de outras áreas ({_lc(10)}), a carga horária e o trabalho de estudante ({_lc(11)}) e os cursos de computação e biotecnologia ({_lc(12)}).
 
 {_secao_academico(academico, bolsas_pos, num_capitulo=8)}
 
@@ -1324,21 +1812,37 @@ Além da entrada direta pelo mercado de trabalho, existe a rota acadêmica: ingr
 
 ## {H[9]}
 
+{_secao_transferencia(upv, transferencia, num_capitulo=9)}
+
+## {H[10]}
+
+{_secao_ingresso_graduados(ingresso, num_capitulo=10)}
+
+## {H[11]}
+
+{_secao_carga_horaria(carga, num_capitulo=11)}
+
+## {H[12]}
+
+{_secao_cursos_stem(cursos, num_capitulo=12)}
+
+## {H[13]}
+
 A estrutura tributária determina o salário líquido efetivo do profissional. As taxas efetivas oficiais constam do item 3.2; a tabela abaixo apresenta as faixas legais e regimes especiais por país.
 
 {_secao_impostos(impostos)}
 
-## {H[10]}
+## {H[14]}
 
-### {I['10.1']}
+### {I['14.1']}
 
 {_secao_votos_por_pais(vagas_reais)}
 
-### {I['10.2']}
+### {I['14.2']}
 
 {_secao_vagas_online(vagas_reais)}
 
-### {I['10.3']}
+### {I['14.3']}
 
 Complemento para países sem API pública acessível nesta edição.
 
@@ -1346,29 +1850,29 @@ Complemento para países sem API pública acessível nesta edição.
 
 ---
 
-## {H[11]}
+## {H[15]}
 
-### 11.1 Faixas salariais por cargo e área
+### 15.1 Faixas salariais por cargo e área
 
 {_secao_faixas(faixas)}
 
-## {H[12]}
+## {H[16]}
 
 {blocos_empresas}
 
-## {H[13]}
+## {H[17]}
 
 {_secao_plataformas(plataformas, palavras)}
 
-## {H[14]}
+## {H[18]}
 
 {_secao_golpes(red_flags, checks)}
 
-## {H[15]}
+## {H[19]}
 
 ### Fase 1 — Preparação (0 a 30 dias)
 
-1. Definir o país-alvo com base nos salários oficiais do {_lc(3)} e no ranking de vagas do {_lc(10)}.
+1. Definir o país-alvo com base nos salários oficiais do {_lc(3)} e no ranking de vagas do {_lc(14)}.
 2. Atualizar o currículo para o padrão europeu, em inglês.
 3. Solicitar o reconhecimento ENIC-NARIC dos diplomas.
 4. Criar/atualizar perfis no LinkedIn e GitHub (ou ResearchGate para o perfil científico).
@@ -1377,7 +1881,7 @@ Complemento para países sem API pública acessível nesta edição.
 
 1. Aplicar filtrando vagas com "visa sponsorship" e "EU Blue Card".
 2. Cadastrar alertas nas {len(plataformas)} plataformas mapeadas.
-3. Monitorar os portais das empresas-alvo do {_lc(12)}.
+3. Monitorar os portais das empresas-alvo do {_lc(16)}.
 4. Acompanhar as APIs públicas listadas no {_li('2.1')} para novas publicações.
 
 ### Fase 3 — Oferta e visto (90 a 180 dias)
@@ -1385,9 +1889,16 @@ Complemento para países sem API pública acessível nesta edição.
 1. Negociar contrato com patrocínio de visto.
 2. Reunir a documentação do {_lc(4)}.
 3. Protocolar o pedido de visto e acompanhar o prazo indicado (ver etapas no {_li('4.3')}).
-4. Planejar a mudança conforme a carga tributária ({_lc(9)}) e os salários do {_lc(11)}.
+4. Planejar a mudança conforme a carga tributária ({_lc(13)}) e os salários do {_lc(15)}.
 
-## {H[16]}
+### Fase 4 — Rota acadêmica e mudança de curso
+
+1. Escolher o curso de destino conferindo a carga horária e os prazos do {_lc(11)} e do {_lc(12)}.
+2. Enviar a solicitação de transferência ou de ingresso de graduado dentro do prazo do {_lc(9)} e do {_lc(10)}.
+3. Reunir certificado de notas, ementas, carga horária e comprovante de idioma exigido.
+4. Solicitar o visto de estudante com a carta de admissão e planejar o limite legal de trabalho durante o curso.
+
+## {H[20]}
 
 EUROSTAT. **Monthly minimum wages — bi-annual data** (`earn_mw_cur`). União Europeia. Disponível em: https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur. Acesso em: {DATA_DOC}.
 
@@ -1403,9 +1914,13 @@ JOBICY. **Remote Jobs API**. Disponível em: https://jobicy.com/api/v2/remote-jo
 
 COMISSÃO EUROPEIA. **EURES — Portal Europeu de Mobilidade Laboral**. Disponível em: https://ec.europa.eu/eures. Acesso em: {DATA_DOC}.
 
+UNIVERSITAT POLITÈCNICA DE VALÈNCIA. **Admisión por cambio de universidad o de estudios** (`U0985513.pdf`). Servicio de Estudiantes. Disponível em: https://www.upv.es/entidades/SESTU/ciclos/U0985513.pdf. Acesso em: {DATA_DOC}.
+
+UNIVERSITAT POLITÈCNICA DE VALÈNCIA. **Catálogo de grados y másteres**. Disponível em: https://www.upv.es/courses/grados-es.json e https://www.upv.es/courses/masteres-es.json. Acesso em: {DATA_DOC}.
+
 ---
 
-*As fontes de cada dado estão declaradas nas tabelas, no {_lc(2)} (procedência) e no {_lc(16)} (referências).*
+*As fontes de cada dado estão declaradas nas tabelas, no {_lc(2)} (procedência) e no {_lc(20)} (referências).*
 """
     corpo = corpo.replace("—", ":").replace("–", "-")
     corpo = "\n".join(l for l in corpo.split("\n") if l.strip() != "---")

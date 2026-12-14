@@ -314,9 +314,9 @@
   "trabalho_paralelo_estudante": [
     {
       "pais": "DE",
-      "regra": "Estudante internacional pode trabalhar 120 dias por ano em período integral ou 240 meias jornadas; fora do período letivo, sem limite de horas",
+      "regra": "Estudante internacional pode trabalhar até 140 dias cheios ou 280 dias de meio período por ano, ou até 20 horas por semana; tempo integral permitido nas férias",
       "salario_referencia": "salário mínimo 2026-S2 (ver Capítulo 3)",
-      "fonte": "Migrationsverket equivalente alemão: make-it-in-germany.com",
+      "fonte": "make-it-in-germany.com (BMWE)",
       "ano": 2026
     },
     {
@@ -335,9 +335,9 @@
     },
     {
       "pais": "SE",
-      "regra": "Estudante com residence permit pode trabalhar sem limite de horas durante o curso; trabalho durante recessos também permitido",
+      "regra": "Regra em vigor desde 11/06/2026: até 15 horas por semana no período letivo e trabalho ilimitado em junho, julho e agosto; atividades ligadas à educação e estágio na universidade são isentas do limite",
       "salario_referencia": "não há salário mínimo legal; média por setor no Capítulo 3",
-      "fonte": "migrationsverket.se",
+      "fonte": "migrationsverket.se (new rules for residence permits for studies, 25/05/2026)",
       "ano": 2026
     },
     {
