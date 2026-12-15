@@ -1,21 +1,21 @@
 [
   {
-    "pais": "DE",
-    "perfil": "Biotecnologia",
+    "pais": "NL",
+    "perfil": "Ciencia da Computacao",
     "vagas_coletadas": 4,
     "prioritario": true,
     "score": 3
   },
   {
-    "pais": "ES",
+    "pais": "PT",
     "perfil": "Ciencia da Computacao",
     "vagas_coletadas": 4,
-    "prioritario": false,
-    "score": 1
+    "prioritario": true,
+    "score": 3
   },
   {
-    "pais": "FR",
-    "perfil": "Ciencia da Computacao",
+    "pais": "PT",
+    "perfil": "Biotecnologia",
     "vagas_coletadas": 4,
     "prioritario": false,
     "score": 1
@@ -24,124 +24,68 @@
     "pais": "AT",
     "perfil": "Biotecnologia",
     "vagas_coletadas": 3,
+    "prioritario": false,
+    "score": 1
+  },
+  {
+    "pais": "DE",
+    "perfil": "Ciencia da Computacao",
+    "vagas_coletadas": 3,
+    "prioritario": true,
+    "score": 3
+  },
+  {
+    "pais": "DE",
+    "perfil": "Biotecnologia",
+    "vagas_coletadas": 3,
+    "prioritario": true,
+    "score": 3
+  },
+  {
+    "pais": "ES",
+    "perfil": "Biotecnologia",
+    "vagas_coletadas": 3,
+    "prioritario": false,
+    "score": 1
+  },
+  {
+    "pais": "FR",
+    "perfil": "Ciencia da Computacao",
+    "vagas_coletadas": 3,
+    "prioritario": false,
+    "score": 1
+  },
+  {
+    "pais": "IE",
+    "perfil": "Ciencia da Computacao",
+    "vagas_coletadas": 3,
+    "prioritario": true,
+    "score": 3
+  },
+  {
+    "pais": "SE",
+    "perfil": "Biotecnologia",
+    "vagas_coletadas": 3,
+    "prioritario": true,
+    "score": 3
+  },
+  {
+    "pais": "AT",
+    "perfil": "Ciencia da Computacao",
+    "vagas_coletadas": 2,
+    "prioritario": false,
+    "score": 1
+  },
+  {
+    "pais": "BE",
+    "perfil": "Ciencia da Computacao",
+    "vagas_coletadas": 2,
     "prioritario": false,
     "score": 1
   },
   {
     "pais": "BE",
     "perfil": "Biotecnologia",
-    "vagas_coletadas": 3,
-    "prioritario": false,
-    "score": 1
-  },
-  {
-    "pais": "DE",
-    "perfil": "Ciencia da Computacao",
-    "vagas_coletadas": 3,
-    "prioritario": true,
-    "score": 3
-  },
-  {
-    "pais": "EE",
-    "perfil": "Biotecnologia",
-    "vagas_coletadas": 3,
-    "prioritario": false,
-    "score": 1
-  },
-  {
-    "pais": "ES",
-    "perfil": "Biotecnologia",
-    "vagas_coletadas": 3,
-    "prioritario": false,
-    "score": 1
-  },
-  {
-    "pais": "FI",
-    "perfil": "Biotecnologia",
-    "vagas_coletadas": 3,
-    "prioritario": false,
-    "score": 1
-  },
-  {
-    "pais": "FR",
-    "perfil": "Biotecnologia",
-    "vagas_coletadas": 3,
-    "prioritario": true,
-    "score": 3
-  },
-  {
-    "pais": "GR",
-    "perfil": "Biotecnologia",
-    "vagas_coletadas": 3,
-    "prioritario": false,
-    "score": 1
-  },
-  {
-    "pais": "IE",
-    "perfil": "Ciencia da Computacao",
-    "vagas_coletadas": 3,
-    "prioritario": true,
-    "score": 3
-  },
-  {
-    "pais": "IE",
-    "perfil": "Biotecnologia",
-    "vagas_coletadas": 3,
-    "prioritario": true,
-    "score": 3
-  },
-  {
-    "pais": "IT",
-    "perfil": "Biotecnologia",
-    "vagas_coletadas": 3,
-    "prioritario": false,
-    "score": 1
-  },
-  {
-    "pais": "LT",
-    "perfil": "Biotecnologia",
-    "vagas_coletadas": 3,
-    "prioritario": false,
-    "score": 1
-  },
-  {
-    "pais": "LV",
-    "perfil": "Biotecnologia",
-    "vagas_coletadas": 3,
-    "prioritario": false,
-    "score": 1
-  },
-  {
-    "pais": "NL",
-    "perfil": "Ciencia da Computacao",
-    "vagas_coletadas": 3,
-    "prioritario": true,
-    "score": 3
-  },
-  {
-    "pais": "NL",
-    "perfil": "Biotecnologia",
-    "vagas_coletadas": 3,
-    "prioritario": true,
-    "score": 3
-  },
-  {
-    "pais": "PT",
-    "perfil": "Ciencia da Computacao",
-    "vagas_coletadas": 3,
-    "prioritario": true,
-    "score": 3
-  },
-  {
-    "pais": "PT",
-    "perfil": "Biotecnologia",
-    "vagas_coletadas": 3,
-    "prioritario": false,
-    "score": 1
-  },
-  {
-    "pais": "AT",
-    "perfil": "Ciencia da Computacao",
     "vagas_coletadas": 2,
     "prioritario": false,
     "score": 1
@@ -169,14 +113,35 @@
   },
   {
     "pais": "ES",
-    "perfil": "Geral",
+    "perfil": "Ciencia da Computacao",
+    "vagas_coletadas": 2,
+    "prioritario": false,
+    "score": 1
+  },
+  {
+    "pais": "ES",
+    "perfil": "Interseccao",
+    "vagas_coletadas": 2,
+    "prioritario": false,
+    "score": 1
+  },
+  {
+    "pais": "FI",
+    "perfil": "Biotecnologia",
     "vagas_coletadas": 2,
     "prioritario": false,
     "score": 1
   },
   {
     "pais": "FR",
-    "perfil": "Geral",
+    "perfil": "Biotecnologia",
+    "vagas_coletadas": 2,
+    "prioritario": true,
+    "score": 3
+  },
+  {
+    "pais": "GR",
+    "perfil": "Biotecnologia",
     "vagas_coletadas": 2,
     "prioritario": false,
     "score": 1
@@ -190,24 +155,38 @@
   },
   {
     "pais": "IE",
-    "perfil": "Geral",
+    "perfil": "Biotecnologia",
+    "vagas_coletadas": 2,
+    "prioritario": true,
+    "score": 3
+  },
+  {
+    "pais": "IT",
+    "perfil": "Ciencia da Computacao",
+    "vagas_coletadas": 2,
+    "prioritario": false,
+    "score": 1
+  },
+  {
+    "pais": "IT",
+    "perfil": "Biotecnologia",
+    "vagas_coletadas": 2,
+    "prioritario": false,
+    "score": 1
+  },
+  {
+    "pais": "LT",
+    "perfil": "Ciencia da Computacao",
     "vagas_coletadas": 2,
     "prioritario": false,
     "score": 1
   },
   {
     "pais": "NL",
-    "perfil": "Geral",
+    "perfil": "Biotecnologia",
     "vagas_coletadas": 2,
-    "prioritario": false,
-    "score": 1
-  },
-  {
-    "pais": "PT",
-    "perfil": "Geral",
-    "vagas_coletadas": 2,
-    "prioritario": false,
-    "score": 1
+    "prioritario": true,
+    "score": 3
   },
   {
     "pais": "SE",
@@ -217,11 +196,11 @@
     "score": 3
   },
   {
-    "pais": "SE",
-    "perfil": "Biotecnologia",
+    "pais": "UK",
+    "perfil": "Ciencia da Computacao",
     "vagas_coletadas": 2,
-    "prioritario": true,
-    "score": 3
+    "prioritario": false,
+    "score": 1
   },
   {
     "pais": "UK",
@@ -232,14 +211,14 @@
   },
   {
     "pais": "AT",
-    "perfil": "Geral",
+    "perfil": "Interseccao",
     "vagas_coletadas": 1,
     "prioritario": false,
     "score": 1
   },
   {
-    "pais": "BE",
-    "perfil": "Ciencia da Computacao",
+    "pais": "AT",
+    "perfil": "Geral",
     "vagas_coletadas": 1,
     "prioritario": false,
     "score": 1
@@ -261,6 +240,13 @@
   {
     "pais": "CH",
     "perfil": "Ciencia da Computacao",
+    "vagas_coletadas": 1,
+    "prioritario": false,
+    "score": 1
+  },
+  {
+    "pais": "CH",
+    "perfil": "Interseccao",
     "vagas_coletadas": 1,
     "prioritario": false,
     "score": 1
@@ -309,6 +295,27 @@
   },
   {
     "pais": "EE",
+    "perfil": "Biotecnologia",
+    "vagas_coletadas": 1,
+    "prioritario": false,
+    "score": 1
+  },
+  {
+    "pais": "EE",
+    "perfil": "Interseccao",
+    "vagas_coletadas": 1,
+    "prioritario": false,
+    "score": 1
+  },
+  {
+    "pais": "EE",
+    "perfil": "Geral",
+    "vagas_coletadas": 1,
+    "prioritario": false,
+    "score": 1
+  },
+  {
+    "pais": "ES",
     "perfil": "Geral",
     "vagas_coletadas": 1,
     "prioritario": false,
@@ -323,6 +330,27 @@
   },
   {
     "pais": "FI",
+    "perfil": "Interseccao",
+    "vagas_coletadas": 1,
+    "prioritario": false,
+    "score": 1
+  },
+  {
+    "pais": "FI",
+    "perfil": "Geral",
+    "vagas_coletadas": 1,
+    "prioritario": false,
+    "score": 1
+  },
+  {
+    "pais": "FR",
+    "perfil": "Interseccao",
+    "vagas_coletadas": 1,
+    "prioritario": false,
+    "score": 1
+  },
+  {
+    "pais": "FR",
     "perfil": "Geral",
     "vagas_coletadas": 1,
     "prioritario": false,
@@ -331,6 +359,13 @@
   {
     "pais": "GR",
     "perfil": "Ciencia da Computacao",
+    "vagas_coletadas": 1,
+    "prioritario": false,
+    "score": 1
+  },
+  {
+    "pais": "GR",
+    "perfil": "Interseccao",
     "vagas_coletadas": 1,
     "prioritario": false,
     "score": 1
@@ -371,8 +406,8 @@
     "score": 1
   },
   {
-    "pais": "IT",
-    "perfil": "Ciencia da Computacao",
+    "pais": "IE",
+    "perfil": "Geral",
     "vagas_coletadas": 1,
     "prioritario": false,
     "score": 1
@@ -393,14 +428,14 @@
   },
   {
     "pais": "LT",
-    "perfil": "Interseccao",
+    "perfil": "Biotecnologia",
     "vagas_coletadas": 1,
     "prioritario": false,
     "score": 1
   },
   {
     "pais": "LT",
-    "perfil": "Ciencia da Computacao",
+    "perfil": "Interseccao",
     "vagas_coletadas": 1,
     "prioritario": false,
     "score": 1
@@ -428,6 +463,13 @@
   },
   {
     "pais": "LU",
+    "perfil": "Interseccao",
+    "vagas_coletadas": 1,
+    "prioritario": false,
+    "score": 1
+  },
+  {
+    "pais": "LU",
     "perfil": "Geral",
     "vagas_coletadas": 1,
     "prioritario": false,
@@ -436,6 +478,20 @@
   {
     "pais": "LV",
     "perfil": "Ciencia da Computacao",
+    "vagas_coletadas": 1,
+    "prioritario": false,
+    "score": 1
+  },
+  {
+    "pais": "LV",
+    "perfil": "Biotecnologia",
+    "vagas_coletadas": 1,
+    "prioritario": false,
+    "score": 1
+  },
+  {
+    "pais": "LV",
+    "perfil": "Interseccao",
     "vagas_coletadas": 1,
     "prioritario": false,
     "score": 1
@@ -455,8 +511,22 @@
     "score": 1
   },
   {
+    "pais": "NL",
+    "perfil": "Geral",
+    "vagas_coletadas": 1,
+    "prioritario": false,
+    "score": 1
+  },
+  {
     "pais": "PT",
     "perfil": "Interseccao",
+    "vagas_coletadas": 1,
+    "prioritario": false,
+    "score": 1
+  },
+  {
+    "pais": "PT",
+    "perfil": "Geral",
     "vagas_coletadas": 1,
     "prioritario": false,
     "score": 1
@@ -471,13 +541,6 @@
   {
     "pais": "SE",
     "perfil": "Geral",
-    "vagas_coletadas": 1,
-    "prioritario": false,
-    "score": 1
-  },
-  {
-    "pais": "UK",
-    "perfil": "Ciencia da Computacao",
     "vagas_coletadas": 1,
     "prioritario": false,
     "score": 1

@@ -14,7 +14,7 @@
   {
     "pais": "AT",
     "setor_nace": "C",
-    "setor": "Indústria transformadora (farmacêutica e biotecnologia)",
+    "setor": "Indústria transformadora (alimentos, fármacos e biotecnologia)",
     "perfil": "Biotecnologia",
     "salario_mediano_hora_eur": 20.06,
     "ano": "2022",
@@ -74,7 +74,7 @@
   {
     "pais": "BE",
     "setor_nace": "C",
-    "setor": "Indústria transformadora (farmacêutica e biotecnologia)",
+    "setor": "Indústria transformadora (alimentos, fármacos e biotecnologia)",
     "perfil": "Biotecnologia",
     "salario_mediano_hora_eur": 24.07,
     "ano": "2022",
@@ -134,7 +134,7 @@
   {
     "pais": "DE",
     "setor_nace": "C",
-    "setor": "Indústria transformadora (farmacêutica e biotecnologia)",
+    "setor": "Indústria transformadora (alimentos, fármacos e biotecnologia)",
     "perfil": "Biotecnologia",
     "salario_mediano_hora_eur": 22.75,
     "ano": "2022",
@@ -194,7 +194,7 @@
   {
     "pais": "DK",
     "setor_nace": "C",
-    "setor": "Indústria transformadora (farmacêutica e biotecnologia)",
+    "setor": "Indústria transformadora (alimentos, fármacos e biotecnologia)",
     "perfil": "Biotecnologia",
     "salario_mediano_hora_eur": 34.7,
     "ano": "2022",
@@ -254,7 +254,7 @@
   {
     "pais": "EE",
     "setor_nace": "C",
-    "setor": "Indústria transformadora (farmacêutica e biotecnologia)",
+    "setor": "Indústria transformadora (alimentos, fármacos e biotecnologia)",
     "perfil": "Biotecnologia",
     "salario_mediano_hora_eur": 8.89,
     "ano": "2022",
@@ -314,7 +314,7 @@
   {
     "pais": "ES",
     "setor_nace": "C",
-    "setor": "Indústria transformadora (farmacêutica e biotecnologia)",
+    "setor": "Indústria transformadora (alimentos, fármacos e biotecnologia)",
     "perfil": "Biotecnologia",
     "salario_mediano_hora_eur": 11.7,
     "ano": "2022",
@@ -374,7 +374,7 @@
   {
     "pais": "FI",
     "setor_nace": "C",
-    "setor": "Indústria transformadora (farmacêutica e biotecnologia)",
+    "setor": "Indústria transformadora (alimentos, fármacos e biotecnologia)",
     "perfil": "Biotecnologia",
     "salario_mediano_hora_eur": 21.48,
     "ano": "2022",
@@ -434,7 +434,7 @@
   {
     "pais": "FR",
     "setor_nace": "C",
-    "setor": "Indústria transformadora (farmacêutica e biotecnologia)",
+    "setor": "Indústria transformadora (alimentos, fármacos e biotecnologia)",
     "perfil": "Biotecnologia",
     "salario_mediano_hora_eur": 17.8,
     "ano": "2022",
@@ -494,7 +494,7 @@
   {
     "pais": "GR",
     "setor_nace": "C",
-    "setor": "Indústria transformadora (farmacêutica e biotecnologia)",
+    "setor": "Indústria transformadora (alimentos, fármacos e biotecnologia)",
     "perfil": "Biotecnologia",
     "salario_mediano_hora_eur": 7.0,
     "ano": "2022",
@@ -554,7 +554,7 @@
   {
     "pais": "HR",
     "setor_nace": "C",
-    "setor": "Indústria transformadora (farmacêutica e biotecnologia)",
+    "setor": "Indústria transformadora (alimentos, fármacos e biotecnologia)",
     "perfil": "Biotecnologia",
     "salario_mediano_hora_eur": 6.18,
     "ano": "2022",
@@ -614,7 +614,7 @@
   {
     "pais": "IE",
     "setor_nace": "C",
-    "setor": "Indústria transformadora (farmacêutica e biotecnologia)",
+    "setor": "Indústria transformadora (alimentos, fármacos e biotecnologia)",
     "perfil": "Biotecnologia",
     "salario_mediano_hora_eur": 22.1,
     "ano": "2022",
@@ -674,7 +674,7 @@
   {
     "pais": "IT",
     "setor_nace": "C",
-    "setor": "Indústria transformadora (farmacêutica e biotecnologia)",
+    "setor": "Indústria transformadora (alimentos, fármacos e biotecnologia)",
     "perfil": "Biotecnologia",
     "salario_mediano_hora_eur": 13.11,
     "ano": "2022",
@@ -734,7 +734,7 @@
   {
     "pais": "LT",
     "setor_nace": "C",
-    "setor": "Indústria transformadora (farmacêutica e biotecnologia)",
+    "setor": "Indústria transformadora (alimentos, fármacos e biotecnologia)",
     "perfil": "Biotecnologia",
     "salario_mediano_hora_eur": 8.81,
     "ano": "2022",
@@ -794,7 +794,7 @@
   {
     "pais": "LV",
     "setor_nace": "C",
-    "setor": "Indústria transformadora (farmacêutica e biotecnologia)",
+    "setor": "Indústria transformadora (alimentos, fármacos e biotecnologia)",
     "perfil": "Biotecnologia",
     "salario_mediano_hora_eur": 7.25,
     "ano": "2022",
@@ -854,7 +854,7 @@
   {
     "pais": "NL",
     "setor_nace": "C",
-    "setor": "Indústria transformadora (farmacêutica e biotecnologia)",
+    "setor": "Indústria transformadora (alimentos, fármacos e biotecnologia)",
     "perfil": "Biotecnologia",
     "salario_mediano_hora_eur": 20.86,
     "ano": "2022",
@@ -914,7 +914,7 @@
   {
     "pais": "PT",
     "setor_nace": "C",
-    "setor": "Indústria transformadora (farmacêutica e biotecnologia)",
+    "setor": "Indústria transformadora (alimentos, fármacos e biotecnologia)",
     "perfil": "Biotecnologia",
     "salario_mediano_hora_eur": 5.63,
     "ano": "2022",
@@ -974,7 +974,7 @@
   {
     "pais": "SE",
     "setor_nace": "C",
-    "setor": "Indústria transformadora (farmacêutica e biotecnologia)",
+    "setor": "Indústria transformadora (alimentos, fármacos e biotecnologia)",
     "perfil": "Biotecnologia",
     "salario_mediano_hora_eur": 20.55,
     "ano": "2022",
