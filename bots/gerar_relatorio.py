@@ -43,6 +43,10 @@ TITULOS_SUBSECOES = {
     "8.7": "8.7 Como concorrer às bolsas e requisitos",
     "8.8": "8.8 Rota pela escola de idiomas: visto de estudante e conversão para visto de trabalho",
     "8.9": "8.9 Catálogo de bolsas financiadas por país",
+    "8.10": "8.10 Universidades públicas europeias sem propina ou com propina baixa",
+    "9.4": "9.4 Calendário de editais: transferência, mudança de universidade e reconhecimento",
+    "10.4": "10.4 Calendário de editais: ingresso de graduados, estudantes estrangeiros e vistos",
+    "10.5": "10.5 Mês a mês: o que abre durante o ano",
     "9.1": "9.1 Processo oficial de transferência de curso na UPV",
     "9.2": "9.2 Transferência de curso em outros países",
     "9.3": "9.3 Etapas e checklist de documentos",
@@ -656,7 +660,7 @@ def _secao_procedencia(dados: dict) -> str:
     )
 
 
-def _secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plataformas, perfis, bolsas_pos, upv, transferencia, ingresso, carga, cursos) -> str:
+def _secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plataformas, perfis, bolsas_pos, upv, transferencia, ingresso, carga, cursos, univ) -> str:
     paises_vagas = sorted({v.get("pais") for v in vagas_reais if v.get("pais")})
     programas = bolsas_pos.get("programas", []) if isinstance(bolsas_pos, dict) else bolsas_pos
     paises_bolsas = sorted({p.get("pais") for p in programas if p.get("pais")})
@@ -666,6 +670,9 @@ def _secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plat
     paises_ingresso = sorted({u.get("pais") for u in universidades_ingresso if u.get("pais")})
     limite_trabalho = carga.get("trabalho_estudante", []) if isinstance(carga, dict) else []
     cursos_upv = cursos.get("cursos", []) if isinstance(cursos, dict) else []
+    universidades_publicas = univ.get("universidades_publicas", []) if isinstance(univ, dict) else []
+    paises_publicas = sorted({u.get("pais") for u in universidades_publicas if u.get("pais")})
+    calendario = univ.get("calendario_editais", []) if isinstance(univ, dict) else []
     linhas = [
         ["Vagas reais coletadas online", f"{len(vagas_reais)}", "APIs públicas e portais nacionais de emprego"],
         ["Países/regiões com vagas online", f"{len(paises_vagas)} ({', '.join(nome_pais(p) if p in NOMES_PAISES else 'Remoto (global)' for p in paises_vagas)})", "APIs públicas de emprego"],
@@ -682,6 +689,8 @@ def _secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plat
         ["Universidades que aceitam graduados de outras áreas", f"{len(universidades_ingresso)} programas em {len(paises_ingresso)} países", "portais de admissão das próprias universidades"],
         ["Países com regra de trabalho de estudante", f"{len(limite_trabalho)}", "órgãos de imigração e universidades"],
         ["Cursos de computação e biotecnologia mapeados", f"{len(cursos_upv)} titulações na UPV", "catálogo oficial de estudos da UPV"],
+        ["Universidades públicas mapeadas", f"{len(universidades_publicas)} instituições em {len(paises_publicas)} países", "portais oficiais de admissão das universidades"],
+        ["Prazos de edital mapeados", f"{len(calendario)} rotas de candidatura com mês de abertura", "calendários acadêmicos e portais de admissão oficiais"],
     ]
     return _tabela(["Indicador", "Valor coletado", "Origem"], linhas)
 
@@ -1014,7 +1023,7 @@ def _secao_academico(academico: dict, bolsas_pos: dict, num_capitulo: int = 8) -
 {bloco_t}"""
 
 
-def _secao_bolsas_pos(bolsas_pos: dict, num_capitulo: int = 8) -> str:
+def _secao_bolsas_pos(bolsas_pos: dict, univ: dict, num_capitulo: int = 8) -> str:
     n = num_capitulo
     t4 = TITULOS_SUBSECOES.get(f"{n}.4", f"{n}.4 Bolsas de pós-graduação por universidade em toda a Europa")
     t5 = TITULOS_SUBSECOES.get(f"{n}.5", f"{n}.5 Modalidades da bolsa: dedicação exclusiva, projeto com empresa e trabalho paralelo")
@@ -1022,6 +1031,8 @@ def _secao_bolsas_pos(bolsas_pos: dict, num_capitulo: int = 8) -> str:
     t7 = TITULOS_SUBSECOES.get(f"{n}.7", f"{n}.7 Como concorrer às bolsas e requisitos")
     t8 = TITULOS_SUBSECOES.get(f"{n}.8", f"{n}.8 Rota pela escola de idiomas: visto de estudante e conversão para visto de trabalho")
     t9 = TITULOS_SUBSECOES.get(f"{n}.9", f"{n}.9 Catálogo de bolsas financiadas por país")
+    t10 = TITULOS_SUBSECOES.get(f"{n}.10", f"{n}.10 Universidades públicas europeias sem propina ou com propina baixa")
+    universidades = univ.get("universidades_publicas", []) if isinstance(univ, dict) else []
     bolsas_catalogo = bolsas_pos.get("programas_bolsa", []) if isinstance(bolsas_pos, dict) else []
     rota_idiomas = bolsas_pos.get("rota_idiomas", []) if isinstance(bolsas_pos, dict) else []
     rota_etapas = bolsas_pos.get("rota_idiomas_etapas", []) if isinstance(bolsas_pos, dict) else []
@@ -1120,6 +1131,23 @@ def _secao_bolsas_pos(bolsas_pos: dict, num_capitulo: int = 8) -> str:
         linhas_cat,
     ) if linhas_cat else "_Nenhuma bolsa mapeada nesta edição._"
 
+    linhas_pub = [
+        [
+            nome_pais(u.get("pais", "")) if u.get("pais") in NOMES_PAISES else u.get("pais", ""),
+            u.get("cidade", ""),
+            u.get("universidade", ""),
+            u.get("propina", ""),
+            u.get("aceita_estrangeiros", "Sim"),
+            u.get("visto", ""),
+            _link_fonte(u.get("fonte", ""), u.get("url", "")),
+        ]
+        for u in universidades
+    ]
+    bloco_pub = _tabela(
+        ["País", "Cidade", "Universidade pública", "Propina para estrangeiros", "Aceita estrangeiros", "Visto de estudante", "Fonte"],
+        linhas_pub,
+    ) if linhas_pub else "_Nenhuma universidade mapeada nesta edição._"
+
     return f"""### {t4}
 
 A tabela abaixo reúne programas de pós-graduação de universidades de todos os países europeus com oportunidades mapeadas, incluindo cidades do interior, que aceitam alunos estrangeiros no visto de estudante, com o valor da bolsa de referência 2026 e a modalidade de dedicação exigida. A coluna Fonte traz o link oficial para consulta.
@@ -1156,14 +1184,39 @@ A acessibilidade de cada portal foi verificada no momento da coleta; portais blo
 
 O catálogo abaixo reúne bolsas financiadas (mestrado, doutorado e mobilidade) de organismos oficiais, governos, regiões e universidades. Para cada uma consta o financiador, a elegibilidade para brasileiros, o valor de referência 2026, a duração e a modalidade de dedicação. A coluna Fonte traz o link oficial do edital.
 
-{bloco_catalogo}"""
+{bloco_catalogo}
+
+### {t10}
+
+Muitos países europeus mantêm ensino público com propina zero ou muito baixa para estudantes estrangeiros, o que elimina a necessidade de pagar a universidade. A tabela abaixo reúne universidades públicas de referência por país e cidade (inclusive cidades do interior), com o valor da propina e o tipo de visto de estudante. As instituições com propina integral para não-UE (Suécia, Finlândia, Dinamarca, Países Baixos, Irlanda e Reino Unido) aparecem com o valor praticado, para contraste.
+
+{bloco_pub}"""
 
 
-def _secao_transferencia(upv: dict, transferencia: dict, num_capitulo: int = 9) -> str:
+def _secao_transferencia(upv: dict, transferencia: dict, univ: dict, num_capitulo: int = 9) -> str:
     n = num_capitulo
     t1 = TITULOS_SUBSECOES[f"{n}.1"]
     t2 = TITULOS_SUBSECOES[f"{n}.2"]
     t3 = TITULOS_SUBSECOES[f"{n}.3"]
+    t4_cal = TITULOS_SUBSECOES[f"{n}.4"]
+    calendario = univ.get("calendario_editais", []) if isinstance(univ, dict) else []
+    rotas_transf = ("transferência", "Transferência", "mudança", "reconhecimento", "expediente", "Studienkolleg")
+    linhas_cal_transf = [
+        [
+            nome_pais(c.get("pais", "")) if c.get("pais") in NOMES_PAISES else c.get("pais", ""),
+            c.get("rota", ""),
+            c.get("quando_abre", ""),
+            c.get("prazo_tipico", ""),
+            c.get("inicio_aulas", ""),
+            _link_fonte(c.get("fonte", ""), c.get("url", "")),
+        ]
+        for c in calendario
+        if any(p.lower() in (c.get("rota", "").lower() + " " + c.get("quando_abre", "").lower()) for p in rotas_transf)
+    ]
+    bloco_cal_transf = _tabela(
+        ["País", "Rota de transferência ou mudança", "Quando abrem as candidaturas", "Prazo típico", "Início das aulas", "Fonte"],
+        linhas_cal_transf,
+    ) if linhas_cal_transf else "_Nenhum prazo mapeado nesta edição._"
     campos = upv.get("campos_extraidos", {}) if isinstance(upv, dict) else {}
     paises = transferencia.get("paises", []) if isinstance(transferencia, dict) else []
     etapas = transferencia.get("etapas_processo", []) if isinstance(transferencia, dict) else []
@@ -1278,14 +1331,43 @@ Sequência geral aplicável a qualquer país, seguida do checklist de documentos
 
 {bloco_checklist}
 
-{bloco_fontes_paises}"""
+{bloco_fontes_paises}
+
+### {t4_cal}
+
+A tabela abaixo indica quando abrem as candidaturas de transferência, mudança de universidade e reconhecimento de créditos em cada país, com o prazo típico e o mês de início das aulas. Os meses são recorrentes a cada ano letivo, sempre com confirmação no calendário acadêmico da instituição de destino.
+
+{bloco_cal_transf}"""
 
 
-def _secao_ingresso_graduados(ingresso: dict, num_capitulo: int = 10) -> str:
+def _secao_ingresso_graduados(ingresso: dict, univ: dict, num_capitulo: int = 10) -> str:
     n = num_capitulo
     t1 = TITULOS_SUBSECOES[f"{n}.1"]
     t2 = TITULOS_SUBSECOES[f"{n}.2"]
     t3 = TITULOS_SUBSECOES[f"{n}.3"]
+    t4_cal = TITULOS_SUBSECOES[f"{n}.4"]
+    t5_mes = TITULOS_SUBSECOES[f"{n}.5"]
+    calendario = univ.get("calendario_editais", []) if isinstance(univ, dict) else []
+    mes_a_mes = univ.get("mes_a_mes", []) if isinstance(univ, dict) else []
+    termos_ingresso = ("estrangeiro", "graduado", "ingresso", "visto", "licenciatura", "gradua", "mestrado", "conversão", "pre-master", "pós-gradua", "chevening", "parcoursup", "mon master", "ucas", "cao", "universitaly", "quota", "numerus", "optagelse", "admissão", "admitere", "upisi", "candidatura conjunta", "stipendium", "daad", "eiffel", "fct", "erasmus mundus", "skłodowska")
+    linhas_cal_ing = [
+        [
+            nome_pais(c.get("pais", "")) if c.get("pais") in NOMES_PAISES else c.get("pais", ""),
+            c.get("rota", ""),
+            c.get("quando_abre", ""),
+            c.get("prazo_tipico", ""),
+            c.get("inicio_aulas", ""),
+            _link_fonte(c.get("fonte", ""), c.get("url", "")),
+        ]
+        for c in calendario
+        if any(p in (c.get("rota", "").lower() + " " + c.get("quando_abre", "").lower()) for p in termos_ingresso)
+    ]
+    bloco_cal_ing = _tabela(
+        ["País", "Rota de ingresso", "Quando abrem as candidaturas", "Prazo típico", "Início das aulas", "Fonte"],
+        linhas_cal_ing,
+    ) if linhas_cal_ing else "_Nenhum prazo mapeado nesta edição._"
+    linhas_mes = [[m.get("mes", ""), m.get("eventos", "")] for m in mes_a_mes]
+    bloco_mes = _tabela(["Mês", "O que abre no período"], linhas_mes) if linhas_mes else "_Calendário indisponível._"
     rotas = ingresso.get("rotas_conversao", []) if isinstance(ingresso, dict) else []
     universidades = ingresso.get("universidades", []) if isinstance(ingresso, dict) else []
     etapas = ingresso.get("etapas", []) if isinstance(ingresso, dict) else []
@@ -1359,7 +1441,19 @@ Sequência prática para converter a própria formação em uma nova graduação
 
 **Portais de admissão testados nesta edição:**
 
-{bloco_portais}"""
+{bloco_portais}
+
+### {t4_cal}
+
+A tabela abaixo indica quando abrem as candidaturas de ingresso de graduados, de estudantes estrangeiros e de vistos de estudante em cada país, com o prazo típico e o mês de início das aulas. Os meses são recorrentes a cada ano letivo, sempre com confirmação no calendário da instituição.
+
+{bloco_cal_ing}
+
+### {t5_mes}
+
+Resumo mês a mês do que abre ao longo do ano para estudantes estrangeiros, para que se saiba em que período do ano concentrar as candidaturas.
+
+{bloco_mes}"""
 
 
 def _secao_carga_horaria(carga: dict, num_capitulo: int = 11) -> str:
@@ -1630,6 +1724,7 @@ def gerar_markdown() -> str:
     ingresso = carregar_json("ingresso_graduados.json") or {}
     carga = carregar_json("carga_horaria.json") or {}
     cursos = carregar_json("cursos_stem.json") or {}
+    univ = carregar_json("universidades_publicas.json") or {}
 
     vagas_reais = []
     for v in vagas_html:
@@ -1667,6 +1762,7 @@ def gerar_markdown() -> str:
         "Carga horária e trabalho de estudante": carga.get("trabalho_estudante", []) if isinstance(carga, dict) else carga,
         "Salários de estudantes": carga.get("salarios_estudante", []) if isinstance(carga, dict) else [],
         "Cursos de computação e biotecnologia": cursos.get("cursos", []) if isinstance(cursos, dict) else cursos,
+        "Universidades públicas e calendário de editais": (univ.get("universidades_publicas", []) + univ.get("calendario_editais", []) + univ.get("mes_a_mes", [])) if isinstance(univ, dict) else univ,
         "Empresas-alvo": empresas,
         "Red flags": red_flags,
         "Vagas (base de referência)": vagas_curadas,
@@ -1698,7 +1794,7 @@ A distinção entre dado **coletado online** e **base de referência** está exp
 
 ### 1.3 Dados coletados e origem
 
-{_secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plataformas, perfis, bolsas_pos, upv, transferencia, ingresso, carga, cursos)}
+{_secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plataformas, perfis, bolsas_pos, upv, transferencia, ingresso, carga, cursos, univ)}
 
 ### 1.4 Fontes primárias
 
@@ -1808,15 +1904,15 @@ Além da entrada direta pelo mercado de trabalho, existe a rota acadêmica: ingr
 
 {_secao_academico(academico, bolsas_pos, num_capitulo=8)}
 
-{_secao_bolsas_pos(bolsas_pos, num_capitulo=8)}
+{_secao_bolsas_pos(bolsas_pos, univ, num_capitulo=8)}
 
 ## {H[9]}
 
-{_secao_transferencia(upv, transferencia, num_capitulo=9)}
+{_secao_transferencia(upv, transferencia, univ, num_capitulo=9)}
 
 ## {H[10]}
 
-{_secao_ingresso_graduados(ingresso, num_capitulo=10)}
+{_secao_ingresso_graduados(ingresso, univ, num_capitulo=10)}
 
 ## {H[11]}
 

@@ -17,6 +17,7 @@ import portais_html_bot
 import processo_visto_bot
 import salarios_bot
 import transferencia_bot
+import universidades_publicas_bot
 import upv_bot
 import vagas_bot
 import vistos_bot
@@ -88,7 +89,7 @@ def executar() -> None:
     except Exception as e:
         print(f"   [aviso] falha no academico_bot: {e}")
 
-    print("\n[13/19] Coletando bolsas de pos-graduacao (Portugal a Londres, com modalidades)...")
+    print("\n[13/20] Coletando bolsas de pos-graduacao (Portugal a Londres, com modalidades)...")
     try:
         bolsas_pos_bot.coletar_bolsas_pos()
     except Exception as e:
@@ -96,37 +97,45 @@ def executar() -> None:
 
     time.sleep(1)
 
-    print("\n[14/19] Coletando admissao e transferencia de curso na UPV (fontes oficiais)...")
+    print("\n[14/20] Coletando admissao e transferencia de curso na UPV (fontes oficiais)...")
     try:
         upv_bot.coletar_upv()
     except Exception as e:
         print(f"   [aviso] falha no upv_bot: {e}")
 
-    print("\n[15/19] Coletando procedimentos de transferencia de curso por pais...")
+    print("\n[15/20] Coletando procedimentos de transferencia de curso por pais...")
     try:
         transferencia_bot.coletar_transferencia()
     except Exception as e:
         print(f"   [aviso] falha no transferencia_bot: {e}")
 
-    print("\n[16/19] Coletando rotas de ingresso de graduados e visto de estudante...")
+    print("\n[16/20] Coletando rotas de ingresso de graduados e visto de estudante...")
     try:
         ingresso_graduados_bot.coletar_ingresso_graduados()
     except Exception as e:
         print(f"   [aviso] falha no ingresso_graduados_bot: {e}")
 
-    print("\n[17/19] Coletando carga horaria, trabalho de estudante e salarios...")
+    print("\n[17/20] Coletando carga horaria, trabalho de estudante e salarios...")
     try:
         carga_horaria_bot.coletar_carga_horaria()
     except Exception as e:
         print(f"   [aviso] falha no carga_horaria_bot: {e}")
 
-    print("\n[18/19] Coletando cursos de Computacao e Biotecnologia na UPV...")
+    print("\n[18/20] Coletando cursos de Computacao e Biotecnologia na UPV...")
     try:
         cursos_stem_bot.main()
     except Exception as e:
         print(f"   [aviso] falha no cursos_stem_bot: {e}")
 
-    print("\n[19/19] Gerando relatorio (Markdown + DOCX)...")
+    print("\n[19/20] Coletando universidades publicas e calendario de editais...")
+    try:
+        universidades_publicas_bot.coletar_universidades_publicas()
+    except Exception as e:
+        print(f"   [aviso] falha no universidades_publicas_bot: {e}")
+
+    time.sleep(1)
+
+    print("\n[20/20] Gerando relatorio (Markdown + DOCX)...")
     resultado = gerar_com_paginacao()
 
     print("\n" + "=" * 68)

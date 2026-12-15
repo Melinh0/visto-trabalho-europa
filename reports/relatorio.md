@@ -6,78 +6,82 @@ Classificação: Documento técnico de apoio à decisão
 
 ## SUMÁRIO
 
-1. INTRODUÇÃO .......... 4
-1.1 Objeto .......... 4
-1.2 Metodologia .......... 5
-1.3 Dados coletados e origem .......... 6
-1.4 Fontes primárias .......... 7
-2. PROCEDÊNCIA DOS DADOS .......... 8
-2.1 Fontes online efetivamente consultadas .......... 9
-2.2 Limitações declaradas .......... 10
-3. DADOS OFICIAIS EUROSTAT .......... 11
-3.1 Salários mínimos nacionais .......... 11
-3.2 Taxas efetivas de imposto de renda .......... 12
-3.3 Salários medianos por setor de atividade .......... 13
-3.4 Novidades e dados de 2026 .......... 14
-4. PANORAMA DOS VISTOS DE TRABALHO .......... 15
-4.1 Tipos de visto disponíveis .......... 15
-4.2 ETIAS (2026) .......... 16
-4.3 Processo passo a passo para obter o visto de trabalho .......... 17
-5. PERFIL PROFISSIONAL: CIÊNCIA DA COMPUTAÇÃO .......... 19
-5.1 Competências técnicas identificadas .......... 20
-5.2 Certificações recomendadas .......... 21
-5.3 Países prioritários .......... 22
-5.4 Salários oficiais por setor (Eurostat) .......... 23
-5.5 Vagas reais coletadas para este perfil .......... 24
-6. PERFIL PROFISSIONAL: BIOTECNOLOGIA .......... 25
-6.1 Competências técnicas identificadas .......... 26
-6.2 Certificações recomendadas .......... 27
-6.3 Países prioritários .......... 28
-6.4 Salários oficiais por setor (Eurostat) .......... 29
-6.5 Vagas reais coletadas para este perfil .......... 30
-7. ANÁLISE DAS FORMAÇÕES (INDEPENDENTE POR GRADUAÇÃO) .......... 31
-7.1 Formação: Ciência da Computação .......... 32
-7.2 Formação: Biotecnologia .......... 33
-8. ROTA ACADÊMICA: UNIVERSIDADES, BOLSAS E TRABALHO PARALELO .......... 34
-8.1 Universidades europeias com programas em inglês (exemplos por país) .......... 35
-8.2 Bolsas de estudo e benefícios (valores de referência 2026) .......... 36
-8.3 Trabalho paralelo durante os estudos .......... 37
-8.4 Bolsas de pós-graduação por universidade em toda a Europa .......... 38
-8.5 Modalidades da bolsa: dedicação exclusiva, projeto com empresa e trabalho paralelo .......... 52
-8.6 Portais oficiais de bolsas testados nesta edição .......... 53
-8.7 Como concorrer às bolsas e requisitos .......... 54
-8.8 Rota pela escola de idiomas: visto de estudante e conversão para visto de trabalho .......... 55
-8.9 Catálogo de bolsas financiadas por país .......... 56
-9. TRANSFERÊNCIA DE CURSO E MUDANÇA DE UNIVERSIDADE .......... 59
-9.1 Processo oficial de transferência de curso na UPV .......... 59
-9.2 Transferência de curso em outros países .......... 62
-9.3 Etapas e checklist de documentos .......... 68
-10. INGRESSO DE GRADUADOS DE OUTROS CURSOS E VISTO DE ESTUDANTE .......... 70
-10.1 Rotas de ingresso de graduados de outros cursos .......... 70
-10.2 Universidades que aceitam graduados de outras áreas .......... 72
-10.3 Visto de estudante após a mudança de curso .......... 221
-11. CARGA HORÁRIA, TRABALHO DE ESTUDANTE E SALÁRIOS .......... 223
-11.1 Sistemas de créditos e carga horária .......... 223
-11.2 Limite de trabalho por país .......... 225
-11.3 Vagas para estudantes e tipos de trabalho .......... 227
-11.4 Salários de estudantes e renda com 15 horas por semana .......... 228
-12. CURSOS DE CIÊNCIA DA COMPUTAÇÃO E BIOTECNOLOGIA .......... 230
-12.1 Graus de Ciência da Computação e Biotecnologia na UPV .......... 230
-12.2 Mestrados oficiais de computação e biotecnologia .......... 248
-12.3 Rotas de conversão de graduação para esses cursos .......... 250
-12.4 Requisitos, prazos e custos de admissão .......... 252
-13. TRIBUTAÇÃO COMPARADA .......... 254
-14. MERCADO DE TRABALHO: VAGAS COLETADAS .......... 255
-14.1 Distribuição por país .......... 255
-14.2 Vagas coletadas online (com fonte, data de publicação e link) .......... 256
-14.3 Base de referência: vagas de referência por país .......... 380
-15. SALÁRIOS E REFERÊNCIAS DE MERCADO .......... 384
-15.1 Faixas salariais por cargo e área .......... 384
-16. EMPRESAS E INSTITUIÇÕES-ALVO .......... 385
-17. PLATAFORMAS DE BUSCA E PALAVRAS-CHAVE .......... 386
-18. SEGURANÇA: GOLPES E RED FLAGS .......... 387
-19. PLANO DE AÇÃO .......... 389
-20. REFERÊNCIAS .......... 393
+1. INTRODUÇÃO .......... 5
+1.1 Objeto .......... 5
+1.2 Metodologia .......... 6
+1.3 Dados coletados e origem .......... 7
+1.4 Fontes primárias .......... 8
+2. PROCEDÊNCIA DOS DADOS .......... 9
+2.1 Fontes online efetivamente consultadas .......... 10
+2.2 Limitações declaradas .......... 11
+3. DADOS OFICIAIS EUROSTAT .......... 12
+3.1 Salários mínimos nacionais .......... 12
+3.2 Taxas efetivas de imposto de renda .......... 13
+3.3 Salários medianos por setor de atividade .......... 14
+3.4 Novidades e dados de 2026 .......... 15
+4. PANORAMA DOS VISTOS DE TRABALHO .......... 16
+4.1 Tipos de visto disponíveis .......... 16
+4.2 ETIAS (2026) .......... 17
+4.3 Processo passo a passo para obter o visto de trabalho .......... 18
+5. PERFIL PROFISSIONAL: CIÊNCIA DA COMPUTAÇÃO .......... 20
+5.1 Competências técnicas identificadas .......... 21
+5.2 Certificações recomendadas .......... 22
+5.3 Países prioritários .......... 23
+5.4 Salários oficiais por setor (Eurostat) .......... 24
+5.5 Vagas reais coletadas para este perfil .......... 25
+6. PERFIL PROFISSIONAL: BIOTECNOLOGIA .......... 26
+6.1 Competências técnicas identificadas .......... 27
+6.2 Certificações recomendadas .......... 28
+6.3 Países prioritários .......... 29
+6.4 Salários oficiais por setor (Eurostat) .......... 30
+6.5 Vagas reais coletadas para este perfil .......... 31
+7. ANÁLISE DAS FORMAÇÕES (INDEPENDENTE POR GRADUAÇÃO) .......... 32
+7.1 Formação: Ciência da Computação .......... 33
+7.2 Formação: Biotecnologia .......... 34
+8. ROTA ACADÊMICA: UNIVERSIDADES, BOLSAS E TRABALHO PARALELO .......... 35
+8.1 Universidades europeias com programas em inglês (exemplos por país) .......... 36
+8.2 Bolsas de estudo e benefícios (valores de referência 2026) .......... 37
+8.3 Trabalho paralelo durante os estudos .......... 38
+8.4 Bolsas de pós-graduação por universidade em toda a Europa .......... 39
+8.5 Modalidades da bolsa: dedicação exclusiva, projeto com empresa e trabalho paralelo .......... 53
+8.6 Portais oficiais de bolsas testados nesta edição .......... 54
+8.7 Como concorrer às bolsas e requisitos .......... 55
+8.8 Rota pela escola de idiomas: visto de estudante e conversão para visto de trabalho .......... 56
+8.9 Catálogo de bolsas financiadas por país .......... 57
+8.10 Universidades públicas europeias sem propina ou com propina baixa .......... 60
+9. TRANSFERÊNCIA DE CURSO E MUDANÇA DE UNIVERSIDADE .......... 63
+9.1 Processo oficial de transferência de curso na UPV .......... 63
+9.2 Transferência de curso em outros países .......... 66
+9.3 Etapas e checklist de documentos .......... 72
+9.4 Calendário de editais: transferência, mudança de universidade e reconhecimento .......... 74
+10. INGRESSO DE GRADUADOS DE OUTROS CURSOS E VISTO DE ESTUDANTE .......... 75
+10.1 Rotas de ingresso de graduados de outros cursos .......... 75
+10.2 Universidades que aceitam graduados de outras áreas .......... 77
+10.3 Visto de estudante após a mudança de curso .......... 226
+10.4 Calendário de editais: ingresso de graduados, estudantes estrangeiros e vistos .......... 228
+10.5 Mês a mês: o que abre durante o ano .......... 230
+11. CARGA HORÁRIA, TRABALHO DE ESTUDANTE E SALÁRIOS .......... 231
+11.1 Sistemas de créditos e carga horária .......... 231
+11.2 Limite de trabalho por país .......... 233
+11.3 Vagas para estudantes e tipos de trabalho .......... 235
+11.4 Salários de estudantes e renda com 15 horas por semana .......... 236
+12. CURSOS DE CIÊNCIA DA COMPUTAÇÃO E BIOTECNOLOGIA .......... 238
+12.1 Graus de Ciência da Computação e Biotecnologia na UPV .......... 238
+12.2 Mestrados oficiais de computação e biotecnologia .......... 256
+12.3 Rotas de conversão de graduação para esses cursos .......... 258
+12.4 Requisitos, prazos e custos de admissão .......... 260
+13. TRIBUTAÇÃO COMPARADA .......... 262
+14. MERCADO DE TRABALHO: VAGAS COLETADAS .......... 263
+14.1 Distribuição por país .......... 263
+14.2 Vagas coletadas online (com fonte, data de publicação e link) .......... 264
+14.3 Base de referência: vagas de referência por país .......... 388
+15. SALÁRIOS E REFERÊNCIAS DE MERCADO .......... 392
+15.1 Faixas salariais por cargo e área .......... 392
+16. EMPRESAS E INSTITUIÇÕES-ALVO .......... 393
+17. PLATAFORMAS DE BUSCA E PALAVRAS-CHAVE .......... 394
+18. SEGURANÇA: GOLPES E RED FLAGS .......... 395
+19. PLANO DE AÇÃO .......... 397
+20. REFERÊNCIAS .......... 401
 
 ## 1. INTRODUÇÃO
 
@@ -115,6 +119,8 @@ A distinção entre dado **coletado online** e **base de referência** está exp
 | Universidades que aceitam graduados de outras áreas | 38 programas em 28 países | portais de admissão das próprias universidades |
 | Países com regra de trabalho de estudante | 21 | órgãos de imigração e universidades |
 | Cursos de computação e biotecnologia mapeados | 17 titulações na UPV | catálogo oficial de estudos da UPV |
+| Universidades públicas mapeadas | 62 instituições em 28 países | portais oficiais de admissão das universidades |
+| Prazos de edital mapeados | 54 rotas de candidatura com mês de abertura | calendários acadêmicos e portais de admissão oficiais |
 
 ### 1.4 Fontes primárias
 
@@ -156,6 +162,7 @@ A tabela abaixo detalha a origem de cada base utilizada, separando registros **c
 | Carga horária e trabalho de estudante | 21 | 3 | 18 | Make it in Germany (BMWE) |
 | Salários de estudantes | 26 | 12 | 14 | Jornada legal nacional, sem salário mínimo nacional |
 | Cursos de computação e biotecnologia | 17 | 0 | 17 | base de referência |
+| Universidades públicas e calendário de editais | 128 | 0 | 128 | tum.de |
 | Empresas-alvo | 5 | 0 | 5 | base de referência |
 | Red flags | 8 | 0 | 8 | curated fraud database |
 | Vagas (base de referência) | 123 | 0 | 123 | EURES (base de referência) |
@@ -859,6 +866,75 @@ O catálogo abaixo reúne bolsas financiadas (mestrado, doutorado e mobilidade) 
 | Luxemburgo | FNR AFR PhD (contratos de doutorado) | Fonds National de la Recherche (Luxemburgo) | Sim | contrato de doutorando (salário anual conforme tabela FNR). até 36 meses | Flexível: projeto com empresa | [fnr.lu](https://www.fnr.lu/) |
 | Rússia | Open Doors Olympic Scholarship (Rússia) | Governo russo (via Open Doors: Russian Scholarship Project) | Sim (verificar restrições de visto vigentes) | conforme edital (isenção de taxas e subsídio em programas com bolsa). 1 a 4 anos | Dedicação exclusiva | [opendoors.study](https://opendoors.study/) |
 
+### 8.10 Universidades públicas europeias sem propina ou com propina baixa
+
+Muitos países europeus mantêm ensino público com propina zero ou muito baixa para estudantes estrangeiros, o que elimina a necessidade de pagar a universidade. A tabela abaixo reúne universidades públicas de referência por país e cidade (inclusive cidades do interior), com o valor da propina e o tipo de visto de estudante. As instituições com propina integral para não-UE (Suécia, Finlândia, Dinamarca, Países Baixos, Irlanda e Reino Unido) aparecem com o valor praticado, para contraste.
+
+| País | Cidade | Universidade pública | Propina para estrangeiros | Aceita estrangeiros | Visto de estudante | Fonte |
+|---|---|---|---|---|---|---|
+| Alemanha | Munique | TU Munich (TUM) | sem propina (pública); taxa semestral aprox. €150 | Sim | Visto de estudante (Studierendenvisum) | [tum.de](https://www.tum.de/en/) |
+| Alemanha | Aachen (interior) | RWTH Aachen | sem propina (pública); taxa semestral aprox. €320 | Sim | Visto de estudante | [rwth-aachen.de](https://www.rwth-aachen.de/en/) |
+| Alemanha | Bona (interior) | Universität Bonn | sem propina (pública); taxa semestral aprox. €330 | Sim | Visto de estudante | [uni-bonn.de](https://www.uni-bonn.de/en) |
+| Alemanha | Heidelberg (interior) | Universität Heidelberg | sem propina (pública); taxa semestral aprox. €170 | Sim | Visto de estudante | [uni-heidelberg.de](https://www.uni-heidelberg.de/en) |
+| Alemanha | Karlsruhe (interior) | KIT (Karlsruhe Institute of Technology) | sem propina (pública); taxa semestral aprox. €190 | Sim | Visto de estudante | [kit.edu](https://www.kit.edu/english/) |
+| Alemanha | Dresden (interior) | TU Dresden | sem propina (pública); taxa semestral aprox. €290 | Sim | Visto de estudante | [tu-dresden.de](https://tu-dresden.de/) |
+| Alemanha | Gießen (interior) | Justus Liebig University Giessen | sem propina (pública); taxa semestral aprox. €300 | Sim | Visto de estudante | [uni-giessen.de](https://www.uni-giessen.de/) |
+| Alemanha | Geisenheim (interior) | Hochschule Geisenheim University | sem propina; taxa semestral aprox. €300 | Sim | Visto de estudante | [hs-geisenheim.de](https://www.hs-geisenheim.de/) |
+| Alemanha | Estugarda (interior) | Universität Stuttgart | sem propina (pública); taxa semestral aprox. €190 | Sim | Visto de estudante | [uni-stuttgart.de](https://www.uni-stuttgart.de/en/) |
+| Áustria | Viena | TU Wien | €1.500/ano para não-UE mais taxa semestral | Sim | Visto de estudante | [tuwien.at](https://www.tuwien.at/en/) |
+| Áustria | Viena | BOKU (Universidade de Recursos Naturais e Ciências da Vida) | €1.500/ano para não-UE mais taxa semestral | Sim | Visto de estudante | [boku.ac.at](https://boku.ac.at/en/) |
+| Áustria | Graz (interior) | Universität Graz | €1.500/ano para não-UE mais taxa semestral | Sim | Visto de estudante | [uni-graz.at](https://www.uni-graz.at/en/) |
+| Áustria | Innsbruck (interior) | Universität Innsbruck | €1.500/ano para não-UE mais taxa semestral | Sim | Visto de estudante | [uibk.ac.at](https://www.uibk.ac.at/en/) |
+| Áustria | Tulln (interior) | BOKU (campus de Tulln) | €1.500/ano para não-UE mais taxa semestral | Sim | Visto de estudante | [boku.ac.at](https://boku.ac.at/en/) |
+| Noruega | Trondheim (interior) | NTNU | sem propina (pública); taxa semestral | Sim | Study permit | [ntnu.edu](https://www.ntnu.edu/) |
+| Noruega | Bergen (interior) | Universidade de Bergen (UiB) | sem propina (pública); taxa semestral | Sim | Study permit | [uib.no](https://www.uib.no/en) |
+| Noruega | Ås (interior) | NMBU (Norwegian University of Life Sciences) | sem propina (pública); taxa semestral | Sim | Study permit | [nmbu.no](https://www.nmbu.no/en) |
+| Noruega | Oslo | Universidade de Oslo (UiO) | sem propina (pública); taxa semestral | Sim | Study permit | [uio.no](https://www.uio.no/) |
+| França | Paris | Université Paris-Saclay | €243/ano (taxa nacional) + CVEC €100 | Sim | VLS-TS étudiant | [universite-paris-saclay.fr](https://www.universite-paris-saclay.fr/) |
+| França | Grenoble (interior) | Université Grenoble Alpes | €243/ano (taxa nacional) + CVEC €100 | Sim | VLS-TS étudiant | [univ-grenoble-alpes.fr](https://www.univ-grenoble-alpes.fr/en/) |
+| França | Rennes (interior) | Agrocampus Ouest | €243/ano (taxa nacional) + CVEC €100 | Sim | VLS-TS étudiant | [agrocampus-ouest.fr](https://www.agrocampus-ouest.fr/) |
+| França | Montpellier (interior) | Université de Montpellier | €243/ano (taxa nacional) + CVEC €100 | Sim | VLS-TS étudiant | [umontpellier.fr](https://www.umontpellier.fr/en/) |
+| França | Dijon (interior) | Université de Bourgogne | €243/ano (taxa nacional) + CVEC €100 | Sim | VLS-TS étudiant | [u-bourgogne.fr](https://www.u-bourgogne.fr/) |
+| Suíça | Zurique | ETH Zürich | CHF 730/semestre (taxa universitária) | Sim | Autorização de residência de estudante | [ethz.ch](https://ethz.ch/en.html) |
+| Suíça | Lausanne | EPFL | CHF 730/semestre (taxa universitária) | Sim | Autorização de residência de estudante | [epfl.ch](https://www.epfl.ch/en/) |
+| Suíça | Basileia | Universität Basel | CHF 850/semestre (taxa universitária) | Sim | Autorização de residência de estudante | [unibas.ch](https://www.unibas.ch/en/) |
+| Suíça | Berna (interior) | Universidade de Berna | CHF 850/semestre (taxa universitária) | Sim | Autorização de residência de estudante | [unibe.ch](https://www.unibe.ch/) |
+| Itália | Bolonha (interior) | University of Bologna | de €0 a €4.500/ano conforme renda (ISEE) | Sim | Visto de studio | [unibo.it](https://www.unibo.it/) |
+| Itália | Placência (interior) | Università Cattolica del Sacro Cuore | de €3.000 a €6.000/ano (privada com bolsas) | Sim | Visto de studio | [unicatt.it](https://www.unicatt.it/) |
+| Espanha | Barcelona | Universitat de Barcelona | de €2.700 a €5.000/ano (pública catalã) | Sim | Visto de estudio | [ub.edu](https://web.ub.edu/en/) |
+| Espanha | Valência | Universitat Politècnica de València (UPV) | de €2.200 a €4.000/ano (pública valenciana) | Sim | Visto de estudio | [upv.es](https://www.upv.es/) |
+| Espanha | Lleida (interior) | Universitat de Lleida | de €2.700 a €5.000/ano (pública catalã) | Sim | Visto de estudio | [udl.cat](https://www.udl.cat/en/) |
+| Espanha | Sevilha (interior) | Universidad de Sevilla | de €2.200 a €4.000/ano (pública andaluza) | Sim | Visto de estudio | [us.es](https://www.us.es/) |
+| Portugal | Lisboa | Universidade de Lisboa (IST) | de €3.000 a €7.000/ano (internacional) | Sim | Visto de estudante (D2/D3) | [tecnico.ulisboa.pt](https://tecnico.ulisboa.pt/en/education/) |
+| Portugal | Coimbra (interior) | Universidade de Coimbra | de €2.800 a €5.000/ano (internacional) | Sim | Visto de estudante | [uc.pt](https://www.uc.pt/en) |
+| Portugal | Braga (interior) | Universidade do Minho | de €2.500 a €4.500/ano (internacional) | Sim | Visto de estudante | [uminho.pt](https://www.uminho.pt/en) |
+| Portugal | Aveiro (interior) | Universidade de Aveiro | de €3.000 a €4.200/ano (internacional) | Sim | Visto de estudante | [ua.pt](https://www.ua.pt/en) |
+| Polônia | Varsóvia | University of Warsaw | de €2.500 a €4.000/ano (propina para não-UE) | Sim | Visto nacional de estudo | [uw.edu.pl](https://en.uw.edu.pl/) |
+| Polônia | Varsóvia (interior) | Warsaw University of Life Sciences (SGGW) | de €2.000 a €4.000/ano conforme programa | Sim | Visto nacional de estudo | [sggw.edu.pl](https://www.sggw.edu.pl/) |
+| Polônia | Breslávia (interior) | Wrocław University of Environmental and Life Sciences | de €2.000 a €3.500/ano conforme programa | Sim | Visto nacional de estudo | [upwr.edu.pl](https://upwr.edu.pl/en/) |
+| República Tcheca | Praga (interior) | Czech University of Life Sciences Prague (ČZU) | de €3.000 a €6.000/ano (propina para não-UE) | Sim | Visto de longa duração para estudo | [czu.cz](https://www.czu.cz/en) |
+| Hungria | Gödöllő (interior) | Hungarian University of Agriculture and Life Sciences (MATE) | de €3.000 a €6.000/ano (propina para não-UE) | Sim | Residence permit de estudante | [uni-mate.hu](https://uni-mate.hu/) |
+| Eslováquia | Nitra (interior) | Slovak University of Agriculture (SUA) | de €3.000 a €5.500/ano (propina para não-UE) | Sim | Visto nacional de estudo | [uniag.sk](https://www.uniag.sk/) |
+| Eslovênia | Liubliana | University of Ljubljana (Biotechnical Faculty) | de €3.000 a €5.000/ano (propina para não-UE) | Sim | Residence permit de estudante | [bf.uni-lj.si](https://www.bf.uni-lj.si/) |
+| Romênia | Bucareste | University of Agronomic Sciences and Veterinary Medicine (USAMV) | de €2.000 a €4.000/ano conforme programa | Sim | Visto de longa duração para estudo | [usamv.ro](https://www.usamv.ro/) |
+| Bulgária | Plovdiv (interior) | University of Food Technologies | de €2.000 a €4.000/ano | Sim | Visto de longa duração para estudo | [uft-plovdiv.bg](https://uft-plovdiv.bg/) |
+| Grécia | Atenas | Agricultural University of Athens | de €1.500 a €3.000/ano (pública) | Sim | Visto de estudo | [aua.gr](https://www.aua.gr/) |
+| Croácia | Zagreb (interior) | University of Zagreb (Faculdade de Tecnologia de Alimentos e Biotecnologia) | de €2.500 a €4.500/ano conforme programa | Sim | Visto de estudante | [pbf.unizg.hr](https://www.pbf.unizg.hr/) |
+| Estônia | Tartu (interior) | Estonian University of Life Sciences | de €6.000 a €11.000/ano (propina para não-UE) | Sim | Residence permit de estudante | [emu.ee](https://emu.ee/en/) |
+| Letônia | Jelgava (interior) | Latvia University of Life Sciences and Technologies | de €4.000 a €8.000/ano (propina para não-UE) | Sim | Residence permit de estudante | [llu.lv](https://www.llu.lv/en/) |
+| Lituânia | Kaunas (interior) | Kaunas University of Technology | de €3.500 a €7.000/ano (propina para não-UE) | Sim | Residence permit de estudante | [ktu.edu](https://en.ktu.edu/) |
+| Luxemburgo | Luxemburgo | University of Luxembourg | isenção de propina em programas de pesquisa financiados | Sim | Autorização de estadia de estudante | [uni.lu](https://www.uni.lu/en/) |
+| Suécia | Estocolmo | KTH Royal Institute of Technology | ~SEK 155.000/ano (~€13.500) para não-UE | Sim | Residence permit de estudante | [kth.se](https://www.kth.se/en) |
+| Suécia | Alnarp (interior) | SLU (campus de Alnarp) | ~SEK 160.000/ano (~€14.000) para não-UE | Sim | Residence permit de estudante | [slu.se](https://www.slu.se/en/) |
+| Finlândia | Helsínquia | University of Helsinki | de €15.000 a €18.000/ano (propina para não-UE) | Sim | Residence permit de estudante | [helsinki.fi](https://www.helsinki.fi/en) |
+| Dinamarca | Aarhus (interior) | Aarhus University | de €12.000 a €17.000/ano (propina para não-UE) | Sim | Residence permit de estudante | [au.dk](https://www.au.dk/) |
+| Irlanda | Dublin | Trinity College Dublin | de €20.000 a €28.000/ano (propina para não-UE) | Sim | Study visa | [tcd.ie](https://www.tcd.ie/) |
+| Irlanda | Cork (interior) | University College Cork | de €16.000 a €22.000/ano (propina para não-UE) | Sim | Study visa | [ucc.ie](https://www.ucc.ie/en/) |
+| Reino Unido | Manchester (interior) | University of Manchester | de £12.000 a £28.000/ano (propina para não-UE) | Sim | Student visa | [manchester.ac.uk](https://www.manchester.ac.uk/) |
+| Reino Unido | Reading (interior) | University of Reading | de £12.000 a £28.000/ano (propina para não-UE) | Sim | Student visa | [reading.ac.uk](https://www.reading.ac.uk/) |
+| Países Baixos | Eindhoven (interior) | TU Eindhoven | de €18.000 a €22.000/ano (propina para não-UE) | Sim | MVV + residence permit | [tue.nl](https://www.tue.nl/en/) |
+| Rússia | Moscou | Skoltech | coberta pela bolsa em programa com bolsa | Sim (verificar restrições de visto vigentes) | Visto de estudo (verificar restrições vigentes) | [skoltech.ru](https://www.skoltech.ru/en/) |
+
 ## 9. TRANSFERÊNCIA DE CURSO E MUDANÇA DE UNIVERSIDADE
 
 ### 9.1 Processo oficial de transferência de curso na UPV
@@ -1009,6 +1085,17 @@ Sequência geral aplicável a qualquer país, seguida do checklist de documentos
 | Irlanda: Education in Ireland | [Irlanda: Education in Ireland](https://www.educationinireland.com/en/) | 200 | Sim |
 | Reino Unido: UCAS (transferência e entrada em módulos avançados) | [Reino Unido: UCAS (transferência e entrada em módulos avançados)](https://www.ucas.com/) | 200 | Sim |
 
+### 9.4 Calendário de editais: transferência, mudança de universidade e reconhecimento
+
+A tabela abaixo indica quando abrem as candidaturas de transferência, mudança de universidade e reconhecimento de créditos em cada país, com o prazo típico e o mês de início das aulas. Os meses são recorrentes a cada ano letivo, sempre com confirmação no calendário acadêmico da instituição de destino.
+
+| País | Rota de transferência ou mudança | Quando abrem as candidaturas | Prazo típico | Início das aulas | Fonte |
+|---|---|---|---|---|---|
+| Portugal | Transferência e mudança de curso | Setembro a outubro (maioria das instituições) e janeiro a fevereiro em alguns casos | Até outubro, conforme calendário acadêmico da instituição | Fevereiro ou setembro | [dges.gov.pt](https://www.dges.gov.pt/) |
+| Espanha | Transferência de expediente | Pré-inscrição de maio a junho; adjudicações em julho e setembro | Até junho (1ª adjudicação) | Setembro | [universidades.gob.es](https://www.universidades.gob.es/) |
+| Alemanha | Transferência e reconhecimento de créditos | Durante o ano, dentro dos prazos do semestre de destino | Até 31 de agosto (inverno) e 28 de fevereiro (verão) | Outubro ou abril | [anabin.de](https://www.anabin.kmk.org/) |
+| Itália | Transferência de estudos | Junho a setembro (para o 1º semestre) | Até setembro | Outubro | [mur.gov.it](https://www.mur.gov.it/) |
+
 ## 10. INGRESSO DE GRADUADOS DE OUTROS CURSOS E VISTO DE ESTUDANTE
 
 ### 10.1 Rotas de ingresso de graduados de outros cursos
@@ -1110,6 +1197,74 @@ Sequência prática para converter a própria formação em uma nova graduação
 | Diretório de Educação Superior da Noruega | [Diretório de Educação Superior da Noruega](https://www.uhr.no/en/) | 200 | Sim |
 | Tempus Public Foundation Hungria | [Tempus Public Foundation Hungria](https://www.stipendiumhungaricum.hu/) | HTTPSConnectionPool(host='www.stipendiumhungaricum.hu', port | Não |
 | University of Luxembourg | [University of Luxembourg](https://www.uni.lu/en/) | 202 | Não |
+
+### 10.4 Calendário de editais: ingresso de graduados, estudantes estrangeiros e vistos
+
+A tabela abaixo indica quando abrem as candidaturas de ingresso de graduados, de estudantes estrangeiros e de vistos de estudante em cada país, com o prazo típico e o mês de início das aulas. Os meses são recorrentes a cada ano letivo, sempre com confirmação no calendário da instituição.
+
+| País | Rota de ingresso | Quando abrem as candidaturas | Prazo típico | Início das aulas | Fonte |
+|---|---|---|---|---|---|
+| Portugal | Licenciatura (concurso nacional de acesso) | Candidaturas de janeiro a fevereiro; resultados de março a abril | Até meados de fevereiro (concurso nacional de acesso) | Setembro | [dges.gov.pt](https://www.dges.gov.pt/) |
+| Portugal | Mestrado (ingresso de graduados) | 1ª fase de janeiro a março; 2ª fase de maio a junho; 3ª fase em setembro | Até março (1ª fase) e junho (2ª fase) | Setembro ou outubro | [tecnico.ulisboa.pt](https://tecnico.ulisboa.pt/en/education/masters-programmes/) |
+| Portugal | Estudante internacional (licenciatura e mestrado) | Março a maio na maioria das universidades; algumas com 1ª fase em dezembro | Até maio, conforme edital de cada universidade | Setembro ou outubro | [studyinportugal](https://www.studyinportugal.pt/) |
+| Portugal | Visto de estudante | Após a carta de aceite; consulado aceita pedidos até 3 meses antes do início | 2 a 3 meses antes do início das aulas | Setembro | [vistos.mne.gov.pt](https://vistos.mne.gov.pt/) |
+| Espanha | Graduação (selectividad/EvAU e pré-inscrição) | Provas de maio a junho; pré-inscrição de junho a julho | Até julho (pré-inscrição em centros públicos) | Setembro | [universidades.gob.es](https://www.universidades.gob.es/) |
+| Espanha | Mestrado | Fevereiro a maio (1ª fase) e junho a setembro (2ª fase) | Até maio (1ª fase) e setembro (2ª fase) | Setembro ou outubro | [upv.es](https://www.upv.es/) |
+| Espanha | Estudante estrangeiro (extracomunitário) | Março a junho para o ano letivo seguinte; chamadas extras em agosto e setembro | Até junho (1ª convocatória) | Setembro | [universidades.gob.es](https://www.universidades.gob.es/) |
+| Espanha | Visto de estudios | Após a carta de aceite; consulado aceita pedidos com 60 a 90 dias de antecedência | 60 a 90 dias antes do início das aulas | Setembro | [exteriores.gob.es](https://www.exteriores.gob.es/) |
+| Alemanha | Visto de estudante | Após a carta de aceite; marcação no consulado com 3 a 6 meses de antecedência | 3 a 6 meses antes do início das aulas | Outubro | [auswaertiges-amt.de](https://www.auswaertiges-amt.de/) |
+| França | Licenciatura (Parcoursup) | Janeiro a março; resultados de junho a julho | Meados de março | Setembro | [parcoursup.fr](https://www.parcoursup.fr/) |
+| França | Mestrado (Mon Master) | Fevereiro a março; fase complementar de junho a setembro | Meados de março | Setembro | [monmaster.gouv.fr](https://monmaster.gouv.fr/) |
+| França | Estudante estrangeiro (Campus France Études en France) | Outubro a dezembro (campanha de inverno) e fevereiro a abril (campanha de verão) | Até dezembro (campanha de inverno) | Setembro | [campusfrance.org](https://www.campusfrance.org/en) |
+| Reino Unido | Graduação (UCAS) | Setembro a novembro (curso geral), 15 de outubro para medicina, até junho para vagas remanescentes | Janeiro (principal); 15 de outubro para medicina | Setembro | [ucas.com](https://www.ucas.com/) |
+| Reino Unido | Pós-graduação (mestrado) | Dezembro a junho; muitos programas recebem candidaturas até julho | Até junho, conforme programa | Setembro ou janeiro | [gov.uk](https://www.gov.uk/student-visa) |
+| Reino Unido | Chevening | Agosto a novembro (ciclo do ano seguinte) | Início de novembro | Setembro | [chevening.org](https://www.chevening.org/) |
+| Irlanda | Graduação (CAO) | Janeiro a maio (change of mind em maio); resultados em agosto | 1 de maio (alteração de preferências até 1 de julho) | Setembro | [cao.ie](https://www.cao.ie/) |
+| Irlanda | Pós-graduação | Dezembro a junho, conforme programa | Até junho | Setembro | [educationinireland.com](https://www.educationinireland.com/en/) |
+| Países Baixos | Mestrado para não-UE | Outubro a 15 de janeiro (numerus fixus) e até abril ou maio para outros programas | 15 de janeiro (numerus fixus) | Setembro | [studyinnl.nl](https://www.studyinnl.nl/) |
+| Países Baixos | Pre-master | Fevereiro a maio | Até maio | Setembro | [studyinnl.nl](https://www.studyinnl.nl/) |
+| Suíça | Bachelor (outono) | Até 30 de abril (ou 15 de abril para candidatos com visto) | 30 de abril | Setembro | [swissuniversities.ch](https://www.swissuniversities.ch/en/) |
+| Suíça | Mestrado | Fevereiro a maio (outono) e novembro a 31 de janeiro (primavera) | Até 30 de abril (outono) | Setembro ou fevereiro | [swissuniversities.ch](https://www.swissuniversities.ch/en/) |
+| Suécia | Admissão para não-UE (outono) | Outubro a 15 de janeiro (University Admissions) | 15 de janeiro | Agosto ou setembro | [universityadmissions.se](https://www.universityadmissions.se/) |
+| Suécia | Admissão (primavera) | Agosto a outubro | Até outubro | Janeiro | [universityadmissions.se](https://www.universityadmissions.se/) |
+| Noruega | Quota Scheme (graduação) | Dezembro a 1 de março (algumas instituições até 15 de abril) | 1 de março | Agosto | [uhr.no](https://www.uhr.no/en/) |
+| Finlândia | Candidatura conjunta (graduação) | Janeiro (8 a 22 de janeiro) | 22 de janeiro | Agosto ou setembro | [studyinfo.fi](https://studyinfo.fi/) |
+| Finlândia | Programas em inglês (mestrado) | Dezembro a março, conforme universidade | Até março | Agosto | [studyinfinland.fi](https://www.studyinfinland.fi/) |
+| Dinamarca | Admissão (graduação e mestrado) | Fevereiro a 15 de março (quota 2 para não-UE) | 15 de março | Agosto ou setembro | [optagelse.dk](https://www.optagelse.dk/) |
+| Itália | Pré-inscrição Universitaly (mestrado) | Abril a setembro (para o ano letivo seguinte) | Até julho (1º ano) | Setembro ou novembro | [studiare-in-italia.it](https://www.studiare-in-italia.it/) |
+| Polônia | Admissão (IRK) | Fevereiro a maio (1ª rodada) e julho a setembro (2ª rodada) | Até maio (1ª rodada) | Outubro | [irk.msz.gov.pl](https://irk.msz.gov.pl/) |
+| Hungria | Stipendium Hungaricum | Novembro a 15 de janeiro | 15 de janeiro | Setembro | [stipendiumhungaricum.hu](https://stipendiumhungaricum.hu/) |
+| Hungria | Admissão nas universidades | Fevereiro a maio | Até maio | Setembro | [felvi.hu](https://www.felvi.hu/) |
+| Croácia | Upisi (admissão) | Junho a julho (resultados em agosto) | Até julho | Outubro | [skup.hr](https://www.skup.hr/) |
+| Estônia | Admissão (outono) | Fevereiro a junho (algumas até 1 de agosto) | Até junho | Agosto ou setembro | [haridus.ee](https://www.haridus.ee/en) |
+| Letônia | Admissão (outono) | Fevereiro a junho | Até junho | Setembro | [llu.lv](https://www.llu.lv/en/) |
+| Lituânia | Admissão (outono) | Fevereiro a junho | Até junho | Setembro | [ktu.edu](https://en.ktu.edu/) |
+| Grécia | Admissão (universidades públicas) | Maio a junho (resultados em setembro) | Até junho | Setembro | [minedu.gov.gr](https://www.minedu.gov.gr/) |
+| Romênia | Admitere (licenciatura) | Julho a agosto (resultados em setembro) | Até agosto | Outubro | [edu.ro](https://edu.ro/) |
+| UE (todos) | Erasmus Mundus Joint Masters | Outubro a janeiro (maioria dos programas) e fevereiro a maio em alguns | Até janeiro | Agosto ou setembro | [erasmus-plus.ec.europa.eu](https://erasmus-plus.ec.europa.eu/opportunities/erasmus-mundus-joint-masters) |
+| Alemanha | DAAD (semestre de inverno) | Maio a julho (muitos programas até 15 de julho) | 15 de julho | Outubro | [daad.de](https://www.daad.de/en/) |
+| França | Bolsa Eiffel | Dezembro a janeiro (para o ano letivo de setembro) | Até janeiro | Setembro | [campusfrance.org](https://www.campusfrance.org/en) |
+| Portugal | Bolsas FCT (doutoramento e investigação) | Concursos abertos continuamente durante o ano | Conforme cada concurso | Conforme projeto | [fct.pt](https://www.fct.pt/bolsas/) |
+| UE (todos) | Marie Skłodowska-Curie (doutorado) | Durante todo o ano, conforme a publicação das vagas | Conforme cada vaga | Conforme projeto | [research-and-innovation.ec.europa.eu](https://research-and-innovation.ec.europa.eu/funding/funding-and-tenders) |
+
+### 10.5 Mês a mês: o que abre durante o ano
+
+Resumo mês a mês do que abre ao longo do ano para estudantes estrangeiros, para que se saiba em que período do ano concentrar as candidaturas.
+
+| Mês | O que abre no período |
+|---|---|
+| Janeiro | UCAS (até janeiro); MonMaster e Parcoursup (FR); DAAD semestre de verão (15/01); University Admissions SE (15/01); Bolsa Eiffel (até janeiro); Quota Scheme NO (até 01/03); candidatura conjunta FI (8 a 22/01); Stipendium Hungaricum (15/01); bolsas europeias continuam |
+| Fevereiro | SISGP (SE) até fevereiro; Parcoursup/MonMaster (FR) até março; candidaturas de mestrado em Portugal (1ª fase); admissão na Irlanda (CAO); universidades públicas espanholas (mestrados); AT e CZ semestre de inverno; IRK Polônia (1ª rodada) |
+| Março | Quota Scheme NO (01/03); candidaturas de semestre de inverno na Alemanha (até julho); admissão AT (01/03 a 31/05); Campus France (campanha de verão até abril); programas em inglês na Finlândia; numerus fixus NL; DK (15/03); MonMaster (FR) até março |
+| Abril | Fim da candidatura conjunta da Finlândia; Universitaly (IT) abre; mestrados em Portugal (2ª fase em maio); bolsas DSU (IT); transferência de expediente em Espanha (pré-inscrição a junho); AGROCAMPUS (FR) e programas em inglês; graduação em Atenas (maio a junho) |
+| Maio | Semestre de inverno na Alemanha (até 15/07, muitos até 31/05); admissão AT (até 31/05); pré-inscrição de transferência em Espanha (até junho); mestrado em Portugal (2ª fase); DNS/DSU (IT); bolsas regionais francesas; resultados Parcoursup em junho |
+| Junho | Resultados Parcoursup (FR); graduação em Espanha (pré-inscrição até julho); admissão em HR, EE, LV, LT, RO (até junho/agosto); pós-graduação na Irlanda; candidaturas de mestrado no Reino Unido (até junho/julho); período de vistos de estudo (PL/ES/IE) para setembro |
+| Julho | Fim das candidaturas de semestre de inverno na Alemanha (15/07); resultados de graduação em Espanha e admissão em HR; matrículas em Portugal (2ª fase); vistos: maioria dos prazos para setembro; resultados de transferência em Espanha |
+| Agosto | Resultados de admissão na Irlanda e em Espanha; chamadas extras na Espanha (extracomunitários); resultados de graduação na Irlanda (CAO); resultados SISGP; período de vistos e matrículas; admissão de primavera na Suécia (até outubro) |
+| Setembro | Início das aulas em Portugal, Espanha, França, Reino Unido, Irlanda, Países Baixos, Itália, Alemanha (outubro); transferência e mudança de curso em Portugal (set-out); matrículas em toda a Europa; 2ª fase de mestrados em Espanha (até setembro) |
+| Outubro | Início das aulas na Alemanha (outubro); transferência em Portugal (até outubro); semestre de verão em CZ (até novembro); admissão de primavera na Suécia (ago-out); início das aulas em IT (nov); semestre de inverno no Reino Unido |
+| Novembro | Candidaturas de verão na Alemanha (até 15/01); semestre de verão em AT (15/01); Stipendium Hungaricum (até 15/01); semestre de verão em CZ; abertura das campanhas Campus France (inverno) |
+| Dezembro | Campanha de inverno Campus France (até dezembro); Quota Scheme NO (até 01/03); programas em inglês na Finlândia (até março); pós-graduação na Irlanda (até junho); férias acadêmicas com vistas à preparação de documentos |
 
 ## 11. CARGA HORÁRIA, TRABALHO DE ESTUDANTE E SALÁRIOS
 
