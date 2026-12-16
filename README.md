@@ -27,6 +27,7 @@ visto-trabalho-europa/
 │   ├── ingresso_graduados_bot.py  # Ingresso de graduados de outras áreas e visto de estudante
 │   ├── carga_horaria_bot.py       # Carga horária (ECTS), limite de trabalho e salários de estudante
 │   ├── cursos_stem_bot.py         # Graus e mestrados de Computação e Biotecnologia na UPV
+│   ├── verificar_links_bot.py     # Testa todos os links do relatório: apenas HTTP 200 permanece
 │   ├── golpes_bot.py              # Red flags e verificação de URLs
 │   ├── docx_builder.py            # Conversor Markdown -> DOCX (paginação, tabelas, links, preto)
 │   ├── gerar_relatorio.py         # Sintetiza os dados em Markdown e DOCX
@@ -47,7 +48,7 @@ pip install -r requirements.txt
 python run_all.py
 ```
 
-O pipeline executa 19 etapas e ao final escreve:
+O pipeline executa 21 etapas e ao final escreve:
 
 - `reports/relatorio.md`
 - `reports/relatorio.docx`
@@ -75,7 +76,7 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 - **EURES** — API retorna HTTP 404 (sem endpoint alternativo acessível)
 - **Indeed, Adzuna, Jooble, NationaleVacaturebank, Monsterboard** — bloqueiam requisições automatizadas (HTTP 401/403)
 
-## 🤖 Os 21 Bots
+## 🤖 Os 22 Bots
 
 | Bot | Arquivo | O que coleta |
 |---|---|---|
@@ -99,6 +100,7 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 | Ingresso de graduados | `ingresso_graduados_bot.py` | 10 rotas de conversão de graduação em outra área para mestrado, 38 universidades que aceitam graduados de outras áreas e o caminho do visto de estudante após a mudança de curso |
 | Carga horária | `carga_horaria_bot.py` | Sistema de créditos (ECTS) em 20 países, regras de limite de trabalho por país, tipos de vaga para estudantes e salários de estudante, incluindo renda com 15 horas por semana |
 | Cursos STEM | `cursos_stem_bot.py` | 7 graus e 10 mestrados de Computação e Biotecnologia na UPV com nota de corte, vagas, crédito, preço por ECTS, idioma de instrução, rotas de conversão e portais oficiais testados |
+| Verificador de links | `verificar_links_bot.py` | Testa um a um todos os links usados no relatório (portais, universidades, formulários e vagas) e grava o resultado em `status_links.json`: somente URLs com resposta HTTP 200 entram no documento |
 | Golpes | `golpes_bot.py` | Sinais de fraude e verificações recomendadas |
 | Gerador | `gerar_relatorio.py` | Consolida tudo nos dois formatos de relatório |
 
@@ -111,11 +113,11 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 5. Perfil profissional: Ciência da Computação
 6. Perfil profissional: Biotecnologia
 7. **Análise das formações (independente por graduação)** — curso, diploma, reconhecimento e uso no visto
-8. **Rota acadêmica: universidades, bolsas e trabalho paralelo** + bolsas de pós-graduação por universidade em toda a Europa (8.4), modalidades de dedicação (8.5), portais verificados (8.6), processo de candidatura (8.7), rota pela escola de idiomas com conversão do visto (8.8), catálogo de bolsas financiadas por país (8.9) e universidades públicas sem propina ou com propina baixa (8.10); perfil de Biotecnologia focado em alimentos, microbiologia e qualidade
-9. **Transferência de curso e mudança de universidade** — processo oficial na UPV (9.1), transferência em outros países (9.2), etapas com checklist de documentos (9.3) e calendário de editais por país (9.4)
+8. **Rota acadêmica: universidades, bolsas e trabalho paralelo** + bolsas de pós-graduação por universidade em toda a Europa (8.4), modalidades de dedicação (8.5), portais verificados (8.6), processo de candidatura (8.7), rota pela escola de idiomas com conversão do visto (8.8), catálogo de bolsas financiadas por país (8.9) e universidades públicas sem propina ou com propina baixa (8.10). **Critério de seleção: nas listas de universidades (8.1, 8.4, 8.10 e 10.2) entram apenas instituições sem propina (admitida contribuição administrativa) ou com taxa única de processo, ordenadas do maior valor para o menor; universidades com propina anual ou mensalidade ficam de fora do relatório.**; perfil de Biotecnologia focado em alimentos, microbiologia e qualidade
+9. **Transferência de curso e mudança de universidade** — processo oficial na UPV (9.1), transferência em outros países (9.2), etapas com checklist de documentos (9.3), calendário de editais por país (9.4) e processo oficial detalhado em outras universidades, com etapas, documentos, prazos, reconhecimento de créditos e link do formulário (9.5)
 10. **Ingresso de graduados de outros cursos e visto de estudante** — rotas de conversão (10.1), universidades que aceitam graduados de outras áreas (10.2), visto de estudante após a mudança de curso (10.3), calendário de editais por país (10.4) e visão mês a mês do que abre durante o ano (10.5)
 11. **Carga horária, trabalho de estudante e salários** — sistemas de créditos e ECTS (11.1), limite de trabalho por país (11.2), vagas e tipos de trabalho (11.3) e salários de estudante com 15 horas por semana (11.4)
-12. **Cursos de Ciência da Computação e Biotecnologia** — graus na UPV (12.1), mestrados oficiais (12.2), rotas de conversão de graduação (12.3) e requisitos, prazos e custos de admissão (12.4)
+12. **Cursos de Ciência da Computação e Biotecnologia** — graus na UPV (12.1), mestrados oficiais (12.2), rotas de conversão de graduação (12.3), requisitos, prazos e custos de admissão (12.4), grades curriculares completas dos graus da UPV com todas as disciplinas e créditos ECTS (12.5) e grades curriculares dos cursos correlatos em outras universidades sem propina (12.6)
 13. Tributação comparada
 14. Mercado de trabalho: vagas coletadas (**com link clicável para cada vaga e cargo traduzido para português**)
 15. Salários e referências de mercado
@@ -130,7 +132,7 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 O documento Word segue uma formatação editorial rigorosa:
 
 - **Um tópico por página** — todo capítulo e subseção inicia em nova página (quebra por propriedade do parágrafo, sem gerar páginas vazias)
-- **Sumário com páginas** — o sumário lista capítulos e subseções (72 entradas) com o número da página em que cada um inicia, medido automaticamente por exportação do PDF (Word via PowerShell no Windows, LibreOffice `soffice` como alternativa) e realimentado até o número estabilizar; há ainda número de página no rodapé
+- **Sumário com páginas** — o sumário lista capítulos e subseções (76 entradas) com o número da página em que cada um inicia, medido automaticamente por exportação do PDF (Word via PowerShell no Windows, LibreOffice `soffice` como alternativa) e realimentado até o número estabilizar; há ainda número de página no rodapé
 - **Sem páginas vazias ou "só título"** — o conversor faz previsão da estrutura
   (blocos Markdown parseados antes da escrita): um título só abre página se já
   houver conteúdo antes dele, e títulos seguidos de tabela com mudança de
@@ -148,7 +150,7 @@ O documento Word segue uma formatação editorial rigorosa:
 - **Cabeçalho repetido** — tabelas com mais de 120 linhas são divididas em blocos, sempre repetindo o cabeçalho e marcando-o como linha de repetição do Word
 - **Todo o texto em preto** — todos os estilos e runs do documento usam `RGB(0,0,0)`; validado no XML: `word/document.xml` contém somente `w:color val="000000"`
 - **Links clicáveis** — vagas, portais de bolsa e fontes oficiais têm hyperlink real (`[texto](url)`) no MD e no DOCX
-- **Citações internas navegáveis** — toda menção a "Capítulo N" ou "item X.Y" no texto é um hyperlink interno: no DOCX salta para o capítulo ou subseção citada (marcadores `sec_...` nos 72 títulos numerados) e no MD usa âncora `#slug-do-título`
+- **Citações internas navegáveis** — toda menção a "Capítulo N" ou "item X.Y" no texto é um hyperlink interno: no DOCX salta para o capítulo ou subseção citada (marcadores `sec_...` nos 76 títulos numerados) e no MD usa âncora `#slug-do-título`
 - **Cidades e países em português** — nomes das cidades coletadas são convertidos para português (Berlim, Munique, Lovaina, Zurique etc.) e países pelo nome oficial
 - **Cargos traduzidos** — as vagas coletadas em inglês, espanhol ou alemão ganham uma coluna "Cargo em português" com a tradução do que é a vaga
 - **Sem menção a geração automática** — o documento não declara em nenhum ponto que foi gerado por pipeline; a autoria da metodologia aparece como coleta em fontes oficiais e APIs públicas

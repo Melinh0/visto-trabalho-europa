@@ -1,0 +1,274 @@
+{
+  "ano_referencia": 2026,
+  "criterio_inclusao": "Universidades públicas europeias: processo oficial de mudança de universidade/curso e reconhecimento de créditos publicado pela própria instituição. Cada entrada traz a classificação da taxa na coluna propria (gratuita com contribuição administrativa, taxa anual única ou propina), para permitir comparacao honesta. Nenhuma URL diferente de HTTP 200 foi incluida.",
+  "universidades": [
+    {
+      "pais": "DE",
+      "universidade": "Universität Bonn (Rheinische Friedrich-Wilhelms-Universität)",
+      "cidade": "Bona",
+      "propina": "sem mensalidade nem propina: estudo gebührenfrei; contribuição semestral dos estudantes (Sozialbeitrag) de 363,07 € no semestre de inverno 2026/2027 e 345,07 € no semestre de verão de 2026, conforme página oficial de custos",
+      "classificacao_taxa": "gratuita (sem propina; taxa semestral)",
+      "processo_local": "Studienfach- und Hochschulwechsel (mudança de curso e de universidade); candidatura em semester superior: Höhere Fachsemester / Quereinsteiger*innen",
+      "escopo": "mudança interna entre cursos, entrada de estudantes de outra universidade em semester superior (Hochschulwechsler*innen), retomada após interrupção e reconhecimento de créditos já obtidos",
+      "etapas": [
+        "Pesquisar cursos e universidades alternativos e conferir as ordenações de avaliações (Prüfungs- bzw. Studienordnungen) e os manuais de módulos do curso pretendido.",
+        "Verificar se o curso pretendido no momento da troca tem restrição de admissão (zulassungsfrei ou zulassungsbeschränkt) e qual é o procedimento de admissão vigente.",
+        "Pesquisar os prazos de candidatura e de matrícula; em caso de Hochschulwechsel, consultar o site da universidade de destino.",
+        "Requerer o reconhecimento: imprimir o histórico de créditos (Transcript of Records, emitido pelo sistema BASIS) e submetê-lo ao órgão de exames ou à assessoria do curso de origem para certificação.",
+        "Obter a certificação de aproveitamento/classificação (Anrechnungsbescheinigung) apresentando o histórico ao órgão de exames do curso de destino na universidade de destino.",
+        "Em cursos com restrição de admissão no semestre superior, candidatar-se apenas pela via online ao semestre superior; em cursos livres de admissão basta apresentar a certificação de aproveitamento.",
+        "Quem se qualificou pela via da formação profissional deve antes solicitar a verificação da habilitação de acesso universitário (Hochschulzugangsberechtigung).",
+        "Efetuar a matrícula (Immatrikulation) na universidade de destino e, se for estudante não-UE, comprovar recursos financeiros."
+      ],
+      "documentos": [
+        "Transcript of Records das avaliações concluídas (BASIS), certificado pelo órgão de exames do curso de origem",
+        "Certificação de aproveitamento ou certificado de reconhecimento (Anrechnungs-(Negativ-)Bescheinigung) do curso de destino",
+        "Documentos de candidatura do portal online (varia por curso)",
+        "Habilitação de acesso ao ensino superior universitário (conforme o caso, com verificação prévia para a via profissional)",
+        "Comprovativo de meios financeiros para estudantes de fora da UE (bloqueio de fundos ou equivalente, conforme regra do visto)"
+      ],
+      "prazos_2026": [
+        "Verificação da habilitação de acesso pela via profissional: 1 de julho para o semestre de inverno e 1 de janeiro para o semestre de verão",
+        "Definição anual das matérias com restrição de admissão em semestre superior: publicada em agosto para o ano letivo seguinte",
+        "Prazos de candidatura e de matrícula: conforme o curso, no calendário oficial de semestres da universidade"
+      ],
+      "reconhecimento_creditos": "O reconhecimento parte do histórico de créditos certificado pelo órgão de exames do curso atual; a certificação de aproveitamento (Einstufungsempfehlung/Anrechnungsbescheinigung) é emitida pelo órgão de exames do curso de destino na universidade de destino. Em cursos sem restrição de admissão, a certificação de aproveitamento é o único documento necessário além da matrícula.",
+      "custo_processo": "sem taxa de procedimento; custo limitado à contribuição semestral dos estudantes (Sozialbeitrag de 363,07 € no semestre de inverno 2026/2027 na Universidade de Bonn)",
+      "observacoes": "A universidade alerta que a mudança de universidade pode afetar a progressão do curso e que os procedimentos variam de instituição para instituição; é obrigatório consultar a universidade e o curso de destino antes de pedir.",
+      "url": "https://www.uni-bonn.de/de/studium/studienverlauf/studienorganisation/studienfach-und-hochschulwechsel",
+      "url_formulario": "https://www.uni-bonn.de/de/studium/beratung-und-service/studierendensekretariat/formulare",
+      "lacunas": "prazos específicos por curso não foram publicados de forma centralizada: a página remete ao calendário de semestres e às ordenações de cada curso."
+    },
+    {
+      "pais": "DE",
+      "universidade": "Technische Universität Dresden (TU Dresden)",
+      "cidade": "Dresden",
+      "propina": "sem mensalidade nem propina: contribuição semestral (Semesterbeitrag) de aproximadamente 361 € no semestre de inverno 2026/2027, conforme publicação oficial da universidade",
+      "classificacao_taxa": "gratuita (sem propina; taxa semestral)",
+      "processo_local": "Studiengangs-/Fachwechsel (mudança de curso, de disciplina ou de grau pretendido, inclusive entrada de graduados em segundo curso); Fachsemesteranrechnung (aproveitamento de semestres já cursados)",
+      "escopo": "mudança de curso ou de grau (por exemplo de bacharelado para mestrado), entrada em semestre superior, mudança de disciplina em cursos combinados e aproveitamento de créditos do curso anterior",
+      "etapas": [
+        "Confirmar como o Wechsel se aplica ao caso: mudança de curso, de disciplina, do grau pretendido ou ingresso em segundo curso após conclusão do primeiro.",
+        "Se ainda não está matriculado na TU Dresden: abrir a página de candidatura, responder todas as perguntas do funil do candidato (Bewerberweiche) e seguir para o portal correto.",
+        "Se já é estudante da TU Dresden: solicitar o Wechsel pelo portal SELMA, no menu [Bewerbung]; as solicitações feitas aparecem em [Aktuelle Bewerbungen].",
+        "Respeitar os prazos gerais de candidatura para cursos livres e com restrição (NC), verificando no sistema de informação de estudos (Studieninformationssystem) os prazos específicos de cada curso, inclusive das provas de aptidão (Eignungsfeststellungsverfahren).",
+        "Para ingresso em semestre superior: solicitar ao órgão de exames (Prüfungsausschuss) a certificação de semestres aproveitados (Anrechnungsbescheinigung) com base nos créditos do curso anterior.",
+        "Apresentar a certificação de aproveitamento no ato do pedido de matrícula, o mais tardar; em cursos NC (medicina, medicina odontológica) dentro do prazo do pedido de admissão, na Secretaria de Matrículas.",
+        "Efetuar a matrícula (Immatrikulation) no curso de destino."
+      ],
+      "documentos": [
+        "Certificação de semestres aproveitados (Anrechnungsbescheinigung) emitida pelo órgão de exames do curso de destino",
+        "Documentos padrão do procedimento de candidatura da universidade (conforme o portal aplicado)",
+        "Histórico de créditos do curso anterior (base do pedido de aproveitamento)",
+        "Nos cursos de medicina e odontologia: documentos para o Landesprüfungsamt (órgão estadual de exames), inclusive para candidatos não-UE"
+      ],
+      "prazos_2026": [
+        "Prazos gerais de candidatura para cursos livres e com restrição (NC), conforme o curso (Studieninformationssystem da TU Dresden)",
+        "Prazos específicos das provas de aptidão (Eignungsfeststellungsverfahren), quando existirem",
+        "O aproveitamento deve ser requerido em tempo hábil antes do início dos estudos pretendido; os órgãos de exame costumam fixar prazos próprios"
+      ],
+      "reconhecimento_creditos": "O pedido de aproveitamento de semestre é feito nos termos dos créditos reconhecidos do curso anterior; o órgão de exames, junto com a secretaria acadêmica, publica instruções na página da faculdade. Os órgãos de exame precisam em regra de quatro a seis semanas para a avaliação. O resultado é a certificação de aproveitamento, a ser apresentada na Secretaria de Matrículas ou no Escritório Internacional. Candidatos não-UE em cursos de medicina e odontologia devem observar a indicação do Landesprüfungsamt aplicável.",
+      "custo_processo": "sem taxa de procedimento; custo limitado à contribuição semestral da universidade",
+      "observacoes": "A mudança de curso inclui quem já concluiu um curso e vai iniciar outro (por exemplo bacharelado para mestrado), pois o grau pretendido muda.",
+      "url": "https://tu-dresden.de/studium/im-studium/studienorganisation/studiengangs-fachwechsel",
+      "url_formulario": "https://tu-dresden.de/studium/im-studium/studienorganisation/studiengangs-fachwechsel/fachsemesteranrechnung",
+      "lacunas": "valores exatos da contribuição semestral de cada semestre não constam no texto da página de mudança de curso; o valor aproximado de 361 € vem da publicação oficial de custos da universidade. Prazos por curso exigem consulta ao sistema de informação de estudos."
+    },
+    {
+      "pais": "DE",
+      "universidade": "RWTH Aachen University (Rheinisch-Westfälische Technische Hochschule Aachen)",
+      "cidade": "Aachen",
+      "propina": "sem mensalidade nem propina: contribuição semestral (Semesterbeitrag) de aproximadamente 320 €, conforme publicação oficial da universidade",
+      "classificacao_taxa": "gratuita (sem propina; taxa semestral)",
+      "processo_local": "Studienfachwechsel (mudança de curso) e Transferring to Another Degree Program; Anerkennung und Anrechnung von Leistungen (reconhecimento e aproveitamento de créditos)",
+      "escopo": "mudança de curso dentro da RWTH ou entrada por outra universidade, com reconhecimento de créditos já obtidos",
+      "etapas": [
+        "Informar-se com os orientadores acadêmicos (academic advisors) do curso atual e do curso pretendido sobre a viabilidade da mudança.",
+        "Consultar a página Transferring to Another Degree Program e baixar o checklist de formalidades disponível ao pé da página.",
+        "Verificar na página do curso as condições de admissão, a restrição de vagas e os prazos (Application, Deadlines e Enrollment).",
+        "Requerer o reconhecimento e o aproveitamento de créditos (Anerkennung und Anrechnung) junto aos órgãos competentes de matérias de exame (Prüfungsangelegenheiten).",
+        "Cumprir as formalidades de inscrição e matrícula na universidade.",
+        "Receptores de auxílio Bafög devem consultar o Bafög-Amt antes da mudança: a troca precisa estar concluída até o fim do quarto semestre, sob pena de perda do benefício."
+      ],
+      "documentos": [
+        "Checklist oficial de formalidades da mudança de curso (baixado da página Transferring to Another Degree Program)",
+        "Comprovativos de créditos já obtidos para fins de reconhecimento (Anerkennung und Anrechnung)",
+        "Documentos de candidatura e matrícula previstos no procedimento da universidade",
+        "Para quem recebe Bafög: comprovativo de consulta ao Bafög-Amt antes da mudança"
+      ],
+      "prazos_2026": [
+        "Prazos do procedimento de candidatura e matrícula da RWTH (seção Application and Enrollment Deadlines)",
+        "A mudança por quem recebe Bafög deve ser concluída até o fim do quarto semestre",
+        "Prazos do procedimento de reconhecimento de créditos conforme o órgão de matérias de exame"
+      ],
+      "reconhecimento_creditos": "O reconhecimento e aproveitamento de créditos (Anerkennung und Anrechnung im Studium) tramita pelas Prüfungsangelegenheiten (assuntos de matérias de exame), com códigos de reconhecimento próprios para cada caso.",
+      "custo_processo": "sem taxa de procedimento; custo limitado à contribuição semestral da universidade",
+      "observacoes": "A universidade recomendar não usar a mudança de curso como solução rápida para problemas temporários e oferece oficinas de orientação sobre dúvidas de curso.",
+      "url": "https://www.rwth-aachen.de/cms/root/studium/im-studium/~ehc/studienfachwechsel/?lidx=1",
+      "url_formulario": "https://www.rwth-aachen.de/cms/root/studium/im-studium/studienfachwechsel/~bjee/fachwechsel1/?lidx=1",
+      "lacunas": "prazos específicos do ano letivo corrente por curso e o valor exato da contribuição semestral não constam do texto extraído; remetem às páginas de custos e de prazos da universidade."
+    },
+    {
+      "pais": "DE",
+      "universidade": "Christian-Albrechts-Universität zu Kiel (CAU Kiel)",
+      "cidade": "Kiel",
+      "propina": "sem mensalidade nem propina: contribuição semestral (Semesterbeitrag) de 403,00 € no semestre de verão de 2027, conforme publicação oficial da universidade",
+      "classificacao_taxa": "gratuita (sem propina; taxa semestral)",
+      "processo_local": "Studiengangwechsel (mudança de curso, para estudantes da CAU) e Anrechnung von Leistungen (aproveitamento de créditos)",
+      "escopo": "mudança das matérias do curso (por exemplo de combinado para combinado diferente), ingresso de curso adicional em paralelo (Doppelstudium) e aproveitamento de créditos já obtidos",
+      "etapas": [
+        "Verificar a definição de Studiengangwechsel aplicável: mudança das matérias, ingresso de curso adicional em paralelo ou outra forma prevista.",
+        "Em matérias com restrição de admissão: o prazo da mudança é informado na decisão de admissão (Zulassungsbescheid), disponível no portal de candidatura após candidatura bem-sucedida.",
+        "Em matérias livres de admissão: para semestre de verão, de 1 de fevereiro até o início das aulas; para semestre de inverno, de 1 de julho até o início das aulas.",
+        "Requerer o aproveitamento dos créditos já obtidos junto ao órgão de exames competente (Anrechnung von Leistungen), nos termos da ordenação de reconhecimento da CAU.",
+        "Cumprir as etapas de matrícula ou reinscrição no curso de destino."
+      ],
+      "documentos": [
+        "Decisão de admissão (Zulassungsbescheid) do curso de destino, quando houver restrição",
+        "Comprovativos de créditos obtidos para o pedido de aproveitamento (Anrechnung)",
+        "Documentos de matrícula previstos no portal de candidatura e matrícula da CAU"
+      ],
+      "prazos_2026": [
+        "Matérias com restrição: prazo informado na decisão de admissão",
+        "Matérias livres de admissão: de 1 de fevereiro ao início das aulas (semestre de verão) e de 1 de julho ao início das aulas (semestre de inverno)"
+      ],
+      "reconhecimento_creditos": "A ordenação de reconhecimento (Anerkennungssatzung) é a base legal do aproveitamento de avaliações; é possível reconhecer avaliações individuais, módulos inteiros, trabalhos de conclusão ou até um grau concluído, quando previsto no catálogo de reconhecimento da CAU. O procedimento exato é informado pelo órgão de exames competente.",
+      "custo_processo": "sem taxa de procedimento; custo limitado à contribuição semestral de 403,00 € no semestre de verão de 2027",
+      "observacoes": "A CAU distingue a mudança de curso para estudantes já matriculados da candidatura de novos estudantes, com caminhos diferentes no portal.",
+      "url": "https://www.studium.uni-kiel.de/de/studium-organisieren/studienangelegenheiten/studiengangwechsel",
+      "url_formulario": "https://www.studium.uni-kiel.de/de/pruefungen/anrechnung",
+      "lacunas": "a publicação não traz formulário único de mudança de curso: o pedido tramita pelo portal da CAU e pelos órgãos de exame."
+    },
+    {
+      "pais": "IT",
+      "universidade": "Alma Mater Studiorum, Università di Bologna",
+      "cidade": "Bolonha",
+      "propina": "sem mensalidade: taxa universitária composta de quota fixa de 157,04 € mais parte variável conforme o curso e a situação econômica (ISEE) mais taxa regional de 140 €; isenções por renda e bolsas DSU",
+      "classificacao_taxa": "taxa anual única (quota fixa de 157,04 € + taxa regional de 140 € + parte variável por ISEE)",
+      "processo_local": "Trasferirsi all'Università di Bologna (ingresso por transferência), cambiare corso all'Unibo ou trasferirsi in un altro ateneo, riconoscimento crediti (abbreviazione di carriera para quem vem do exterior)",
+      "escopo": "ingresso de estudantes de outra universidade (italiana ou estrangeira), mudança de curso na Unibo e reconhecimento dos exames já sustentados",
+      "etapas": [
+        "Verificar os requisitos de acesso, o tipo de seleção e os prazos de matrícula do edital (bando) ou aviso de admissão do curso escolhido.",
+        "Participar da eventual seleção do curso novo e, obtida a vaga, efetuar a matrícula.",
+        "Na matrícula pelo Studenti Online: declarar que está se transferindo, indicando a universidade de origem.",
+        "Após a matrícula dentro dos prazos do edital, requerer a transferência na universidade de origem até 19 de novembro de 2026.",
+        "Para cursos de número programado nacional, consultar os prazos específicos do edital.",
+        "Em cursos de número programado nacional, consultar os prazos do bando; a comunicação entre as duas universidades para a passagem dos documentos é então iniciada.",
+        "Quem vem de universidade estrangeira: matricular-se pelo bando ou aviso, podendo participar de edital de ammissione ad anni successivi al primo ou prosecuzione degli studi quando previstos, e requerer o reconhecimento dos exames pelo procedimento abbreviazione di carriera."
+      ],
+      "documentos": [
+        "Documentos do edital ou aviso de admissão do curso de destino",
+        "Declaração de transferência na matrícula, com indicação da universidade de origem",
+        "Comprovativos dos exames já sustentados para o reconhecimento de créditos (riconoscimento crediti)",
+        "Documentação econômica (ISEE/DSU) para isenções, bolsas e parte variável da taxa"
+      ],
+      "prazos_2026": [
+        "Pedido de transferência na universidade de origem: até 19 de novembro de 2026",
+        "Prazos de matrícula e de seleção conforme o bando ou aviso de admissão do curso (para cursos de número programado nacional, prazos próprios)"
+      ],
+      "reconhecimento_creditos": "Após o pedido de transferência, o Conselho do curso de estudos avalia os exames da carreira anterior e reconhece os créditos. Para quem vem do exterior, o procedimento é o abbreviazione di carriera. Os créditos reconhecidos não entram na média do grau de formatura, não é possível renunciar a eles após a deliberação e o reconhecimento pode ter efeitos no acesso a benefícios de direito ao estudo. Para créditos obtidos entre 11/08/2025 e 10/08/2026 valem as regras de aproveitamento de benefícios.",
+      "custo_processo": "indenização de transferência de 100 €, além das taxas de matrícula devidas conforme o primeiro ano; taxa universitária com quota fixa de 157,04 €, parte variável por ISEE e taxa regional de 140 €",
+      "observacoes": "O procedimento envolve duas universidades: tempos e modalidades dependem do curso e da universidade de origem, sendo obrigatório consultar o bando do curso escolhido.",
+      "url": "https://www.unibo.it/it/studiare/iscrizioni-tasse-e-altre-procedure/lauree-e-lauree-magistrali/trasferirsi-alluniversita-di-bologna",
+      "url_formulario": "https://www.unibo.it/it/studiare/iscrizioni-tasse-e-altre-procedure/lauree-e-lauree-magistrali/cambiare-corso",
+      "lacunas": "prazos por curso e valores da parte variável da taxa por curso não foram extraídos da página geral; a página de taxas e os bandos do curso trazem os números aplicáveis."
+    },
+    {
+      "pais": "FR",
+      "universidade": "Université Paris-Saclay",
+      "cidade": "Saclay (região de Paris)",
+      "propina": "direitos de inscrição nacionais definidos por decreto ministerial para 2026-2027: 178 € (licence), 255 € (master) e 398 € (doutorado); estudantes não-UE não isentos pagam direitos diferenciados de aproximadamente 2.902 €/ano em licence",
+      "classificacao_taxa": "taxa anual única (direitos de inscrição nacionais; valor diferenciado para não-UE)",
+      "processo_local": "Candidater (candidatura de ingresso, inclusive por transferência de outra universidade) e inscription administrative",
+      "escopo": "candidatura de ingresso em graduação e pós-graduação, inclusive de estudantes já matriculados em outra instituição, e inscrição administrativa",
+      "etapas": [
+        "Escolher a via de candidatura conforme a situação e o componente: Parcoursup, Mon Master, eCandidat, plataforma Études en France (PEF), demanda de admissão prévia (DAP verte e DAP blanche).",
+        "Registrar a candidatura na plataforma correspondente com os documentos acadêmicos exigidos.",
+        "Realizar a inscrição administrativa: online para a primeira inscrição e reinscrição, ou presencialmente na secretaria acadêmica (scolarité) do componente.",
+        "Efetuar o pagamento dos direitos de inscrição conforme o nível do diploma e o número de formações preparadas (todos cheios com uma formação, tarifa reduzida com mais de uma).",
+        "Solicitar exoneração ou reembolso quando preencher as condições publicadas."
+      ],
+      "documentos": [
+        "Documentos acadêmicos da candidatura conforme a plataforma aplicada (histórico, diploma, comprovativos)",
+        "Documentos de inscrição administrativa (online ou na scolarité)",
+        "Comprovativo de pagamento dos direitos de inscrição",
+        "Documentação para pedidos de exoneração, quando aplicável"
+      ],
+      "prazos_2026": [
+        "Calendário de candidaturas conforme a plataforma (Parcoursup, Mon Master, eCandidat, Études en France, DAP)",
+        "Prazos da inscrição administrativa conforme o componente e o nível",
+        "Direitos de inscrição de 2026-2027 fixados por decreto ministerial: 178 € (licence), 255 € (master), 398 € (doutorado)"
+      ],
+      "reconhecimento_creditos": "O reconhecimento de créditos tramita no âmbito da inscrição administrativa e do componente de formação, com os procedimentos publicados por cada etapa do processo de candidatura e inscrição.",
+      "custo_processo": "direitos de inscrição conforme o nível: 178 € (licence), 255 € (master) e 398 € (doutorado) em 2026-2027; valor diferenciado para estudantes não-UE não isentos",
+      "observacoes": "A universidade publica uma grade de tarifas dos diplomas nacionais e um quadro de direitos de inscrição para a candidatura de ingressos, inclusive vias específicas (DAP, Études en France).",
+      "url": "https://www.universite-paris-saclay.fr/admission/droits-dinscription-de-luniversite-paris-saclay",
+      "url_formulario": "https://www.jm.universite-paris-saclay.fr/admission/candidatures",
+      "lacunas": "a página geral de candidaturas não traz prazos de transferência entre universidades já em curso: os prazos dependem da via (Parcoursup, Mon Master, eCandidat, Études en France) e do componente."
+    },
+    {
+      "pais": "FR",
+      "universidade": "Université Grenoble Alpes (UGA)",
+      "cidade": "Grenoble",
+      "propina": "direitos nacionais de inscrição de 178 € em licence e 255 € em master; estudantes não assujeitados aos direitos diferenciados pagam 167 € ou 1.934 € conforme tabela, e não-UE não isentos pagam direitos diferenciados de 2.902 € em licence e 1.934 € em master para 2026-2027",
+      "classificacao_taxa": "taxa anual única (direitos de inscrição nacionais; valor diferenciado para não-UE)",
+      "processo_local": "Candidature et inscription administrative (candidatura e inscrição administrativa); exonération et remboursement des droits d'inscription",
+      "escopo": "candidatura de ingresso, inscrição administrativa (primeira inscrição, reinscrição ou presencial) e pedidos de exoneração, reembolso ou exoneração dos direitos diferenciados",
+      "etapas": [
+        "Identificar a situação (nacionalidade, formação anterior) para saber se incidem direitos nacionais ou direitos diferenciados.",
+        "Seguir o procedimento de candidatura conforme o componente: Parcoursup, Mon Master, eCandidat, plataforma Études en France (PEF), DAP verte ou DAP branche, inclusive via específica para estudantes em situação de exílio (L1).",
+        "Fazer a inscrição administrativa pela via aplicável: online (primeira inscrição e reinscrição), presencialmente na scolarité ou, em paralelo a classe preparatória, conforme o caso.",
+        "Pagar os direitos de inscrição correspondentes ao nível e ao número de formações preparadas.",
+        "Solicitar exoneração dos direitos diferenciados ou reembolso quando preencher as condições; desde a legislação em vigor, 25% dos estudantes que solicitarem podem ser beneficiados."
+      ],
+      "documentos": [
+        "Comprovativos exigidos pelo procedimento de candidatura aplicável",
+        "Documentos de inscrição administrativa (online ou na scolarité)",
+        "Documentação para pedidos de exoneração dos direitos diferenciados (renda, nacionalidade, bolsa ou outra condição)"
+      ],
+      "prazos_2026": [
+        "Prazos conforme o procedimento de candidatura aplicável (Parcoursup, Mon Master, eCandidat, Études en France, DAP)",
+        "Direitos diferenciados de 2026-2027 aplicáveis conforme a tabela oficial publicada pela universidade",
+        "Prazos das solicitações de exoneração conforme o calendário da universidade"
+      ],
+      "reconhecimento_creditos": "A universidade prevê a transferência do dossiê universitário entre estudantes e componentes no âmbito da inscrição administrativa; os procedimentos de reconhecimento de créditos tramitam no componente de formação.",
+      "custo_processo": "direitos de inscrição conforme tabela oficial: 178 € em licence e 255 € em master para direitos nacionais; 2.902 € em licence e 1.934 € em master para direitos diferenciados de não-UE",
+      "observacoes": "A tabela publicada pela UGA traz os dois regimes: direitos nacionais e direitos diferenciados, este último pago em princípio em licence e master por estudantes não assujeitados aos direitos nacionais.",
+      "url": "https://etudier.univ-grenoble-alpes.fr/candidater-et-vous-inscrire/cout-des-etudes/droits-d-inscription-pour-les-etudiants-internationaux/le-montants-des-droits-d-inscription-pour-les-etudiantes-et-les-etudiants-internationaux-1842417.kjsp",
+      "url_formulario": "https://etudier.univ-grenoble-alpes.fr/candidater-et-vous-inscrire/cout-des-etudes/droits-d-inscription-pour-les-etudiants-internationaux/le-montants-des-droits-d-inscription-pour-les-etudiantes-et-les-etudiants-internationaux-1842417.kjsp",
+      "lacunas": "não foram extraídos prazos específicos do ano letivo para transferência entre universidades em curso: a página publica os procedimentos de candidatura e inscrição por componente."
+    },
+    {
+      "pais": "ES",
+      "universidade": "Universidad de Granada (UGR)",
+      "cidade": "Granada",
+      "propina": "preços públicos por crédito ECTS definidos por decreto andaluz (universidade pública), com devolução de preços públicos em procedimentos próprios da universidade",
+      "classificacao_taxa": "propina pública por crédito (decreto andaluz)",
+      "processo_local": "Traslado de expediente (transferência do histórico acadêmico entre universidades), gerido pelo Servicio de Acceso, Admisión y Permanencia",
+      "escopo": "transferência do expediente de provas de acesso de estudantes admitidos em outras universidades espanholas fora do Distrito Universitario de Andalucía e procedimentos acadêmicos do componente",
+      "etapas": [
+        "Confirmar se o traslado se aplica ao caso: estudantes admitidos em universidade não andaluza cuja via de acesso tenha sido feita na UGR (Selectividad/PAU/PEvAU, provas para maiores de 25, 40 e 45, ou requisitos antigos como COU).",
+        "Verificar as exclusões: quem se matricula em outra universidade andaluza tem traslado automático ao pagar a matrícula no destino; quem já iniciou o Grado na UGR pede na Secretaria da Faculdade ou Escola; quem já trasladou o expediente pede na última universidade; outras vias (titulados, FP sem fase específica, PAU de outra universidade) não usam este serviço.",
+        "Pedir o traslado assim que for admitido na universidade de destino, sem demora: é requisito obrigatório para formalizar a matrícula definitiva.",
+        "Baixar o documento de SOLICITUD DE TRASLADO publicado pelo serviço.",
+        "Preparar a documentação: cópia da carta de admissão da universidade de destino (ou da matrícula ou documento que comprove a admissão) e comprovante de descontos (família numerosa, deficiência etc.), quando aplicável.",
+        "Apresentar a solicitação pelo canal indicado pelo serviço e acompanhar a tramitação."
+      ],
+      "documentos": [
+        "Solicitud de traslado (documento oficial publicado pelo serviço)",
+        "Cópia da carta de admissão da universidade de destino (ou matrícula/documento equivalente de admissão)",
+        "Comprovante de descontos (família numerosa, deficiência etc.), quando aplicável"
+      ],
+      "prazos_2026": [
+        "Sem prazo fixo publicado: o pedido deve ser feito logo após a admissão na universidade de destino, por ser requisito da matrícula definitiva",
+        "Prazos de matrícula do curso de destino conforme a universidade receptora"
+      ],
+      "reconhecimento_creditos": "O traslado de expediente transfere o histórico acadêmico entre universidades para permitir a matrícula no destino; o reconhecimento de créditos cursados tramita diretamente na secretaria acadêmica da Faculdade ou Escola da UGR.",
+      "custo_processo": "sem taxa de procedimento publicada; a universidade mantém mecanismos de devolução de preços públicos em procedimentos próprios",
+      "observacoes": "A UGR registra que o traslado é desnecessário dentro da Andaluza, por ser automático, e que estudantes com graduação universitária não usam este serviço.",
+      "url": "https://saap.ugr.es/pruebas-acceso/traslado-expediente",
+      "url_formulario": "https://saap.ugr.es/pruebas-acceso/traslado-expediente/solicitud",
+      "lacunas": "a página extraída cobre o traslado do expediente de provas de acesso; o procedimento específico de reconhecimento de créditos ECTS para ingressantes de universidades estrangeiras não está detalhado nesta página."
+    }
+  ]
+}

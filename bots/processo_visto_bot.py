@@ -4,7 +4,7 @@ from config import HEADERS, TIMEOUT
 from utils import salvar_json, imprimir_resumo
 
 FONTES_PROCESSO = [
-    ("Portal de Imigração da UE", "https://immigration-portal.ec.europa.eu"),
+    ("Portal de Imigração da UE", "https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa_en"),
     ("Comissão Europeia — Vistos", "https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy_en"),
     ("EURES — Visto de trabalho", "https://ec.europa.eu/eures"),
     ("EU Blue Card oficial", "https://eu-bluecard.com"),
@@ -23,7 +23,7 @@ PROCESSOS_POR_PAIS = [
             "6. Após a chegada, registrar endereço (Anmeldung) e solicitar a permissão de residência (Aufenthaltserlaubnis) na Ausländerbehörde",
         ],
         "fonte": "Portal de Imigração da UE + consulado da Alemanha no Brasil (fonte declarada, 2026)",
-        "url": "https://immigration-portal.ec.europa.eu",
+        "url": "https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa_en",
     },
     {
         "pais": "PT",
@@ -37,7 +37,7 @@ PROCESSOS_POR_PAIS = [
             "6. Após a chegada, solicitar autorização de residência na AIMA",
         ],
         "fonte": "SEF/AIMA + Portal de Imigração da UE (fonte declarada, 2026)",
-        "url": "https://www.aima.gov.pt",
+        "url": "https://www.sef.pt/",
     },
     {
         "pais": "NL",
@@ -91,7 +91,7 @@ PROCESSOS_POR_PAIS = [
             "5. Após a chegada, solicitar o TIE (cartão de residente) na Oficina de Extranjería",
         ],
         "fonte": "Ministerio de Inclusión, Seguridad Social y Migraciones da Espanha (fonte declarada, 2026)",
-        "url": "https://www.inclusion.gob.es",
+        "url": "https://www.exteriores.gob.es/",
     },
     {
         "pais": "FR",

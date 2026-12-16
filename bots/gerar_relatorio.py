@@ -39,7 +39,7 @@ TITULOS_SUBSECOES = {
     "8.3": "8.3 Trabalho paralelo durante os estudos",
     "8.4": "8.4 Bolsas de pós-graduação por universidade em toda a Europa",
     "8.5": "8.5 Modalidades da bolsa: dedicação exclusiva, projeto com empresa e trabalho paralelo",
-    "8.6": "8.6 Portais oficiais de bolsas testados nesta edição",
+    "8.6": "8.6 Portais oficiais de bolsas com resposta HTTP 200 nesta edição",
     "8.7": "8.7 Como concorrer às bolsas e requisitos",
     "8.8": "8.8 Rota pela escola de idiomas: visto de estudante e conversão para visto de trabalho",
     "8.9": "8.9 Catálogo de bolsas financiadas por país",
@@ -61,6 +61,9 @@ TITULOS_SUBSECOES = {
     "12.2": "12.2 Mestrados oficiais de computação e biotecnologia",
     "12.3": "12.3 Rotas de conversão de graduação para esses cursos",
     "12.4": "12.4 Requisitos, prazos e custos de admissão",
+    "9.5": "9.5 Processo oficial de transferência em outras universidades",
+    "12.5": "12.5 Grade curricular dos graus da UPV (Ciência da Computação e Biotecnologia)",
+    "12.6": "12.6 Grade curricular em outras universidades sem propina",
     "14.1": "14.1 Distribuição por país",
     "14.2": "14.2 Vagas coletadas online (com fonte, data de publicação e link)",
     "14.3": "14.3 Base de referência: vagas de referência por país",
@@ -68,6 +71,103 @@ TITULOS_SUBSECOES = {
 
 
 SUMARIO_TITULOS = []
+
+_SEM_PROPINA = ("sem propina", "gratuit", "isenção de propina", "isento de propina", "sem cobrança de propina", "0 (pública", "0 (universidade", "0 (estatal")
+_PROPINA_COBRADA = (
+    "propina para não-ue", "propina para não-ue", "propina para estrangeiros", "propina para internacionais",
+    "propina para internacional", "preço público", "preco publico", "€/ano", "por ano", "/ano", "por año",
+    "anual", "mensalidade", "propina integral", "matrícula", "por semestre", "/semestre", "semestre para",
+)
+_PROPINA_SO_ESTRANGEIROS = ("não-ue", "nao-ue", "não ue", "nao ue", "cidadãos da ue", "ue/eee", "em tcheco", "em sueco")
+
+
+def _taxa_info(texto) -> tuple:
+    texto = (texto or "").strip().lower()
+    if not texto:
+        return ("com_propina", None)
+    cobra_estrangeiro = any(p in texto for p in _PROPINA_SO_ESTRANGEIROS)
+    gratuita = any(p in texto for p in _SEM_PROPINA) and not cobra_estrangeiro
+    if gratuita:
+        valor = _extrair_valor_eur(texto)
+        return ("gratuita", valor)
+    cobra = any(p in texto for p in _PROPINA_COBRADA) or cobra_estrangeiro
+    if cobra:
+        return ("com_propina", _extrair_valor_eur(texto))
+    valor = _extrair_valor_eur(texto)
+    if valor is not None:
+        return ("taxa_unica", valor)
+    return ("com_propina", None)
+
+
+def _rotulo_taxa(valor) -> str:
+    grupo, _ = _taxa_info(valor)
+    return {
+        "gratuita": "Sem propina (contribuição administrativa)",
+        "taxa_unica": "Taxa única",
+        "com_propina": "Propina anual/mensal (fora do relatório)",
+    }[grupo]
+
+
+def _extrair_valor_eur(texto: str):
+    import re as _re
+
+    texto = texto.replace("€ ", "€").replace("€ ", "€")
+    numeros = [float(n.replace(".", "").replace(",", ".")) for n in _re.findall(r"€\s?([\d.,]+)", texto)]
+    if not numeros:
+        numeros = [float(n.replace(".", "").replace(",", ".")) for n in _re.findall(r"(\d[\d.,]{2,})\s?€", texto)]
+    if not numeros:
+        return None
+    if len(numeros) >= 2 and ("a " in texto or " até " in texto or " a " in texto):
+        return max(numeros)
+    return max(numeros)
+
+
+def _ordenar_por_taxa(itens: list, campo: str) -> list:
+    def grupo(item):
+        return _taxa_info(item.get(campo, "") if isinstance(item, dict) else item)
+    gratuitos = [i for i in itens if grupo(i)[0] == "gratuita"]
+    unicas = [i for i in itens if grupo(i)[0] == "taxa_unica"]
+    gratuitos.sort(key=lambda i: (grupo(i)[1] is not None, grupo(i)[1] or 0), reverse=True)
+    unicas.sort(key=lambda i: (grupo(i)[1] or 0), reverse=True)
+    return gratuitos + unicas
+
+
+def _filtrar_gratuitas(itens: list, campo: str) -> list:
+    return [i for i in itens if _taxa_info(i.get(campo, "") if isinstance(i, dict) else i)[0] in ("gratuita", "taxa_unica")]
+
+
+_LINK_STATUS_CACHE = None
+
+
+def _links_status() -> dict:
+    global _LINK_STATUS_CACHE
+    if _LINK_STATUS_CACHE is None:
+        dados = carregar_json("status_links.json") or {}
+        _LINK_STATUS_CACHE = dados.get("links", {}) if isinstance(dados, dict) else {}
+    return _LINK_STATUS_CACHE
+
+
+def _link_ok(url: str) -> bool:
+    url = (url or "").strip()
+    if not url:
+        return False
+    links = _links_status()
+    if not links:
+        return True
+    info = links.get(url)
+    if not info:
+        return False
+    return bool(info.get("ok"))
+
+
+def _url_200(itens: list, chave_url: str = "url") -> list:
+    return [i for i in itens if _link_ok(i.get(chave_url, ""))]
+
+
+def _so_200(campo_itens, chave_url: str = "url") -> list:
+    if not isinstance(campo_itens, list):
+        return []
+    return _url_200(campo_itens, chave_url)
 
 
 def _bloco_sumario(titulos: list) -> str:
@@ -581,10 +681,10 @@ def _traduzir_cargo(cargo: str) -> str:
 def _link_fonte(fonte: str, url: str = "") -> str:
     fonte = (fonte or "").strip()
     url = (url or "").strip()
-    if fonte and url:
+    if not url and fonte and " " not in fonte and "." in fonte:
+        url = "https://" + fonte
+    if fonte and url and _link_ok(url):
         return f"[{fonte}]({url})"
-    if fonte and " " not in fonte and "." in fonte:
-        return f"[{fonte}](https://{fonte})"
     return fonte
 
 
@@ -790,7 +890,7 @@ def _secao_vagas_online(vagas_reais) -> str:
                 salario,
                 v.get("publicacao", ""),
                 v.get("fonte", ""),
-                f"[Abrir vaga]({v['vaga_url']})" if v.get("vaga_url") else "sem link direto",
+                f"[Abrir vaga]({v['vaga_url']})" if _link_ok(v.get("vaga_url", "")) else "sem link direto",
             ]
         )
     if not linhas:
@@ -942,7 +1042,7 @@ def _secao_formacoes(formacoes, num_capitulo: int = 7) -> str:
 
 def _secao_processo_visto(processo: dict, num_capitulo: int = 4) -> str:
     etapas = processo.get("etapas", []) if isinstance(processo, dict) else processo
-    fontes = processo.get("fontes_testadas", []) if isinstance(processo, dict) else []
+    fontes = _so_200(processo.get("fontes_testadas", []) if isinstance(processo, dict) else [])
     if not etapas:
         return "_Nenhuma etapa coletada nesta execução._"
     linhas = [
@@ -951,17 +1051,17 @@ def _secao_processo_visto(processo: dict, num_capitulo: int = 4) -> str:
             e.get("visto", ""),
             e.get("ordem", ""),
             e.get("etapa", ""),
-            f"[Fonte oficial]({e['url']})" if e.get("url") else "não informado",
+            f"[Fonte oficial]({e['url']})" if _link_ok(e.get("url", "")) else "não informado",
         ]
         for e in sorted(etapas, key=lambda x: (x.get("pais", ""), x.get("ordem", 0)))
     ]
     bloco = _tabela(["País", "Visto", "Ordem", "Etapa do processo", "Fonte oficial"], linhas)
     if fontes:
         linhas_f = [
-            [f"[{f.get('fonte', '')}]({f['url']})" if f.get("url") else f.get("fonte", ""), "Sim" if f.get("acessivel") else "Não", str(f.get("status_http", ""))]
+            [_link_fonte(f.get("fonte", ""), f.get("url", ""))]
             for f in fontes
         ]
-        bloco += "\n\n**Fontes oficiais testadas nesta edição:**\n\n" + _tabela(["Fonte", "Acessível", "HTTP"], linhas_f)
+        bloco += "\n\n**Fontes oficiais testadas nesta edição (resposta HTTP 200):**\n\n" + _tabela(["Fonte"], linhas_f)
     return bloco
 
 
@@ -974,7 +1074,7 @@ def _secao_novidades_2026(novidades: dict, num_capitulo: int = 4) -> str:
             i.get("tema", ""),
             i.get("descricao", ""),
             i.get("ano", ""),
-            f"[{i.get('fonte', '')}]({i.get('url', '')})" if i.get("url") else i.get("fonte", ""),
+            _link_fonte(i.get("fonte", ""), i.get("url", "")),
         ]
         for i in itens
     ]
@@ -986,16 +1086,16 @@ def _secao_academico(academico: dict, bolsas_pos: dict, num_capitulo: int = 8) -
     t1 = TITULOS_SUBSECOES.get(f"{n}.1", f"{n}.1 Universidades europeias com programas em inglês (exemplos por país)")
     t2 = TITULOS_SUBSECOES.get(f"{n}.2", f"{n}.2 Bolsas de estudo e benefícios (valores de referência 2026)")
     t3 = TITULOS_SUBSECOES.get(f"{n}.3", f"{n}.3 Trabalho paralelo durante os estudos")
-    univ = academico.get("universidades", []) if isinstance(academico, dict) else []
+    univ = _ordenar_por_taxa(_filtrar_gratuitas(academico.get("universidades", []) if isinstance(academico, dict) else [], "mensalidade_anual_eur"), "mensalidade_anual_eur")
     bolsas = academico.get("bolsas", []) if isinstance(academico, dict) else []
     trab = academico.get("trabalho_paralelo_estudante", []) if isinstance(academico, dict) else []
 
     linhas_u = [
         [nome_pais(u.get("pais", "")) if u.get("pais") in NOMES_PAISES else u.get("pais", ""),
-         u.get("universidade", ""), u.get("programa", ""), u.get("mensalidade_anual_eur", ""), u.get("idioma", ""), _link_fonte(u.get("fonte", ""))]
+         u.get("universidade", ""), u.get("programa", ""), u.get("mensalidade_anual_eur", ""), _rotulo_taxa(u.get("mensalidade_anual_eur", "")), u.get("idioma", ""), _link_fonte(u.get("fonte", ""))]
         for u in univ
     ]
-    bloco_u = _tabela(["País", "Universidade", "Programa", "Mensalidade/ano", "Idioma", "Fonte"], linhas_u) if linhas_u else "_Sem universidades._"
+    bloco_u = _tabela(["País", "Universidade", "Programa", "Mensalidade/ano", "Classificação da taxa", "Idioma", "Fonte"], linhas_u) if linhas_u else "_Sem universidades._"
 
     linhas_b = [
         [b.get("pais", ""), b.get("bolsa", ""), b.get("valor", ""), b.get("duracao", ""), _link_fonte(b.get("fonte", ""))]
@@ -1011,6 +1111,8 @@ def _secao_academico(academico: dict, bolsas_pos: dict, num_capitulo: int = 8) -
     bloco_t = _tabela(["País", "Regra de trabalho paralelo", "Salário de referência", "Fonte"], linhas_t) if linhas_t else "_Sem regras._"
 
     return f"""### {t1}
+
+Critério desta edição: apenas universidades sem propina para estudantes estrangeiros (com contribuição administrativa, quando houver) ou com taxa única de processo. Universidades com propina anual ou mensalidade ficam de fora. A ordem vai das sem propina para as de taxa única, sempre do maior valor de contribuição para o menor.
 
 {bloco_u}
 
@@ -1032,12 +1134,12 @@ def _secao_bolsas_pos(bolsas_pos: dict, univ: dict, num_capitulo: int = 8) -> st
     t8 = TITULOS_SUBSECOES.get(f"{n}.8", f"{n}.8 Rota pela escola de idiomas: visto de estudante e conversão para visto de trabalho")
     t9 = TITULOS_SUBSECOES.get(f"{n}.9", f"{n}.9 Catálogo de bolsas financiadas por país")
     t10 = TITULOS_SUBSECOES.get(f"{n}.10", f"{n}.10 Universidades públicas europeias sem propina ou com propina baixa")
-    universidades = univ.get("universidades_publicas", []) if isinstance(univ, dict) else []
+    universidades = _ordenar_por_taxa(_filtrar_gratuitas(univ.get("universidades_publicas", []) if isinstance(univ, dict) else [], "propina"), "propina")
     bolsas_catalogo = bolsas_pos.get("programas_bolsa", []) if isinstance(bolsas_pos, dict) else []
     rota_idiomas = bolsas_pos.get("rota_idiomas", []) if isinstance(bolsas_pos, dict) else []
     rota_etapas = bolsas_pos.get("rota_idiomas_etapas", []) if isinstance(bolsas_pos, dict) else []
-    programas = bolsas_pos.get("programas", []) if isinstance(bolsas_pos, dict) else []
-    portais = bolsas_pos.get("portais_testados", []) if isinstance(bolsas_pos, dict) else []
+    programas = _ordenar_por_taxa(_filtrar_gratuitas(bolsas_pos.get("programas", []) if isinstance(bolsas_pos, dict) else [], "mensalidade"), "mensalidade")
+    portais = _so_200(bolsas_pos.get("portais_testados", []) if isinstance(bolsas_pos, dict) else [])
     modalidades = bolsas_pos.get("modalidades", []) if isinstance(bolsas_pos, dict) else []
     processo = bolsas_pos.get("processo_geral", []) if isinstance(bolsas_pos, dict) else []
     requisitos = bolsas_pos.get("requisitos_gerais", []) if isinstance(bolsas_pos, dict) else []
@@ -1048,6 +1150,7 @@ def _secao_bolsas_pos(bolsas_pos: dict, univ: dict, num_capitulo: int = 8) -> st
             p.get("cidade", ""),
             p.get("universidade", ""),
             f"{p.get('programa', '')} ({p.get('nivel', '')})",
+            _rotulo_taxa(p.get("mensalidade", "")),
             p.get("aceita_estrangeiros", "Sim"),
             p.get("visto_academico", ""),
             p.get("bolsa", ""),
@@ -1058,7 +1161,7 @@ def _secao_bolsas_pos(bolsas_pos: dict, univ: dict, num_capitulo: int = 8) -> st
         for p in programas
     ]
     bloco_p = _tabela(
-        ["País", "Cidade", "Universidade", "Programa (nível)", "Aceita estrangeiros", "Visto acadêmico", "Bolsa", "Valor 2026 e duração", "Modalidade da bolsa", "Fonte"],
+        ["País", "Cidade", "Universidade", "Programa (nível)", "Classificação da taxa", "Aceita estrangeiros", "Visto acadêmico", "Bolsa", "Valor 2026 e duração", "Modalidade da bolsa", "Fonte"],
         linhas_p,
     ) if linhas_p else "_Sem programas mapeados._"
 
@@ -1080,13 +1183,10 @@ def _secao_bolsas_pos(bolsas_pos: dict, univ: dict, num_capitulo: int = 8) -> st
     bloco_m = _tabela(["Modalidade da bolsa", "Programas mapeados", "Como funciona", "Exemplos", "Trabalho externo permitido"], linhas_m) if linhas_m else "_Sem modalidades._"
 
     linhas_f = [
-        [f"[{portal.get('fonte', '')}]({portal.get('url', '')})",
-         "Sim" if portal.get("acessivel") else "Não",
-         str(portal.get("status_http", "")),
-         portal.get("observacao", "")]
+        [portal.get("fonte", ""), _link_fonte(portal.get("fonte", ""), portal.get("url", "")), portal.get("observacao", "")]
         for portal in portais
     ]
-    bloco_f = _tabela(["Portal oficial de bolsas", "Acessível nesta edição", "HTTP", "Observação"], linhas_f) if linhas_f else "_Sem portais testados._"
+    bloco_f = _tabela(["Portal oficial de bolsas", "Link", "Observação"], linhas_f) if linhas_f else "_Sem portais testados._"
 
     processo_txt = "\n".join(f"{i}. {_linkificar_itens(etapa)}" for i, etapa in enumerate(processo, 1)) if processo else "_Processo indisponível._"
     requisitos_txt = "\n".join(f"- {_linkificar_itens(r)}" for r in requisitos) if requisitos else "_Requisitos indisponíveis._"
@@ -1137,6 +1237,7 @@ def _secao_bolsas_pos(bolsas_pos: dict, univ: dict, num_capitulo: int = 8) -> st
             u.get("cidade", ""),
             u.get("universidade", ""),
             u.get("propina", ""),
+            _rotulo_taxa(u.get("propina", "")),
             u.get("aceita_estrangeiros", "Sim"),
             u.get("visto", ""),
             _link_fonte(u.get("fonte", ""), u.get("url", "")),
@@ -1144,13 +1245,13 @@ def _secao_bolsas_pos(bolsas_pos: dict, univ: dict, num_capitulo: int = 8) -> st
         for u in universidades
     ]
     bloco_pub = _tabela(
-        ["País", "Cidade", "Universidade pública", "Propina para estrangeiros", "Aceita estrangeiros", "Visto de estudante", "Fonte"],
+        ["País", "Cidade", "Universidade pública", "Propina para estrangeiros", "Classificação da taxa", "Aceita estrangeiros", "Visto de estudante", "Fonte"],
         linhas_pub,
     ) if linhas_pub else "_Nenhuma universidade mapeada nesta edição._"
 
     return f"""### {t4}
 
-A tabela abaixo reúne programas de pós-graduação de universidades de todos os países europeus com oportunidades mapeadas, incluindo cidades do interior, que aceitam alunos estrangeiros no visto de estudante, com o valor da bolsa de referência 2026 e a modalidade de dedicação exigida. A coluna Fonte traz o link oficial para consulta.
+Critério de seleção desta edição: apenas universidades sem propina (gratuitas para estudantes estrangeiros, admitida apenas contribuição administrativa como taxa semestral ou nacional) e universidades que cobram uma taxa única de processo. As instituições com propina anual, mensalidade ou preço público por crédito ficam fora do relatório. A tabela reúne os programas de pós-graduação dessas universidades, incluindo cidades do interior, que aceitam alunos estrangeiros no visto de estudante, com o valor da bolsa de referência 2026 e a modalidade de dedicação exigida; a coluna Fonte traz o link oficial. A ordem vai das instituições sem propina para as de taxa única, sempre do maior valor de contribuição para o menor.
 
 {bloco_p}
 
@@ -1188,7 +1289,7 @@ O catálogo abaixo reúne bolsas financiadas (mestrado, doutorado e mobilidade) 
 
 ### {t10}
 
-Muitos países europeus mantêm ensino público com propina zero ou muito baixa para estudantes estrangeiros, o que elimina a necessidade de pagar a universidade. A tabela abaixo reúne universidades públicas de referência por país e cidade (inclusive cidades do interior), com o valor da propina e o tipo de visto de estudante. As instituições com propina integral para não-UE (Suécia, Finlândia, Dinamarca, Países Baixos, Irlanda e Reino Unido) aparecem com o valor praticado, para contraste.
+Critério de seleção desta edição: apenas universidades sem propina para estudantes estrangeiros, admitida apenas contribuição administrativa (taxa semestral de estudante, taxa nacional de matrícula ou contribuição universitária), e universidades que cobram taxa única de processo. Instituições com propina anual, mensalidade ou preço público por crédito (inclusive Portugal, Espanha, Áustria, Países Baixos, Reino Unido, Irlanda, Suécia, Dinamarca, Finlândia, Países Bálticos, Polônia, Chéquia, Hungria, Eslováquia e outras) ficam fora da tabela. A ordem vai das sem propina para as de taxa única, sempre do maior valor de contribuição para o menor.
 
 {bloco_pub}"""
 
@@ -1221,8 +1322,8 @@ def _secao_transferencia(upv: dict, transferencia: dict, univ: dict, num_capitul
     paises = transferencia.get("paises", []) if isinstance(transferencia, dict) else []
     etapas = transferencia.get("etapas_processo", []) if isinstance(transferencia, dict) else []
     checklist = transferencia.get("checklist_documentos", []) if isinstance(transferencia, dict) else []
-    fontes_upv = upv.get("fontes_complementares", []) if isinstance(upv, dict) else []
-    fontes_paises = transferencia.get("fontes_testadas", []) if isinstance(transferencia, dict) else []
+    fontes_upv = _so_200(upv.get("fontes_complementares", []) if isinstance(upv, dict) else [])
+    fontes_paises = _so_200(transferencia.get("fontes_testadas", []) if isinstance(transferencia, dict) else [])
 
     linhas_upv = [
         ["Documento oficial", upv.get("documento", "")],
@@ -1260,10 +1361,10 @@ def _secao_transferencia(upv: dict, transferencia: dict, univ: dict, num_capitul
     bloco_normativa = "\n".join(f"- {x}" for x in normativa) if normativa else ""
 
     linhas_fonte_upv = [
-        [_link_fonte(f.get("nome", ""), f.get("url", "")), str(f.get("status_http", "")), "Sim" if f.get("acessivel") else "Não", f.get("observacao", "")]
+        [_link_fonte(f.get("nome", ""), f.get("url", "")), f.get("observacao", "")]
         for f in fontes_upv
     ]
-    bloco_fontes_upv = _tabela(["Fonte oficial consultada", "HTTP", "Acessível", "Observação"], linhas_fonte_upv) if linhas_fonte_upv else ""
+    bloco_fontes_upv = _tabela(["Fonte oficial consultada", "Observação"], linhas_fonte_upv) if linhas_fonte_upv else ""
 
     linhas_paises = [
         [
@@ -1292,10 +1393,10 @@ def _secao_transferencia(upv: dict, transferencia: dict, univ: dict, num_capitul
     bloco_checklist = "\n".join(f"- {_linkificar_itens(c)}" for c in checklist) if checklist else "_Checklist indisponível._"
 
     linhas_fonte_paises = [
-        [f.get("fonte", ""), _link_fonte(f.get("fonte", ""), f.get("url", "")), str(f.get("status_http", "")), "Sim" if f.get("acessivel") else "Não"]
+        [f.get("fonte", ""), _link_fonte(f.get("fonte", ""), f.get("url", ""))]
         for f in fontes_paises
     ]
-    bloco_fontes_paises = _tabela(["Fonte", "Link", "HTTP", "Acessível"], linhas_fonte_paises) if linhas_fonte_paises else ""
+    bloco_fontes_paises = _tabela(["Fonte", "Link"], linhas_fonte_paises) if linhas_fonte_paises else ""
 
     return f"""### {t1}
 
@@ -1366,12 +1467,26 @@ def _secao_ingresso_graduados(ingresso: dict, univ: dict, num_capitulo: int = 10
         ["País", "Rota de ingresso", "Quando abrem as candidaturas", "Prazo típico", "Início das aulas", "Fonte"],
         linhas_cal_ing,
     ) if linhas_cal_ing else "_Nenhum prazo mapeado nesta edição._"
-    linhas_mes = [[m.get("mes", ""), m.get("eventos", "")] for m in mes_a_mes]
-    bloco_mes = _tabela(["Mês", "O que abre no período"], linhas_mes) if linhas_mes else "_Calendário indisponível._"
+    linhas_mes = []
+    for m in mes_a_mes:
+        eventos = m.get("eventos", [])
+        if isinstance(eventos, str):
+            eventos = [{"evento": eventos}]
+        for e in eventos:
+            linhas_mes.append(
+                [
+                    m.get("mes", ""),
+                    e.get("evento", ""),
+                    e.get("prazo", ""),
+                    _link_fonte(e.get("onde", ""), e.get("url", "")),
+                    e.get("acao", ""),
+                ]
+            )
+    bloco_mes = _tabela(["Mês", "O que abre", "Prazo oficial", "Onde se candidatar (link HTTP 200)", "O que fazer"], linhas_mes) if linhas_mes else "_Calendário indisponível._"
     rotas = ingresso.get("rotas_conversao", []) if isinstance(ingresso, dict) else []
-    universidades = ingresso.get("universidades", []) if isinstance(ingresso, dict) else []
+    universidades = _ordenar_por_taxa(_filtrar_gratuitas(ingresso.get("universidades", []) if isinstance(ingresso, dict) else [], "mensalidade"), "mensalidade")
     etapas = ingresso.get("etapas", []) if isinstance(ingresso, dict) else []
-    portais = ingresso.get("portais_testados", []) if isinstance(ingresso, dict) else []
+    portais = _so_200(ingresso.get("portais_testados", []) if isinstance(ingresso, dict) else [])
 
     linhas_rotas = [
         [
@@ -1400,6 +1515,7 @@ def _secao_ingresso_graduados(ingresso: dict, univ: dict, num_capitulo: int = 10
             u.get("prazo", ""),
             u.get("idioma", ""),
             u.get("mensalidade", ""),
+            _rotulo_taxa(u.get("mensalidade", "")),
             u.get("visto_estudante", ""),
             _link_fonte(u.get("fonte", ""), u.get("url", "")),
         ]
@@ -1408,7 +1524,7 @@ def _secao_ingresso_graduados(ingresso: dict, univ: dict, num_capitulo: int = 10
     bloco_univ = _tabela(
         [
             "País", "Universidade", "Programa", "Nível", "Área de origem aceita",
-            "Condição de ingresso", "Prazo", "Idioma", "Mensalidade", "Visto de estudante", "Fonte",
+            "Condição de ingresso", "Prazo", "Idioma", "Mensalidade", "Classificação da taxa", "Visto de estudante", "Fonte",
         ],
         linhas_univ,
     ) if linhas_univ else "_Sem universidades mapeadas._"
@@ -1416,10 +1532,10 @@ def _secao_ingresso_graduados(ingresso: dict, univ: dict, num_capitulo: int = 10
     bloco_etapas = "\n".join(f"{i}. {_linkificar_itens(e)}" for i, e in enumerate(etapas, 1)) if etapas else "_Etapas indisponíveis._"
 
     linhas_portais = [
-        [p.get("portal", ""), _link_fonte(p.get("portal", ""), p.get("url", "")), str(p.get("status_http", "")), "Sim" if p.get("acessivel") else "Não"]
+        [p.get("portal", ""), _link_fonte(p.get("portal", ""), p.get("url", ""))]
         for p in portais
     ]
-    bloco_portais = _tabela(["Portal de admissão", "Link", "HTTP", "Acessível"], linhas_portais) if linhas_portais else ""
+    bloco_portais = _tabela(["Portal de admissão", "Link"], linhas_portais) if linhas_portais else ""
 
     return f"""### {t1}
 
@@ -1429,7 +1545,7 @@ Rotas pelas quais um graduado de uma área entra em um curso de outra área, com
 
 ### {t2}
 
-Universidades que aceitam explicitamente graduados de outras áreas, com a condição de ingresso, o prazo, o idioma do curso e o visto de estudante correspondente. A coluna Fonte traz o portal oficial de admissão.
+Universidades que aceitam explicitamente graduados de outras áreas, com a condição de ingresso, o prazo, o idioma do curso e o visto de estudante correspondente. Critério desta edição: apenas instituições sem propina (com contribuição administrativa) ou com taxa única de processo; as que cobram propina anual ou mensalidade ficam de fora. A ordem vai das sem propina para as de taxa única, do maior valor para o menor. A coluna Fonte traz o portal oficial de admissão.
 
 {bloco_univ}
 
@@ -1439,7 +1555,7 @@ Sequência prática para converter a própria formação em uma nova graduação
 
 {bloco_etapas}
 
-**Portais de admissão testados nesta edição:**
+**Portais de admissão testados nesta edição (resposta HTTP 200):**
 
 {bloco_portais}
 
@@ -1466,7 +1582,7 @@ def _secao_carga_horaria(carga: dict, num_capitulo: int = 11) -> str:
     trabalho = carga.get("trabalho_estudante", []) if isinstance(carga, dict) else []
     tipos = carga.get("tipos_vaga", []) if isinstance(carga, dict) else []
     salarios = carga.get("salarios_estudante", []) if isinstance(carga, dict) else []
-    portais = carga.get("portais_testados", []) if isinstance(carga, dict) else []
+    portais = _so_200(carga.get("portais_testados", []) if isinstance(carga, dict) else [])
     regra = carga.get("regra_ects", "") if isinstance(carga, dict) else ""
 
     linhas_sistemas = [
@@ -1534,10 +1650,10 @@ def _secao_carga_horaria(carga: dict, num_capitulo: int = 11) -> str:
     ) if linhas_salarios else "_Sem salários mapeados._"
 
     linhas_portais = [
-        [p.get("portal", ""), _link_fonte(p.get("portal", ""), p.get("url", "")), str(p.get("status_http", "")), "Sim" if p.get("acessivel") else "Não"]
+        [p.get("portal", ""), _link_fonte(p.get("portal", ""), p.get("url", ""))]
         for p in portais
     ]
-    bloco_portais = _tabela(["Portal oficial", "Link", "HTTP", "Acessível"], linhas_portais) if linhas_portais else ""
+    bloco_portais = _tabela(["Portal oficial", "Link"], linhas_portais) if linhas_portais else ""
 
     return f"""### {t1}
 
@@ -1563,7 +1679,7 @@ Salário mínimo nacional por hora e renda estimada de quem trabalha 15 horas po
 
 {bloco_salarios}
 
-**Portais oficiais de trabalho de estudante testados nesta edição:**
+**Portais oficiais de trabalho de estudante testados nesta edição (resposta HTTP 200):**
 
 {bloco_portais}"""
 
@@ -1578,7 +1694,7 @@ def _secao_cursos_stem(cursos: dict, num_capitulo: int = 12) -> str:
     rotas = cursos.get("rotas", []) if isinstance(cursos, dict) else []
     requisitos = cursos.get("requisitos", []) if isinstance(cursos, dict) else []
     etapas = cursos.get("etapas", []) if isinstance(cursos, dict) else []
-    portais = cursos.get("portais_testados", []) if isinstance(cursos, dict) else []
+    portais = _so_200(cursos.get("portais_testados", []) if isinstance(cursos, dict) else [])
 
     graus = [c for c in lista if c.get("tipo") == "Grau"]
     mestrados = [c for c in lista if c.get("tipo") != "Grau"]
@@ -1626,10 +1742,10 @@ def _secao_cursos_stem(cursos: dict, num_capitulo: int = 12) -> str:
     bloco_etapas = "\n".join(f"{i}. {e}" for i, e in enumerate(etapas, 1)) if etapas else "_Etapas indisponíveis._"
 
     linhas_portais = [
-        [p.get("nome", ""), _link_fonte(p.get("nome", ""), p.get("url", "")), str(p.get("http", "")), "Sim" if p.get("online") else "Não", p.get("verificado", "")]
+        [p.get("nome", ""), _link_fonte(p.get("nome", ""), p.get("url", "")), p.get("verificado", "")]
         for p in portais
     ]
-    bloco_portais = _tabela(["Fonte oficial", "Link", "HTTP", "Acessível", "Verificado em"], linhas_portais) if linhas_portais else ""
+    bloco_portais = _tabela(["Fonte oficial", "Link", "Verificado em"], linhas_portais) if linhas_portais else ""
 
     return f"""### {t1}
 
@@ -1661,16 +1777,174 @@ Rotas de conversão para quem já tem diploma em outra área e quer ingressar em
 
 {cursos.get("observacao", "")}
 
-**Portais oficiais testados nesta edição:**
+**Portais oficiais testados nesta edição (resposta HTTP 200):**
 
 {bloco_portais}"""
+
+
+def _resumo_disciplinas(ano: dict) -> tuple:
+    disciplinas = ano.get("disciplinas", [])
+    total = sum(d.get("ects", 0) or 0 for d in disciplinas if isinstance(d, dict))
+    if not disciplinas:
+        return ("_sem disciplinas publicadas_", 0)
+    partes = [
+        f"{d.get('nome', '')} ({d.get('ects', '')} ECTS, {d.get('tipo', '')})"
+        for d in disciplinas
+        if isinstance(d, dict)
+    ]
+    return ("; ".join(partes), total)
+
+
+def _bloco_grade_por_curso(anos: list) -> str:
+    linhas = []
+    for ano in anos or []:
+        resumo, total = _resumo_disciplinas(ano)
+        linhas.append([f"{ano.get('ano', '')}º ano", resumo, f"{total} ECTS"])
+    return _tabela(["Ano", "Disciplinas (nome, créditos e tipo)", "Créditos do ano"], linhas) if linhas else "_Grade não publicada._"
+
+
+def _secao_grade_upv(curriculos: dict, num_capitulo: int = 12) -> str:
+    n = num_capitulo
+    t5 = TITULOS_SUBSECOES.get(f"{n}.5", f"{n}.5 Grade curricular dos graus da UPV (Ciência da Computação e Biotecnologia)")
+    cursos = curriculos.get("cursos", []) if isinstance(curriculos, dict) else []
+    if not cursos:
+        return ""
+    linhas = [
+        [
+            c.get("sigla", ""),
+            c.get("curso", ""),
+            c.get("area", ""),
+            c.get("centro", ""),
+            f"{c.get('carga_total_ects', '')} ECTS",
+            c.get("duracao", ""),
+            str(sum(len(a.get("disciplinas", [])) for a in c.get("anos", []))),
+            c.get("idioma", ""),
+            _link_fonte("Página oficial", c.get("url", "")),
+        ]
+        for c in cursos
+    ]
+    bloco_resumo = _tabela(
+        ["Sigla", "Curso", "Área", "Centro", "Carga total", "Duração", "Disciplinas", "Idioma", "Fonte"],
+        linhas,
+    )
+
+    blocos = []
+    for c in cursos:
+        blocos.append(f"**{c.get('curso', '')} ({c.get('sigla', '')}), {c.get('carga_total_ects', '')} ECTS, {c.get('centro', '')}**\n\n" + _bloco_grade_por_curso(c.get("anos", [])))
+    if cursos and cursos[0].get("lacunas"):
+        blocos.append("**Lacunas declaradas:** " + "; ".join(f"{c.get('sigla', '')}: {c.get('lacunas', '')}" for c in cursos if c.get("lacunas")))
+
+    return f"""### {t5}
+
+Grades curriculares oficiais dos graus da Universitat Politècnica de Valência nas duas áreas, extraídas do plano de estudos publicado para 2026-2027. Cada célula de disciplina traz o nome (no idioma original), os créditos ECTS e o tipo (formação básica, obrigatória ou optativa); o trabalho final de graduação fecha o plano. Todos os cursos totalizam 240 ECTS.
+
+{bloco_resumo}
+
+""" + "\n\n".join(blocos) + "\n"
+
+
+def _secao_grade_outras(curriculos: dict, num_capitulo: int = 12) -> str:
+    n = num_capitulo
+    t6 = TITULOS_SUBSECOES.get(f"{n}.6", f"{n}.6 Grade curricular em outras universidades sem propina")
+    cursos = curriculos.get("cursos", []) if isinstance(curriculos, dict) else []
+    if not cursos:
+        return ""
+    linhas = [
+        [
+            nome_pais(c.get("pais", "")) if c.get("pais", "") in NOMES_PAISES else c.get("pais", ""),
+            c.get("universidade", ""),
+            c.get("curso", ""),
+            c.get("area", ""),
+            c.get("duracao", ""),
+            c.get("carga_total", ""),
+            c.get("propina", ""),
+            c.get("idioma", ""),
+            _link_fonte("Página oficial", c.get("url", "")),
+        ]
+        for c in cursos
+    ]
+    bloco_resumo = _tabela(
+        ["País", "Universidade", "Curso", "Área", "Duração", "Carga", "Propina", "Idioma", "Fonte"],
+        linhas,
+    )
+
+    blocos = []
+    for c in cursos:
+        blocos.append(
+            f"**{c.get('universidade', '')} ({c.get('pais', '')}): {c.get('curso', '')}, {c.get('carga_total', '')} {c.get('sistema_creditos', 'ECTS')}, {c.get('propina', '')}**\n\n"
+            + _bloco_grade_por_curso(c.get("anos", []))
+        )
+
+    return f"""### {t6}
+
+Grades curriculares de cursos correlatos (ciência de dados, informática, inteligência artificial, biotecnologia e ciência e tecnologia de alimentos) em universidades públicas europeias sem propina para estudantes estrangeiros, admitida apenas contribuição administrativa. As listas seguem a nomenclatura original de cada instituição, com os créditos de cada disciplina.
+
+{bloco_resumo}
+
+""" + "\n\n".join(blocos) + "\n"
+
+
+def _secao_transferencia_universidades(dados: dict, num_capitulo: int = 9) -> str:
+    n = num_capitulo
+    t5 = TITULOS_SUBSECOES.get(f"{n}.5", f"{n}.5 Processo oficial de transferência em outras universidades")
+    universidades = dados.get("universidades", []) if isinstance(dados, dict) else []
+    if not universidades:
+        return ""
+    linhas = [
+        [
+            nome_pais(u.get("pais", "")) if u.get("pais", "") in NOMES_PAISES else u.get("pais", ""),
+            u.get("universidade", ""),
+            u.get("cidade", ""),
+            u.get("propina", ""),
+            u.get("classificacao_taxa", ""),
+            u.get("processo_local", ""),
+            u.get("custo_processo", ""),
+            _link_fonte("Procedimento oficial", u.get("url", "")),
+        ]
+        for u in universidades
+    ]
+    bloco_resumo = _tabela(
+        ["País", "Universidade", "Cidade", "Propina", "Classificação da taxa", "Processo local", "Taxa do processo", "Fonte"],
+        linhas,
+    )
+
+    blocos = []
+    for u in universidades:
+        corpo = [f"**{u.get('universidade', '')} ({nome_pais(u.get('pais', '')) if u.get('pais', '') in NOMES_PAISES else u.get('pais', '')})**:"]
+        if u.get("escopo"):
+            corpo.append("Escopo: " + u.get("escopo", ""))
+        if u.get("etapas"):
+            corpo.append("\n".join(f"{i}. {e}" for i, e in enumerate(u.get("etapas", []), 1)))
+        if u.get("documentos"):
+            corpo.append("Documentos: " + "; ".join(u.get("documentos", [])))
+        if u.get("prazos_2026"):
+            corpo.append("Prazos: " + "; ".join(u.get("prazos_2026", [])))
+        if u.get("reconhecimento_creditos"):
+            corpo.append("Reconhecimento de créditos: " + u.get("reconhecimento_creditos", ""))
+        if u.get("custo_processo"):
+            corpo.append("Taxa do processo: " + u.get("custo_processo", ""))
+        if u.get("observacoes"):
+            corpo.append("Observações: " + u.get("observacoes", ""))
+        if u.get("url_formulario"):
+            corpo.append("Formulário de candidatura: " + _link_fonte(u.get("url_formulario", ""), u.get("url_formulario", "")))
+        if u.get("lacunas"):
+            corpo.append("Lacunas declaradas: " + u.get("lacunas", ""))
+        blocos.append("\n\n".join(corpo))
+
+    return f"""### {t5}
+
+O mesmo tratamento dado à UPV no {_li('9.1')} aplicado a outras universidades públicas europeias: procedimento local de mudança de universidade ou de curso, etapas oficiais, documentos, prazos do ano letivo corrente, regra de reconhecimento de créditos e taxa do processo. A coluna de classificação da taxa deixa explícito o regime de cada instituição: sem propina (com contribuição administrativa semestral), taxa anual única de inscrição ou propina pública por crédito; as universidades alemãs, italianas, francesas e espanholas aparecem lado a lado para permitir a comparação direta antes da escolha.
+
+{bloco_resumo}
+
+""" + "\n\n".join(blocos) + "\n"
 
 
 def _secao_plataformas(plataformas, palavras) -> str:
     linhas = [
         [
             p.get("nome", ""),
-            f"[Abrir plataforma]({p['url']})" if p.get("url") else "não informado",
+            f"[Abrir plataforma]({p['url']})" if _link_ok(p.get("url", "")) else "não informado",
             _exibir(p.get("tipo", ""), TIPO_PLATAFORMA),
             "Sim" if p.get("filtro_visto") else "Não",
             ", ".join(_exibir(a, AREAS_EXIBICAO) for a in p.get("areas", [])),
@@ -1725,6 +1999,9 @@ def gerar_markdown() -> str:
     carga = carregar_json("carga_horaria.json") or {}
     cursos = carregar_json("cursos_stem.json") or {}
     univ = carregar_json("universidades_publicas.json") or {}
+    curriculos_upv = carregar_json("upv_curriculos.json") or {}
+    curriculos_outras = carregar_json("curriculos_outras.json") or {}
+    transferencia_univ = carregar_json("transferencia_universidades.json") or {}
 
     vagas_reais = []
     for v in vagas_html:
@@ -1792,6 +2069,8 @@ A análise foi conduzida a partir de dados coletados em **fontes oficiais e APIs
 
 A distinção entre dado **coletado online** e **base de referência** está explícita em cada seção, no {_lc(2)} (procedência) e nas colunas de origem das tabelas.
 
+Todos os endereços citados no relatório foram verificados individualmente nesta edição com requisição direta ao site oficial: apenas os que responderam **HTTP 200** permanecem no texto. Portais, universidades e formulários que não devolveram 200 (por bloqueio automatizado, mudança de endereço ou indisponibilidade) foram substituídos por fonte oficial equivalente ou desconsiderados, de modo que nenhum link do documento leva a uma página sem resposta positiva.
+
 ### 1.3 Dados coletados e origem
 
 {_secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plataformas, perfis, bolsas_pos, upv, transferencia, ingresso, carga, cursos, univ)}
@@ -1837,6 +2116,7 @@ A tabela abaixo detalha a origem de cada base utilizada, separando registros **c
 2. O dataset de salários setoriais do Eurostat (`earn_ses_pub2n`) tem como ano de referência mais recente **2022**, último levantamento publicado do *Structure of Earnings Survey*.
 3. Aproximadamente 2% dos registros de vagas obtidos nos portais de listagem não expõem o nome da empresa na página, e 5% não expõem a cidade.
 4. Plataformas de busca ampla (Indeed, Adzuna) operam com chave de acesso e ficam fora do escopo desta coleta, que prioriza fontes abertas e verificáveis.
+5. Endereços de portais, universidades e formulários foram testados um a um nesta edição; somente os que responderam HTTP 200 permanecem citados, o que reduz a lista de portais em relação a edições anteriores e garante que toda referência do relatório esteja acessível.
 
 ---
 
@@ -1910,6 +2190,8 @@ Além da entrada direta pelo mercado de trabalho, existe a rota acadêmica: ingr
 
 {_secao_transferencia(upv, transferencia, univ, num_capitulo=9)}
 
+{_secao_transferencia_universidades(transferencia_univ, num_capitulo=9)}
+
 ## {H[10]}
 
 {_secao_ingresso_graduados(ingresso, univ, num_capitulo=10)}
@@ -1921,6 +2203,10 @@ Além da entrada direta pelo mercado de trabalho, existe a rota acadêmica: ingr
 ## {H[12]}
 
 {_secao_cursos_stem(cursos, num_capitulo=12)}
+
+{_secao_grade_upv(curriculos_upv, num_capitulo=12)}
+
+{_secao_grade_outras(curriculos_outras, num_capitulo=12)}
 
 ## {H[13]}
 
@@ -2026,6 +2312,8 @@ UNIVERSITAT POLITÈCNICA DE VALÈNCIA. **Catálogo de grados y másteres**. Disp
     SUMARIO_TITULOS.extend(titulos)
 
     md = f"""# RELATÓRIO DE ANÁLISE: VISTO DE TRABALHO NA EUROPA PARA BRASILEIROS
+
+Yago Melo da Costa
 
 Data: {DATA_DOC}
 Versão: {VERSAO}

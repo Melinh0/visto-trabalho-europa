@@ -1,7 +1,7 @@
 [
   {
     "nome": "EURES",
-    "url": "https://ec.europa.eu/eures",
+    "url": "https://europa.eu/eures",
     "tipo": "oficial_ue",
     "areas": [
       "TI",
@@ -37,7 +37,6 @@
   },
   {
     "nome": "Indeed",
-    "url": "https://indeed.com",
     "tipo": "agregador",
     "areas": [
       "TI",
@@ -48,7 +47,6 @@
   },
   {
     "nome": "Glassdoor",
-    "url": "https://glassdoor.com",
     "tipo": "agregador",
     "areas": [
       "TI",
@@ -70,7 +68,6 @@
   },
   {
     "nome": "Nature Jobs",
-    "url": "https://nature.jobs",
     "tipo": "privado_cientifico",
     "areas": [
       "Biotecnologia",
@@ -82,7 +79,6 @@
   },
   {
     "nome": "Adzuna",
-    "url": "https://adzuna.com",
     "tipo": "agregador",
     "areas": [
       "TI",

@@ -22,7 +22,7 @@ PORTAIS = [
 ]
 
 UNIVERSIDADES_PUBLICAS = [
-    {"pais": "DE", "cidade": "Munique", "universidade": "TU Munich (TUM)", "propina": "sem propina (pública); taxa semestral aprox. €150", "aceita_estrangeiros": "Sim", "visto": "Visto de estudante (Studierendenvisum)", "fonte": "tum.de", "url": "https://www.tum.de/en/"},
+    {"pais": "DE", "cidade": "Munique", "universidade": "TU Munich (TUM)", "propina": "propina para não-UE desde o semestre de inverno 2024/25 (cerca de €2.000 por semestre) mais taxa semestral de aprox. €150", "aceita_estrangeiros": "Sim", "visto": "Visto de estudante (Studierendenvisum)", "fonte": "tum.de", "url": "https://www.tum.de/en/"},
     {"pais": "DE", "cidade": "Aachen (interior)", "universidade": "RWTH Aachen", "propina": "sem propina (pública); taxa semestral aprox. €320", "aceita_estrangeiros": "Sim", "visto": "Visto de estudante", "fonte": "rwth-aachen.de", "url": "https://www.rwth-aachen.de/en/"},
     {"pais": "DE", "cidade": "Bona (interior)", "universidade": "Universität Bonn", "propina": "sem propina (pública); taxa semestral aprox. €330", "aceita_estrangeiros": "Sim", "visto": "Visto de estudante", "fonte": "uni-bonn.de", "url": "https://www.uni-bonn.de/en"},
     {"pais": "DE", "cidade": "Heidelberg (interior)", "universidade": "Universität Heidelberg", "propina": "sem propina (pública); taxa semestral aprox. €170", "aceita_estrangeiros": "Sim", "visto": "Visto de estudante", "fonte": "uni-heidelberg.de", "url": "https://www.uni-heidelberg.de/en"},
@@ -36,10 +36,10 @@ UNIVERSIDADES_PUBLICAS = [
     {"pais": "AT", "cidade": "Graz (interior)", "universidade": "Universität Graz", "propina": "€1.500/ano para não-UE mais taxa semestral", "aceita_estrangeiros": "Sim", "visto": "Visto de estudante", "fonte": "uni-graz.at", "url": "https://www.uni-graz.at/en/"},
     {"pais": "AT", "cidade": "Innsbruck (interior)", "universidade": "Universität Innsbruck", "propina": "€1.500/ano para não-UE mais taxa semestral", "aceita_estrangeiros": "Sim", "visto": "Visto de estudante", "fonte": "uibk.ac.at", "url": "https://www.uibk.ac.at/en/"},
     {"pais": "AT", "cidade": "Tulln (interior)", "universidade": "BOKU (campus de Tulln)", "propina": "€1.500/ano para não-UE mais taxa semestral", "aceita_estrangeiros": "Sim", "visto": "Visto de estudante", "fonte": "boku.ac.at", "url": "https://boku.ac.at/en/"},
-    {"pais": "NO", "cidade": "Trondheim (interior)", "universidade": "NTNU", "propina": "sem propina (pública); taxa semestral", "aceita_estrangeiros": "Sim", "visto": "Study permit", "fonte": "ntnu.edu", "url": "https://www.ntnu.edu/"},
-    {"pais": "NO", "cidade": "Bergen (interior)", "universidade": "Universidade de Bergen (UiB)", "propina": "sem propina (pública); taxa semestral", "aceita_estrangeiros": "Sim", "visto": "Study permit", "fonte": "uib.no", "url": "https://www.uib.no/en"},
-    {"pais": "NO", "cidade": "Ås (interior)", "universidade": "NMBU (Norwegian University of Life Sciences)", "propina": "sem propina (pública); taxa semestral", "aceita_estrangeiros": "Sim", "visto": "Study permit", "fonte": "nmbu.no", "url": "https://www.nmbu.no/en"},
-    {"pais": "NO", "cidade": "Oslo", "universidade": "Universidade de Oslo (UiO)", "propina": "sem propina (pública); taxa semestral", "aceita_estrangeiros": "Sim", "visto": "Study permit", "fonte": "uio.no", "url": "https://www.uio.no/"},
+    {"pais": "NO", "cidade": "Trondheim (interior)", "universidade": "NTNU", "propina": "propina para não-UE desde 2023 (NOK 120.000 a 180.000/ano); taxa semestral de NOK 600", "aceita_estrangeiros": "Sim", "visto": "Study permit", "fonte": "ntnu.edu", "url": "https://www.ntnu.edu/"},
+    {"pais": "NO", "cidade": "Bergen (interior)", "universidade": "Universidade de Bergen (UiB)", "propina": "propina para não-UE desde 2023 (NOK 120.000 a 180.000/ano); taxa semestral de NOK 600", "aceita_estrangeiros": "Sim", "visto": "Study permit", "fonte": "uib.no", "url": "https://www.uib.no/en"},
+    {"pais": "NO", "cidade": "Ås (interior)", "universidade": "NMBU (Norwegian University of Life Sciences)", "propina": "propina para não-UE desde 2023 (NOK 120.000 a 180.000/ano); taxa semestral de NOK 600", "aceita_estrangeiros": "Sim", "visto": "Study permit", "fonte": "nmbu.no", "url": "https://www.nmbu.no/en"},
+    {"pais": "NO", "cidade": "Oslo", "universidade": "Universidade de Oslo (UiO)", "propina": "propina para não-UE desde 2023 (NOK 120.000 a 180.000/ano); taxa semestral de NOK 600", "aceita_estrangeiros": "Sim", "visto": "Study permit", "fonte": "uio.no", "url": "https://www.uio.no/"},
     {"pais": "FR", "cidade": "Paris", "universidade": "Université Paris-Saclay", "propina": "€243/ano (taxa nacional) + CVEC €100", "aceita_estrangeiros": "Sim", "visto": "VLS-TS étudiant", "fonte": "universite-paris-saclay.fr", "url": "https://www.universite-paris-saclay.fr/"},
     {"pais": "FR", "cidade": "Grenoble (interior)", "universidade": "Université Grenoble Alpes", "propina": "€243/ano (taxa nacional) + CVEC €100", "aceita_estrangeiros": "Sim", "visto": "VLS-TS étudiant", "fonte": "univ-grenoble-alpes.fr", "url": "https://www.univ-grenoble-alpes.fr/en/"},
     {"pais": "FR", "cidade": "Rennes (interior)", "universidade": "Agrocampus Ouest", "propina": "€243/ano (taxa nacional) + CVEC €100", "aceita_estrangeiros": "Sim", "visto": "VLS-TS étudiant", "fonte": "agrocampus-ouest.fr", "url": "https://www.agrocampus-ouest.fr/"},
@@ -144,18 +144,84 @@ CALENDARIO_EDITAIS = [
 ]
 
 MES_A_MES = [
-    {"mes": "Janeiro", "eventos": "UCAS (até janeiro); MonMaster e Parcoursup (FR); DAAD semestre de verão (15/01); University Admissions SE (15/01); Bolsa Eiffel (até janeiro); Quota Scheme NO (até 01/03); candidatura conjunta FI (8 a 22/01); Stipendium Hungaricum (15/01); bolsas europeias continuam"},
-    {"mes": "Fevereiro", "eventos": "SISGP (SE) até fevereiro; Parcoursup/MonMaster (FR) até março; candidaturas de mestrado em Portugal (1ª fase); admissão na Irlanda (CAO); universidades públicas espanholas (mestrados); AT e CZ semestre de inverno; IRK Polônia (1ª rodada)"},
-    {"mes": "Março", "eventos": "Quota Scheme NO (01/03); candidaturas de semestre de inverno na Alemanha (até julho); admissão AT (01/03 a 31/05); Campus France (campanha de verão até abril); programas em inglês na Finlândia; numerus fixus NL; DK (15/03); MonMaster (FR) até março"},
-    {"mes": "Abril", "eventos": "Fim da candidatura conjunta da Finlândia; Universitaly (IT) abre; mestrados em Portugal (2ª fase em maio); bolsas DSU (IT); transferência de expediente em Espanha (pré-inscrição a junho); AGROCAMPUS (FR) e programas em inglês; graduação em Atenas (maio a junho)"},
-    {"mes": "Maio", "eventos": "Semestre de inverno na Alemanha (até 15/07, muitos até 31/05); admissão AT (até 31/05); pré-inscrição de transferência em Espanha (até junho); mestrado em Portugal (2ª fase); DNS/DSU (IT); bolsas regionais francesas; resultados Parcoursup em junho"},
-    {"mes": "Junho", "eventos": "Resultados Parcoursup (FR); graduação em Espanha (pré-inscrição até julho); admissão em HR, EE, LV, LT, RO (até junho/agosto); pós-graduação na Irlanda; candidaturas de mestrado no Reino Unido (até junho/julho); período de vistos de estudo (PL/ES/IE) para setembro"},
-    {"mes": "Julho", "eventos": "Fim das candidaturas de semestre de inverno na Alemanha (15/07); resultados de graduação em Espanha e admissão em HR; matrículas em Portugal (2ª fase); vistos: maioria dos prazos para setembro; resultados de transferência em Espanha"},
-    {"mes": "Agosto", "eventos": "Resultados de admissão na Irlanda e em Espanha; chamadas extras na Espanha (extracomunitários); resultados de graduação na Irlanda (CAO); resultados SISGP; período de vistos e matrículas; admissão de primavera na Suécia (até outubro)"},
-    {"mes": "Setembro", "eventos": "Início das aulas em Portugal, Espanha, França, Reino Unido, Irlanda, Países Baixos, Itália, Alemanha (outubro); transferência e mudança de curso em Portugal (set-out); matrículas em toda a Europa; 2ª fase de mestrados em Espanha (até setembro)"},
-    {"mes": "Outubro", "eventos": "Início das aulas na Alemanha (outubro); transferência em Portugal (até outubro); semestre de verão em CZ (até novembro); admissão de primavera na Suécia (ago-out); início das aulas em IT (nov); semestre de inverno no Reino Unido"},
-    {"mes": "Novembro", "eventos": "Candidaturas de verão na Alemanha (até 15/01); semestre de verão em AT (15/01); Stipendium Hungaricum (até 15/01); semestre de verão em CZ; abertura das campanhas Campus France (inverno)"},
-    {"mes": "Dezembro", "eventos": "Campanha de inverno Campus France (até dezembro); Quota Scheme NO (até 01/03); programas em inglês na Finlândia (até março); pós-graduação na Irlanda (até junho); férias acadêmicas com vistas à preparação de documentos"},
+    {"mes": "Janeiro", "eventos": [
+        {"evento": "Candidatura comum na Finlândia (graduação, 8 a 22 de janeiro)", "prazo": "22 de janeiro", "onde": "Studyinfo.fi", "url": "https://studyinfo.fi/", "acao": "Registrar contas, escolher até 6 programas e enviar cópias autenticadas do histórico"},
+        {"evento": "University Admissions (Suécia, não-UE, para outono)", "prazo": "15 de janeiro", "onde": "universityadmissions.se", "url": "https://www.universityadmissions.se/en/", "acao": "Pagar a taxa de candidatura e submeter documentos uma única vez para vários cursos"},
+        {"evento": "Semestre de verão na Alemanha", "prazo": "15 de janeiro (várias universidades)", "onde": "portal da universidade e uni-assist", "url": "https://www.uni-assist.de/en/how-to-apply/", "acao": "Enviar documentos pela plataforma uni-assist ou diretamente à universidade pública"},
+        {"evento": "UCAS (Reino Unido, graduação)", "prazo": "janeiro (15 de outubro para medicina)", "onde": "ucas.com", "url": "https://www.ucas.com/", "acao": "Escolher até 5 cursos, escrever a declaração pessoal e pedir referência de professor"},
+        {"evento": "Stipendium Hungaricum (bolsa integral Hungria)", "prazo": "15 de janeiro", "onde": "stipendiumhungaricum.hu (site do programa de bolsas)", "url": "https://stipendiumhungaricum.hu/", "acao": "Candidatura online com dois parceiros de projeto e teste de motivação"},
+        {"evento": "Bolsa Eiffel (França) e bolsas de mestrado para setembro", "prazo": "até janeiro", "onde": "campusfrance.org", "url": "https://www.campusfrance.org/en", "acao": "Candidatura apresentada pela universidade ou instituto francês, não pelo estudante"},
+    ]},
+    {"mes": "Fevereiro", "eventos": [
+        {"evento": "Parcoursup e Mon Master (França, graduação e mestrado)", "prazo": "até março", "onde": "parcoursup.fr e monmaster.gouv.fr", "url": "https://www.parcoursup.fr/", "acao": "Formulário eletrônico de candidaturas e propostas de admissão em junho e julho"},
+        {"evento": "Candidaturas de mestrado em Portugal (1ª fase)", "prazo": "até março", "onde": "portais das universidades públicas", "url": "https://www.upv.es/", "acao": "Conferir notas de acesso e preparar reconhecimento de diploma estrangeiro"},
+        {"evento": "CAO (Irlanda, graduação)", "prazo": "1 de maio (alteração de preferências)", "onde": "cao.ie", "url": "https://www.cao.ie/", "acao": "Listar cursos por ordem de preferência no sistema de pontos de admissão"},
+        {"evento": "Admissão em universidades públicas espanholas (mestrado, 1ª fase)", "prazo": "até maio", "onde": "portais de cada universidade", "url": "https://www.us.es/", "acao": "Pré-inscrição online com upload do diploma e do histórico traduzidos"},
+        {"evento": "Semestre de inverno na Áustria e na Chéquia", "prazo": "até 31 de maio", "onde": "studyinaustria.at", "url": "https://www.studyinaustria.at/en/", "acao": "Candidatura direta ou pelo portal nacional, conforme a universidade"},
+    ]},
+    {"mes": "Março", "eventos": [
+        {"evento": "Numerus fixus (Países Baixos, graduações com limite de vagas)", "prazo": "15 de janeiro (fase nacional)", "onde": "studielink.nl e portal da universidade", "url": "https://www.studyinnl.nl/", "acao": "Candidatura pelo Studielink e desempate por sorteio universitário"},
+        {"evento": "Quota Scheme (Noruega, graduação)", "prazo": "1 de março", "onde": "uhr.no", "url": "https://www.uhr.no/en/", "acao": "Candidatura ao esquema de cotas com histórico e prova de inglês"},
+        {"evento": "Semestre de inverno na Alemanha (abertura do período)", "prazo": "até 15 de julho", "onde": "uni-assist e portal da universidade", "url": "https://www.uni-assist.de/en/how-to-apply/", "acao": "Confirmar se o curso exige uni-assist ou candidatura direta"},
+        {"evento": "Campus France (campanha de verão)", "prazo": "até abril", "onde": "campusfrance.org", "url": "https://www.campusfrance.org/en", "acao": "Procedimento Études en France com entrevista e validação do projeto acadêmico"},
+        {"evento": "Admissão na Dinamarca (quota 2 para não-UE)", "prazo": "15 de março", "onde": "optagelse.dk", "url": "https://www.optagelse.dk/", "acao": "Candidatura nacional com upload de documentos e nota de corte"},
+    ]},
+    {"mes": "Abril", "eventos": [
+        {"evento": "Pré-inscrições Universitaly (Itália, mestrado)", "prazo": "até julho", "onde": "studiare-in-italia.it", "url": "https://www.studiare-in-italia.it/", "acao": "Escolher a universidade, enviar documentos e agendar no consulado italiano"},
+        {"evento": "Bolsas DSU e bolsas regionais (Itália)", "prazo": "até julho ou setembro", "onde": "unibo.it", "url": "https://www.unibo.it/", "acao": "Requerer bolsa por renda (ISEE/DSU paralelo) com comprovativos financeiros"},
+        {"evento": "Programas em inglês na Finlândia (mestrado)", "prazo": "até março", "onde": "studyinfo.fi", "url": "https://studyinfo.fi/", "acao": "Candidatura conjunta ou direta conforme a universidade"},
+        {"evento": "Pré-inscrição de transferência de expediente (Espanha)", "prazo": "até junho", "onde": "exteriores.gob.es", "url": "https://www.exteriores.gob.es/", "acao": "Homologação do histórico estrangeiro e solicitação de credenciamento de notas"},
+        {"evento": "Results de admissão na Irlanda (CAO) e Espanha", "prazo": "agosto e setembro", "onde": "cao.ie", "url": "https://www.cao.ie/", "acao": "Aceitar a oferta no prazo indicado e preparar matrícula"},
+    ]},
+    {"mes": "Maio", "eventos": [
+        {"evento": "Semestre de inverno na Alemanha (prazo final em muitas universidades)", "prazo": "31 de maio (15 de julho em outras)", "onde": "uni-assist", "url": "https://www.uni-assist.de/en/how-to-apply/", "acao": "Fechar a documentação e pagar a taxa da plataforma de candidatura"},
+        {"evento": "Admissão na Áustria (semestre de inverno)", "prazo": "31 de maio", "onde": "studyinaustria.at", "url": "https://www.studyinaustria.at/en/", "acao": "Candidatura com comprovativo de alemão ou inglês conforme o curso"},
+        {"evento": "Mestrado em Portugal (2ª fase)", "prazo": "até junho", "onde": "portais das universidades", "url": "https://www.upv.es/", "acao": "Candidatar-se às vagas remanescentes e preparar equivalências"},
+        {"evento": "Resultados de Parcoursup e graduação espanhola", "prazo": "junho e julho", "onde": "parcoursup.fr", "url": "https://www.parcoursup.fr/", "acao": "Aceitar a proposta e iniciar o pedido de visto de estudante"},
+    ]},
+    {"mes": "Junho", "eventos": [
+        {"evento": "Pré-inscrição de graduação na Espanha (EvAU e vagas)", "prazo": "até julho", "onde": "universidades espanholas", "url": "https://www.us.es/", "acao": "Enviar notas de acesso e ordem de preferência por comunidade autônoma"},
+        {"evento": "Pós-graduação na Irlanda (mestrado)", "prazo": "até junho", "onde": "educationinireland.com", "url": "https://www.educationinireland.com/en/", "acao": "Candidatura direta ao programa com declaração de objetivos"},
+        {"evento": "Mestrado no Reino Unido (maioria dos programas)", "prazo": "até junho ou julho", "onde": "gov.uk (Student visa) e portais universitários", "url": "https://www.gov.uk/student-visa", "acao": "Solicitar o CAS ao programa escolhido para depois requerer o visto"},
+        {"evento": "Admissão em HR, EE, LV, LT, RO (balcões nacionais)", "prazo": "até junho ou agosto", "onde": "llu.lv", "url": "https://www.llu.lv/en/", "acao": "Candidatura nacional com upload de documentos e prova de idioma"},
+        {"evento": "Pedido de visto de estudante para setembro (maioria dos consulados)", "prazo": "60 a 90 dias antes", "onde": "exteriores.gob.es", "url": "https://www.exteriores.gob.es/", "acao": "Reunir carta de aceite, meios financeiros, seguro e antecedentes"},
+    ]},
+    {"mes": "Julho", "eventos": [
+        {"evento": "Fim das candidaturas de semestre de inverno na Alemanha", "prazo": "15 de julho", "onde": "uni-assist", "url": "https://www.uni-assist.de/en/how-to-apply/", "acao": "Confirmar o envio e acompanhar o processamento dos documentos"},
+        {"evento": "Resultados e matrículas em Portugal (2ª fase)", "prazo": "até julho", "onde": "portais das universidades", "url": "https://www.upv.es/", "acao": "Efetuar matrícula e pagamento da propina nos prazos do edital"},
+        {"evento": "Resultados de transferência de expediente (Espanha)", "prazo": "julho", "onde": "universidades espanholas", "url": "https://www.us.es/", "acao": "Aceitar a vaga e pedir reconhecimento dos créditos já cursados"},
+        {"evento": "Preparação de vistos e bolsas para setembro", "prazo": "até meados de julho", "onde": "europa.eu/eures", "url": "https://europa.eu/eures", "acao": "Fechar documentação financeira e agendar entrevista consular"},
+    ]},
+    {"mes": "Agosto", "eventos": [
+        {"evento": "Resultados de admissão na Irlanda e Espanha", "prazo": "até setembro", "onde": "cao.ie", "url": "https://www.cao.ie/", "acao": "Aceitar a proposta e confirmar a matrícula"},
+        {"evento": "Chamadas extras na Espanha (estudantes extracomunitários)", "prazo": "até setembro", "onde": "universidades espanholas", "url": "https://www.us.es/", "acao": "Inscrição nas listas de espera com documentação completa"},
+        {"evento": "Entrega de vistos de estudante e viagem", "prazo": "antes do início das aulas", "onde": "home-affairs.ec.europa.eu", "url": "https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa_en", "acao": "Viajar após a emissão do visto e confirmar chegada na universidade"},
+    ]},
+    {"mes": "Setembro", "eventos": [
+        {"evento": "Início das aulas em Portugal, Espanha, França, Reino Unido, Irlanda, Países Baixos e Itália", "prazo": "setembro", "onde": "portais universitários", "url": "https://www.upv.es/", "acao": "Matrícula presencial, cartão de estudante e abertura de conta bancária"},
+        {"evento": "Transferência e mudança de curso em Portugal", "prazo": "setembro a outubro", "onde": "portais das universidades", "url": "https://www.upv.es/", "acao": "Pedido de creditação de disciplinas já concluídas"},
+        {"evento": "2ª fase de mestrados na Espanha", "prazo": "até setembro", "onde": "universidades espanholas", "url": "https://www.us.es/", "acao": "Candidatura a vagas remanescentes com documentação traduzida"},
+        {"evento": "Admissão de primavera na Suécia", "prazo": "agosto a outubro", "onde": "universityadmissions.se", "url": "https://www.universityadmissions.se/en/", "acao": "Candidatura única para vários cursos com prazo em outubro"},
+    ]},
+    {"mes": "Outubro", "eventos": [
+        {"evento": "Início das aulas na Alemanha (semestre de inverno)", "prazo": "outubro", "onde": "uni-assist", "url": "https://www.uni-assist.de/en/how-to-apply/", "acao": "Matrícula na universidade, registro civil (Bürgeramt) e conta bloqueada"},
+        {"evento": "Transferência em Portugal (2ª janela)", "prazo": "até outubro", "onde": "portais das universidades", "url": "https://www.upv.es/", "acao": "Concluir a creditação antes do fecho do semestre"},
+        {"evento": "Semestre de verão na Chéquia e na Áustria", "prazo": "até novembro ou 15 de janeiro", "onde": "studyinaustria.at", "url": "https://www.studyinaustria.at/en/", "acao": "Candidatura para entrada em março"},
+        {"evento": "Início das aulas na Itália", "prazo": "outubro a novembro", "onde": "unibo.it", "url": "https://www.unibo.it/", "acao": "Matrícula Universitaly convertida e pedido de permesso di soggiorno"},
+    ]},
+    {"mes": "Novembro", "eventos": [
+        {"evento": "Candidaturas de semestre de verão na Alemanha", "prazo": "até 15 de janeiro", "onde": "uni-assist", "url": "https://www.uni-assist.de/en/how-to-apply/", "acao": "Preparar traduções juramentadas e comprovativo de seguro"},
+        {"evento": "Semestre de verão na Áustria", "prazo": "15 de janeiro", "onde": "studyinaustria.at", "url": "https://www.studyinaustria.at/en/", "acao": "Candidatura nacional com upload de documentos"},
+        {"evento": "Stipendium Hungaricum", "prazo": "até 15 de janeiro", "onde": "stipendiumhungaricum.hu", "url": "https://stipendiumhungaricum.hu/", "acao": "Candidatura com dois parceiros de projeto e carta de motivação"},
+        {"evento": "Abertura da campanha de inverno Campus France", "prazo": "até dezembro", "onde": "campusfrance.org", "url": "https://www.campusfrance.org/en", "acao": "Iniciar o procedimento Études en France para o ano letivo seguinte"},
+    ]},
+    {"mes": "Dezembro", "eventos": [
+        {"evento": "Campanha de inverno Campus France", "prazo": "até dezembro", "onde": "campusfrance.org", "url": "https://www.campusfrance.org/en", "acao": "Concluir o procedimento e a entrevista consular"},
+        {"evento": "Quota Scheme (Noruega)", "prazo": "até 1 de março", "onde": "uhr.no", "url": "https://www.uhr.no/en/", "acao": "Candidatura com histórico traduzido e comprovativo de inglês"},
+        {"evento": "Programas em inglês na Finlândia", "prazo": "até março", "onde": "studyinfo.fi", "url": "https://studyinfo.fi/", "acao": "Candidatura conjunta ou direta conforme a universidade"},
+        {"evento": "Pós-graduação na Irlanda", "prazo": "até junho", "onde": "educationinireland.com", "url": "https://www.educationinireland.com/en/", "acao": "Envio tardio para vagas remanescentes"},
+        {"evento": "Período de férias acadêmicas", "prazo": "todo o mês", "onde": "portais das universidades", "url": "https://www.upv.es/", "acao": "Organizar traduções juramentadas, apostilas e comprovativos financeiros para as candidaturas de janeiro"},
+    ]},
 ]
 
 

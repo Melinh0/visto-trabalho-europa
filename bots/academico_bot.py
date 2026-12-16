@@ -1,7 +1,7 @@
 from utils import salvar_json, imprimir_resumo
 
 UNIVERSIDADES = [
-    {"pais": "DE", "universidade": "TU Munich (TUM)", "programa": "M.Sc. Informatics", "mensalidade_anual_eur": "0 (universidade pública; taxa semestre ~€150)", "idioma": "Inglês", "fonte": "tum.de", "ano": 2026},
+    {"pais": "DE", "universidade": "TU Munich (TUM)", "programa": "M.Sc. Informatics", "mensalidade_anual_eur": "propina para não-UE desde 2024/25 (≈€2.000 por semestre) mais taxa semestral de ~€150", "idioma": "Inglês", "fonte": "tum.de", "ano": 2026},
     {"pais": "DE", "universidade": "RWTH Aachen", "programa": "M.Sc. Data Science", "mensalidade_anual_eur": "0 (pública; taxa semestre ~€320)", "idioma": "Inglês", "fonte": "rwth-aachen.de", "ano": 2026},
     {"pais": "DE", "universidade": "Universität Hohenheim (Estugarda)", "programa": "M.Sc. Food Science and Biotechnology", "mensalidade_anual_eur": "0 (pública; taxa semestre ~€190)", "idioma": "Inglês", "fonte": "uni-hohenheim.de", "ano": 2026},
     {"pais": "NL", "universidade": "TU Delft", "programa": "M.Sc. Computer Science", "mensalidade_anual_eur": "~€22.000/ano (não-UE)", "idioma": "Inglês", "fonte": "tudelft.nl", "ano": 2026},

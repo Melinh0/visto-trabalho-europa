@@ -2,9 +2,9 @@
   "fontes_testadas": [
     {
       "fonte": "Portal de Imigração da UE",
-      "url": "https://immigration-portal.ec.europa.eu",
-      "acessivel": false,
-      "status_http": "HTTPSConnectionPool(host='immigration-portal.ec.europa.eu', "
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa_en",
+      "acessivel": true,
+      "status_http": 200
     },
     {
       "fonte": "Comissão Europeia — Vistos",
@@ -21,8 +21,8 @@
     {
       "fonte": "EU Blue Card oficial",
       "url": "https://eu-bluecard.com",
-      "acessivel": true,
-      "status_http": 200
+      "acessivel": false,
+      "status_http": 403
     }
   ],
   "etapas": [
@@ -32,7 +32,7 @@
       "ordem": 1,
       "etapa": "1. Obter oferta de emprego na Alemanha com salário acima do piso do Blue Card",
       "fonte": "Portal de Imigração da UE + consulado da Alemanha no Brasil (fonte declarada, 2026)",
-      "url": "https://immigration-portal.ec.europa.eu",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa_en",
       "ano_referencia": 2026,
       "origem": "fonte oficial declarada (verificada online quando possível)"
     },
@@ -42,7 +42,7 @@
       "ordem": 2,
       "etapa": "2. Verificar reconhecimento do diploma na base anabin (ZAB)",
       "fonte": "Portal de Imigração da UE + consulado da Alemanha no Brasil (fonte declarada, 2026)",
-      "url": "https://immigration-portal.ec.europa.eu",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa_en",
       "ano_referencia": 2026,
       "origem": "fonte oficial declarada (verificada online quando possível)"
     },
@@ -52,7 +52,7 @@
       "ordem": 3,
       "etapa": "3. Agendar atendimento no consulado alemão no Brasil (VFS Global)",
       "fonte": "Portal de Imigração da UE + consulado da Alemanha no Brasil (fonte declarada, 2026)",
-      "url": "https://immigration-portal.ec.europa.eu",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa_en",
       "ano_referencia": 2026,
       "origem": "fonte oficial declarada (verificada online quando possível)"
     },
@@ -62,7 +62,7 @@
       "ordem": 4,
       "etapa": "4. Reunir documentos: contrato, diploma, seguro-saúde, comprovante de meios",
       "fonte": "Portal de Imigração da UE + consulado da Alemanha no Brasil (fonte declarada, 2026)",
-      "url": "https://immigration-portal.ec.europa.eu",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa_en",
       "ano_referencia": 2026,
       "origem": "fonte oficial declarada (verificada online quando possível)"
     },
@@ -72,7 +72,7 @@
       "ordem": 5,
       "etapa": "5. comparecer à entrevista no consulado e pagar a taxa do visto",
       "fonte": "Portal de Imigração da UE + consulado da Alemanha no Brasil (fonte declarada, 2026)",
-      "url": "https://immigration-portal.ec.europa.eu",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa_en",
       "ano_referencia": 2026,
       "origem": "fonte oficial declarada (verificada online quando possível)"
     },
@@ -82,7 +82,7 @@
       "ordem": 6,
       "etapa": "6. Após a chegada, registrar endereço (Anmeldung) e solicitar a permissão de residência (Aufenthaltserlaubnis) na Ausländerbehörde",
       "fonte": "Portal de Imigração da UE + consulado da Alemanha no Brasil (fonte declarada, 2026)",
-      "url": "https://immigration-portal.ec.europa.eu",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa_en",
       "ano_referencia": 2026,
       "origem": "fonte oficial declarada (verificada online quando possível)"
     },
@@ -92,7 +92,7 @@
       "ordem": 1,
       "etapa": "1. Obter contrato de trabalho ou termo de responsabilidade da empresa",
       "fonte": "SEF/AIMA + Portal de Imigração da UE (fonte declarada, 2026)",
-      "url": "https://www.aima.gov.pt",
+      "url": "https://www.sef.pt/",
       "ano_referencia": 2026,
       "origem": "fonte oficial declarada (verificada online quando possível)"
     },
@@ -102,7 +102,7 @@
       "ordem": 2,
       "etapa": "2. Empresa inicia o pedido de autorização de trabalho junto ao SEF/AIMA",
       "fonte": "SEF/AIMA + Portal de Imigração da UE (fonte declarada, 2026)",
-      "url": "https://www.aima.gov.pt",
+      "url": "https://www.sef.pt/",
       "ano_referencia": 2026,
       "origem": "fonte oficial declarada (verificada online quando possível)"
     },
@@ -112,7 +112,7 @@
       "ordem": 3,
       "etapa": "3. Agendar visto no consulado de Portugal no Brasil (VFS Global)",
       "fonte": "SEF/AIMA + Portal de Imigração da UE (fonte declarada, 2026)",
-      "url": "https://www.aima.gov.pt",
+      "url": "https://www.sef.pt/",
       "ano_referencia": 2026,
       "origem": "fonte oficial declarada (verificada online quando possível)"
     },
@@ -122,7 +122,7 @@
       "ordem": 4,
       "etapa": "4. Reunir documentos: contrato, seguro, atestado de antecedentes, comprovante de meios",
       "fonte": "SEF/AIMA + Portal de Imigração da UE (fonte declarada, 2026)",
-      "url": "https://www.aima.gov.pt",
+      "url": "https://www.sef.pt/",
       "ano_referencia": 2026,
       "origem": "fonte oficial declarada (verificada online quando possível)"
     },
@@ -132,7 +132,7 @@
       "ordem": 5,
       "etapa": "5. comparecer à entrevista e pagar a taxa",
       "fonte": "SEF/AIMA + Portal de Imigração da UE (fonte declarada, 2026)",
-      "url": "https://www.aima.gov.pt",
+      "url": "https://www.sef.pt/",
       "ano_referencia": 2026,
       "origem": "fonte oficial declarada (verificada online quando possível)"
     },
@@ -142,7 +142,7 @@
       "ordem": 6,
       "etapa": "6. Após a chegada, solicitar autorização de residência na AIMA",
       "fonte": "SEF/AIMA + Portal de Imigração da UE (fonte declarada, 2026)",
-      "url": "https://www.aima.gov.pt",
+      "url": "https://www.sef.pt/",
       "ano_referencia": 2026,
       "origem": "fonte oficial declarada (verificada online quando possível)"
     },
@@ -322,7 +322,7 @@
       "ordem": 1,
       "etapa": "1. Empresa solicita autorização de residência e trabalho na Subdelegación del Gobierno",
       "fonte": "Ministerio de Inclusión, Seguridad Social y Migraciones da Espanha (fonte declarada, 2026)",
-      "url": "https://www.inclusion.gob.es",
+      "url": "https://www.exteriores.gob.es/",
       "ano_referencia": 2026,
       "origem": "fonte oficial declarada (verificada online quando possível)"
     },
@@ -332,7 +332,7 @@
       "ordem": 2,
       "etapa": "2. Após deferimento, agendar visto no consulado da Espanha no Brasil (BLS International)",
       "fonte": "Ministerio de Inclusión, Seguridad Social y Migraciones da Espanha (fonte declarada, 2026)",
-      "url": "https://www.inclusion.gob.es",
+      "url": "https://www.exteriores.gob.es/",
       "ano_referencia": 2026,
       "origem": "fonte oficial declarada (verificada online quando possível)"
     },
@@ -342,7 +342,7 @@
       "ordem": 3,
       "etapa": "3. Reunir documentos: contrato, qualificações, seguro, antecedentes",
       "fonte": "Ministerio de Inclusión, Seguridad Social y Migraciones da Espanha (fonte declarada, 2026)",
-      "url": "https://www.inclusion.gob.es",
+      "url": "https://www.exteriores.gob.es/",
       "ano_referencia": 2026,
       "origem": "fonte oficial declarada (verificada online quando possível)"
     },
@@ -352,7 +352,7 @@
       "ordem": 4,
       "etapa": "4. comparecer à entrevista e pagar a taxa",
       "fonte": "Ministerio de Inclusión, Seguridad Social y Migraciones da Espanha (fonte declarada, 2026)",
-      "url": "https://www.inclusion.gob.es",
+      "url": "https://www.exteriores.gob.es/",
       "ano_referencia": 2026,
       "origem": "fonte oficial declarada (verificada online quando possível)"
     },
@@ -362,7 +362,7 @@
       "ordem": 5,
       "etapa": "5. Após a chegada, solicitar o TIE (cartão de residente) na Oficina de Extranjería",
       "fonte": "Ministerio de Inclusión, Seguridad Social y Migraciones da Espanha (fonte declarada, 2026)",
-      "url": "https://www.inclusion.gob.es",
+      "url": "https://www.exteriores.gob.es/",
       "ano_referencia": 2026,
       "origem": "fonte oficial declarada (verificada online quando possível)"
     },

@@ -489,6 +489,7 @@ def converter_md_para_docx(md_texto: str, caminho: str) -> None:
     _definir_orientacao(doc.sections[0], False)
     secao_atual = "retrato"
     pagina_com_conteudo = False
+    na_capa = False
 
     blocos = _blocos_md(md_texto.split("\n"))
 
@@ -497,7 +498,7 @@ def converter_md_para_docx(md_texto: str, caminho: str) -> None:
     pendente = []
 
     def _emitir(bloco):
-        nonlocal secao_atual, pagina_com_conteudo, id_marcador
+        nonlocal secao_atual, pagina_com_conteudo, na_capa, id_marcador
 
         tipo = bloco[0]
         bloco_anterior = _ultimo_emitido[0] if _ultimo_emitido[0] else None
@@ -507,6 +508,7 @@ def converter_md_para_docx(md_texto: str, caminho: str) -> None:
             pagina_com_conteudo = False
 
             nivel = bloco[1]
+            na_capa = nivel == 0
             par = doc.add_heading(bloco[2], level=nivel)
             _titulo_preto(par)
             if quebrar_antes:
@@ -547,6 +549,7 @@ def converter_md_para_docx(md_texto: str, caminho: str) -> None:
             run.font.color.rgb = PRETO
             if not subsessao:
                 run.bold = True
+            na_capa = False
             pagina_com_conteudo = True
 
         elif tipo == "lista":
@@ -561,6 +564,8 @@ def converter_md_para_docx(md_texto: str, caminho: str) -> None:
         else:
             par = doc.add_paragraph()
             _adicionar_formatado(par, bloco[1])
+            if na_capa:
+                par.alignment = WD_ALIGN_PARAGRAPH.CENTER
             pagina_com_conteudo = True
 
         _ultimo_emitido[0] = tipo
