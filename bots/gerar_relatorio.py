@@ -415,6 +415,8 @@ def _exibir_cidade(cidade: str) -> str:
     texto = (cidade or "").strip()
     if not texto:
         return ""
+    if texto.lower() in ("não informado", "nao informado"):
+        return "não informada"
     return CIDADES_EXIBICAO.get(texto, texto)
 
 
@@ -555,6 +557,11 @@ TRADUCOES_CARGO = {
 SUBSTITUICOES_CARGO = [
     (r"\bsoftware engineer\b", "engenheiro de software"),
     (r"\bsoftware developer\b", "desenvolvedor de software"),
+    (r"\bengineers\b", "engenheiros"),
+    (r"\bdevelopers\b", "desenvolvedores"),
+    (r"\bmanagers\b", "gerentes"),
+    (r"\banalysts\b", "analistas"),
+    (r"\bscientists\b", "cientistas"),
     (r"\bengineer\b", "engenheiro"),
     (r"\bdeveloper\b", "desenvolvedor"),
     (r"\bscientist\b", "cientista"),
@@ -563,6 +570,7 @@ SUBSTITUICOES_CARGO = [
     (r"\barchitect\b", "arquiteto"),
     (r"\bconsultant\b", "consultor"),
     (r"\bspecialist\b", "especialista"),
+    (r"\bassistant\b", "assistente"),
     (r"\btechnician\b", "técnico"),
     (r"\bresearcher\b", "pesquisador"),
     (r"\bbiologist\b", "biólogo"),
@@ -573,10 +581,65 @@ SUBSTITUICOES_CARGO = [
 ]
 
 TERMOS_ESTRANGEIROS = [
+    ("site reliability engineer", "Engenheiro de confiabilidade de sistemas (SRE)"),
+    ("product marketing manager", "Gerente de produto e marketing"),
+    ("managing director", "Diretor executivo"),
+    ("program manager", "Gerente de programa"),
+    ("product manager", "Gerente de produto"),
+    ("project manager", "Gerente de projetos"),
+    ("account manager", "Gerente de contas"),
+    ("engineering manager", "Gerente de engenharia"),
+    ("marketing manager", "Gerente de marketing"),
+    ("sales manager", "Gerente de vendas"),
+    ("account executive", "Executivo de contas"),
+    ("business analyst", "Analista de negócios"),
+    ("data analyst", "Analista de dados"),
+    ("data scientist", "Cientista de dados"),
+    ("research scientist", "Cientista pesquisador"),
+    ("food scientist", "Cientista de alimentos"),
+    ("security analyst", "Analista de segurança"),
+    ("quality assurance", "garantia de qualidade"),
+    ("quality control", "controle de qualidade"),
+    ("technical support", "suporte técnico"),
+    ("support engineer", "Engenheiro de suporte"),
+    ("platform engineer", "Engenheiro de plataforma"),
+    ("backend engineer", "Engenheiro backend"),
+    ("frontend engineer", "Engenheiro frontend"),
+    ("full-stack engineer", "Engenheiro full stack"),
+    ("data engineer", "Engenheiro de dados"),
+    ("network engineer", "Engenheiro de redes"),
+    ("security engineer", "Engenheiro de segurança"),
+    ("cloud engineer", "Engenheiro de nuvem"),
+    ("systems engineer", "Engenheiro de sistemas"),
+    ("infrastructure engineer", "Engenheiro de infraestrutura"),
+    ("reliability engineer", "Engenheiro de confiabilidade"),
+    ("laboratory engineer", "Engenheiro de laboratório"),
+    ("process engineer", "Engenheiro de processos"),
+    ("test engineer", "Engenheiro de testes"),
+    ("automation engineer", "Engenheiro de automação"),
+    ("embedded engineer", "Engenheiro embarcado"),
+    ("quality engineer", "Engenheiro de qualidade"),
+    ("graduate engineer", "Engenheiro recém-formado"),
+    ("systems administrator", "Administrador de sistemas"),
+    ("database administrator", "Administrador de banco de dados"),
+    ("web developer", "Desenvolvedor web"),
+    ("mobile developer", "Desenvolvedor mobile"),
+    ("business development", "desenvolvimento de negócios"),
+    ("customer success", "sucesso do cliente"),
+    ("executive assistant", "Assistente executivo"),
+    ("technical assistant", "Assistente técnico"),
+    ("office assistant", "Assistente administrativo"),
+    ("laboratory technician", "Técnico de laboratório"),
+    ("lab technician", "Técnico de laboratório"),
+    ("head of ", "líder de "),
+    ("director", "diretor"),
+    ("vice president", "vice-presidente"),
+    ("representative", "representante"),
     ("mjukvaruutvecklare", "Desenvolvedor de software"),
     ("systemutvecklare", "Desenvolvedor de sistemas"),
     ("laboratorieingenjörer", "Engenheiros de laboratório"),
     ("laboratorieingenjör", "Engenheiro de laboratório"),
+    ("labbingenjör", "Engenheiro de laboratório"),
     ("laboratorietekniker", "Técnico de laboratório"),
     ("bioinformatiker", "Bioinformata"),
     ("semestervikariat", "vaga temporária de verão"),
@@ -625,6 +688,8 @@ TERMOS_ESTRANGEIROS = [
     ("especialista senior", "especialista sênior"),
     ("till ", "para "),
     (" och ", " e "),
+    ("utvecklare", "Desenvolvedor"),
+    ("ingenjör", " Engenheiro"),
 ]
 
 
@@ -652,7 +717,6 @@ def _traduzir_cargo(cargo: str) -> str:
 
     baixo = original.lower()
     texto = original
-    aplicou = False
     for _ in range(3):
         alterou = False
         for termo, traducao in TERMOS_ESTRANGEIROS:
@@ -661,15 +725,9 @@ def _traduzir_cargo(cargo: str) -> str:
                 if novo_texto != texto:
                     texto = novo_texto
                     alterou = True
-                    aplicou = True
         if not alterou:
             break
-    if aplicou:
-        texto = re.sub(r"\s{2,}", " ", texto).strip(" ,:-")
-        if texto:
-            return texto[0].upper() + texto[1:]
 
-    texto = original
     for padrao, substituicao in SUBSTITUICOES_CARGO:
         texto = re.sub(padrao, substituicao, texto, flags=re.IGNORECASE)
     texto = re.sub(r"\s{2,}", " ", texto).strip(" ,:-")
@@ -688,15 +746,15 @@ def _link_fonte(fonte: str, url: str = "") -> str:
     return fonte
 
 
-def _fmt_eur(valor) -> str:
+def _fmt_eur(valor, vazio: str = "não divulgado") -> str:
     if valor is None:
-        return "não informado"
+        return vazio
     return f"€ {valor:,.0f}".replace(",", "X").replace(".", ",").replace("X", ".")
 
 
 def _fmt_pct(valor) -> str:
     if valor is None:
-        return "não informado"
+        return "não divulgado"
     return f"{valor:.1f}%".replace(".", ",")
 
 
@@ -760,7 +818,7 @@ def _secao_procedencia(dados: dict) -> str:
     )
 
 
-def _secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plataformas, perfis, bolsas_pos, upv, transferencia, ingresso, carga, cursos, univ) -> str:
+def _secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plataformas, perfis, bolsas_pos, upv, transferencia, ingresso, carga, cursos, univ, curriculos_upv, curriculos_outras, transferencia_univ, status) -> str:
     paises_vagas = sorted({v.get("pais") for v in vagas_reais if v.get("pais")})
     programas = bolsas_pos.get("programas", []) if isinstance(bolsas_pos, dict) else bolsas_pos
     paises_bolsas = sorted({p.get("pais") for p in programas if p.get("pais")})
@@ -773,6 +831,11 @@ def _secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plat
     universidades_publicas = univ.get("universidades_publicas", []) if isinstance(univ, dict) else []
     paises_publicas = sorted({u.get("pais") for u in universidades_publicas if u.get("pais")})
     calendario = univ.get("calendario_editais", []) if isinstance(univ, dict) else []
+    grades_upv = curriculos_upv.get("cursos", []) if isinstance(curriculos_upv, dict) else []
+    grades_outras = curriculos_outras.get("cursos", []) if isinstance(curriculos_outras, dict) else []
+    processos_univ = transferencia_univ.get("universidades", []) if isinstance(transferencia_univ, dict) else []
+    links_ok = status.get("total_ok", 0) if isinstance(status, dict) else 0
+    links_total = status.get("total_urls", 0) if isinstance(status, dict) else 0
     linhas = [
         ["Vagas reais coletadas online", f"{len(vagas_reais)}", "APIs públicas e portais nacionais de emprego"],
         ["Países/regiões com vagas online", f"{len(paises_vagas)} ({', '.join(nome_pais(p) if p in NOMES_PAISES else 'Remoto (global)' for p in paises_vagas)})", "APIs públicas de emprego"],
@@ -791,6 +854,9 @@ def _secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plat
         ["Cursos de computação e biotecnologia mapeados", f"{len(cursos_upv)} titulações na UPV", "catálogo oficial de estudos da UPV"],
         ["Universidades públicas mapeadas", f"{len(universidades_publicas)} instituições em {len(paises_publicas)} países", "portais oficiais de admissão das universidades"],
         ["Prazos de edital mapeados", f"{len(calendario)} rotas de candidatura com mês de abertura", "calendários acadêmicos e portais de admissão oficiais"],
+        ["Grades curriculares mapeadas", f"{len(grades_upv)} graus da UPV e {len(grades_outras)} cursos em outras universidades", "planos de estudos oficiais das próprias universidades"],
+        ["Transferência em outras universidades", f"{len(processos_univ)} processos oficiais com etapas, documentos e prazos", "portais de admissão das universidades"],
+        ["Endereços verificados com resposta HTTP 200", f"{links_ok} de {links_total} testados", "requisição direta a cada endereço nesta edição"],
     ]
     return _tabela(["Indicador", "Valor coletado", "Origem"], linhas)
 
@@ -849,13 +915,25 @@ def _secao_setores(setores) -> str:
             if r and r.get("salario_mediano_hora_eur") is not None:
                 linha.append(f"€ {r['salario_mediano_hora_eur']:.2f}".replace(".", ","))
             else:
-                linha.append("não informado")
+                linha.append("sem dado oficial")
         linha.append(dados.get("B-S_X_O", {}).get("ano", ""))
         linhas.append(linha)
     return _tabela(
         ["País", *rotulos.values(), "Ano"],
         linhas,
     )
+
+
+def _link_vaga(v: dict) -> str:
+    if _link_ok(v.get("vaga_url", "")):
+        return f"[Abrir vaga]({v['vaga_url']})"
+    fonte = v.get("fonte", "")
+    fonte_url = v.get("fonte_url", "")
+    if "stepstone" in (fonte + fonte_url).lower():
+        fonte_url = "https://stepstone.com"
+    if fonte_url and _link_ok(fonte_url):
+        return f"[Abrir portal]({fonte_url})"
+    return "sem link direto"
 
 
 def _secao_vagas_online(vagas_reais) -> str:
@@ -871,14 +949,16 @@ def _secao_vagas_online(vagas_reais) -> str:
     ordenadas = sorted(vagas_reais, key=_data_ord, reverse=True)
     linhas = []
     for v in ordenadas:
-        empresa = v.get("empresa", "")
+        empresa = (v.get("empresa") or "").strip()
+        if empresa.lower() in ("não informado", "nao informado", ""):
+            empresa = "não informada"
         salario = ""
         if v.get("salario_min_usd") and v.get("salario_max_usd"):
             salario = f"US$ {v['salario_min_usd']:,}–{v['salario_max_usd']:,}".replace(",", ".")
         elif v.get("salario_min_usd"):
             salario = f"US$ {v['salario_min_usd']:,}".replace(",", ".")
         else:
-            salario = "não informado"
+            salario = "não divulgado"
         linhas.append(
             [
                 nome_pais(v.get("pais", "")) if v.get("pais") in NOMES_PAISES else (v.get("pais") or "Remoto"),
@@ -890,7 +970,7 @@ def _secao_vagas_online(vagas_reais) -> str:
                 salario,
                 v.get("publicacao", ""),
                 v.get("fonte", ""),
-                f"[Abrir vaga]({v['vaga_url']})" if _link_ok(v.get("vaga_url", "")) else "sem link direto",
+                _link_vaga(v),
             ]
         )
     if not linhas:
@@ -924,7 +1004,7 @@ def _secao_vistos(vistos) -> str:
             [
                 nome_pais(v.get("pais", "")),
                 v.get("tipo", ""),
-                " + ".join(renda) or "não informado",
+                " + ".join(renda) or "não especificado",
                 _fmt_eur(v.get("taxa_eur")),
                 v.get("prazo_meses", ""),
                 v.get("residencia_permanente_anos", ""),
@@ -1013,7 +1093,9 @@ def _secao_perfil(perfil_nome: str, perfis, vagas_reais, setores, num_capitulo: 
 
 ### {n}.5 Vagas reais coletadas para este perfil
 
-{bloco_vagas}"""
+{bloco_vagas}
+
+Contagem por país das vagas coletadas para este perfil; o detalhamento de cada vaga, com cargo original e em português, empresa, data de publicação e link direto, está no {_lc(14)}."""
     return texto
 
 
@@ -1051,7 +1133,7 @@ def _secao_processo_visto(processo: dict, num_capitulo: int = 4) -> str:
             e.get("visto", ""),
             e.get("ordem", ""),
             e.get("etapa", ""),
-            f"[Fonte oficial]({e['url']})" if _link_ok(e.get("url", "")) else "não informado",
+            f"[Fonte oficial]({e['url']})" if _link_ok(e.get("url", "")) else (e.get("url", "").replace("https://www.", "").replace("https://", "").rstrip("/") or "não informado"),
         ]
         for e in sorted(etapas, key=lambda x: (x.get("pais", ""), x.get("ordem", 0)))
     ]
@@ -1632,11 +1714,11 @@ def _secao_carga_horaria(carga: dict, num_capitulo: int = 11) -> str:
     linhas_salarios = [
         [
             nome_pais(s.get("pais", "")) if s.get("pais") in NOMES_PAISES else s.get("pais", ""),
-            _fmt_eur(s.get("salario_minimo_mes_eur")),
+            _fmt_eur(s.get("salario_minimo_mes_eur"), "sem piso nacional"),
             s.get("periodo", ""),
-            _fmt_eur(s.get("salario_minimo_hora_eur")),
+            _fmt_eur(s.get("salario_minimo_hora_eur"), "sem piso nacional"),
             s.get("faixa_hora_trabalho_estudante", ""),
-            _fmt_eur(s.get("renda_estimada_15h_semana_eur")),
+            _fmt_eur(s.get("renda_estimada_15h_semana_eur"), "não aplicável"),
             _link_fonte(s.get("fonte", ""), s.get("url", "")),
         ]
         for s in salarios
@@ -1944,7 +2026,7 @@ def _secao_plataformas(plataformas, palavras) -> str:
     linhas = [
         [
             p.get("nome", ""),
-            f"[Abrir plataforma]({p['url']})" if _link_ok(p.get("url", "")) else "não informado",
+            f"[Abrir plataforma]({p['url']})" if _link_ok(p.get("url", "")) else (p.get("url", "").replace("https://www.", "").replace("https://", "").rstrip("/") or "não informado"),
             _exibir(p.get("tipo", ""), TIPO_PLATAFORMA),
             "Sim" if p.get("filtro_visto") else "Não",
             ", ".join(_exibir(a, AREAS_EXIBICAO) for a in p.get("areas", [])),
@@ -2002,6 +2084,7 @@ def gerar_markdown() -> str:
     curriculos_upv = carregar_json("upv_curriculos.json") or {}
     curriculos_outras = carregar_json("curriculos_outras.json") or {}
     transferencia_univ = carregar_json("transferencia_universidades.json") or {}
+    status_links = carregar_json("status_links.json") or {}
 
     vagas_reais = []
     for v in vagas_html:
@@ -2040,6 +2123,8 @@ def gerar_markdown() -> str:
         "Salários de estudantes": carga.get("salarios_estudante", []) if isinstance(carga, dict) else [],
         "Cursos de computação e biotecnologia": cursos.get("cursos", []) if isinstance(cursos, dict) else cursos,
         "Universidades públicas e calendário de editais": (univ.get("universidades_publicas", []) + univ.get("calendario_editais", []) + univ.get("mes_a_mes", [])) if isinstance(univ, dict) else univ,
+        "Grades curriculares": (curriculos_upv.get("cursos", []) + curriculos_outras.get("cursos", [])) if isinstance(curriculos_upv, dict) and isinstance(curriculos_outras, dict) else [],
+        "Transferência em outras universidades": transferencia_univ.get("universidades", []) if isinstance(transferencia_univ, dict) else transferencia_univ,
         "Empresas-alvo": empresas,
         "Red flags": red_flags,
         "Vagas (base de referência)": vagas_curadas,
@@ -2073,18 +2158,18 @@ Todos os endereços citados no relatório foram verificados individualmente nest
 
 ### 1.3 Dados coletados e origem
 
-{_secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plataformas, perfis, bolsas_pos, upv, transferencia, ingresso, carga, cursos, univ)}
+{_secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plataformas, perfis, bolsas_pos, upv, transferencia, ingresso, carga, cursos, univ, curriculos_upv, curriculos_outras, transferencia_univ, status_links)}
 
 ### 1.4 Fontes primárias
 
-- **Eurostat**: API oficial da União Europeia. Disponível em: https://ec.europa.eu/eurostat
-- **Arbetsförmedlingen**: Agência pública de emprego da Suécia (JobSearch API). Disponível em: https://arbetsformedlingen.se
-- **Remote OK**: Agregador de vagas remotas (API pública). Disponível em: https://remoteok.com
-- **Jobicy**: Agregador de vagas remotas (API pública). Disponível em: https://jobicy.com
-- **Remotive**: Agregador de vagas remotas globais (API pública). Disponível em: https://remotive.com
-- **Comissão Europeia**: Tributação e Alfândega. Disponível em: https://taxation-customs.ec.europa.eu
+- **Eurostat**: API oficial da União Europeia. Disponível em: [https://ec.europa.eu/eurostat](https://ec.europa.eu/eurostat)
+- **Arbetsförmedlingen**: Agência pública de emprego da Suécia (JobSearch API). Disponível em: [https://arbetsformedlingen.se](https://arbetsformedlingen.se)
+- **Remote OK**: Agregador de vagas remotas (API pública). Disponível em: [https://remoteok.com](https://remoteok.com)
+- **Jobicy**: Agregador de vagas remotas (API pública). Disponível em: [https://jobicy.com](https://jobicy.com)
+- **Remotive**: Agregador de vagas remotas globais (API pública). Disponível em: [https://remotive.com](https://remotive.com)
+- **Comissão Europeia**: Tributação e Alfândega. Disponível em: [https://taxation-customs.ec.europa.eu](https://taxation-customs.ec.europa.eu)
 - **Portais oficiais de bolsas e universidades**: Erasmus Mundus, DAAD, FCT, Campus France, Nuffic e demais listados no {_li('8.6')}
-- **Universitat Politècnica de València**: documento de admissão por mudança de universidade ou de estudos e catálogos oficiais de graus e mestrados. Disponível em: https://www.upv.es/entidades/SESTU/. Acesso em: {DATA_DOC}.
+- **Universitat Politècnica de València**: documento de admissão por mudança de universidade ou de estudos e catálogos oficiais de graus e mestrados. Disponível em: [https://www.upv.es/entidades/SESTU/](https://www.upv.es/entidades/SESTU/). Acesso em: {DATA_DOC}.
 
 ---
 
@@ -2240,6 +2325,8 @@ Complemento para países sem API pública acessível nesta edição.
 
 ## {H[16]}
 
+Empresas e instituições de referência para busca direta de vagas por setor, organizadas pelos dois perfis analisados neste relatório. Use os nomes como termo de busca nos portais do {_lc(17)} e nas palavras-chave do {_lc(5)} e do {_lc(6)}.
+
 {blocos_empresas}
 
 ## {H[17]}
@@ -2282,23 +2369,35 @@ Complemento para países sem API pública acessível nesta edição.
 
 ## {H[20]}
 
-EUROSTAT. **Monthly minimum wages — bi-annual data** (`earn_mw_cur`). União Europeia. Disponível em: https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur. Acesso em: {DATA_DOC}.
+EUROSTAT. **Monthly minimum wages - bi-annual data** (`earn_mw_cur`). União Europeia. Disponível em: [https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur](https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur). Acesso em: {DATA_DOC}.
 
-EUROSTAT. **Tax rate on labour** (`earn_nt_taxrate`). União Europeia. Disponível em: https://ec.europa.eu/eurostat/databrowser/view/earn_nt_taxrate. Acesso em: {DATA_DOC}.
+EUROSTAT. **Tax rate on labour** (`earn_nt_taxrate`). União Europeia. Disponível em: [https://ec.europa.eu/eurostat/databrowser/view/earn_nt_taxrate](https://ec.europa.eu/eurostat/databrowser/view/earn_nt_taxrate). Acesso em: {DATA_DOC}.
 
-EUROSTAT. **Median hourly earnings by economic activity** (`earn_ses_pub2n`). União Europeia. Disponível em: https://ec.europa.eu/eurostat/databrowser/view/earn_ses_pub2n. Acesso em: {DATA_DOC}.
+EUROSTAT. **Median hourly earnings by economic activity** (`earn_ses_pub2n`). União Europeia. Disponível em: [https://ec.europa.eu/eurostat/databrowser/view/earn_ses_pub2n](https://ec.europa.eu/eurostat/databrowser/view/earn_ses_pub2n). Acesso em: {DATA_DOC}.
 
-ARBETSFÖRMEDLINGEN. **JobSearch API**. Disponível em: https://jobsearch.api.jobtechdev.se/search. Acesso em: {DATA_DOC}.
+ARBETSFÖRMEDLINGEN. **JobSearch API**. Disponível em: [https://jobsearch.api.jobtechdev.se/search](https://jobsearch.api.jobtechdev.se/search). Acesso em: {DATA_DOC}.
 
-REMOTE OK. **Remote Jobs API**. Disponível em: https://remoteok.com/api. Acesso em: {DATA_DOC}.
+REMOTE OK. **Remote Jobs API**. Disponível em: [https://remoteok.com/api](https://remoteok.com/api). Acesso em: {DATA_DOC}.
 
-JOBICY. **Remote Jobs API**. Disponível em: https://jobicy.com/api/v2/remote-jobs. Acesso em: {DATA_DOC}.
+JOBICY. **Remote Jobs API**. Disponível em: [https://jobicy.com/api/v2/remote-jobs](https://jobicy.com/api/v2/remote-jobs). Acesso em: {DATA_DOC}.
 
-COMISSÃO EUROPEIA. **EURES — Portal Europeu de Mobilidade Laboral**. Disponível em: https://ec.europa.eu/eures. Acesso em: {DATA_DOC}.
+REMOTIVE. **Remote Jobs API**. Disponível em: [https://remotive.com/api/remote-jobs](https://remotive.com/api/remote-jobs). Acesso em: {DATA_DOC}.
 
-UNIVERSITAT POLITÈCNICA DE VALÈNCIA. **Admisión por cambio de universidad o de estudios** (`U0985513.pdf`). Servicio de Estudiantes. Disponível em: https://www.upv.es/entidades/SESTU/ciclos/U0985513.pdf. Acesso em: {DATA_DOC}.
+COMISSÃO EUROPEIA. **EURES - Portal Europeu de Mobilidade Laboral**. Disponível em: [https://europa.eu/eures](https://europa.eu/eures). Acesso em: {DATA_DOC}.
 
-UNIVERSITAT POLITÈCNICA DE VALÈNCIA. **Catálogo de grados y másteres**. Disponível em: https://www.upv.es/courses/grados-es.json e https://www.upv.es/courses/masteres-es.json. Acesso em: {DATA_DOC}.
+STEPSTONE. **StepStone: vagas na Alemanha e na Europa**. Disponível em: [https://www.stepstone.com](https://www.stepstone.com). Acesso em: {DATA_DOC}.
+
+ALMA MATER STUDIORUM - UNIVERSITÀ DI BOLOGNA. **Corso di Laurea in Informatica / in Biotecnologie: piano degli insegnamenti**. Disponível em: [https://corsi.unibo.it](https://corsi.unibo.it). Acesso em: {DATA_DOC}.
+
+UNIVERSIDAD DE GRANADA. **Plan de estudios: Grado en Ingeniería Informática y Grado en Biotecnología**. Disponível em: [https://grados.ugr.es](https://grados.ugr.es). Acesso em: {DATA_DOC}.
+
+RWTH AACHEN. **B.Sc. Informatik: Aufbau und Ablauf (PO 2022)**. Disponível em: [https://sc.informatik.rwth-aachen.de](https://sc.informatik.rwth-aachen.de). Acesso em: {DATA_DOC}.
+
+UNIVERSITÉ PARIS-SACLAY. **Licence Informatique / Licence Sciences de la Vie**. Disponível em: [https://www.universite-paris-saclay.fr](https://www.universite-paris-saclay.fr). Acesso em: {DATA_DOC}.
+
+UNIVERSITAT POLITÈCNICA DE VALÈNCIA. **Admisión por cambio de universidad o de estudios** (`U0985513.pdf`). Servicio de Estudiantes. Disponível em: [https://www.upv.es/entidades/SESTU/ciclos/U0985513.pdf](https://www.upv.es/entidades/SESTU/ciclos/U0985513.pdf). Acesso em: {DATA_DOC}.
+
+UNIVERSITAT POLITÈCNICA DE VALÈNCIA. **Catálogo de grados y másteres**. Disponível em: [https://www.upv.es/courses/grados-es.json](https://www.upv.es/courses/grados-es.json) e [https://www.upv.es/courses/masteres-es.json](https://www.upv.es/courses/masteres-es.json). Acesso em: {DATA_DOC}.
 
 ---
 
@@ -2306,6 +2405,11 @@ UNIVERSITAT POLITÈCNICA DE VALÈNCIA. **Catálogo de grados y másteres**. Disp
 """
     corpo = corpo.replace("—", ":").replace("–", "-")
     corpo = "\n".join(l for l in corpo.split("\n") if l.strip() != "---")
+    corpo = re.sub(
+        r"(?<!\[)item (\d+\.\d+)",
+        lambda m: _li(m.group(1)) if m.group(1) in TITULOS_SUBSECOES else m.group(0),
+        corpo,
+    )
 
     titulos = [t for t in re.findall(r"^#{2,3} (.+)$", corpo, re.M) if re.match(r"^\d+(\.\d+)?[.\s]", t)]
     SUMARIO_TITULOS.clear()

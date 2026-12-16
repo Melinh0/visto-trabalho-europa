@@ -19,8 +19,8 @@
       "fonte": "FCT Portugal",
       "url": "https://www.fct.pt/bolsas/",
       "observacao": "Tabela de valores das bolsas de investigação",
-      "status_http": 200,
-      "acessivel": true
+      "status_http": "HTTPSConnectionPool(host='www.fct.pt', port=443): Max retrie",
+      "acessivel": false
     },
     {
       "fonte": "Campus France",

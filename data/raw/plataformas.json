@@ -37,6 +37,7 @@
   },
   {
     "nome": "Indeed",
+    "url": "https://indeed.com",
     "tipo": "agregador",
     "areas": [
       "TI",
@@ -47,6 +48,7 @@
   },
   {
     "nome": "Glassdoor",
+    "url": "https://glassdoor.com",
     "tipo": "agregador",
     "areas": [
       "TI",
@@ -67,7 +69,8 @@
     "observacao": "Muito utilizado na Alemanha e na Áustria"
   },
   {
-    "nome": "Nature Jobs",
+    "nome": "Nature Careers",
+    "url": "https://www.nature.com/careers",
     "tipo": "privado_cientifico",
     "areas": [
       "Biotecnologia",
@@ -75,10 +78,11 @@
       "Saude"
     ],
     "filtro_visto": true,
-    "observacao": "Especializado em ciência e pesquisa"
+    "observacao": "Especializado em ciência e pesquisa (antes Nature Jobs)"
   },
   {
     "nome": "Adzuna",
+    "url": "https://www.adzuna.com",
     "tipo": "agregador",
     "areas": [
       "TI",
@@ -108,5 +112,29 @@
     ],
     "filtro_visto": false,
     "observacao": "Agência pública de emprego da Suécia"
+  },
+  {
+    "nome": "Jobicy",
+    "url": "https://jobicy.com",
+    "tipo": "privado_global",
+    "areas": [
+      "TI",
+      "Biotecnologia",
+      "Saude",
+      "Dados"
+    ],
+    "filtro_visto": false,
+    "observacao": "Vagas remotas com indicação de contratação internacional"
+  },
+  {
+    "nome": "Remotive",
+    "url": "https://remotive.com",
+    "tipo": "privado_global",
+    "areas": [
+      "TI",
+      "Dados"
+    ],
+    "filtro_visto": false,
+    "observacao": "Vagas remotas com filtro por categoria e país"
   }
 ]

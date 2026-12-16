@@ -27,6 +27,11 @@ EMPRESAS_ALVO = {
     "Indústria farmacêutica": ["Roche", "Novartis", "Sanofi", "Bayer", "AstraZeneca", "Novo Nordisk", "GSK", "Pfizer", "Merck (MSD)", "Boehringer Ingelheim"],
     "Diagnóstico e instrumentos": ["Siemens Healthineers", "Thermo Fisher Scientific", "Danaher (Cytiva)", "Agilent Technologies"],
     "Investigação em alimentos e agricultura": ["Wageningen University & Research", "INRAE (França)", "Agroscope (Suíça)", "Teagasc (Irlanda)", "Aarhus University (Dinamarca)"],
+    "Big tech com centros na Europa": ["Google", "Microsoft", "Amazon (AWS)", "Apple", "Meta", "IBM", "Oracle", "Salesforce"],
+    "Software, consultoria e sistemas": ["SAP", "Siemens", "Atlassian", "JetBrains", "Thoughtworks", "Accenture", "Capgemini", "Infosys", "Tata Consultancy Services"],
+    "Semicondutores e hardware": ["ASML", "ARM", "NXP Semiconductors", "Infineon Technologies", "STMicroelectronics", "Intel", "Nvidia", "AMD"],
+    "Fintechs e serviços financeiros": ["Revolut", "Adyen", "Klarna", "N26", "Stripe", "Visa Europe", "Mastercard Europe"],
+    "Pesquisa em computação": ["Fraunhofer-Gesellschaft (Alemanha)", "INRIA (França)", "CERN (Suíça/França)", "Max Planck Institute (Alemanha)", "Barcelona Supercomputing Center (Espanha)"],
 }
 
 

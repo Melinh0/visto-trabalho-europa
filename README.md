@@ -10,7 +10,7 @@ visto-trabalho-europa/
 │   ├── config.py                  # Caminhos, fontes e lista de países-alvo
 │   ├── utils.py                   # Helpers de I/O, HTTP e logging
 │   ├── eurostat_bot.py            # DADOS OFICIAIS: salários mínimos, taxas e setoriais
-│   ├── fontes_online_bot.py       # VAGAS REAIS: Arbetsförmedlingen, Remote OK, Jobicy, Arbeitnow
+│   ├── fontes_online_bot.py       # VAGAS REAIS: Arbetsförmedlingen, Remote OK, Jobicy, Remotive
 │   ├── vagas_bot.py               # Base de referência de vagas (fallback por país)
 │   ├── vistos_bot.py              # Rotas de visto e requisitos por país
 │   ├── salarios_bot.py            # Salários de referência e faixas setoriais
@@ -21,32 +21,46 @@ visto-trabalho-europa/
 │   ├── processo_visto_bot.py      # Etapas do processo de visto por país (fontes oficiais UE)
 │   ├── novidades_2026_bot.py      # Dados e novidades referentes a 2026 (Eurostat, ETIAS, Blue Card)
 │   ├── academico_bot.py           # Rota acadêmica: universidades, bolsas e trabalho de estudante
-│   ├── bolsas_pos_bot.py          # Bolsas de pós-graduação (PT a Londres), modalidades e candidatura
+│   ├── bolsas_pos_bot.py          # Bolsas de pós-graduação em toda a Europa, modalidades e candidatura
 │   ├── upv_bot.py                 # Admissão e transferência de curso na UPV (PDF oficial, prazos e taxas)
 │   ├── transferencia_bot.py       # Transferência de curso e mudança de universidade (23 países)
 │   ├── ingresso_graduados_bot.py  # Ingresso de graduados de outras áreas e visto de estudante
 │   ├── carga_horaria_bot.py       # Carga horária (ECTS), limite de trabalho e salários de estudante
 │   ├── cursos_stem_bot.py         # Graus e mestrados de Computação e Biotecnologia na UPV
+│   ├── universidades_publicas_bot.py # Universidades públicas da Europa e calendários de editais
 │   ├── verificar_links_bot.py     # Testa todos os links do relatório: apenas HTTP 200 permanece
 │   ├── golpes_bot.py              # Red flags e verificação de URLs
 │   ├── docx_builder.py            # Conversor Markdown -> DOCX (paginação, tabelas, links, preto)
 │   ├── gerar_relatorio.py         # Sintetiza os dados em Markdown e DOCX
-│   ├── run_all.py                 # Orquestra todo o pipeline
-│   └── requirements.txt
+│   └── run_all.py                 # Orquestra todo o pipeline
 ├── data/raw/                      # Dados coletados em JSON (saída dos bots)
 ├── reports/                       # Relatórios finais (somente aqui)
 │   ├── relatorio.md               # Relatório em Markdown (estrutura ABNT)
 │   └── relatorio.docx             # Relatório em Word (estrutura ABNT)
+├── requirements.txt               # Dependências (na raiz do projeto)
+├── pyproject.toml                 # Metadados do projeto (compatível com uv sync)
 └── README.md
 ```
 
 ## 🚀 Como Executar
 
+Na raiz do projeto, com `pip`:
+
 ```bash
-cd bots
 pip install -r requirements.txt
-python run_all.py
+python bots/run_all.py
 ```
+
+Ou com `uv` (recomendado):
+
+```bash
+uv sync
+uv run python bots/run_all.py
+```
+
+O `pyproject.toml` fica na raiz e o projeto é marcado como não instalável
+(`[tool.uv] package = false`), então `uv sync` apenas cria o ambiente virtual
+com as dependências do pipeline.
 
 O pipeline executa 21 etapas e ao final escreve:
 
@@ -87,7 +101,7 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 | Vistos | `vistos_bot.py` | 26 rotas de visto com renda mínima, taxa, prazo e patrocínio |
 | Salários | `salarios_bot.py` | Médias setoriais de referência e 12 faixas por cargo |
 | Impostos | `impostos_bot.py` | IR, contribuição social e regimes especiais |
-| Plataformas | `plataformas_bot.py` | 10 portais de emprego e palavras-chave por perfil |
+| Plataformas | `plataformas_bot.py` | 12 portais de emprego (EURES, LinkedIn, StepStone, InfoJobs, Glassdoor, Indeed, Jobicy, Remotive etc.) e palavras-chave por perfil |
 | Perfis | `perfis_bot.py` | Skills, certificações, empresas-alvo e ranking de adequação |
 | Formações | `formacao_bot.py` | Análise independente de cada formação: curso, diploma, reconhecimento ENIC-NARIC, documentos e uso no visto |
 | Processo do visto | `processo_visto_bot.py` | Etapas do processo de visto por país com fontes oficiais da UE testadas online |
@@ -121,8 +135,8 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 13. Tributação comparada
 14. Mercado de trabalho: vagas coletadas (**com link clicável para cada vaga e cargo traduzido para português**)
 15. Salários e referências de mercado
-16. Empresas e instituições-alvo
-17. Plataformas de busca e palavras-chave
+16. Empresas e instituições-alvo **por setor, para os dois perfis** (alimentos, ingredientes, farmacêutica, diagnóstico, big tech, software, semicondutores, fintechs e pesquisa)
+17. Plataformas de busca e palavras-chave **(12 portais com link verificado, termos de busca por perfil)**
 18. Segurança: golpes e red flags
 19. Plano de ação
 20. Referências

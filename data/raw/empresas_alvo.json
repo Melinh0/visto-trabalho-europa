@@ -60,5 +60,67 @@
       "Teagasc (Irlanda)",
       "Aarhus University (Dinamarca)"
     ]
+  },
+  {
+    "setor": "Big tech com centros na Europa",
+    "empresas": [
+      "Google",
+      "Microsoft",
+      "Amazon (AWS)",
+      "Apple",
+      "Meta",
+      "IBM",
+      "Oracle",
+      "Salesforce"
+    ]
+  },
+  {
+    "setor": "Software, consultoria e sistemas",
+    "empresas": [
+      "SAP",
+      "Siemens",
+      "Atlassian",
+      "JetBrains",
+      "Thoughtworks",
+      "Accenture",
+      "Capgemini",
+      "Infosys",
+      "Tata Consultancy Services"
+    ]
+  },
+  {
+    "setor": "Semicondutores e hardware",
+    "empresas": [
+      "ASML",
+      "ARM",
+      "NXP Semiconductors",
+      "Infineon Technologies",
+      "STMicroelectronics",
+      "Intel",
+      "Nvidia",
+      "AMD"
+    ]
+  },
+  {
+    "setor": "Fintechs e serviços financeiros",
+    "empresas": [
+      "Revolut",
+      "Adyen",
+      "Klarna",
+      "N26",
+      "Stripe",
+      "Visa Europe",
+      "Mastercard Europe"
+    ]
+  },
+  {
+    "setor": "Pesquisa em computação",
+    "empresas": [
+      "Fraunhofer-Gesellschaft (Alemanha)",
+      "INRIA (França)",
+      "CERN (Suíça/França)",
+      "Max Planck Institute (Alemanha)",
+      "Barcelona Supercomputing Center (Espanha)"
+    ]
   }
 ]

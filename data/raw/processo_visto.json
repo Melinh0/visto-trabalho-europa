@@ -21,8 +21,8 @@
     {
       "fonte": "EU Blue Card oficial",
       "url": "https://eu-bluecard.com",
-      "acessivel": false,
-      "status_http": 403
+      "acessivel": true,
+      "status_http": 200
     }
   ],
   "etapas": [

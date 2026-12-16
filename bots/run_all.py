@@ -90,7 +90,7 @@ def executar() -> None:
     except Exception as e:
         print(f"   [aviso] falha no academico_bot: {e}")
 
-    print("\n[13/21] Coletando bolsas de pos-graduacao (Portugal a Londres, com modalidades)...")
+    print("\n[13/21] Coletando bolsas de pos-graduacao em toda a Europa (com modalidades)...")
     try:
         bolsas_pos_bot.coletar_bolsas_pos()
     except Exception as e:
