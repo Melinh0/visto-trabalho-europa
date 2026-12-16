@@ -16,23 +16,37 @@ HEADERS_BASE = {
 }
 
 STEPSTONE_TERMOS_TI = [
-    "software-entwickler", "data-engineer", "devops-engineer",
+    "software-entwickler", "softwareentwickler", "data-engineer", "devops-engineer",
     "fullstack-developer", "machine-learning-engineer", "cloud-engineer",
-    "cybersecurity", "it-consultant", "sap-berater",
+    "cybersecurity", "it-consultant", "sap-berater", "anwendungsentwickler",
+    "datenbank-entwickler", "systemadministrator", "system-administrator",
+    "webentwickler", "frontend-engineer", "backend-entwickler", "java-entwickler",
+    "python-developer", "ki-ingenieur", "informatiker", "it-support",
+    "it-projektmanager", "erp-berater", "big-data", "data-scientist",
 ]
 STEPSTONE_TERMOS_BIO = [
-    "biotechnologe", "biotechnologin", "laborant", "bioinformatiker",
+    "biotechnologe", "biotechnologin", "laborant", "laboranten", "bioinformatiker",
     "pharmazeut", "laboringenieur", "qc-analyst", "naturwissenschaftler",
+    "chemisch-technischer-assistent", "cta", "lebensmitteltechnologe",
+    "bioanalytiker", "mikrobiologe", "biologielaborant", "labormanager",
+    "probenahme", "verfahrenstechniker", "microbiology", "biotech",
+    "pharmakant", "mta", "validierung-mitarbeiter", "quality-manager",
+    "qualitaetsmanager", "qualitaetspruefer", "steriltechniker",
 ]
 
 ITJOBS_SLUGS = [
     "devops", "java", "data", "cloud", "bi", "qa", "security",
-    "frontend", "backend", "python", "android", "ios",
+    "frontend", "backend", "python", "android", "ios", "sap", "arquitetura",
+    "gestao", "redes", "suporte", "erp", "quality-assurance", "analytics",
+    "big-data", "ciberseguranca", "machine-learning", "powerbi", "sharepoint",
 ]
 
 TICJOB_SLUGS = [
     "ingeniero-devops", "cloud", "backend", "frontend", "data-analyst",
     "programador", "sap", "soporte-helpdesk", "consultor", "tecnico-sistemas",
+    "biotecnologia", "laboratorio", "calidad", "php", "devops", "mobile",
+    "arquitecto", "java", "python", "inteligencia-artificial", "big-data",
+    "ciberseguridad", "qa", "testing", "sql", "oracle", "salesforce",
 ]
 
 MESES_PT = {
@@ -195,12 +209,19 @@ def _stepstone(pais: str, dominio: str, idioma: str, termos: list, paginas: int 
     return vagas
 
 
-def _itjobs(slugs: list) -> list:
+def _itjobs(slugs: list, paginas: int = 3) -> list:
     vagas = []
     vistas = set()
 
     for slug in slugs:
-        sopa = _sopa(f"https://www.itjobs.pt/emprego/{slug}")
+        for pagina in range(1, paginas + 1):
+            if pagina == 1:
+                url = f"https://www.itjobs.pt/emprego/{slug}"
+            else:
+                url = f"https://www.itjobs.pt/emprego/{slug}/{pagina}"
+            sopa = _sopa(url)
+            if sopa is None:
+                continue
         if sopa is None:
             continue
         for a in sopa.select('a[href*="/oferta/"]'):
@@ -245,7 +266,7 @@ def _itjobs(slugs: list) -> list:
                     "coleta": "online",
                 }
             )
-        time.sleep(0.5)
+            time.sleep(0.5)
 
     return vagas
 
@@ -329,7 +350,10 @@ def _ticjob(slugs: list) -> list:
 def coletar_portais_html() -> list:
     vagas = []
     print("   StepStone Alemanha...")
-    vagas += _stepstone("DE", "stepstone.de", "de-DE,de;q=0.9,en;q=0.8", STEPSTONE_TERMOS_TI + STEPSTONE_TERMOS_BIO)
+    vagas += _stepstone(
+        "DE", "stepstone.de", "de-DE,de;q=0.9,en;q=0.8",
+        STEPSTONE_TERMOS_TI + STEPSTONE_TERMOS_BIO, paginas=3,
+    )
 
     print("   StepStone Belgica...")
     vagas += _stepstone(
@@ -339,10 +363,10 @@ def coletar_portais_html() -> list:
     )
 
     print("   ITJobs Portugal...")
-    vagas += _itjobs(ITJOBS_SLUGS)
+    vagas += _itjobs(ITJOBS_SLUGS + ["sap", "arquitetura", "gestao", "redes", "suporte", "erp"])
 
     print("   Ticjob Espanha...")
-    vagas += _ticjob(TICJOB_SLUGS)
+    vagas += _ticjob(TICJOB_SLUGS + ["biotecnologia", "laboratorio", "calidad", "php", "devops", "mobile"])
 
     vistos = set()
     unicos = []

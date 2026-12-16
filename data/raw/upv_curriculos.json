@@ -18,47 +18,56 @@
             {
               "nome": "Biología Celular (Biologia celular)",
               "ects": 7.5,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Biología Celular (Biologia celular)"
             },
             {
               "nome": "Fundamentos de Química (Fundamentos de química)",
               "ects": 7.5,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Fundamentos de Química (Fundamentos de química)"
             },
             {
               "nome": "Genética General (Genética geral)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Genética General (Genética geral)"
             },
             {
               "nome": "Matemáticas (Matemática)",
               "ects": 7.5,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Matemáticas (Matemática)"
             },
             {
               "nome": "Economía de la Empresa Biotecnológica (Economia da empresa biotecnológica)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Economía de la Empresa Biotecnológica (Economia da empresa biotecnológica)"
             },
             {
               "nome": "Fundamentos Físicos de la Biotecnología (Fundamentos físicos da biotecnologia)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Fundamentos Físicos de la Biotecnología (Fundamentos físicos da biotecnologia)"
             },
             {
               "nome": "Microbiología General (Microbiologia geral)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Microbiología General (Microbiologia geral)"
             },
             {
               "nome": "Química Biomolecular (Química biomolecular)",
               "ects": 7.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Química Biomolecular (Química biomolecular)"
             },
             {
               "nome": "Termodinámica y cinética química (Termodinâmica e cinética química)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Termodinámica y cinética química (Termodinâmica e cinética química)"
             }
           ]
         },
@@ -68,57 +77,68 @@
             {
               "nome": "Biología molecular (Biologia molecular)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Biología molecular (Biologia molecular)"
             },
             {
               "nome": "Bioquímica Metabólica (Bioquímica metabólica)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Bioquímica Metabólica (Bioquímica metabólica)"
             },
             {
               "nome": "Fisiología Vegetal (Fisiologia vegetal)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Fisiología Vegetal (Fisiologia vegetal)"
             },
             {
               "nome": "Genética Molecular (Genética molecular)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Genética Molecular (Genética molecular)"
             },
             {
               "nome": "Ingeniería de procesos biotecnológicos I (Engenharia de processos biotecnológicos I)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Ingeniería de procesos biotecnológicos I (Engenharia de processos biotecnológicos I)"
             },
             {
               "nome": "Enzimología General y Aplicada (Enzimologia geral e aplicada)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Enzimología General y Aplicada (Enzimologia geral e aplicada)"
             },
             {
               "nome": "Estadística (Estatística)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Estadística (Estatística)"
             },
             {
               "nome": "Ingeniería de procesos biotecnológicos II (Engenharia de processos biotecnológicos II)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Ingeniería de procesos biotecnológicos II (Engenharia de processos biotecnológicos II)"
             },
             {
               "nome": "Ingeniería genética (Engenharia genética)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Ingeniería genética (Engenharia genética)"
             },
             {
               "nome": "Marcadores Moleculares (Marcadores moleculares)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Marcadores Moleculares (Marcadores moleculares)"
             },
             {
               "nome": "Fisiología Animal y Humana (Fisiologia animal e humana)",
               "ects": 9,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Fisiología Animal y Humana (Fisiologia animal e humana)"
             }
           ]
         },
@@ -128,147 +148,176 @@
             {
               "nome": "Alemán académico y profesional B1 (Alemão acadêmico e profissional B1)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional B1 (Alemão acadêmico e profissional B1)"
             },
             {
               "nome": "Alemán académico y profesional B2 (Alemão acadêmico e profissional B2)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional B2 (Alemão acadêmico e profissional B2)"
             },
             {
               "nome": "Bioinformática (Bioinformática)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Bioinformática (Bioinformática)"
             },
             {
               "nome": "Biotecnología microbiana y ambiental (Biotecnologia microbiana e ambiental)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Biotecnología microbiana y ambiental (Biotecnologia microbiana e ambiental)"
             },
             {
               "nome": "Estructura e Ingeniería de Proteínas (Estrutura e engenharia de proteínas)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Estructura e Ingeniería de Proteínas (Estrutura e engenharia de proteínas)"
             },
             {
               "nome": "Francés académico y profesional A1 (Francês acadêmico e profissional A1)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional A1 (Francês acadêmico e profissional A1)"
             },
             {
               "nome": "Técnicas Instrumentales (Técnicas instrumentais)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Técnicas Instrumentales (Técnicas instrumentais)"
             },
             {
               "nome": "Virología (Virologia)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Virología (Virologia)"
             },
             {
               "nome": "Written communication in scientific and technical fields (Comunicação escrita em campos científicos e técnicos)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Written communication in scientific and technical fields (Comunicação escrita em campos científicos e técnicos)"
             },
             {
               "nome": "Academic and professional English for Biotechnology (Inglês acadêmico e profissional para Biotecnologia)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Academic and professional English for Biotechnology (Inglês acadêmico e profissional para Biotecnologia)"
             },
             {
               "nome": "Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1)"
             },
             {
               "nome": "Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2)"
             },
             {
               "nome": "Alemán académico y profesional A2 (Alemão acadêmico e profissional A2)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional A2 (Alemão acadêmico e profissional A2)"
             },
             {
               "nome": "Análisis masivo de datos biológicos (Análise massiva de dados biológicos)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Análisis masivo de datos biológicos (Análise massiva de dados biológicos)"
             },
             {
               "nome": "Biorreactores (Biorreatores)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Biorreactores (Biorreatores)"
             },
             {
               "nome": "Effective Oral Communication in the field of Agricultural and Environmental Engineering (Comunicação oral eficaz na área da Engenharia Agrária e Ambiental)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Effective Oral Communication in the field of Agricultural and Environmental Engineering (Comunicação oral eficaz na área da Engenharia Agrária e Ambiental)"
             },
             {
               "nome": "Francés académico y profesional A2 (Francês acadêmico e profissional A2)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional A2 (Francês acadêmico e profissional A2)"
             },
             {
               "nome": "Francés académico y profesional B1 (Francês acadêmico e profissional B1)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional B1 (Francês acadêmico e profissional B1)"
             },
             {
               "nome": "Francés académico y profesional B2 (Francês acadêmico e profissional B2)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional B2 (Francês acadêmico e profissional B2)"
             },
             {
               "nome": "Français scientifique et technique - A2 (Francês científico e técnico A2)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Français scientifique et technique - A2 (Francês científico e técnico A2)"
             },
             {
               "nome": "Français scientifique et technique - B1 (Francês científico e técnico B1)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Français scientifique et technique - B1 (Francês científico e técnico B1)"
             },
             {
               "nome": "Inmunología (Imunologia)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Inmunología (Imunologia)"
             },
             {
               "nome": "Intensificación de Laboratorio (Intensificação de laboratório)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intensificación de Laboratorio (Intensificação de laboratório)"
             },
             {
               "nome": "Italiano académico y profesional A1 (Italiano acadêmico e profissional A1)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Italiano académico y profesional A1 (Italiano acadêmico e profissional A1)"
             },
             {
               "nome": "Italiano académico y profesional A2 (Italiano acadêmico e profissional A2)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Italiano académico y profesional A2 (Italiano acadêmico e profissional A2)"
             },
             {
               "nome": "Microbiología industrial (Microbiologia industrial)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Microbiología industrial (Microbiologia industrial)"
             },
             {
               "nome": "Valencià tècnic - C2 (Valenciano técnico C2)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Valencià tècnic - C2 (Valenciano técnico C2)"
             },
             {
               "nome": "Genómica (Genômica)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Genómica (Genômica)"
             },
             {
               "nome": "Valencià tècnic - C1 (Valenciano técnico C1)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Valencià tècnic - C1 (Valenciano técnico C1)"
             }
           ]
         },
@@ -278,103 +327,123 @@
             {
               "nome": "Aspectos Legales y Sociológicos de la Biotecnología (Aspectos legais e sociológicos da Biotecnologia)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Aspectos Legales y Sociológicos de la Biotecnología (Aspectos legais e sociológicos da Biotecnologia)"
             },
             {
               "nome": "Bioquímica y Biología Molecular de Plantas (Bioquímica e Biologia Molecular de Plantas)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Bioquímica y Biología Molecular de Plantas (Bioquímica e Biologia Molecular de Plantas)"
             },
             {
               "nome": "Cultivos de Células y Tejidos Animales (Cultivos de células e tecidos animais)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Cultivos de Células y Tejidos Animales (Cultivos de células e tecidos animais)"
             },
             {
               "nome": "Desarrollo y Acción de Fármacos (Desenvolvimento e ação de fármacos)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Desarrollo y Acción de Fármacos (Desenvolvimento e ação de fármacos)"
             },
             {
               "nome": "Introducción a la Biomedicina (Introdução à biomedicina)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Introducción a la Biomedicina (Introdução à biomedicina)"
             },
             {
               "nome": "Mejora Genética Vegetal (Melhoramento genético vegetal)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Mejora Genética Vegetal (Melhoramento genético vegetal)"
             },
             {
               "nome": "Procesos y Productos Biotecnológicos (Processos e produtos biotecnológicos)",
               "ects": 7.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Procesos y Productos Biotecnológicos (Processos e produtos biotecnológicos)"
             },
             {
               "nome": "Proteómica y Metabolómica (Proteômica e metabolômica)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Proteómica y Metabolómica (Proteômica e metabolômica)"
             },
             {
               "nome": "Biología molecular del cáncer (Biologia molecular do câncer)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Biología molecular del cáncer (Biologia molecular do câncer)"
             },
             {
               "nome": "Biología sintética (Biologia sintética)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Biología sintética (Biologia sintética)"
             },
             {
               "nome": "Biotecnología agroalimentaria (Biotecnologia agroalimentar)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Biotecnología agroalimentaria (Biotecnologia agroalimentar)"
             },
             {
               "nome": "Biotecnología criminal y forense (Biotecnologia criminal e forense)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Biotecnología criminal y forense (Biotecnologia criminal e forense)"
             },
             {
               "nome": "Biotecnología de la reproducción (Biotecnologia da reprodução)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Biotecnología de la reproducción (Biotecnologia da reprodução)"
             },
             {
               "nome": "Cultivo in vitro y transformación genética de plantas (Cultivo in vitro e transformação genética de plantas)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Cultivo in vitro y transformación genética de plantas (Cultivo in vitro e transformação genética de plantas)"
             },
             {
               "nome": "Experimentación en biotecnología (Experimentação em biotecnologia)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Experimentación en biotecnología (Experimentação em biotecnologia)"
             },
             {
               "nome": "Herramientas moleculares aplicadas al diagnóstico en sanidad vegetal (Ferramentas moleculares aplicadas ao diagnóstico na sanidade vegetal)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Herramientas moleculares aplicadas al diagnóstico en sanidad vegetal (Ferramentas moleculares aplicadas ao diagnóstico na sanidade vegetal)"
             },
             {
               "nome": "Los organismos como biofactorias de moléculas específicas (Os organismos como biofábricas de moléculas específicas)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Los organismos como biofactorias de moléculas específicas (Os organismos como biofábricas de moléculas específicas)"
             },
             {
               "nome": "Patologia molecular humana (Patologia molecular humana)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Patologia molecular humana (Patologia molecular humana)"
             },
             {
               "nome": "Trabajo Fin de Grado (Trabalho de fim de graduação)",
               "ects": 12,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Trabajo Fin de Grado (Trabalho de fim de graduação)"
             }
           ]
         }
       ],
       "mencao_ou_itinerarios": "Intensificações (optativas de especialização): \"Biotecnología Animal y Humana\" (Biologia molecular do câncer; Biotecnologia criminal e forense; Biotecnologia da reprodução; Cultivos de células e tecidos animais; Desenvolvimento e ação de fármacos; Introdução à biomedicina - 28,5 ECTS ofertados) e \"Biotecnología Vegetal y Agroalimentaria\" (Bioquímica e Biologia Molecular de Plantas; Biotecnologia agroalimentar; Cultivo in vitro e transformação genética de plantas; Melhoramento genético vegetal - 19,5 ECTS ofertados). A optatividade total do grau é de 34,5 ECTS, com máximo de 6 ECTS de práticas externas curriculares.",
-      "lacunas": "Idioma de docência não indicado de forma global na página oficial: a UPV informa a língua disciplina a disciplina (castellano/inglês/valenciano). A lista de optativas é maior do que os ECTS optativos exigidos (o aluno escolhe um subconjunto); as optativas incluem intercâmbio acadêmico e disciplinas de idiomas de outras escolas. Não foram encontradas lacunas de disciplinas: obrigatórias, formação básica e TFG completos e conferidos com o quadro oficial de créditos."
+      "lacunas": "Idioma de docência não indicado de forma global na página oficial: a UPV informa a língua disciplina a disciplina (castellano/inglês/valenciano). A lista de optativas é maior do que os ECTS optativos exigidos (o aluno escolhe um subconjunto); as optativas incluem intercâmbio acadêmico e disciplinas de idiomas de outras escolas. Não foram encontradas lacunas de disciplinas: obrigatórias, formação básica e TFG completos e conferidos com o quadro oficial de créditos.",
+      "curso_pt": "Graduação em Biotecnologia"
     },
     {
       "sigla": "GCD",
@@ -392,52 +461,62 @@
             {
               "nome": "Análisis exploratorio de datos (Análise exploratória de dados)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Análisis exploratorio de datos (Análise exploratória de dados)"
             },
             {
               "nome": "Análisis matemático (Análise matemática)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Análisis matemático (Análise matemática)"
             },
             {
               "nome": "Fundamentos de organización de empresas (Fundamentos de organização de empresas)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Fundamentos de organización de empresas (Fundamentos de organização de empresas)"
             },
             {
               "nome": "Fundamentos de programación (Fundamentos de programação)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Fundamentos de programación (Fundamentos de programação)"
             },
             {
               "nome": "Matemática discreta (Matemática discreta)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Matemática discreta (Matemática discreta)"
             },
             {
               "nome": "Fundamentos de computadores y sistemas operativos (Fundamentos de computadores e sistemas operacionais)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Fundamentos de computadores y sistemas operativos (Fundamentos de computadores e sistemas operacionais)"
             },
             {
               "nome": "Modelos estadísticos para la toma de decisiones I (Modelos estatísticos para a tomada de decisões I)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Modelos estadísticos para la toma de decisiones I (Modelos estatísticos para a tomada de decisões I)"
             },
             {
               "nome": "Programación (Programação)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Programación (Programação)"
             },
             {
               "nome": "Proyecto I, comprensión de datos (Projeto I: compreensão de dados)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Proyecto I, comprensión de datos (Projeto I: compreensão de dados)"
             },
             {
               "nome": "Álgebra lineal (Álgebra linear)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Álgebra lineal (Álgebra linear)"
             }
           ]
         },
@@ -447,52 +526,62 @@
             {
               "nome": "Adquisición y transmisión de datos (Aquisição e transmissão de dados)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Adquisición y transmisión de datos (Aquisição e transmissão de dados)"
             },
             {
               "nome": "Bases de datos (Bancos de dados)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Bases de datos (Bancos de dados)"
             },
             {
               "nome": "Comportamiento económico y social (Comportamento econômico e social)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Comportamiento económico y social (Comportamento econômico e social)"
             },
             {
               "nome": "Estructuras de datos (Estruturas de dados)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Estructuras de datos (Estruturas de dados)"
             },
             {
               "nome": "Modelos estadísticos para la toma de decisiones II (Modelos estatísticos para a tomada de decisões II)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Modelos estadísticos para la toma de decisiones II (Modelos estatísticos para a tomada de decisões II)"
             },
             {
               "nome": "Gestión de datos (Gestão de dados)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Gestión de datos (Gestão de dados)"
             },
             {
               "nome": "Modelado discreto y teoría de la información (Modelagem discreta e teoria da informação)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Modelado discreto y teoría de la información (Modelagem discreta e teoria da informação)"
             },
             {
               "nome": "Modelos descriptivos y predictivos I (Modelos descritivos e preditivos I)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Modelos descriptivos y predictivos I (Modelos descritivos e preditivos I)"
             },
             {
               "nome": "Proyecto II, integración y preparación de datos (Projeto II: integração e preparação de dados)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Proyecto II, integración y preparación de datos (Projeto II: integração e preparação de dados)"
             },
             {
               "nome": "Seguridad de los datos (Segurança dos dados)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Seguridad de los datos (Segurança dos dados)"
             }
           ]
         },
@@ -502,52 +591,62 @@
             {
               "nome": "Economía digital (Economia digital)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Economía digital (Economia digital)"
             },
             {
               "nome": "Infraestructura para el procesamiento de datos (Infraestrutura para o processamento de dados)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Infraestructura para el procesamiento de datos (Infraestrutura para o processamento de dados)"
             },
             {
               "nome": "Modelos descriptivos y predictivos II (Modelos descritivos e preditivos II)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Modelos descriptivos y predictivos II (Modelos descritivos e preditivos II)"
             },
             {
               "nome": "Representación del conocimiento y razonamiento (Representação do conhecimento e raciocínio)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Representación del conocimiento y razonamiento (Representação do conhecimento e raciocínio)"
             },
             {
               "nome": "Visualización (Visualização)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Visualización (Visualização)"
             },
             {
               "nome": "Algorítmica (Algorítmica)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Algorítmica (Algorítmica)"
             },
             {
               "nome": "Evaluación, despliegue y monitorización de modelos (Avaliação, implantação e monitoramento de modelos)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Evaluación, despliegue y monitorización de modelos (Avaliação, implantação e monitoramento de modelos)"
             },
             {
               "nome": "Lenguaje natural y recuperación de la información (Linguagem natural e recuperação da informação)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Lenguaje natural y recuperación de la información (Linguagem natural e recuperação da informação)"
             },
             {
               "nome": "Modelado y simulación continuos (Modelagem e simulação contínuas)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Modelado y simulación continuos (Modelagem e simulação contínuas)"
             },
             {
               "nome": "Proyecto III, análisis de datos (Projeto III: análise de dados)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Proyecto III, análisis de datos (Projeto III: análise de dados)"
             }
           ]
         },
@@ -557,213 +656,255 @@
             {
               "nome": "Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1)"
             },
             {
               "nome": "Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2)"
             },
             {
               "nome": "Alemán académico y profesional B1 (Alemão acadêmico e profissional B1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional B1 (Alemão acadêmico e profissional B1)"
             },
             {
               "nome": "Alemán académico y profesional B2 (Alemão acadêmico e profissional B2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional B2 (Alemão acadêmico e profissional B2)"
             },
             {
               "nome": "Análisis de imágenes y vídeos (Análise de imagens e vídeos)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Análisis de imágenes y vídeos (Análise de imagens e vídeos)"
             },
             {
               "nome": "Biomedical data science (Ciência de dados biomédicos)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Biomedical data science (Ciência de dados biomédicos)"
             },
             {
               "nome": "Business Analytics (Análise de negócios)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Business Analytics (Análise de negócios)"
             },
             {
               "nome": "Educational Data Analysis (Análise de dados educacionais)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Educational Data Analysis (Análise de dados educacionais)"
             },
             {
               "nome": "Francés académico y profesional A1 (Francês acadêmico e profissional A1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional A1 (Francês acadêmico e profissional A1)"
             },
             {
               "nome": "Francés académico y profesional B1 (Francês acadêmico e profissional B1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional B1 (Francês acadêmico e profissional B1)"
             },
             {
               "nome": "Gestión de proyectos (Gestão de projetos)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Gestión de proyectos (Gestão de projetos)"
             },
             {
               "nome": "Intercambio Académico I (Intercâmbio acadêmico I)",
               "ects": 3,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio Académico I (Intercâmbio acadêmico I)"
             },
             {
               "nome": "Intercambio Académico II (Intercâmbio acadêmico II)",
               "ects": 3,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio Académico II (Intercâmbio acadêmico II)"
             },
             {
               "nome": "Intercambio Académico VI (Intercâmbio acadêmico VI)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio Académico VI (Intercâmbio acadêmico VI)"
             },
             {
               "nome": "Intercambio Académico VII (Intercâmbio acadêmico VII)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio Académico VII (Intercâmbio acadêmico VII)"
             },
             {
               "nome": "Intercambio Académico X (Intercâmbio acadêmico X)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio Académico X (Intercâmbio acadêmico X)"
             },
             {
               "nome": "Italiano académico y profesional A1 (Italiano acadêmico e profissional A1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Italiano académico y profesional A1 (Italiano acadêmico e profissional A1)"
             },
             {
               "nome": "Marco profesional, legal y deontológico (Marco profissional, legal e deontológico)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Marco profesional, legal y deontológico (Marco profissional, legal e deontológico)"
             },
             {
               "nome": "Optimización (Otimização)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Optimización (Otimização)"
             },
             {
               "nome": "Técnicas escalables en aprendizaje automático (Técnicas escaláveis em aprendizado de máquina)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Técnicas escalables en aprendizaje automático (Técnicas escaláveis em aprendizado de máquina)"
             },
             {
               "nome": "Valencià tècnic - C1 (Valenciano técnico C1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Valencià tècnic - C1 (Valenciano técnico C1)"
             },
             {
               "nome": "Alemán académico y profesional A2 (Alemão acadêmico e profissional A2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional A2 (Alemão acadêmico e profissional A2)"
             },
             {
               "nome": "Data Analysis in Security (Análise de dados em segurança)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Data Analysis in Security (Análise de dados em segurança)"
             },
             {
               "nome": "English B2 - Upper Intermediate English for Data Science (Inglês B2 intermediário superior para Ciência de Dados)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "English B2 - Upper Intermediate English for Data Science (Inglês B2 intermediário superior para Ciência de Dados)"
             },
             {
               "nome": "Francés académico y profesional A2 (Francês acadêmico e profissional A2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional A2 (Francês acadêmico e profissional A2)"
             },
             {
               "nome": "Francés académico y profesional B2 (Francês acadêmico e profissional B2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional B2 (Francês acadêmico e profissional B2)"
             },
             {
               "nome": "Geospatial Data Processing (Processamento de dados geoespaciais)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Geospatial Data Processing (Processamento de dados geoespaciais)"
             },
             {
               "nome": "Intercambio Académico III (Intercâmbio acadêmico III)",
               "ects": 3,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio Académico III (Intercâmbio acadêmico III)"
             },
             {
               "nome": "Intercambio Académico IV (Intercâmbio acadêmico IV)",
               "ects": 3,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio Académico IV (Intercâmbio acadêmico IV)"
             },
             {
               "nome": "Intercambio Académico IX (Intercâmbio acadêmico IX)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio Académico IX (Intercâmbio acadêmico IX)"
             },
             {
               "nome": "Intercambio Académico V (Intercâmbio acadêmico V)",
               "ects": 3,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio Académico V (Intercâmbio acadêmico V)"
             },
             {
               "nome": "Intercambio Académico VIII (Intercâmbio acadêmico VIII)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio Académico VIII (Intercâmbio acadêmico VIII)"
             },
             {
               "nome": "Intercambio Académico XI (Intercâmbio acadêmico XI)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio Académico XI (Intercâmbio acadêmico XI)"
             },
             {
               "nome": "Italiano académico y profesional A2 (Italiano acadêmico e profissional A2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Italiano académico y profesional A2 (Italiano acadêmico e profissional A2)"
             },
             {
               "nome": "Social Network Analysis (Análise de redes sociais)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Social Network Analysis (Análise de redes sociais)"
             },
             {
               "nome": "Strategic Data Analysis for IoT in Smart Cities (Análise estratégica de dados para IoT em cidades inteligentes)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Strategic Data Analysis for IoT in Smart Cities (Análise estratégica de dados para IoT em cidades inteligentes)"
             },
             {
               "nome": "Trabajo Fin de Grado (Trabalho de fim de graduação)",
               "ects": 12,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Trabajo Fin de Grado (Trabalho de fim de graduação)"
             },
             {
               "nome": "Técnicas algorítmicas para datos masivos (Técnicas algorítmicas para dados massivos)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Técnicas algorítmicas para datos masivos (Técnicas algorítmicas para dados massivos)"
             },
             {
               "nome": "Técnicas de previsión (Técnicas de previsão)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Técnicas de previsión (Técnicas de previsão)"
             },
             {
               "nome": "Valencià tècnic - C2 (Valenciano técnico C2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Valencià tècnic - C2 (Valenciano técnico C2)"
             },
             {
               "nome": "Web Data Analytics (Análise de dados web)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Web Data Analytics (Análise de dados web)"
             }
           ]
         }
       ],
       "mencao_ou_itinerarios": "Sem menções nem itinerários curriculares publicados no plano oficial de 2026-2027.",
-      "lacunas": "Idioma de docência não indicado de forma global na página oficial: a UPV informa a língua disciplina a disciplina (castellano/inglês/valenciano). A lista de optativas é maior do que os ECTS optativos exigidos (o aluno escolhe um subconjunto); as optativas incluem intercâmbio acadêmico e disciplinas de idiomas de outras escolas. Não foram encontradas lacunas de disciplinas: obrigatórias, formação básica e TFG completos e conferidos com o quadro oficial de créditos."
+      "lacunas": "Idioma de docência não indicado de forma global na página oficial: a UPV informa a língua disciplina a disciplina (castellano/inglês/valenciano). A lista de optativas é maior do que os ECTS optativos exigidos (o aluno escolhe um subconjunto); as optativas incluem intercâmbio acadêmico e disciplinas de idiomas de outras escolas. Não foram encontradas lacunas de disciplinas: obrigatórias, formação básica e TFG completos e conferidos com o quadro oficial de créditos.",
+      "curso_pt": "Graduação em Ciência de Dados"
     },
     {
       "sigla": "GCTA",
@@ -781,47 +922,56 @@
             {
               "nome": "Alimentación y Cultura (Alimentação e cultura)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Alimentación y Cultura (Alimentação e cultura)"
             },
             {
               "nome": "Fundamentos físicos para la ciencia y tecnología de alimentos (Fundamentos físicos para a ciência e tecnologia de alimentos)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Fundamentos físicos para la ciencia y tecnología de alimentos (Fundamentos físicos para a ciência e tecnologia de alimentos)"
             },
             {
               "nome": "Fundamentos matemáticos (Fundamentos matemáticos)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Fundamentos matemáticos (Fundamentos matemáticos)"
             },
             {
               "nome": "Bioquímica (Bioquímica)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Bioquímica (Bioquímica)"
             },
             {
               "nome": "Fisiología Humana (Fisiologia humana)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Fisiología Humana (Fisiologia humana)"
             },
             {
               "nome": "Fundamentos de la Ingenieria de Alimentos (Fundamentos da engenharia de alimentos)",
               "ects": 7.5,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Fundamentos de la Ingenieria de Alimentos (Fundamentos da engenharia de alimentos)"
             },
             {
               "nome": "Producción de materias primas de origen animal (Produção de matérias-primas de origem animal)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Producción de materias primas de origen animal (Produção de matérias-primas de origem animal)"
             },
             {
               "nome": "Biología de los microorganismos y de las plantas (Biologia dos microrganismos e das plantas)",
               "ects": 9,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Biología de los microorganismos y de las plantas (Biologia dos microrganismos e das plantas)"
             },
             {
               "nome": "Fundamentos químicos para la ciencia y tecnología de alimentos (Fundamentos químicos para a ciência e tecnologia de alimentos)",
               "ects": 12,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Fundamentos químicos para la ciencia y tecnología de alimentos (Fundamentos químicos para a ciência e tecnologia de alimentos)"
             }
           ]
         },
@@ -831,52 +981,62 @@
             {
               "nome": "Bioestadística (Bioestatística)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Bioestadística (Bioestatística)"
             },
             {
               "nome": "Composición química de los alimentos (Composição química dos alimentos)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Composición química de los alimentos (Composição química dos alimentos)"
             },
             {
               "nome": "Operaciones básicas en la industria alimentaria I (Operações básicas na indústria alimentar I)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Operaciones básicas en la industria alimentaria I (Operações básicas na indústria alimentar I)"
             },
             {
               "nome": "Producción de materias primas de origen vegetal (Produção de matérias-primas de origem vegetal)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Producción de materias primas de origen vegetal (Produção de matérias-primas de origem vegetal)"
             },
             {
               "nome": "Propiedades físicas de los alimentos I (Propriedades físicas dos alimentos I)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Propiedades físicas de los alimentos I (Propriedades físicas dos alimentos I)"
             },
             {
               "nome": "Análisis químico I (Análise química I)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Análisis químico I (Análise química I)"
             },
             {
               "nome": "Economía y Gestión de la Empresa Alimentaria (Economia e gestão da empresa alimentar)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Economía y Gestión de la Empresa Alimentaria (Economia e gestão da empresa alimentar)"
             },
             {
               "nome": "Nutrición Humana (Nutrição humana)",
               "ects": 7.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Nutrición Humana (Nutrição humana)"
             },
             {
               "nome": "Operaciones básicas en la industria alimentaria II (Operações básicas na indústria alimentar II)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Operaciones básicas en la industria alimentaria II (Operações básicas na indústria alimentar II)"
             },
             {
               "nome": "Propiedades físicas de los alimentos II (Propriedades físicas dos alimentos II)",
               "ects": 7.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Propiedades físicas de los alimentos II (Propriedades físicas dos alimentos II)"
             }
           ]
         },
@@ -886,62 +1046,74 @@
             {
               "nome": "Análisis químico II (Análise química II)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Análisis químico II (Análise química II)"
             },
             {
               "nome": "Análisis y control de calidad de alimentos I (Análise e controle de qualidade de alimentos I)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Análisis y control de calidad de alimentos I (Análise e controle de qualidade de alimentos I)"
             },
             {
               "nome": "Dietética (Dietética)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Dietética (Dietética)"
             },
             {
               "nome": "Microbiología e higiene de alimentos I (Microbiologia e higiene de alimentos I)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Microbiología e higiene de alimentos I (Microbiologia e higiene de alimentos I)"
             },
             {
               "nome": "Salud Pública (Saúde pública)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Salud Pública (Saúde pública)"
             },
             {
               "nome": "Transformaciones químicas en el procesado de alimentos (Transformações químicas no processamento de alimentos)",
               "ects": 7.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Transformaciones químicas en el procesado de alimentos (Transformações químicas no processamento de alimentos)"
             },
             {
               "nome": "Análisis y control de calidad de alimentos II (Análise e controle de qualidade de alimentos II)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Análisis y control de calidad de alimentos II (Análise e controle de qualidade de alimentos II)"
             },
             {
               "nome": "Gestión de la calidad en la industria alimentaria (Gestão da qualidade na indústria alimentar)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Gestión de la calidad en la industria alimentaria (Gestão da qualidade na indústria alimentar)"
             },
             {
               "nome": "Ingeniería de la calidad en la industria alimentaria (Engenharia da qualidade na indústria alimentar)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Ingeniería de la calidad en la industria alimentaria (Engenharia da qualidade na indústria alimentar)"
             },
             {
               "nome": "Microbiología e higiene de los alimentos II (Microbiologia e higiene de alimentos II)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Microbiología e higiene de los alimentos II (Microbiologia e higiene de alimentos II)"
             },
             {
               "nome": "Normalización y Legislación Alimentaria (Normalização e legislação alimentar)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Normalización y Legislación Alimentaria (Normalização e legislação alimentar)"
             },
             {
               "nome": "Procesado de alimentos I (Processamento de alimentos I)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Procesado de alimentos I (Processamento de alimentos I)"
             }
           ]
         },
@@ -951,138 +1123,165 @@
             {
               "nome": "Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1)"
             },
             {
               "nome": "Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2)"
             },
             {
               "nome": "Alemán académico y profesional A2 (Alemão acadêmico e profissional A2)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional A2 (Alemão acadêmico e profissional A2)"
             },
             {
               "nome": "Alemán académico y profesional B1 (Alemão acadêmico e profissional B1)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional B1 (Alemão acadêmico e profissional B1)"
             },
             {
               "nome": "Alemán académico y profesional B2 (Alemão acadêmico e profissional B2)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional B2 (Alemão acadêmico e profissional B2)"
             },
             {
               "nome": "Biotecnología alimentaria (Biotecnologia alimentar)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Biotecnología alimentaria (Biotecnologia alimentar)"
             },
             {
               "nome": "Envases y embalajes (Embalagens e envases)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Envases y embalajes (Embalagens e envases)"
             },
             {
               "nome": "Francés académico y profesional A1 (Francês acadêmico e profissional A1)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional A1 (Francês acadêmico e profissional A1)"
             },
             {
               "nome": "Francés académico y profesional A2 (Francês acadêmico e profissional A2)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional A2 (Francês acadêmico e profissional A2)"
             },
             {
               "nome": "Francés académico y profesional B1 (Francês acadêmico e profissional B1)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional B1 (Francês acadêmico e profissional B1)"
             },
             {
               "nome": "Francés académico y profesional B2 (Francês acadêmico e profissional B2)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional B2 (Francês acadêmico e profissional B2)"
             },
             {
               "nome": "Gestión medioambiental en la industria alimentaria (Gestão ambiental na indústria alimentar)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Gestión medioambiental en la industria alimentaria (Gestão ambiental na indústria alimentar)"
             },
             {
               "nome": "Inglés B2 para ciencia y tecnología de los alimentos y enología (Inglês B2 para ciência e tecnologia de alimentos e enologia)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Inglés B2 para ciencia y tecnología de los alimentos y enología (Inglês B2 para ciência e tecnologia de alimentos e enologia)"
             },
             {
               "nome": "Procesado de alimentos II (Processamento de alimentos II)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Procesado de alimentos II (Processamento de alimentos II)"
             },
             {
               "nome": "Toxicología en Procesos Industriales Alimentarios (Toxicologia em processos industriais alimentares)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Toxicología en Procesos Industriales Alimentarios (Toxicologia em processos industriais alimentares)"
             },
             {
               "nome": "Valencià tècnic - C1 (Valenciano técnico C1)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Valencià tècnic - C1 (Valenciano técnico C1)"
             },
             {
               "nome": "Valencià tècnic - C2 (Valenciano técnico C2)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Valencià tècnic - C2 (Valenciano técnico C2)"
             },
             {
               "nome": "Alimentos procedentes de organismos modificados geneticamente (Alimentos provenientes de organismos geneticamente modificados)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alimentos procedentes de organismos modificados geneticamente (Alimentos provenientes de organismos geneticamente modificados)"
             },
             {
               "nome": "Ciencia Culinaria para la Industria Alimentaria (Ciência culinária para a indústria alimentar)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Ciencia Culinaria para la Industria Alimentaria (Ciência culinária para a indústria alimentar)"
             },
             {
               "nome": "Evaluación de riesgos microbiológicos en alimentos (Avaliação de riscos microbiológicos em alimentos)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Evaluación de riesgos microbiológicos en alimentos (Avaliação de riscos microbiológicos em alimentos)"
             },
             {
               "nome": "Gestión de Laboratorios Químicos: Calidad, Medioambiente y Seguridad (Gestão de laboratórios químicos: qualidade, meio ambiente e segurança)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Gestión de Laboratorios Químicos: Calidad, Medioambiente y Seguridad (Gestão de laboratórios químicos: qualidade, meio ambiente e segurança)"
             },
             {
               "nome": "Herramientas digitales para biosistemas (Ferramentas digitais para biossistemas)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Herramientas digitales para biosistemas (Ferramentas digitais para biossistemas)"
             },
             {
               "nome": "Industrias de bebidas (Indústrias de bebidas)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Industrias de bebidas (Indústrias de bebidas)"
             },
             {
               "nome": "Laboratorio de análisis microbiológico de alimentos (Laboratório de análise microbiológica de alimentos)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Laboratorio de análisis microbiológico de alimentos (Laboratório de análise microbiológica de alimentos)"
             },
             {
               "nome": "Marketing alimentario (Marketing alimentar)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Marketing alimentario (Marketing alimentar)"
             },
             {
               "nome": "Trabajo final de grado (Trabalho de fim de graduação)",
               "ects": 12,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Trabajo final de grado (Trabalho de fim de graduação)"
             }
           ]
         }
       ],
       "mencao_ou_itinerarios": "Sem menções nem itinerários curriculares publicados no plano oficial de 2026-2027.",
-      "lacunas": "Idioma de docência não indicado de forma global na página oficial: a UPV informa a língua disciplina a disciplina (castellano/inglês/valenciano). A lista de optativas é maior do que os ECTS optativos exigidos (o aluno escolhe um subconjunto); as optativas incluem intercâmbio acadêmico e disciplinas de idiomas de outras escolas. Não foram encontradas lacunas de disciplinas: obrigatórias, formação básica e TFG completos e conferidos com o quadro oficial de créditos."
+      "lacunas": "Idioma de docência não indicado de forma global na página oficial: a UPV informa a língua disciplina a disciplina (castellano/inglês/valenciano). A lista de optativas é maior do que os ECTS optativos exigidos (o aluno escolhe um subconjunto); as optativas incluem intercâmbio acadêmico e disciplinas de idiomas de outras escolas. Não foram encontradas lacunas de disciplinas: obrigatórias, formação básica e TFG completos e conferidos com o quadro oficial de créditos.",
+      "curso_pt": "Graduação em Ciência e Tecnologia de Alimentos"
     },
     {
       "sigla": "GII",
@@ -1100,52 +1299,62 @@
             {
               "nome": "Análisis matemático (Análise matemática)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Análisis matemático (Análise matemática)"
             },
             {
               "nome": "Fundamentos de computadores (Fundamentos de computadores)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Fundamentos de computadores (Fundamentos de computadores)"
             },
             {
               "nome": "Fundamentos Físicos de la Informática (Fundamentos físicos da informática)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Fundamentos Físicos de la Informática (Fundamentos físicos da informática)"
             },
             {
               "nome": "Introducción a la informática y a la programación (Introdução à informática e à programação)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Introducción a la informática y a la programación (Introdução à informática e à programação)"
             },
             {
               "nome": "Matemática discreta (Matemática discreta)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Matemática discreta (Matemática discreta)"
             },
             {
               "nome": "Algebra (Álgebra)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Algebra (Álgebra)"
             },
             {
               "nome": "Estadística (Estatística)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Estadística (Estatística)"
             },
             {
               "nome": "Fundamentos de organización de empresas (Fundamentos de organização de empresas)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Fundamentos de organización de empresas (Fundamentos de organização de empresas)"
             },
             {
               "nome": "Programación (Programação)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Programación (Programação)"
             },
             {
               "nome": "Tecnología de computadores (Tecnologia de computadores)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Tecnología de computadores (Tecnologia de computadores)"
             }
           ]
         },
@@ -1155,57 +1364,68 @@
             {
               "nome": "English for Computing (B1) (Inglês para computação B1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "English for Computing (B1) (Inglês para computação B1)"
             },
             {
               "nome": "English for Computing (B2) (Inglês para computação B2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "English for Computing (B2) (Inglês para computação B2)"
             },
             {
               "nome": "Fundamentos de sistemas operativos (Fundamentos de sistemas operacionais)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Fundamentos de sistemas operativos (Fundamentos de sistemas operacionais)"
             },
             {
               "nome": "Lenguajes, tecnologías y paradigmas de la programación (Linguagens, tecnologias e paradigmas da programação)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Lenguajes, tecnologías y paradigmas de la programación (Linguagens, tecnologias e paradigmas da programação)"
             },
             {
               "nome": "Teoría de autómatas y lenguajes formales (Teoria de autômatos e linguagens formais)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Teoría de autómatas y lenguajes formales (Teoria de autômatos e linguagens formais)"
             },
             {
               "nome": "Concurrencia y sistemas distribuidos (Concorrência e sistemas distribuídos)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Concurrencia y sistemas distribuidos (Concorrência e sistemas distribuídos)"
             },
             {
               "nome": "Deontología y profesionalismo (Deontologia e profissionalismo)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Deontología y profesionalismo (Deontologia e profissionalismo)"
             },
             {
               "nome": "Estructuras de datos y algoritmos (Estruturas de dados e algoritmos)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Estructuras de datos y algoritmos (Estruturas de dados e algoritmos)"
             },
             {
               "nome": "Interfaces persona computador (Interfaces pessoa-computador)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Interfaces persona computador (Interfaces pessoa-computador)"
             },
             {
               "nome": "Estructura de computadores (Arquitetura de computadores)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Estructura de computadores (Arquitetura de computadores)"
             },
             {
               "nome": "Redes de computadores (Redes de computadores)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Redes de computadores (Redes de computadores)"
             }
           ]
         },
@@ -1215,177 +1435,212 @@
             {
               "nome": "Arquitectura e ingeniería de computadores (Arquitetura e engenharia de computadores)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Arquitectura e ingeniería de computadores (Arquitetura e engenharia de computadores)"
             },
             {
               "nome": "Bases de datos y sistemas de información (Bancos de dados e sistemas de informação)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Bases de datos y sistemas de información (Bancos de dados e sistemas de informação)"
             },
             {
               "nome": "Computación paralela (Computação paralela)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Computación paralela (Computação paralela)"
             },
             {
               "nome": "Ingeniería del software (Engenharia de software)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Ingeniería del software (Engenharia de software)"
             },
             {
               "nome": "Sistemas inteligentes (Sistemas inteligentes)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Sistemas inteligentes (Sistemas inteligentes)"
             },
             {
               "nome": "Tecnología de sistemas de información en la red (Tecnologia de sistemas de informação em rede)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Tecnología de sistemas de información en la red (Tecnologia de sistemas de informação em rede)"
             },
             {
               "nome": "Administración de sistemas (Administração de sistemas)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Administración de sistemas (Administração de sistemas)"
             },
             {
               "nome": "Agentes inteligentes (Agentes inteligentes)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Agentes inteligentes (Agentes inteligentes)"
             },
             {
               "nome": "Análisis de requisitos de negocio (Análise de requisitos de negócio)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Análisis de requisitos de negocio (Análise de requisitos de negócio)"
             },
             {
               "nome": "Automatización y Robótica para la Industria Digital (Automação e robótica para a indústria digital)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Automatización y Robótica para la Industria Digital (Automação e robótica para a indústria digital)"
             },
             {
               "nome": "Calidad de software (Qualidade de software)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Calidad de software (Qualidade de software)"
             },
             {
               "nome": "Ciberseguridad (Cibersegurança)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Ciberseguridad (Cibersegurança)"
             },
             {
               "nome": "Comportamiento organizativo y gestión del cambio (Comportamento organizacional e gestão da mudança)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Comportamiento organizativo y gestión del cambio (Comportamento organizacional e gestão da mudança)"
             },
             {
               "nome": "Computabilidad y complejidad (Computabilidade e complexidade)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Computabilidad y complejidad (Computabilidade e complexidade)"
             },
             {
               "nome": "Desarrollo de software dirigido por modelos (Desenvolvimento de software dirigido por modelos)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Desarrollo de software dirigido por modelos (Desenvolvimento de software dirigido por modelos)"
             },
             {
               "nome": "Desarrollo web (Desenvolvimento web)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Desarrollo web (Desenvolvimento web)"
             },
             {
               "nome": "Diseño de software (Projeto de software)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Diseño de software (Projeto de software)"
             },
             {
               "nome": "Diseño y configuración de redes de área local (Projeto e configuração de redes locais)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Diseño y configuración de redes de área local (Projeto e configuração de redes locais)"
             },
             {
               "nome": "Diseño, configuración y evaluación de los sistemas informáticos (Projeto, configuração e avaliação dos sistemas informáticos)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Diseño, configuración y evaluación de los sistemas informáticos (Projeto, configuração e avaliação dos sistemas informáticos)"
             },
             {
               "nome": "Gestión de las tecnologías de la información (Gestão das tecnologias da informação)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Gestión de las tecnologías de la información (Gestão das tecnologias da informação)"
             },
             {
               "nome": "Gestión de proyectos (Gestão de projetos)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Gestión de proyectos (Gestão de projetos)"
             },
             {
               "nome": "Gestión de Recursos en la nube (Gestão de recursos na nuvem)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Gestión de Recursos en la nube (Gestão de recursos na nuvem)"
             },
             {
               "nome": "Gestión de servicios de SI TI (Gestão de serviços de SI/TI)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Gestión de servicios de SI TI (Gestão de serviços de SI/TI)"
             },
             {
               "nome": "Gestión y configuración de la arquitectura de los sistemas de información (Gestão e configuração da arquitetura dos sistemas de informação)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Gestión y configuración de la arquitectura de los sistemas de información (Gestão e configuração da arquitetura dos sistemas de informação)"
             },
             {
               "nome": "Intercambio académico IX (Intercâmbio acadêmico IX)",
               "ects": 3,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio académico IX (Intercâmbio acadêmico IX)"
             },
             {
               "nome": "Intercambio académico VII (Intercâmbio acadêmico VII)",
               "ects": 3,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio académico VII (Intercâmbio acadêmico VII)"
             },
             {
               "nome": "Intercambio académico X (Intercâmbio acadêmico X)",
               "ects": 3,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio académico X (Intercâmbio acadêmico X)"
             },
             {
               "nome": "Internet de las Cosas (Internet das coisas)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Internet de las Cosas (Internet das coisas)"
             },
             {
               "nome": "Métodos formales industriales (Métodos formais industriais)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Métodos formales industriales (Métodos formais industriais)"
             },
             {
               "nome": "Percepción (Percepção)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Percepción (Percepção)"
             },
             {
               "nome": "Proceso de software (Processo de software)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Proceso de software (Processo de software)"
             },
             {
               "nome": "Sistemas basados en Deep Learning para la Industria (Sistemas baseados em deep learning para a indústria)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Sistemas basados en Deep Learning para la Industria (Sistemas baseados em deep learning para a indústria)"
             },
             {
               "nome": "Sistemas de almacenamiento y recuperación de información (Sistemas de armazenamento e recuperação da informação)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Sistemas de almacenamiento y recuperación de información (Sistemas de armazenamento e recuperação da informação)"
             },
             {
               "nome": "Tecnología de bases de datos (Tecnologia de bancos de dados)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Tecnología de bases de datos (Tecnologia de bancos de dados)"
             },
             {
               "nome": "Técnicas de optimización (Técnicas de otimização)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Técnicas de optimización (Técnicas de otimização)"
             }
           ]
         },
@@ -1395,388 +1650,465 @@
             {
               "nome": "Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1)"
             },
             {
               "nome": "Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2)"
             },
             {
               "nome": "Alemán académico y profesional A2 (Alemão acadêmico e profissional A2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional A2 (Alemão acadêmico e profissional A2)"
             },
             {
               "nome": "Alemán académico y profesional B1 (Alemão acadêmico e profissional B1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional B1 (Alemão acadêmico e profissional B1)"
             },
             {
               "nome": "Alemán académico y profesional B2 (Alemão acadêmico e profissional B2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional B2 (Alemão acadêmico e profissional B2)"
             },
             {
               "nome": "Algorítmica (Algorítmica)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Algorítmica (Algorítmica)"
             },
             {
               "nome": "Análisis y especificación de requisitos (Análise e especificação de requisitos)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Análisis y especificación de requisitos (Análise e especificação de requisitos)"
             },
             {
               "nome": "Análisis, validación y depuración de software (Análise, validação e depuração de software)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Análisis, validación y depuración de software (Análise, validação e depuração de software)"
             },
             {
               "nome": "Aprendizaje automático (Aprendizado de máquina)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Aprendizaje automático (Aprendizado de máquina)"
             },
             {
               "nome": "Bioinformática (Bioinformática)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Bioinformática (Bioinformática)"
             },
             {
               "nome": "Calidad y optimización (Qualidade e otimização)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Calidad y optimización (Qualidade e otimização)"
             },
             {
               "nome": "Computación en la Nube y de Altas Prestaciones (Computação na nuvem e de alto desempenho)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Computación en la Nube y de Altas Prestaciones (Computação na nuvem e de alto desempenho)"
             },
             {
               "nome": "Criptografía (Criptografia)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Criptografía (Criptografia)"
             },
             {
               "nome": "Desarrollo centrado en el usuario (Desenvolvimento centrado no usuário)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Desarrollo centrado en el usuario (Desenvolvimento centrado no usuário)"
             },
             {
               "nome": "Desarrollo de Videojuegos 3D (Desenvolvimento de videogames 3D)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Desarrollo de Videojuegos 3D (Desenvolvimento de videogames 3D)"
             },
             {
               "nome": "Diseño de sistemas basados en FPGA (Projeto de sistemas baseados em FPGA)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Diseño de sistemas basados en FPGA (Projeto de sistemas baseados em FPGA)"
             },
             {
               "nome": "Diseño y gestión de bases de datos (Projeto e gestão de bancos de dados)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Diseño y gestión de bases de datos (Projeto e gestão de bancos de dados)"
             },
             {
               "nome": "Edición y postproducción de vídeo digital (Edição e pós-produção de vídeo digital)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Edición y postproducción de vídeo digital (Edição e pós-produção de vídeo digital)"
             },
             {
               "nome": "Francés académico y profesional A1 (Francês acadêmico e profissional A1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional A1 (Francês acadêmico e profissional A1)"
             },
             {
               "nome": "Francés académico y profesional A2 (Francês acadêmico e profissional A2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional A2 (Francês acadêmico e profissional A2)"
             },
             {
               "nome": "Francés académico y profesional B1 (Francês acadêmico e profissional B1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional B1 (Francês acadêmico e profissional B1)"
             },
             {
               "nome": "Francés académico y profesional B2 (Francês acadêmico e profissional B2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional B2 (Francês acadêmico e profissional B2)"
             },
             {
               "nome": "Français scientifique et technique - A2 (Francês científico e técnico A2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Français scientifique et technique - A2 (Francês científico e técnico A2)"
             },
             {
               "nome": "Français scientifique et technique - B1 (Francês científico e técnico B1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Français scientifique et technique - B1 (Francês científico e técnico B1)"
             },
             {
               "nome": "Integración de aplicaciones (Integração de aplicações)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Integración de aplicaciones (Integração de aplicações)"
             },
             {
               "nome": "Integración e interoperabilidad (Integração e interoperabilidade)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Integración e interoperabilidad (Integração e interoperabilidade)"
             },
             {
               "nome": "Intercambio académico I (Intercâmbio acadêmico I)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio académico I (Intercâmbio acadêmico I)"
             },
             {
               "nome": "Introducción a los sistemas gráficos interactivos (Introdução aos sistemas gráficos interativos)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Introducción a los sistemas gráficos interactivos (Introdução aos sistemas gráficos interativos)"
             },
             {
               "nome": "Italiano académico y profesional A1 (Italiano acadêmico e profissional A1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Italiano académico y profesional A1 (Italiano acadêmico e profissional A1)"
             },
             {
               "nome": "Lenguajes de programación y procesadores de lenguajes (Linguagens de programação e processadores de linguagens)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Lenguajes de programación y procesadores de lenguajes (Linguagens de programação e processadores de linguagens)"
             },
             {
               "nome": "Mantenimiento y evolución de software (Manutenção e evolução de software)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Mantenimiento y evolución de software (Manutenção e evolução de software)"
             },
             {
               "nome": "Modelos de negocio y áreas funcionales de la organización (Modelos de negócio e áreas funcionais da organização)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Modelos de negocio y áreas funcionales de la organización (Modelos de negócio e áreas funcionais da organização)"
             },
             {
               "nome": "Programación de Sistemas Distribuidos (Programação de sistemas distribuídos)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Programación de Sistemas Distribuidos (Programação de sistemas distribuídos)"
             },
             {
               "nome": "Programación de Sistemas Empotrados (Programação de sistemas embarcados)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Programación de Sistemas Empotrados (Programação de sistemas embarcados)"
             },
             {
               "nome": "Proyecto de ingeniería de software (Projeto de engenharia de software)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Proyecto de ingeniería de software (Projeto de engenharia de software)"
             },
             {
               "nome": "Redes corporativas (Redes corporativas)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Redes corporativas (Redes corporativas)"
             },
             {
               "nome": "Seguridad en los sistemas informáticos (Segurança nos sistemas informáticos)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Seguridad en los sistemas informáticos (Segurança nos sistemas informáticos)"
             },
             {
               "nome": "Seguridad en redes y sistemas informáticos (Segurança em redes e sistemas informáticos)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Seguridad en redes y sistemas informáticos (Segurança em redes e sistemas informáticos)"
             },
             {
               "nome": "Sistemas de información estratégicos (Sistemas de informação estratégicos)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Sistemas de información estratégicos (Sistemas de informação estratégicos)"
             },
             {
               "nome": "Sistemas integrados de información en las organizaciones (Sistemas integrados de informação nas organizações)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Sistemas integrados de información en las organizaciones (Sistemas integrados de informação nas organizações)"
             },
             {
               "nome": "Sistemas robotizados (Sistemas robotizados)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Sistemas robotizados (Sistemas robotizados)"
             },
             {
               "nome": "Sistemas y servicios en red (Sistemas e serviços em rede)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Sistemas y servicios en red (Sistemas e serviços em rede)"
             },
             {
               "nome": "Tecnologías avanzadas para redes corporativas y Datacenters (Tecnologias avançadas para redes corporativas e datacenters)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Tecnologías avanzadas para redes corporativas y Datacenters (Tecnologias avançadas para redes corporativas e datacenters)"
             },
             {
               "nome": "Técnicas, entornos y aplicaciones de inteligencia artificial (Técnicas, ambientes e aplicações de inteligência artificial)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Técnicas, entornos y aplicaciones de inteligencia artificial (Técnicas, ambientes e aplicações de inteligência artificial)"
             },
             {
               "nome": "Valencià tècnic - C1 (Valenciano técnico C1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Valencià tècnic - C1 (Valenciano técnico C1)"
             },
             {
               "nome": "Animation and design of videogames (Animação e design de videogames)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Animation and design of videogames (Animação e design de videogames)"
             },
             {
               "nome": "Análisis avanzado de datos en Ingeniería Informática (Análise avançada de dados em Engenharia Informática)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Análisis avanzado de datos en Ingeniería Informática (Análise avançada de dados em Engenharia Informática)"
             },
             {
               "nome": "Arquitectura y entornos de desarrollo para videoconsolas (Arquitetura e ambientes de desenvolvimento para videoconsoles)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Arquitectura y entornos de desarrollo para videoconsolas (Arquitetura e ambientes de desenvolvimento para videoconsoles)"
             },
             {
               "nome": "Ciberseguridad en dispositivos móviles (Cibersegurança em dispositivos móveis)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Ciberseguridad en dispositivos móviles (Cibersegurança em dispositivos móveis)"
             },
             {
               "nome": "Competición de programación (Competição de programação)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Competición de programación (Competição de programação)"
             },
             {
               "nome": "Computación científica (Computação científica)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Computación científica (Computação científica)"
             },
             {
               "nome": "Desarrollo de aplicaciones para dispositivos móviles (Desenvolvimento de aplicativos para dispositivos móveis)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Desarrollo de aplicaciones para dispositivos móviles (Desenvolvimento de aplicativos para dispositivos móveis)"
             },
             {
               "nome": "Desarrollo de Videojuegos 2D (Desenvolvimento de videogames 2D)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Desarrollo de Videojuegos 2D (Desenvolvimento de videogames 2D)"
             },
             {
               "nome": "Diseño de sitios web (Projeto de sites web)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Diseño de sitios web (Projeto de sites web)"
             },
             {
               "nome": "Diseño y gestión de sistemas de información genómicos (Projeto e gestão de sistemas de informação genômicos)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Diseño y gestión de sistemas de información genómicos (Projeto e gestão de sistemas de informação genômicos)"
             },
             {
               "nome": "Diseño y Modelado 3D (Modelagem 3D)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Diseño y Modelado 3D (Modelagem 3D)"
             },
             {
               "nome": "Gestión de la innovación y tecnología en salud (Gestão da inovação e tecnologia em saúde)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Gestión de la innovación y tecnología en salud (Gestão da inovação e tecnologia em saúde)"
             },
             {
               "nome": "Hacking ético (Hacking ético)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Hacking ético (Hacking ético)"
             },
             {
               "nome": "Impresión 3D (Impressão 3D)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Impresión 3D (Impressão 3D)"
             },
             {
               "nome": "Informática médica (Informática médica)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Informática médica (Informática médica)"
             },
             {
               "nome": "Intercambio académico II (Intercâmbio acadêmico II)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio académico II (Intercâmbio acadêmico II)"
             },
             {
               "nome": "Intercambio académico III (Intercâmbio acadêmico III)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio académico III (Intercâmbio acadêmico III)"
             },
             {
               "nome": "Intercambio académico IV (Intercâmbio acadêmico IV)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio académico IV (Intercâmbio acadêmico IV)"
             },
             {
               "nome": "Intercambio académico IX (Intercâmbio acadêmico IX)",
               "ects": 7.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio académico IX (Intercâmbio acadêmico IX)"
             },
             {
               "nome": "Intercambio académico V (Intercâmbio acadêmico V)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio académico V (Intercâmbio acadêmico V)"
             },
             {
               "nome": "Intercambio académico VI (Intercâmbio acadêmico VI)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio académico VI (Intercâmbio acadêmico VI)"
             },
             {
               "nome": "Intercambio académico VIII (Intercâmbio acadêmico VIII)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio académico VIII (Intercâmbio acadêmico VIII)"
             },
             {
               "nome": "Italiano académico y profesional A2 (Italiano acadêmico e profissional A2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Italiano académico y profesional A2 (Italiano acadêmico e profissional A2)"
             },
             {
               "nome": "Mecatrónica (Mecatrônica)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Mecatrónica (Mecatrônica)"
             },
             {
               "nome": "Quantum computing (Computação quântica)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Quantum computing (Computação quântica)"
             },
             {
               "nome": "Redes multimedia (Redes multimídia)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Redes multimedia (Redes multimídia)"
             },
             {
               "nome": "Seguridad web (Segurança web)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Seguridad web (Segurança web)"
             },
             {
               "nome": "Sistemas multimedia interactivos e inmersivos (Sistemas multimídia interativos e imersivos)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Sistemas multimedia interactivos e inmersivos (Sistemas multimídia interativos e imersivos)"
             },
             {
               "nome": "Social web behaviour & network analysis (Comportamento social na web e análise de redes)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Social web behaviour & network analysis (Comportamento social na web e análise de redes)"
             },
             {
               "nome": "Trabajo de fin de Grado (Trabalho de fim de graduação)",
               "ects": 12,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Trabajo de fin de Grado (Trabalho de fim de graduação)"
             },
             {
               "nome": "Valencià tècnic - C2 (Valenciano técnico C2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Valencià tècnic - C2 (Valenciano técnico C2)"
             }
           ]
         }
       ],
       "mencao_ou_itinerarios": "5 menções, cada uma com a sua lista de optativas: Ingeniería del Software (48 ECTS ofertados), Ingeniería de Computadores (52,5 ECTS ofertados), Computación (48 ECTS), Sistemas de Información (48 ECTS) e Tecnologías de la Información (48 ECTS). A optatividade total do grau é de 75 ECTS. Título com selo EURO-INF e integrado num percurso académico sucessivo (PARS) com o MUIINF.",
-      "lacunas": "Idioma de docência não indicado de forma global na página oficial: a UPV informa a língua disciplina a disciplina (castellano/inglês/valenciano). A lista de optativas é maior do que os ECTS optativos exigidos (o aluno escolhe um subconjunto); as optativas incluem intercâmbio acadêmico e disciplinas de idiomas de outras escolas. Não foram encontradas lacunas de disciplinas: obrigatórias, formação básica e TFG completos e conferidos com o quadro oficial de créditos."
+      "lacunas": "Idioma de docência não indicado de forma global na página oficial: a UPV informa a língua disciplina a disciplina (castellano/inglês/valenciano). A lista de optativas é maior do que os ECTS optativos exigidos (o aluno escolhe um subconjunto); as optativas incluem intercâmbio acadêmico e disciplinas de idiomas de outras escolas. Não foram encontradas lacunas de disciplinas: obrigatórias, formação básica e TFG completos e conferidos com o quadro oficial de créditos.",
+      "curso_pt": "Graduação em Engenharia Informática"
     },
     {
       "sigla": "GIAR",
@@ -1794,52 +2126,62 @@
             {
               "nome": "Estadística y probabilidad (Estatística e probabilidade)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Estadística y probabilidad (Estatística e probabilidade)"
             },
             {
               "nome": "Fundamentos de Matemática Discreta (Fundamentos de matemática discreta)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Fundamentos de Matemática Discreta (Fundamentos de matemática discreta)"
             },
             {
               "nome": "Fundamentos de programación (Fundamentos de programação)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Fundamentos de programación (Fundamentos de programação)"
             },
             {
               "nome": "Introducción a la IA (Introdução à IA)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Introducción a la IA (Introdução à IA)"
             },
             {
               "nome": "Álgebra lineal (Álgebra linear)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Álgebra lineal (Álgebra linear)"
             },
             {
               "nome": "Análisis de una y varias variables (Análise de uma e várias variáveis)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Análisis de una y varias variables (Análise de uma e várias variáveis)"
             },
             {
               "nome": "Fundamentos de Computadores y Sistemas Operativos (Fundamentos de computadores e sistemas operacionais)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Fundamentos de Computadores y Sistemas Operativos (Fundamentos de computadores e sistemas operacionais)"
             },
             {
               "nome": "Modelos de regresión (Modelos de regressão)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Modelos de regresión (Modelos de regressão)"
             },
             {
               "nome": "Programación (Programação)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Programación (Programação)"
             },
             {
               "nome": "Proyecto I: Introducción a la IA (Projeto I: introdução à IA)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Proyecto I: Introducción a la IA (Projeto I: introdução à IA)"
             }
           ]
         },
@@ -1849,52 +2191,62 @@
             {
               "nome": "Aprendizaje automático (Aprendizado de máquina)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Aprendizaje automático (Aprendizado de máquina)"
             },
             {
               "nome": "Arquitectura e Ingeniería de Computadores para IA (Arquitetura e Engenharia de Computadores para IA)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Arquitectura e Ingeniería de Computadores para IA (Arquitetura e Engenharia de Computadores para IA)"
             },
             {
               "nome": "Bases de datos (Bancos de dados)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Bases de datos (Bancos de dados)"
             },
             {
               "nome": "Estructuras de Datos (Estruturas de dados)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Estructuras de Datos (Estruturas de dados)"
             },
             {
               "nome": "Representación del Conocimiento y Razonamiento (Representação do conhecimento e raciocínio)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Representación del Conocimiento y Razonamiento (Representação do conhecimento e raciocínio)"
             },
             {
               "nome": "Algorítmica (Algorítmica)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Algorítmica (Algorítmica)"
             },
             {
               "nome": "Aprendizaje Estadístico (Aprendizado estatístico)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Aprendizaje Estadístico (Aprendizado estatístico)"
             },
             {
               "nome": "Aprendizaje profundo (Aprendizado profundo)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Aprendizaje profundo (Aprendizado profundo)"
             },
             {
               "nome": "Gestión de datos (Gestão de dados)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Gestión de datos (Gestão de dados)"
             },
             {
               "nome": "Proyecto II: Desarrollo y Programación de la IA (Projeto II: desenvolvimento e programação da IA)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Proyecto II: Desarrollo y Programación de la IA (Projeto II: desenvolvimento e programação da IA)"
             }
           ]
         },
@@ -1904,52 +2256,62 @@
             {
               "nome": "Marco normativo y ético de la IA (Marco normativo e ético da IA)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Marco normativo y ético de la IA (Marco normativo e ético da IA)"
             },
             {
               "nome": "Modelos generativos (Modelos generativos)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Modelos generativos (Modelos generativos)"
             },
             {
               "nome": "Resolución de problemas mediante búsqueda (Resolução de problemas mediante busca)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Resolución de problemas mediante búsqueda (Resolução de problemas mediante busca)"
             },
             {
               "nome": "Sistemas de Altas Prestaciones para IA (Sistemas de alto desempenho para IA)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Sistemas de Altas Prestaciones para IA (Sistemas de alto desempenho para IA)"
             },
             {
               "nome": "Teoría de Lenguajes y Computabilidad (Teoria de linguagens e computabilidade)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Teoría de Lenguajes y Computabilidad (Teoria de linguagens e computabilidade)"
             },
             {
               "nome": "Big Data (Big Data)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Big Data (Big Data)"
             },
             {
               "nome": "Inteligencia Artificial Distribuida (Inteligência artificial distribuída)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Inteligencia Artificial Distribuida (Inteligência artificial distribuída)"
             },
             {
               "nome": "Modelos fundacionales (Modelos fundacionais)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Modelos fundacionales (Modelos fundacionais)"
             },
             {
               "nome": "Procesamiento de Lenguaje Natural y Recuperación de Información (Processamento de linguagem natural e recuperação da informação)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Procesamiento de Lenguaje Natural y Recuperación de Información (Processamento de linguagem natural e recuperação da informação)"
             },
             {
               "nome": "Proyecto III: Tecnologías e implantación de la IA (Projeto III: tecnologias e implantação da IA)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Proyecto III: Tecnologías e implantación de la IA (Projeto III: tecnologias e implantação da IA)"
             }
           ]
         },
@@ -1959,38 +2321,45 @@
             {
               "nome": "Aplicaciones del Procesamiento del Lenguaje Natural (Aplicações do Processamento de Linguagem Natural)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Aplicaciones del Procesamiento del Lenguaje Natural (Aplicações do Processamento de Linguagem Natural)"
             },
             {
               "nome": "Aprendizaje por refuerzo (Aprendizado por reforço)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Aprendizaje por refuerzo (Aprendizado por reforço)"
             },
             {
               "nome": "Metaheurísticas (Meta-heurísticas)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Metaheurísticas (Meta-heurísticas)"
             },
             {
               "nome": "Percepción Visual (Percepção visual)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Percepción Visual (Percepção visual)"
             },
             {
               "nome": "Robótica Inteligente (Robótica inteligente)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Robótica Inteligente (Robótica inteligente)"
             },
             {
               "nome": "Trabajo Fin de Grado (Trabalho de fim de graduação)",
               "ects": 12,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Trabajo Fin de Grado (Trabalho de fim de graduação)"
             }
           ]
         }
       ],
       "mencao_ou_itinerarios": "Sem menções. O grau é oferecido em dois itinerários de campus (não curriculares): ETSINF - Campus de Vera (Valência) e EPSA - Campus de Alcoy.",
-      "lacunas": "O quadro oficial de créditos declara 18 ECTS de optativos, mas o plano público de 2026-2027 não lista nenhuma disciplina optativa (optatividade presumivelmente ainda não publicada). Todas as disciplinas de formação básica e obrigatórias foram obtidas e conferidas. Idioma de docência não indicado de forma global na página oficial: a UPV informa a língua disciplina a disciplina (castellano/inglês/valenciano). A lista de optativas é maior do que os ECTS optativos exigidos (o aluno escolhe um subconjunto); as optativas incluem intercâmbio acadêmico e disciplinas de idiomas de outras escolas."
+      "lacunas": "O quadro oficial de créditos declara 18 ECTS de optativos, mas o plano público de 2026-2027 não lista nenhuma disciplina optativa (optatividade presumivelmente ainda não publicada). Todas as disciplinas de formação básica e obrigatórias foram obtidas e conferidas. Idioma de docência não indicado de forma global na página oficial: a UPV informa a língua disciplina a disciplina (castellano/inglês/valenciano). A lista de optativas é maior do que os ECTS optativos exigidos (o aluno escolhe um subconjunto); as optativas incluem intercâmbio acadêmico e disciplinas de idiomas de outras escolas.",
+      "curso_pt": "Graduação em Inteligência Artificial"
     },
     {
       "sigla": "GIIROB",
@@ -2008,52 +2377,62 @@
             {
               "nome": "Análisis Matemático (Análise matemática)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Análisis Matemático (Análise matemática)"
             },
             {
               "nome": "Fundamentos de Organización de Empresas (Fundamentos de organização de empresas)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Fundamentos de Organización de Empresas (Fundamentos de organização de empresas)"
             },
             {
               "nome": "Introducción a la Programación (Introdução à programação)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Introducción a la Programación (Introdução à programação)"
             },
             {
               "nome": "Principios de Computadores (Princípios de computadores)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Principios de Computadores (Princípios de computadores)"
             },
             {
               "nome": "Álgebra y Geometría (Álgebra e geometria)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Álgebra y Geometría (Álgebra e geometria)"
             },
             {
               "nome": "Fundamentos Físicos de la Robótica (Fundamentos físicos da robótica)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Fundamentos Físicos de la Robótica (Fundamentos físicos da robótica)"
             },
             {
               "nome": "Programación (Programação)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Programación (Programação)"
             },
             {
               "nome": "Proyecto RII 1:Organización y Escenarios (Projeto RII 1: organização e cenários)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Proyecto RII 1:Organización y Escenarios (Projeto RII 1: organização e cenários)"
             },
             {
               "nome": "Robótica Industrial y de Servicios (Robótica industrial e de serviços)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Robótica Industrial y de Servicios (Robótica industrial e de serviços)"
             },
             {
               "nome": "Tecnología de Circuitos (Tecnologia de circuitos)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Tecnología de Circuitos (Tecnologia de circuitos)"
             }
           ]
         },
@@ -2063,57 +2442,68 @@
             {
               "nome": "Estadística (Estatística)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Estadística (Estatística)"
             },
             {
               "nome": "Instrumentación Industrial y Sensores (Instrumentação industrial e sensores)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Instrumentación Industrial y Sensores (Instrumentação industrial e sensores)"
             },
             {
               "nome": "Programación Avanzada (Programação avançada)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Programación Avanzada (Programação avançada)"
             },
             {
               "nome": "Programación de Robots (Programação de robôs)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Programación de Robots (Programação de robôs)"
             },
             {
               "nome": "Sistemas Operativos (Sistemas operacionais)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Sistemas Operativos (Sistemas operacionais)"
             },
             {
               "nome": "Gestión de Datos para la Industria (Gestão de dados para a indústria)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Gestión de Datos para la Industria (Gestão de dados para a indústria)"
             },
             {
               "nome": "Informática Gráfica (Informática gráfica)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Informática Gráfica (Informática gráfica)"
             },
             {
               "nome": "Marco Legal de la Empresa (Marco legal da empresa)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Marco Legal de la Empresa (Marco legal da empresa)"
             },
             {
               "nome": "Sistemas de Tiempo Real (Sistemas de tempo real)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Sistemas de Tiempo Real (Sistemas de tempo real)"
             },
             {
               "nome": "Sistemas Empotrados (Sistemas embarcados)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Sistemas Empotrados (Sistemas embarcados)"
             },
             {
               "nome": "Proyecto RII 2: Desarrollo y Programación (Projeto RII 2: desenvolvimento e programação)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Proyecto RII 2: Desarrollo y Programación (Projeto RII 2: desenvolvimento e programação)"
             }
           ]
         },
@@ -2123,57 +2513,68 @@
             {
               "nome": "Entornos Operativos para Robótica e Informática Industrial (Ambientes operacionais para robótica e informática industrial)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Entornos Operativos para Robótica e Informática Industrial (Ambientes operacionais para robótica e informática industrial)"
             },
             {
               "nome": "Interfaces Humano-Máquina (Interfaces humano-máquina)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Interfaces Humano-Máquina (Interfaces humano-máquina)"
             },
             {
               "nome": "Logística Industrial y Optimización (Logística industrial e otimização)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Logística Industrial y Optimización (Logística industrial e otimização)"
             },
             {
               "nome": "Sistemas Inteligentes (Sistemas inteligentes)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Sistemas Inteligentes (Sistemas inteligentes)"
             },
             {
               "nome": "Visión por Computador (Visão por computador)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Visión por Computador (Visão por computador)"
             },
             {
               "nome": "Agentes Inteligentes (Agentes inteligentes)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Agentes Inteligentes (Agentes inteligentes)"
             },
             {
               "nome": "Control Discreto de Procesos Industriales (Controle discreto de processos industriais)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Control Discreto de Procesos Industriales (Controle discreto de processos industriais)"
             },
             {
               "nome": "Redes Industriales (Redes industriais)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Redes Industriales (Redes industriais)"
             },
             {
               "nome": "Robótica Móvil (Robótica móvel)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Robótica Móvil (Robótica móvel)"
             },
             {
               "nome": "Visión 3D (Visão 3D)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Visión 3D (Visão 3D)"
             },
             {
               "nome": "Proyecto RII 3: Robots Inteligentes (Projeto RII 3: robôs inteligentes)",
               "ects": 12,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Proyecto RII 3: Robots Inteligentes (Projeto RII 3: robôs inteligentes)"
             }
           ]
         },
@@ -2183,243 +2584,291 @@
             {
               "nome": "Alemán académico y profesional B1 (Alemão acadêmico e profissional B1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional B1 (Alemão acadêmico e profissional B1)"
             },
             {
               "nome": "Alemán académico y profesional B2 (Alemão acadêmico e profissional B2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional B2 (Alemão acadêmico e profissional B2)"
             },
             {
               "nome": "Aprendizaje Automático (Aprendizado de máquina)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Aprendizaje Automático (Aprendizado de máquina)"
             },
             {
               "nome": "Automatización Industrial (Automação industrial)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Automatización Industrial (Automação industrial)"
             },
             {
               "nome": "Ciberseguridad Industrial (Cibersegurança industrial)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Ciberseguridad Industrial (Cibersegurança industrial)"
             },
             {
               "nome": "Diseño e Impresión 3D (Projeto e impressão 3D)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Diseño e Impresión 3D (Projeto e impressão 3D)"
             },
             {
               "nome": "Francés académico y profesional A1 (Francês acadêmico e profissional A1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional A1 (Francês acadêmico e profissional A1)"
             },
             {
               "nome": "Infraestructura Informática para Centros de Datos (Infraestrutura informática para centros de dados)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Infraestructura Informática para Centros de Datos (Infraestrutura informática para centros de dados)"
             },
             {
               "nome": "Italiano académico y profesional A1 (Italiano acadêmico e profissional A1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Italiano académico y profesional A1 (Italiano acadêmico e profissional A1)"
             },
             {
               "nome": "Modelado y Control de Robots (Modelagem e controle de robôs)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Modelado y Control de Robots (Modelagem e controle de robôs)"
             },
             {
               "nome": "Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1)"
             },
             {
               "nome": "Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2)"
             },
             {
               "nome": "Alemán académico y profesional A2 (Alemão acadêmico e profissional A2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional A2 (Alemão acadêmico e profissional A2)"
             },
             {
               "nome": "Análisis avanzado de datos en Ingeniería Informática (Análise avançada de dados em Engenharia Informática)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Análisis avanzado de datos en Ingeniería Informática (Análise avançada de dados em Engenharia Informática)"
             },
             {
               "nome": "Business Analytics (Análise de negócios)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Business Analytics (Análise de negócios)"
             },
             {
               "nome": "Computación científica (Computação científica)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Computación científica (Computação científica)"
             },
             {
               "nome": "English B2-Upper Intermediate English (Inglês B2 intermediário superior)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "English B2-Upper Intermediate English (Inglês B2 intermediário superior)"
             },
             {
               "nome": "Francés académico y profesional A2 (Francês acadêmico e profissional A2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional A2 (Francês acadêmico e profissional A2)"
             },
             {
               "nome": "Francés académico y profesional B1 (Francês acadêmico e profissional B1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional B1 (Francês acadêmico e profissional B1)"
             },
             {
               "nome": "Francés académico y profesional B2 (Francês acadêmico e profissional B2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional B2 (Francês acadêmico e profissional B2)"
             },
             {
               "nome": "Français scientifique et technique - B1 (Francês científico e técnico B1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Français scientifique et technique - B1 (Francês científico e técnico B1)"
             },
             {
               "nome": "Fábricas del Futuro (Fábricas do futuro)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Fábricas del Futuro (Fábricas do futuro)"
             },
             {
               "nome": "Intercambio Académico I (Intercâmbio acadêmico I)",
               "ects": 3,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio Académico I (Intercâmbio acadêmico I)"
             },
             {
               "nome": "Intercambio Académico II (Intercâmbio acadêmico II)",
               "ects": 3,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio Académico II (Intercâmbio acadêmico II)"
             },
             {
               "nome": "Intercambio Académico III (Intercâmbio acadêmico III)",
               "ects": 3,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio Académico III (Intercâmbio acadêmico III)"
             },
             {
               "nome": "Intercambio Académico IV (Intercâmbio acadêmico IV)",
               "ects": 3,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio Académico IV (Intercâmbio acadêmico IV)"
             },
             {
               "nome": "Intercambio Académico IX (Intercâmbio acadêmico IX)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio Académico IX (Intercâmbio acadêmico IX)"
             },
             {
               "nome": "Intercambio Académico V (Intercâmbio acadêmico V)",
               "ects": 3,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio Académico V (Intercâmbio acadêmico V)"
             },
             {
               "nome": "Intercambio Académico VI (Intercâmbio acadêmico VI)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio Académico VI (Intercâmbio acadêmico VI)"
             },
             {
               "nome": "Intercambio Académico VII (Intercâmbio acadêmico VII)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio Académico VII (Intercâmbio acadêmico VII)"
             },
             {
               "nome": "Intercambio Académico VIII (Intercâmbio acadêmico VIII)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio Académico VIII (Intercâmbio acadêmico VIII)"
             },
             {
               "nome": "Intercambio Académico X (Intercâmbio acadêmico X)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio Académico X (Intercâmbio acadêmico X)"
             },
             {
               "nome": "Intercambio Académico XI (Intercâmbio acadêmico XI)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Intercambio Académico XI (Intercâmbio acadêmico XI)"
             },
             {
               "nome": "Italiano académico y profesional A2 (Italiano acadêmico e profissional A2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Italiano académico y profesional A2 (Italiano acadêmico e profissional A2)"
             },
             {
               "nome": "Métodos Avanzados de Aprendizaje Automático para Robótica (Métodos avançados de aprendizado de máquina para robótica)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Métodos Avanzados de Aprendizaje Automático para Robótica (Métodos avançados de aprendizado de máquina para robótica)"
             },
             {
               "nome": "Quantum computing (Computação quântica)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Quantum computing (Computação quântica)"
             },
             {
               "nome": "Robótica Blanda (Robótica soft)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Robótica Blanda (Robótica soft)"
             },
             {
               "nome": "Robótica Médica y Asistencial (Robótica médica e assistencial)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Robótica Médica y Asistencial (Robótica médica e assistencial)"
             },
             {
               "nome": "Seguridad web (Segurança web)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Seguridad web (Segurança web)"
             },
             {
               "nome": "Sistemas Aéreos no Tripulados (Sistemas aéreos não tripulados)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Sistemas Aéreos no Tripulados (Sistemas aéreos não tripulados)"
             },
             {
               "nome": "Sistemas multimedia interactivos e inmersivos (Sistemas multimídia interativos e imersivos)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Sistemas multimedia interactivos e inmersivos (Sistemas multimídia interativos e imersivos)"
             },
             {
               "nome": "Strategic Data Analysis for IoT in Smart Cities (Análise estratégica de dados para IoT em cidades inteligentes)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Strategic Data Analysis for IoT in Smart Cities (Análise estratégica de dados para IoT em cidades inteligentes)"
             },
             {
               "nome": "Trabajo Fin de Grado (Trabalho de fim de graduação)",
               "ects": 12,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Trabajo Fin de Grado (Trabalho de fim de graduação)"
             },
             {
               "nome": "Técnicas de previsión (Técnicas de previsão)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Técnicas de previsión (Técnicas de previsão)"
             },
             {
               "nome": "Valencià tècnic - C1 (Valenciano técnico C1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Valencià tècnic - C1 (Valenciano técnico C1)"
             },
             {
               "nome": "Valencià tècnic - C2 (Valenciano técnico C2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Valencià tècnic - C2 (Valenciano técnico C2)"
             },
             {
               "nome": "Web Data Analytics (Análise de dados web)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Web Data Analytics (Análise de dados web)"
             }
           ]
         }
       ],
       "mencao_ou_itinerarios": "Sem menções publicadas. O grau é oferecido em dois itinerários de campus (não curriculares): ETSINF - Campus de Vera (Valência) e EPSA - Campus de Alcoy.",
-      "lacunas": "Idioma de docência não indicado de forma global na página oficial: a UPV informa a língua disciplina a disciplina (castellano/inglês/valenciano). A lista de optativas é maior do que os ECTS optativos exigidos (o aluno escolhe um subconjunto); as optativas incluem intercâmbio acadêmico e disciplinas de idiomas de outras escolas. Não foram encontradas lacunas de disciplinas: obrigatórias, formação básica e TFG completos e conferidos com o quadro oficial de créditos."
+      "lacunas": "Idioma de docência não indicado de forma global na página oficial: a UPV informa a língua disciplina a disciplina (castellano/inglês/valenciano). A lista de optativas é maior do que os ECTS optativos exigidos (o aluno escolhe um subconjunto); as optativas incluem intercâmbio acadêmico e disciplinas de idiomas de outras escolas. Não foram encontradas lacunas de disciplinas: obrigatórias, formação básica e TFG completos e conferidos com o quadro oficial de créditos.",
+      "curso_pt": "Graduação em Informática Industrial e Robótica"
     },
     {
       "sigla": "GIOI",
@@ -2437,47 +2886,56 @@
             {
               "nome": "Expresión Gráfica (Expressão gráfica)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Expresión Gráfica (Expressão gráfica)"
             },
             {
               "nome": "Física I (Física I)",
               "ects": 9,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Física I (Física I)"
             },
             {
               "nome": "Matemáticas I (Matemática I)",
               "ects": 9,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Matemáticas I (Matemática I)"
             },
             {
               "nome": "Química (Química)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Química (Química)"
             },
             {
               "nome": "Empresa y Economía Industrial (Empresa e economia industrial)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Empresa y Economía Industrial (Empresa e economia industrial)"
             },
             {
               "nome": "Estadística (Estatística)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Estadística (Estatística)"
             },
             {
               "nome": "Física II (Física II)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Física II (Física II)"
             },
             {
               "nome": "Informática (Informática)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Informática (Informática)"
             },
             {
               "nome": "Matemáticas II (Matemática II)",
               "ects": 6,
-              "tipo": "formação básica"
+              "tipo": "formação básica",
+              "nome_pt": "Matemáticas II (Matemática II)"
             }
           ]
         },
@@ -2487,67 +2945,80 @@
             {
               "nome": "Ciencia de materiales (Ciência dos materiais)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Ciencia de materiales (Ciência dos materiais)"
             },
             {
               "nome": "Estudio del Trabajo (Estudo do trabalho)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Estudio del Trabajo (Estudo do trabalho)"
             },
             {
               "nome": "Fundamentos de Organización de Empresas (Fundamentos de organização de empresas)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Fundamentos de Organización de Empresas (Fundamentos de organização de empresas)"
             },
             {
               "nome": "Sistemas automáticos (Sistemas automáticos)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Sistemas automáticos (Sistemas automáticos)"
             },
             {
               "nome": "Sistemas de Producción y Fabricación (Sistemas de produção e fabricação)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Sistemas de Producción y Fabricación (Sistemas de produção e fabricação)"
             },
             {
               "nome": "Tecnología del medio ambiente (Tecnologia do meio ambiente)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Tecnología del medio ambiente (Tecnologia do meio ambiente)"
             },
             {
               "nome": "Termodinámica (Termodinâmica)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Termodinámica (Termodinâmica)"
             },
             {
               "nome": "Diseño de Sistemas Productivos y Logísticos (Projeto de sistemas produtivos e logísticos)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Diseño de Sistemas Productivos y Logísticos (Projeto de sistemas produtivos e logísticos)"
             },
             {
               "nome": "Elasticidad y resistencia de materiales (Elasticidade e resistência dos materiais)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Elasticidad y resistencia de materiales (Elasticidade e resistência dos materiais)"
             },
             {
               "nome": "Mecánica de fluidos (Mecânica dos fluidos)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Mecánica de fluidos (Mecânica dos fluidos)"
             },
             {
               "nome": "Teoría de circuitos (Teoria de circuitos)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Teoría de circuitos (Teoria de circuitos)"
             },
             {
               "nome": "Teoría de máquinas (Teoria de máquinas)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Teoría de máquinas (Teoria de máquinas)"
             },
             {
               "nome": "Transmisión de calor (Transmissão de calor)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Transmisión de calor (Transmissão de calor)"
             }
           ]
         },
@@ -2557,157 +3028,188 @@
             {
               "nome": "Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1)"
             },
             {
               "nome": "Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2)"
             },
             {
               "nome": "Alemán académico y profesional A2 (Alemão acadêmico e profissional A2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional A2 (Alemão acadêmico e profissional A2)"
             },
             {
               "nome": "Alemán académico y profesional B1 (Alemão acadêmico e profissional B1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional B1 (Alemão acadêmico e profissional B1)"
             },
             {
               "nome": "Alemán académico y profesional B2 (Alemão acadêmico e profissional B2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional B2 (Alemão acadêmico e profissional B2)"
             },
             {
               "nome": "Análisis contable y financiero para la Organización industrial (Análise contábil e financeira para a Organização Industrial)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Análisis contable y financiero para la Organización industrial (Análise contábil e financeira para a Organização Industrial)"
             },
             {
               "nome": "Análisis y comercialización de productos y servicios de base tecnológica (Análise e comercialização de produtos e serviços de base tecnológica)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Análisis y comercialización de productos y servicios de base tecnológica (Análise e comercialização de produtos e serviços de base tecnológica)"
             },
             {
               "nome": "Francés académico y profesional A1 (Francês acadêmico e profissional A1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional A1 (Francês acadêmico e profissional A1)"
             },
             {
               "nome": "Francés académico y profesional A2 (Francês acadêmico e profissional A2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional A2 (Francês acadêmico e profissional A2)"
             },
             {
               "nome": "Francés académico y profesional B1 (Francês acadêmico e profissional B1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional B1 (Francês acadêmico e profissional B1)"
             },
             {
               "nome": "Francés académico y profesional B2 (Francês acadêmico e profissional B2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional B2 (Francês acadêmico e profissional B2)"
             },
             {
               "nome": "Français scientifique et technique - A2 (Francês científico e técnico A2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Français scientifique et technique - A2 (Francês científico e técnico A2)"
             },
             {
               "nome": "Français scientifique et technique - B1 (Francês científico e técnico B1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Français scientifique et technique - B1 (Francês científico e técnico B1)"
             },
             {
               "nome": "Inglés profesional para la ingeniería (B2)-A (Inglês profissional para engenharia B2-A)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Inglés profesional para la ingeniería (B2)-A (Inglês profissional para engenharia B2-A)"
             },
             {
               "nome": "Inglés técnico para la ingeniería (B1)-A (Inglês técnico para engenharia B1-A)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Inglés técnico para la ingeniería (B1)-A (Inglês técnico para engenharia B1-A)"
             },
             {
               "nome": "Italiano académico y profesional A1 (Italiano acadêmico e profissional A1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Italiano académico y profesional A1 (Italiano acadêmico e profissional A1)"
             },
             {
               "nome": "Planificación de Producción e Inventario (Planejamento de produção e inventário)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Planificación de Producción e Inventario (Planejamento de produção e inventário)"
             },
             {
               "nome": "Recursos Humanos en empresas industriales (Recursos humanos em empresas industriais)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Recursos Humanos en empresas industriales (Recursos humanos em empresas industriais)"
             },
             {
               "nome": "Sistemas electrónicos (Sistemas eletrônicos)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Sistemas electrónicos (Sistemas eletrônicos)"
             },
             {
               "nome": "Valencià tècnic - C1 (Valenciano técnico C1)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Valencià tècnic - C1 (Valenciano técnico C1)"
             },
             {
               "nome": "Valencià tècnic - C2 (Valenciano técnico C2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Valencià tècnic - C2 (Valenciano técnico C2)"
             },
             {
               "nome": "Análisis de costes y selección de inversiones industriales (Análise de custos e seleção de investimentos industriais)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Análisis de costes y selección de inversiones industriales (Análise de custos e seleção de investimentos industriais)"
             },
             {
               "nome": "Competitividad e innovación en la empresa (Competitividade e inovação na empresa)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Competitividad e innovación en la empresa (Competitividade e inovação na empresa)"
             },
             {
               "nome": "Comunicación efectiva y trabajo en equipo (Comunicação eficaz e trabalho em equipe)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Comunicación efectiva y trabajo en equipo (Comunicação eficaz e trabalho em equipe)"
             },
             {
               "nome": "Control Estadístico de la Calidad (Controle estatístico da qualidade)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Control Estadístico de la Calidad (Controle estatístico da qualidade)"
             },
             {
               "nome": "Inglés profesional para la ingeniería (B2)-B (Inglês profissional para engenharia B2-B)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Inglés profesional para la ingeniería (B2)-B (Inglês profissional para engenharia B2-B)"
             },
             {
               "nome": "Inglés técnico para la ingeniería (B1)-B (Inglês técnico para engenharia B1-B)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Inglés técnico para la ingeniería (B1)-B (Inglês técnico para engenharia B1-B)"
             },
             {
               "nome": "Italiano académico y profesional A2 (Italiano acadêmico e profissional A2)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Italiano académico y profesional A2 (Italiano acadêmico e profissional A2)"
             },
             {
               "nome": "Programación y Control de Producción y Operaciones (Programação e controle de produção e operações)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Programación y Control de Producción y Operaciones (Programação e controle de produção e operações)"
             },
             {
               "nome": "Sistemas Integrados de información para la Organización Industrial (Sistemas integrados de informação para a Organização Industrial)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Sistemas Integrados de información para la Organización Industrial (Sistemas integrados de informação para a Organização Industrial)"
             },
             {
               "nome": "Métodos cuantitativos de Organización Industrial (Métodos quantitativos de Organização Industrial)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Métodos cuantitativos de Organización Industrial (Métodos quantitativos de Organização Industrial)"
             }
           ]
         },
@@ -2717,293 +3219,351 @@
             {
               "nome": "Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1)"
             },
             {
               "nome": "Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2)"
             },
             {
               "nome": "Alemán académico y profesional A2 (Alemão acadêmico e profissional A2)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional A2 (Alemão acadêmico e profissional A2)"
             },
             {
               "nome": "Alemán académico y profesional B1 (Alemão acadêmico e profissional B1)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional B1 (Alemão acadêmico e profissional B1)"
             },
             {
               "nome": "Alemán académico y profesional B2 (Alemão acadêmico e profissional B2)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Alemán académico y profesional B2 (Alemão acadêmico e profissional B2)"
             },
             {
               "nome": "Computer Simulation, Innovation and Enterpreneurship (Simulação computacional, inovação e empreendedorismo)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Computer Simulation, Innovation and Enterpreneurship (Simulação computacional, inovação e empreendedorismo)"
             },
             {
               "nome": "Dirección estratégica (Direção estratégica)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Dirección estratégica (Direção estratégica)"
             },
             {
               "nome": "Equipos de alto rendimiento para la mejora continua (Equipes de alto desempenho para a melhoria contínua)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Equipos de alto rendimiento para la mejora continua (Equipes de alto desempenho para a melhoria contínua)"
             },
             {
               "nome": "Estructuras (Estruturas)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Estructuras (Estruturas)"
             },
             {
               "nome": "Francés académico y profesional A1 (Francês acadêmico e profissional A1)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional A1 (Francês acadêmico e profissional A1)"
             },
             {
               "nome": "Francés académico y profesional A2 (Francês acadêmico e profissional A2)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional A2 (Francês acadêmico e profissional A2)"
             },
             {
               "nome": "Francés académico y profesional B1 (Francês acadêmico e profissional B1)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional B1 (Francês acadêmico e profissional B1)"
             },
             {
               "nome": "Francés académico y profesional B2 (Francês acadêmico e profissional B2)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Francés académico y profesional B2 (Francês acadêmico e profissional B2)"
             },
             {
               "nome": "Français scientifique et technique - A2 (Francês científico e técnico A2)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Français scientifique et technique - A2 (Francês científico e técnico A2)"
             },
             {
               "nome": "Français scientifique et technique - B1 (Francês científico e técnico B1)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Français scientifique et technique - B1 (Francês científico e técnico B1)"
             },
             {
               "nome": "Gestión de la Calidad Total (Gestão da qualidade total)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Gestión de la Calidad Total (Gestão da qualidade total)"
             },
             {
               "nome": "GIOI Intercambio Académico I (Intercâmbio acadêmico GIOI I)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "GIOI Intercambio Académico I (Intercâmbio acadêmico GIOI I)"
             },
             {
               "nome": "GIOI Intercambio Académico II (Intercâmbio acadêmico GIOI II)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "GIOI Intercambio Académico II (Intercâmbio acadêmico GIOI II)"
             },
             {
               "nome": "GIOI Intercambio Académico III (Intercâmbio acadêmico GIOI III)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "GIOI Intercambio Académico III (Intercâmbio acadêmico GIOI III)"
             },
             {
               "nome": "Ingeniería Gráfica (Engenharia gráfica)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Ingeniería Gráfica (Engenharia gráfica)"
             },
             {
               "nome": "Inglés profesional para la ingeniería (B2)-A (Inglês profissional para engenharia B2-A)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Inglés profesional para la ingeniería (B2)-A (Inglês profissional para engenharia B2-A)"
             },
             {
               "nome": "Italiano académico y profesional A1 (Italiano acadêmico e profissional A1)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Italiano académico y profesional A1 (Italiano acadêmico e profissional A1)"
             },
             {
               "nome": "Máquinas Hidráulicas (Máquinas hidráulicas)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Máquinas Hidráulicas (Máquinas hidráulicas)"
             },
             {
               "nome": "Proyectos (Projetos)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Proyectos (Projetos)"
             },
             {
               "nome": "Seguridad y Prevención de Riesgos Laborales. Legislación Básica para Empresas industriales (Segurança e prevenção de riscos laborais: legislação básica para empresas industriais)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Seguridad y Prevención de Riesgos Laborales. Legislación Básica para Empresas industriales (Segurança e prevenção de riscos laborais: legislação básica para empresas industriais)"
             },
             {
               "nome": "Tecnología de la Construcción (Tecnologia da construção)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Tecnología de la Construcción (Tecnologia da construção)"
             },
             {
               "nome": "Tecnología de máquinas (Tecnologia de máquinas)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Tecnología de máquinas (Tecnologia de máquinas)"
             },
             {
               "nome": "Tecnología Eléctrica (Tecnologia elétrica)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Tecnología Eléctrica (Tecnologia elétrica)"
             },
             {
               "nome": "Tecnología Energética (Tecnologia energética)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Tecnología Energética (Tecnologia energética)"
             },
             {
               "nome": "Valencià tècnic - C1 (Valenciano técnico C1)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Valencià tècnic - C1 (Valenciano técnico C1)"
             },
             {
               "nome": "Valencià tècnic - C2 (Valenciano técnico C2)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Valencià tècnic - C2 (Valenciano técnico C2)"
             },
             {
               "nome": "Consultoría estratégica y Creación de Empresas (Consultoria estratégica e criação de empresas)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Consultoría estratégica y Creación de Empresas (Consultoria estratégica e criação de empresas)"
             },
             {
               "nome": "Diseño Avanzado de Sistemas de Producción (Projeto avançado de sistemas de produção)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Diseño Avanzado de Sistemas de Producción (Projeto avançado de sistemas de produção)"
             },
             {
               "nome": "Diseño y Gestión de almacenes (Projeto e gestão de armazéns)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Diseño y Gestión de almacenes (Projeto e gestão de armazéns)"
             },
             {
               "nome": "Fabricación Asistida por Ordenador (Fabricação assistida por computador)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Fabricación Asistida por Ordenador (Fabricação assistida por computador)"
             },
             {
               "nome": "Física Cuántica para Ingeniería (Física quântica para engenharia)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Física Cuántica para Ingeniería (Física quântica para engenharia)"
             },
             {
               "nome": "Gestión por Procesos de negocio. Implantación, Desarrollo y Simulación (Gestão por processos de negócio: implantação, desenvolvimento e simulação)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Gestión por Procesos de negocio. Implantación, Desarrollo y Simulación (Gestão por processos de negócio: implantação, desenvolvimento e simulação)"
             },
             {
               "nome": "Inglés profesional para la ingeniería (B2)-B (Inglês profissional para engenharia B2-B)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Inglés profesional para la ingeniería (B2)-B (Inglês profissional para engenharia B2-B)"
             },
             {
               "nome": "Integración de Sistemas Informáticos en la industria (Integração de sistemas informáticos na indústria)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Integración de Sistemas Informáticos en la industria (Integração de sistemas informáticos na indústria)"
             },
             {
               "nome": "Inteligencia competitiva y Vigilancia Tecnológica (Inteligência competitiva e vigilância tecnológica)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Inteligencia competitiva y Vigilancia Tecnológica (Inteligência competitiva e vigilância tecnológica)"
             },
             {
               "nome": "Introduction to Quantum Technologies - B (Introdução às tecnologias quânticas B)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Introduction to Quantum Technologies - B (Introdução às tecnologias quânticas B)"
             },
             {
               "nome": "Italiano académico y profesional A2 (Italiano acadêmico e profissional A2)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Italiano académico y profesional A2 (Italiano acadêmico e profissional A2)"
             },
             {
               "nome": "Logística de distribución directa e inversa (Logística de distribuição direta e reversa)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Logística de distribución directa e inversa (Logística de distribuição direta e reversa)"
             },
             {
               "nome": "Mantenimiento de Sistemas Productivos (Manutenção de sistemas produtivos)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Mantenimiento de Sistemas Productivos (Manutenção de sistemas produtivos)"
             },
             {
               "nome": "Máquinas Eléctricas (Máquinas elétricas)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Máquinas Eléctricas (Máquinas elétricas)"
             },
             {
               "nome": "Máquinas Térmicas (Máquinas térmicas)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Máquinas Térmicas (Máquinas térmicas)"
             },
             {
               "nome": "Plantas Industriales. Distribución en Planta y exigencias ambientales (Plantas industriais: distribuição em planta e exigências ambientais)",
               "ects": 7.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Plantas Industriales. Distribución en Planta y exigencias ambientales (Plantas industriais: distribuição em planta e exigências ambientais)"
             },
             {
               "nome": "Proyectos de Plantas Industriales (Projetos de plantas industriais)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Proyectos de Plantas Industriales (Projetos de plantas industriais)"
             },
             {
               "nome": "Sistemas de Información y Gestión del Conocimiento (Sistemas de informação e gestão do conhecimento)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Sistemas de Información y Gestión del Conocimiento (Sistemas de informação e gestão do conhecimento)"
             },
             {
               "nome": "Sistemas de Producción Automatizados (Sistemas de produção automatizados)",
               "ects": 7.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Sistemas de Producción Automatizados (Sistemas de produção automatizados)"
             },
             {
               "nome": "Sistemas Integrados de Información en Empresas industriales (Sistemas integrados de informação em empresas industriais)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Sistemas Integrados de Información en Empresas industriales (Sistemas integrados de informação em empresas industriais)"
             },
             {
               "nome": "Tecnología Automática (Tecnologia automática)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Tecnología Automática (Tecnologia automática)"
             },
             {
               "nome": "Tecnología de Materiales (Tecnologia de materiais)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Tecnología de Materiales (Tecnologia de materiais)"
             },
             {
               "nome": "Tecnología Electrónica (Tecnologia eletrônica)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Tecnología Electrónica (Tecnologia eletrônica)"
             },
             {
               "nome": "Tecnología Informática Industrial (Tecnologia informática industrial)",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Tecnología Informática Industrial (Tecnologia informática industrial)"
             },
             {
               "nome": "Trabajo Fin de Grado (Trabalho de fim de graduação)",
               "ects": 12,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Trabajo Fin de Grado (Trabalho de fim de graduação)"
             },
             {
               "nome": "Valoración de intangibles y Protección de la Innovación industrial (Valoração de intangíveis e proteção da inovação industrial)",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Valoración de intangibles y Protección de la Innovación industrial (Valoração de intangíveis e proteção da inovação industrial)"
             }
           ]
         }
       ],
       "mencao_ou_itinerarios": "Sem menções nem itinerários curriculares publicados no plano oficial de 2026-2027. Título com selo EUR-ACE.",
-      "lacunas": "Idioma de docência não indicado de forma global na página oficial: a UPV informa a língua disciplina a disciplina (castellano/inglês/valenciano). A lista de optativas é maior do que os ECTS optativos exigidos (o aluno escolhe um subconjunto); as optativas incluem intercâmbio acadêmico e disciplinas de idiomas de outras escolas. Não foram encontradas lacunas de disciplinas: obrigatórias, formação básica e TFG completos e conferidos com o quadro oficial de créditos."
+      "lacunas": "Idioma de docência não indicado de forma global na página oficial: a UPV informa a língua disciplina a disciplina (castellano/inglês/valenciano). A lista de optativas é maior do que os ECTS optativos exigidos (o aluno escolhe um subconjunto); as optativas incluem intercâmbio acadêmico e disciplinas de idiomas de outras escolas. Não foram encontradas lacunas de disciplinas: obrigatórias, formação básica e TFG completos e conferidos com o quadro oficial de créditos.",
+      "curso_pt": "Graduação em Engenharia de Organização Industrial"
     }
   ]
 }

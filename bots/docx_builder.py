@@ -511,6 +511,9 @@ def converter_md_para_docx(md_texto: str, caminho: str) -> None:
             na_capa = nivel == 0
             par = doc.add_heading(bloco[2], level=nivel)
             _titulo_preto(par)
+            par.paragraph_format.keep_with_next = True
+            par.paragraph_format.space_before = Pt(14 if nivel > 1 else 20)
+            par.paragraph_format.space_after = Pt(6)
             if quebrar_antes:
                 par.paragraph_format.page_break_before = True
             if nivel == 0:
@@ -531,6 +534,13 @@ def converter_md_para_docx(md_texto: str, caminho: str) -> None:
                 espaco_run.font.size = Pt(2)
                 espaco_run.font.color.rgb = PRETO
             secao_atual = _criar_tabela(doc, secao_atual, bloco[1])
+            if _ultimo_emitido[0] == "tabela":
+                espaco_final = doc.add_paragraph()
+                espaco_final.paragraph_format.space_before = Pt(0)
+                espaco_final.paragraph_format.space_after = Pt(0)
+                run_espaco = espaco_final.add_run("")
+                run_espaco.font.size = Pt(2)
+                run_espaco.font.color.rgb = PRETO
             pagina_com_conteudo = True
 
         elif tipo == "sumario":
@@ -559,6 +569,9 @@ def converter_md_para_docx(md_texto: str, caminho: str) -> None:
             else:
                 par = doc.add_paragraph(style="List Bullet")
                 _adicionar_formatado(par, bloco[2])
+            par.paragraph_format.space_before = Pt(2)
+            par.paragraph_format.space_after = Pt(4)
+            par.paragraph_format.left_indent = Cm(0.6)
             pagina_com_conteudo = True
 
         else:
@@ -566,6 +579,11 @@ def converter_md_para_docx(md_texto: str, caminho: str) -> None:
             _adicionar_formatado(par, bloco[1])
             if na_capa:
                 par.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            else:
+                par.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
+            par.paragraph_format.space_before = Pt(4)
+            par.paragraph_format.space_after = Pt(8)
+            par.paragraph_format.line_spacing = 1.15
             pagina_com_conteudo = True
 
         _ultimo_emitido[0] = tipo

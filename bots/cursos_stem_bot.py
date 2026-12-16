@@ -1,10 +1,3 @@
-"""Cursos de Ciência da Computação e Biotecnologia na UPV: graus e mestrados
-oficiais com carga horária, preço por crédito, vagas, idioma de instrução e
-requisitos de admissão, verificados nos catálogos oficiais da universidade.
-
-Gera `data/raw/cursos_stem.json`.
-"""
-
 from __future__ import annotations
 
 import sys

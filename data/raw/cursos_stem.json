@@ -20,7 +20,8 @@
       "preco_credito": "17,34 € por crédito (2026-2027)",
       "idioma": "Espanhol como língua de instrução; B2 de espanhol exigido para admissão",
       "acesso": "Qualquer bacharelado, com reconhecimento de pelo menos 30 ECTS",
-      "url": "https://www.upv.es/titulaciones/GB/indexc.html"
+      "url": "https://www.upv.es/titulaciones/GB/indexc.html",
+      "curso_pt": "Graduação em Biotecnologia"
     },
     {
       "tipo": "Grau",
@@ -39,7 +40,8 @@
       "preco_credito": "17,34 € por crédito (2026-2027)",
       "idioma": "Espanhol como língua de instrução; sem requisito B2 na lista oficial de 2026-2027",
       "acesso": "Qualquer bacharelado, com reconhecimento de pelo menos 30 ECTS",
-      "url": "https://www.upv.es/titulaciones/GCD/indexc.html"
+      "url": "https://www.upv.es/titulaciones/GCD/indexc.html",
+      "curso_pt": "Graduação em Ciência de Dados"
     },
     {
       "tipo": "Grau",
@@ -58,7 +60,8 @@
       "preco_credito": "17,34 € por crédito (2026-2027)",
       "idioma": "Espanhol como língua de instrução; B2 de espanhol exigido para admissão",
       "acesso": "Qualquer bacharelado, com reconhecimento de pelo menos 30 ECTS",
-      "url": "https://www.upv.es/titulaciones/GCTA/indexc.html"
+      "url": "https://www.upv.es/titulaciones/GCTA/indexc.html",
+      "curso_pt": "Graduação em Ciência e Tecnologia de Alimentos"
     },
     {
       "tipo": "Grau",
@@ -77,7 +80,8 @@
       "preco_credito": "17,34 € por crédito (2026-2027)",
       "idioma": "Espanhol como língua de instrução; B2 de espanhol exigido para admissão",
       "acesso": "Qualquer bacharelado, com reconhecimento de pelo menos 30 ECTS",
-      "url": "https://www.upv.es/estudios/grado/GII-itinerarios-es.html"
+      "url": "https://www.upv.es/estudios/grado/GII-itinerarios-es.html",
+      "curso_pt": "Graduação em Engenharia Informática"
     },
     {
       "tipo": "Grau",
@@ -96,7 +100,8 @@
       "preco_credito": "17,34 € por crédito (2026-2027)",
       "idioma": "Espanhol como língua de instrução; sem requisito B2 na lista oficial de 2026-2027",
       "acesso": "Qualquer bacharelado, com reconhecimento de pelo menos 30 ECTS",
-      "url": "https://www.upv.es/estudios/grado/GIAR-itinerarios-es.html"
+      "url": "https://www.upv.es/estudios/grado/GIAR-itinerarios-es.html",
+      "curso_pt": "Graduação em Inteligência Artificial"
     },
     {
       "tipo": "Grau",
@@ -115,7 +120,8 @@
       "preco_credito": "17,34 € por crédito (2026-2027)",
       "idioma": "Espanhol como língua de instrução; sem requisito B2 na lista oficial de 2026-2027",
       "acesso": "Qualquer bacharelado, com reconhecimento de pelo menos 30 ECTS",
-      "url": "https://www.upv.es/titulaciones/GIOI/indexc.html"
+      "url": "https://www.upv.es/titulaciones/GIOI/indexc.html",
+      "curso_pt": "Graduação em Engenharia de Organização Industrial"
     },
     {
       "tipo": "Grau",
@@ -134,7 +140,8 @@
       "preco_credito": "17,34 € por crédito (2026-2027)",
       "idioma": "Espanhol como língua de instrução; B2 de espanhol exigido para admissão",
       "acesso": "Qualquer bacharelado, com reconhecimento de pelo menos 30 ECTS",
-      "url": "https://www.upv.es/estudios/grado/GIIROB-itinerarios-es.html"
+      "url": "https://www.upv.es/estudios/grado/GIIROB-itinerarios-es.html",
+      "curso_pt": "Graduação em Informática Industrial e Robótica"
     },
     {
       "tipo": "Mestrado oficial",
@@ -153,7 +160,8 @@
       "preco_credito": "35,34 € por crédito (tipo 1) e 70,68 € (tipo 2, não residente)",
       "idioma": "Espanhol",
       "acesso": "Titulares de grau de qualquer área; acesso direto ao mestrado oficial",
-      "url": "https://www.upv.es/estudios/master/mubb/"
+      "url": "https://www.upv.es/estudios/master/mubb/",
+      "curso_pt": "Máster Universitario en Biotecnología Biomédica"
     },
     {
       "tipo": "Mestrado oficial",
@@ -172,7 +180,8 @@
       "preco_credito": "35,34 € por crédito (tipo 1); o não residente paga o dobro",
       "idioma": "Espanhol e valenciano",
       "acesso": "Titulares de grau de qualquer área; acesso direto ao mestrado oficial",
-      "url": "https://www.upv.es/estudios/master/mubmcp/"
+      "url": "https://www.upv.es/estudios/master/mubmcp/",
+      "curso_pt": "Máster Universitario en Biotecnología Molecular y Celular de Plantas"
     },
     {
       "tipo": "Mestrado oficial",
@@ -191,7 +200,8 @@
       "preco_credito": "35,34 € por crédito (tipo 1) e 70,68 € (tipo 2, não residente)",
       "idioma": "Espanhol e valenciano",
       "acesso": "Titulares de grau de qualquer área; acesso direto ao mestrado oficial",
-      "url": "https://www.upv.es/estudios/master/mucia/"
+      "url": "https://www.upv.es/estudios/master/mucia/",
+      "curso_pt": "Máster Universitario en Ciencia e Ingeniería de los Alimentos"
     },
     {
       "tipo": "Mestrado oficial",
@@ -210,7 +220,8 @@
       "preco_credito": "35,34 € por crédito (tipo 1); o não residente paga o dobro",
       "idioma": "Espanhol e valenciano",
       "acesso": "Titulares de grau de qualquer área; acesso direto ao mestrado oficial",
-      "url": "https://www.upv.es/estudios/master/mugsca/"
+      "url": "https://www.upv.es/estudios/master/mugsca/",
+      "curso_pt": "Máster Universitario en Gestión de la Segurança y Qualidade Alimentar"
     },
     {
       "tipo": "Mestrado oficial",
@@ -229,7 +240,8 @@
       "preco_credito": "27,67 € por crédito (tipo 1); o não residente paga o dobro",
       "idioma": "Espanhol e valenciano",
       "acesso": "Titulares de grau de qualquer área; acesso direto ao mestrado oficial",
-      "url": "https://www.upv.es/estudios/master/mumgabr/"
+      "url": "https://www.upv.es/estudios/master/mumgabr/",
+      "curso_pt": "Máster Universitario en Mejora Genética Animal y Biotecnología de la Reproducción"
     },
     {
       "tipo": "Mestrado oficial",
@@ -248,7 +260,8 @@
       "preco_credito": "17,34 € por crédito (tipo 1) e 34,68 € (tipo 2, não residente)",
       "idioma": "Espanhol",
       "acesso": "Titulares de grau de qualquer área; acesso direto ao mestrado oficial",
-      "url": "https://www.upv.es/estudios/master/muiinf/"
+      "url": "https://www.upv.es/estudios/master/muiinf/",
+      "curso_pt": "Máster Universitario en Ingeniería Informática"
     },
     {
       "tipo": "Mestrado oficial",
@@ -267,7 +280,8 @@
       "preco_credito": "35,34 € por crédito (tipo 1) e 70,68 € (tipo 2, não residente)",
       "idioma": "Espanhol",
       "acesso": "Titulares de grau de qualquer área; acesso direto ao mestrado oficial",
-      "url": "https://www.upv.es/estudios/master/mucc/"
+      "url": "https://www.upv.es/estudios/master/mucc/",
+      "curso_pt": "Máster Universitario en Ciberseguridad y Ciberinteligencia"
     },
     {
       "tipo": "Mestrado oficial",
@@ -286,7 +300,8 @@
       "preco_credito": "35,34 € por crédito (tipo 1) e 70,68 € (tipo 2, não residente)",
       "idioma": "Espanhol e valenciano",
       "acesso": "Titulares de grau de qualquer área; acesso direto ao mestrado oficial",
-      "url": "https://www.upv.es/estudios/master/muiarfid/"
+      "url": "https://www.upv.es/estudios/master/muiarfid/",
+      "curso_pt": "Máster Universitario en Inteligencia Artificial, Reconocimiento de Formas e Imagen Digital"
     },
     {
       "tipo": "Mestrado oficial",
@@ -305,7 +320,8 @@
       "preco_credito": "35,34 € por crédito (tipo 1) e 70,68 € (tipo 2, não residente)",
       "idioma": "Espanhol e valenciano",
       "acesso": "Titulares de grau de qualquer área; acesso direto ao mestrado oficial",
-      "url": "https://www.upv.es/estudios/master/muitss/"
+      "url": "https://www.upv.es/estudios/master/muitss/",
+      "curso_pt": "Máster Universitario en Ingeniería y Tecnología de Sistemas Software"
     },
     {
       "tipo": "Mestrado oficial",
@@ -324,7 +340,8 @@
       "preco_credito": "35,34 € por crédito (tipo 1); o não residente paga o dobro",
       "idioma": "Espanhol e valenciano",
       "acesso": "Titulares de grau de qualquer área; acesso direto ao mestrado oficial",
-      "url": "https://www.upv.es/estudios/master/muiadmptd/"
+      "url": "https://www.upv.es/estudios/master/muiadmptd/",
+      "curso_pt": "Máster Universitario en Ingeniería de Análisis de Dados, Mejora de Processos y Toma de Decisiones"
     }
   ],
   "rotas": [

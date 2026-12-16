@@ -36,57 +36,59 @@ Classificação: Documento técnico de apoio à decisão
 6.2 Certificações recomendadas .......... 28
 6.3 Países prioritários .......... 29
 6.4 Salários oficiais por setor (Eurostat) .......... 30
-6.5 Vagas reais coletadas para este perfil .......... 31
-7. ANÁLISE DAS FORMAÇÕES (INDEPENDENTE POR GRADUAÇÃO) .......... 32
-7.1 Formação: Ciência da Computação .......... 33
-7.2 Formação: Biotecnologia .......... 34
-8. ROTA ACADÊMICA: UNIVERSIDADES, BOLSAS E TRABALHO PARALELO .......... 35
-8.1 Universidades europeias com programas em inglês (exemplos por país) .......... 36
-8.2 Bolsas de estudo e benefícios (valores de referência 2026) .......... 37
-8.3 Trabalho paralelo durante os estudos .......... 38
-8.4 Bolsas de pós-graduação por universidade em toda a Europa .......... 39
-8.5 Modalidades da bolsa: dedicação exclusiva, projeto com empresa e trabalho paralelo .......... 43
-8.6 Portais oficiais de bolsas com resposta HTTP 200 nesta edição .......... 44
-8.7 Como concorrer às bolsas e requisitos .......... 45
-8.8 Rota pela escola de idiomas: visto de estudante e conversão para visto de trabalho .......... 46
-8.9 Catálogo de bolsas financiadas por país .......... 47
-8.10 Universidades públicas europeias sem propina ou com propina baixa .......... 50
-9. TRANSFERÊNCIA DE CURSO E MUDANÇA DE UNIVERSIDADE .......... 51
-9.1 Processo oficial de transferência de curso na UPV .......... 51
-9.2 Transferência de curso em outros países .......... 54
-9.3 Etapas e checklist de documentos .......... 63
-9.4 Calendário de editais: transferência, mudança de universidade e reconhecimento .......... 65
-9.5 Processo oficial de transferência em outras universidades .......... 66
-10. INGRESSO DE GRADUADOS DE OUTROS CURSOS E VISTO DE ESTUDANTE .......... 77
-10.1 Rotas de ingresso de graduados de outros cursos .......... 77
-10.2 Universidades que aceitam graduados de outras áreas .......... 79
-10.3 Visto de estudante após a mudança de curso .......... 81
-10.4 Calendário de editais: ingresso de graduados, estudantes estrangeiros e vistos .......... 82
-10.5 Mês a mês: o que abre durante o ano .......... 84
-11. CARGA HORÁRIA, TRABALHO DE ESTUDANTE E SALÁRIOS .......... 87
-11.1 Sistemas de créditos e carga horária .......... 87
-11.2 Limite de trabalho por país .......... 89
-11.3 Vagas para estudantes e tipos de trabalho .......... 91
-11.4 Salários de estudantes e renda com 15 horas por semana .......... 92
-12. CURSOS DE CIÊNCIA DA COMPUTAÇÃO E BIOTECNOLOGIA .......... 94
-12.1 Graus de Ciência da Computação e Biotecnologia na UPV .......... 94
-12.2 Mestrados oficiais de computação e biotecnologia .......... 112
-12.3 Rotas de conversão de graduação para esses cursos .......... 114
-12.4 Requisitos, prazos e custos de admissão .......... 116
-12.5 Grade curricular dos graus da UPV (Ciência da Computação e Biotecnologia) .......... 118
-12.6 Grade curricular em outras universidades sem propina .......... 128
-13. TRIBUTAÇÃO COMPARADA .......... 141
-14. MERCADO DE TRABALHO: VAGAS COLETADAS .......... 142
-14.1 Distribuição por país .......... 142
-14.2 Vagas coletadas online (com fonte, data de publicação e link) .......... 143
-14.3 Base de referência: vagas de referência por país .......... 251
-15. SALÁRIOS E REFERÊNCIAS DE MERCADO .......... 255
-15.1 Faixas salariais por cargo e área .......... 255
-16. EMPRESAS E INSTITUIÇÕES-ALVO .......... 256
-17. PLATAFORMAS DE BUSCA E PALAVRAS-CHAVE .......... 257
-18. SEGURANÇA: GOLPES E RED FLAGS .......... 258
-19. PLANO DE AÇÃO .......... 260
-20. REFERÊNCIAS .......... 264
+6.5 Vagas reais coletadas para este perfil .......... 32
+7. ANÁLISE DAS FORMAÇÕES (INDEPENDENTE POR GRADUAÇÃO) .......... 33
+7.1 Formação: Ciência da Computação .......... 34
+7.2 Formação: Biotecnologia .......... 35
+8. ROTA ACADÊMICA: UNIVERSIDADES, BOLSAS E TRABALHO PARALELO .......... 36
+8.1 Universidades europeias com programas em inglês (exemplos por país) .......... 37
+8.2 Bolsas de estudo e benefícios (valores de referência 2026) .......... 38
+8.3 Trabalho paralelo durante os estudos .......... 39
+8.4 Bolsas de pós-graduação por universidade em toda a Europa .......... 40
+8.5 Modalidades da bolsa: dedicação exclusiva, projeto com empresa e trabalho paralelo .......... 46
+8.6 Portais oficiais de bolsas com resposta HTTP 200 nesta edição .......... 47
+8.7 Como concorrer às bolsas e requisitos .......... 48
+8.8 Rota pela escola de idiomas: visto de estudante e conversão para visto de trabalho .......... 49
+8.9 Catálogo de bolsas financiadas por país .......... 50
+8.10 Universidades públicas europeias sem propina ou com propina baixa .......... 53
+9. TRANSFERÊNCIA DE CURSO E MUDANÇA DE UNIVERSIDADE .......... 54
+9.1 Processo oficial de transferência de curso na UPV .......... 54
+9.2 Transferência de curso em outros países .......... 57
+9.3 Etapas e checklist de documentos .......... 66
+9.4 Calendário de editais: transferência, mudança de universidade e reconhecimento .......... 68
+9.5 Processo oficial de transferência em outras universidades .......... 69
+10. INGRESSO DE GRADUADOS DE OUTROS CURSOS E VISTO DE ESTUDANTE .......... 80
+10.1 Rotas de ingresso de graduados de outros cursos .......... 80
+10.2 Universidades que aceitam graduados de outras áreas .......... 82
+10.3 Visto de estudante após a mudança de curso .......... 83
+10.4 Calendário de editais: ingresso de graduados, estudantes estrangeiros e vistos .......... 84
+10.5 Mês a mês: o que abre durante o ano .......... 86
+11. CARGA HORÁRIA, TRABALHO DE ESTUDANTE E SALÁRIOS .......... 89
+11.1 Sistemas de créditos e carga horária .......... 89
+11.2 Limite de trabalho por país .......... 91
+11.3 Vagas para estudantes e tipos de trabalho .......... 93
+11.4 Salários de estudantes e renda com 15 horas por semana .......... 94
+12. CURSOS DE CIÊNCIA DA COMPUTAÇÃO E BIOTECNOLOGIA .......... 96
+12.1 Graus de Ciência da Computação e Biotecnologia na UPV .......... 96
+12.2 Mestrados oficiais de computação e biotecnologia .......... 99
+12.3 Rotas de conversão de graduação para esses cursos .......... 103
+12.4 Requisitos, prazos e custos de admissão .......... 105
+12.5 Grade curricular dos graus da UPV (Ciência da Computação e Biotecnologia) .......... 107
+12.6 Grade curricular em outras universidades sem propina .......... 121
+13. TRIBUTAÇÃO COMPARADA .......... 140
+14. MERCADO DE TRABALHO: VAGAS COLETADAS .......... 141
+14.1 Distribuição por país .......... 141
+14.2 Vagas coletadas online (com fonte, data de publicação e link) .......... 142
+14.3 Base de referência: vagas de referência por país .......... 261
+14.4 Vagas coletadas em portais de emprego (cargo original e em português) .......... 265
+14.5 Vagas de perfil técnico e vocacional nas duas áreas .......... 345
+15. SALÁRIOS E REFERÊNCIAS DE MERCADO .......... 354
+15.1 Faixas salariais por cargo e área .......... 354
+16. EMPRESAS E INSTITUIÇÕES-ALVO .......... 355
+17. PLATAFORMAS DE BUSCA E PALAVRAS-CHAVE .......... 356
+18. SEGURANÇA: GOLPES E RED FLAGS .......... 357
+19. PLANO DE AÇÃO .......... 359
+20. REFERÊNCIAS .......... 363
 
 ## 1. INTRODUÇÃO
 
@@ -111,7 +113,7 @@ Todos os endereços citados no relatório foram verificados individualmente nest
 
 | Indicador | Valor coletado | Origem |
 |---|---|---|
-| Vagas reais coletadas online | 1278 | APIs públicas e portais nacionais de emprego |
+| Vagas reais coletadas online | 1386 | APIs públicas e portais nacionais de emprego |
 | Países/regiões com vagas online | 6 (Bélgica, Alemanha, Espanha, Portugal, Remoto (global), Suécia) | APIs públicas de emprego |
 | Salários mínimos oficiais | 12 países | Eurostat (earn_mw_cur) |
 | Taxas de imposto oficiais | 17 países | Eurostat (earn_nt_taxrate) |
@@ -150,7 +152,7 @@ A tabela abaixo detalha a origem de cada base utilizada, separando registros **c
 
 | Base de dados | Registros | Coletados online | Base de referência | Fonte declarada |
 |---|---|---|---|---|
-| Vagas (APIs públicas) | 206 | 206 | 0 | Arbetsförmedlingen (JobSearch API) |
+| Vagas (APIs públicas) | 314 | 314 | 0 | Arbetsförmedlingen (JobSearch API) |
 | Vagas (portais HTML) | 1072 | 1072 | 0 | StepStone (stepstone.de) |
 | Salários mínimos (Eurostat) | 12 | 12 | 0 | Eurostat (API oficial da União Europeia) |
 | Taxas efetivas (Eurostat) | 17 | 17 | 0 | Eurostat (API oficial da União Europeia) |
@@ -188,12 +190,12 @@ A tabela abaixo detalha a origem de cada base utilizada, separando registros **c
 | StepStone Bélgica | `https://www.stepstone.be/jobs/` | 75 |
 | ITJobs Portugal | `https://www.itjobs.pt/emprego/` | 251 |
 | Ticjob Espanha | `https://ticjob.es/esp/ofertas-trabajo-it/` | 73 |
-| Arbetsförmedlingen (JobSearch) | `https://jobsearch.api.jobtechdev.se/search` | 90 |
+| Arbetsförmedlingen (JobSearch) | `https://jobsearch.api.jobtechdev.se/search` | 199 |
 | Remote OK | `https://remoteok.com/api` | 100 |
-| Jobicy | `https://jobicy.com/api/v2/remote-jobs` | 5 |
-| Remotive | `https://remotive.com/api/remote-jobs` | 11 |
+| Jobicy | `https://jobicy.com/api/v2/remote-jobs` | 3 |
+| Remotive | `https://remotive.com/api/remote-jobs` | 12 |
 
-**Total de vagas reais coletadas: 1278**
+**Total de vagas reais coletadas: 1386**
 
 ### 2.2 Limitações declaradas
 
@@ -444,12 +446,12 @@ A tabela abaixo reúne as etapas do processo de solicitação do visto de trabal
 
 | País | Vagas reais coletadas | Prioritário |
 |---|---|---|
-| Alemanha | 359 | Sim |
-| Portugal | 222 | Sim |
+| Alemanha | 357 | Sim |
+| Portugal | 221 | Sim |
+| Suécia | 91 | Sim |
 | Bélgica | 60 | Não |
-| Suécia | 51 | Sim |
-| Remoto (global) | 32 | Não |
-| Espanha | 24 | Não |
+| Remoto (global) | 29 | Não |
+| Espanha | 23 | Não |
 
 Contagem por país das vagas coletadas para este perfil; o detalhamento de cada vaga, com cargo original e em português, empresa, data de publicação e link direto, está no [Capítulo 14](#14-mercado-de-trabalho-vagas-coletadas).
 
@@ -555,7 +557,7 @@ Contagem por país das vagas coletadas para este perfil; o detalhamento de cada 
 | País | Vagas reais coletadas | Prioritário |
 |---|---|---|
 | Alemanha | 133 | Sim |
-| Suécia | 26 | Sim |
+| Suécia | 74 | Sim |
 | Remoto (global) | 4 | Não |
 | Espanha | 1 | Não |
 
@@ -601,12 +603,12 @@ Além da entrada direta pelo mercado de trabalho, existe a rota acadêmica: ingr
 
 Critério desta edição: apenas universidades sem propina para estudantes estrangeiros (com contribuição administrativa, quando houver) ou com taxa única de processo. Universidades com propina anual ou mensalidade ficam de fora. A ordem vai das sem propina para as de taxa única, sempre do maior valor de contribuição para o menor.
 
-| País | Universidade | Programa | Mensalidade/ano | Classificação da taxa | Idioma | Fonte |
-|---|---|---|---|---|---|---|
-| Alemanha | RWTH Aachen | M.Sc. Data Science | 0 (pública; taxa semestre ~€320) | Sem propina (contribuição administrativa) | Inglês | [rwth-aachen.de](https://rwth-aachen.de) |
-| Alemanha | Universität Hohenheim (Estugarda) | M.Sc. Food Science and Biotechnology | 0 (pública; taxa semestre ~€190) | Sem propina (contribuição administrativa) | Inglês | [uni-hohenheim.de](https://uni-hohenheim.de) |
-| França | Université Paris-Saclay | Master Informatique | ~€243 (taxa nacional) + CVEC ~€100; alguns mestrados €3.000+ | Taxa única | Inglês/Francês | [universite-paris-saclay.fr](https://universite-paris-saclay.fr) |
-| França | Agrocampus Ouest (Rennes) | Master Food Science | ~€243 (taxa nacional) + CVEC € 100 | Taxa única | Inglês/Francês | agrocampus-ouest.fr |
+| País | Universidade | Programa (original) | Programa em português | Mensalidade/ano | Classificação da taxa | Idioma | Fonte |
+|---|---|---|---|---|---|---|---|
+| Alemanha | RWTH Aachen | M.Sc. Data Science | Mestrado em Ciência de Dados | 0 (pública; taxa semestre ~€320) | Sem propina (contribuição administrativa) | Inglês | [rwth-aachen.de](https://rwth-aachen.de) |
+| Alemanha | Universität Hohenheim (Estugarda) | M.Sc. Food Science and Biotechnology | Mestrado em Ciência de Alimentos e Biotecnologia | 0 (pública; taxa semestre ~€190) | Sem propina (contribuição administrativa) | Inglês | [uni-hohenheim.de](https://uni-hohenheim.de) |
+| França | Université Paris-Saclay | Master Informatique | Mestrado em Informática | ~€243 (taxa nacional) + CVEC ~€100; alguns mestrados €3.000+ | Taxa única | Inglês/Francês | [universite-paris-saclay.fr](https://universite-paris-saclay.fr) |
+| França | Agrocampus Ouest (Rennes) | Master Food Science | Mestrado em Ciência de Alimentos | ~€243 (taxa nacional) + CVEC € 100 | Taxa única | Inglês/Francês | agrocampus-ouest.fr |
 
 ### 8.2 Bolsas de estudo e benefícios (valores de referência 2026)
 
@@ -648,25 +650,25 @@ Critério desta edição: apenas universidades sem propina para estudantes estra
 
 Critério de seleção desta edição: apenas universidades sem propina (gratuitas para estudantes estrangeiros, admitida apenas contribuição administrativa como taxa semestral ou nacional) e universidades que cobram uma taxa única de processo. As instituições com propina anual, mensalidade ou preço público por crédito ficam fora do relatório. A tabela reúne os programas de pós-graduação dessas universidades, incluindo cidades do interior, que aceitam alunos estrangeiros no visto de estudante, com o valor da bolsa de referência 2026 e a modalidade de dedicação exigida; a coluna Fonte traz o link oficial. A ordem vai das instituições sem propina para as de taxa única, sempre do maior valor de contribuição para o menor.
 
-| País | Cidade | Universidade | Programa (nível) | Classificação da taxa | Aceita estrangeiros | Visto acadêmico | Bolsa | Valor 2026 e duração | Modalidade da bolsa | Fonte |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Alemanha | Aachen (interior) | RWTH Aachen | M.Sc. Data Science (Mestrado) | Sem propina (contribuição administrativa) | Sim | Visto de estudante (Studierendenvisum); aceita estrangeiros | Bolsas RWTH e bolsas DAAD | conforme edital (bolsa mensal a partir de € 934/mês no DAAD). 2 anos | Dedicação exclusiva | [www.rwth-aachen.de](https://www.rwth-aachen.de/en/) |
-| Alemanha | Geisenheim (interior) | Hochschule Geisenheim University | M.Sc. Beverage Technology / Food Science (Mestrado) | Sem propina (contribuição administrativa) | Sim | Visto de estudante (Studierendenvisum); aceita estrangeiros | Bolsas da universidade e projetos com a indústria de bebidas | conforme edital (bolsa mensal em projetos aplicados). 2 anos | Flexível: projeto com empresa | [hs-geisenheim.de](https://www.hs-geisenheim.de/) |
-| Alemanha | Gießen (interior) | Justus Liebig University Giessen | M.Sc. Food Science / Nutritional Sciences (Mestrado) | Sem propina (contribuição administrativa) | Sim | Visto de estudante (Studierendenvisum); aceita estrangeiros | Bolsas da universidade e projetos financiados pelo DFG | conforme edital (bolsa mensal em projetos). 2 anos | Flexível: permite trabalho paralelo | [uni-giessen.de](https://www.uni-giessen.de/) |
-| Alemanha | Dresden (interior) | TU Dresden | M.Sc. Computer Science (Mestrado) | Sem propina (contribuição administrativa) | Sim | Visto de estudante (Studierendenvisum); aceita estrangeiros | Bolsas da universidade e bolsas DAAD | DAAD mestrado a partir de € 934/mês. 2 anos | Dedicação exclusiva | [tu-dresden.de](https://tu-dresden.de/) |
-| Alemanha | Estugarda (interior) | Universität Hohenheim | M.Sc. Food Science and Biotechnology (Mestrado) | Sem propina (contribuição administrativa) | Sim | Visto de estudante (Studierendenvisum); aceita estrangeiros | Bolsas da universidade e projetos em parceria com a indústria alimentar | conforme edital (bolsa mensal em projetos aplicados). 2 anos | Flexível: projeto com empresa | [www.uni-hohenheim.de](https://www.uni-hohenheim.de/en) |
-| Alemanha | Karlsruhe (interior) | KIT Karlsruhe Institute of Technology | M.Sc. Informatics / Bioengineering (Mestrado) | Sem propina (contribuição administrativa) | Sim | Visto de estudante (Studierendenvisum); aceita estrangeiros | Bolsas KIT e projetos em parceria com a indústria | conforme edital (bolsa mensal em projetos aplicados). 2 anos | Flexível: projeto com empresa | [www.kit.edu](https://www.kit.edu/english/) |
-| Alemanha | Estugarda (interior) | Universität Stuttgart | M.Sc. Computer Science / Simulation Technology (Mestrado) | Sem propina (contribuição administrativa) | Sim | Visto de estudante (Studierendenvisum); aceita estrangeiros | Bolsas da universidade e doutorado industrial com o setor automotivo | conforme edital; doutorado industrial com salário de empresa. 2 anos (mestrado); até 42 meses (doutorado) | Flexível: projeto com empresa | [www.uni-stuttgart.de](https://www.uni-stuttgart.de/en/) |
-| Alemanha | Heidelberg (interior) | Universität Heidelberg | M.Sc. Scientific Computing (Mestrado) | Sem propina (contribuição administrativa) | Sim | Visto de estudante (Studierendenvisum); aceita estrangeiros | Bolsas da universidade e da Fundação Alemã de Pesquisa (DFG) | conforme edital (bolsa mensal em grupos de pesquisa). 2 anos | Flexível: permite trabalho paralelo | [www.uni-heidelberg.de](https://www.uni-heidelberg.de/en) |
-| Alemanha | Munique | TU Munich (TUM) | M.Sc. Informatics (Mestrado) | Sem propina (contribuição administrativa) | Sim | Visto de estudante (Studierendenvisum); aceita estrangeiros | Deutschlandstipendium, bolsas DAAD e doutorado industrial com empresas | Deutschlandstipendium: € 300/mês; DAAD mestrado a partir de € 934/mês; doutorado industrial: salário da empresa. 2 anos (mestrado); até 48 meses (doutorado) | Flexível: projeto com empresa | [www.tum.de](https://www.tum.de/en/) |
-| Luxemburgo | Luxemburgo | University of Luxembourg (campus de Belval) | M.Sc. in Computer Science (Mestrado) | Sem propina (contribuição administrativa) | Sim | Autorização de estadia de estudante; aceita estrangeiros | Bolsas de pesquisa da universidade e projetos financiados pelo FNR | contrato de bolsista com subsídio mensal conforme projeto FNR. 2 anos (mestrado); até 36 meses (doutorado) | Flexível: projeto com empresa | www.uni.lu |
-| Noruega | Ås (interior) | NMBU (Norwegian University of Life Sciences) | M.Sc. Food Science / Food Technology (Mestrado) | Sem propina (contribuição administrativa) | Sim | Study permit; aceita estrangeiros | Bolsas da universidade e projetos de investigação agroalimentar | conforme edital (bolsa mensal em projetos). 2 anos | Flexível: permite trabalho paralelo | [nmbu.no](https://www.nmbu.no/en) |
-| Noruega | Trondheim (interior) | NTNU | M.Sc. Computer Science / Cybersecurity (Mestrado) | Sem propina (contribuição administrativa) | Sim | Study permit; aceita estrangeiros | Bolsas da universidade e projetos financiados pelo Research Council of Norway | conforme edital (bolsa mensal em projetos). 2 anos | Flexível: permite trabalho paralelo | [ntnu.edu](https://www.ntnu.edu/) |
-| França | Grenoble (interior) | Université Grenoble Alpes | Master 2 Computer Science / Génie Logiciel (Mestrado) | Taxa única | Sim | VLS-TS étudiant; aceita estrangeiros | Bolsa Eiffel (Campus France), bolsas regionais e doutorado CIFRE com empresa | Eiffel mestrado: € 1.181/mês mais passagem aérea; CIFRE doutorado: contrato de trabalho com salário de empresa. 12 meses (mestrado); até 36 meses (CIFRE) | Flexível: projeto com empresa | [www.univ-grenoble-alpes.fr](https://www.univ-grenoble-alpes.fr/en/) |
-| França | Lyon | Université de Lyon (UCB Lyon 1) | Master Informatique (Mestrado) | Taxa única | Sim | VLS-TS étudiant; aceita estrangeiros | Bolsa Eiffel e bolsas da região Auvergne-Rhône-Alpes | Eiffel mestrado: € 1.181/mês. 12 a 24 meses | Dedicação exclusiva | [www.universite-lyon.fr](https://www.universite-lyon.fr/en/) |
-| França | Montpellier (interior) | Université de Montpellier | Master Science et Technologie des Aliments (Mestrado) | Taxa única | Sim | VLS-TS étudiant; aceita estrangeiros | Bolsas da universidade e bolsas regionais | conforme edital (bolsa mensal em projetos). 2 anos | Flexível: permite trabalho paralelo | [www.umontpellier.fr](https://www.umontpellier.fr/en/) |
-| França | Nantes (interior) | Oniris (Nantes-Atlantique) | Master Food Science (Mestrado) | Taxa única | Sim | VLS-TS étudiant; aceita estrangeiros | Bolsas da região Pays de la Loire e bolsas Eiffel | Eiffel mestrado: € 1.181/mês. 12 a 24 meses | Flexível: permite trabalho paralelo | [www.oniris-nantes.fr](https://www.oniris-nantes.fr/) |
-| França | Dijon (interior) | Université de Bourgogne | Master Science et Technologie des Aliments (Mestrado) | Taxa única | Sim | VLS-TS étudiant; aceita estrangeiros | Bolsas regionais Borgonha-Franco-Condado e bolsas Eiffel | conforme edital (bolsa mensal em projetos). 2 anos | Flexível: permite trabalho paralelo | [www.u-bourgogne.fr](https://www.u-bourgogne.fr/) |
+| País | Cidade | Universidade | Programa (nível) | Programa em português | Classificação da taxa | Aceita estrangeiros | Visto acadêmico | Bolsa | Valor 2026 e duração | Modalidade da bolsa | Fonte |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Alemanha | Aachen (interior) | RWTH Aachen | M.Sc. Data Science (Mestrado) | Mestrado em Ciência de Dados | Sem propina (contribuição administrativa) | Sim | Visto de estudante (Studierendenvisum); aceita estrangeiros | Bolsas RWTH e bolsas DAAD | conforme edital (bolsa mensal a partir de € 934/mês no DAAD). 2 anos | Dedicação exclusiva | [www.rwth-aachen.de](https://www.rwth-aachen.de/en/) |
+| Alemanha | Geisenheim (interior) | Hochschule Geisenheim University | M.Sc. Beverage Technology / Food Science (Mestrado) | M.Sc. Beverage Technology / Food Science | Sem propina (contribuição administrativa) | Sim | Visto de estudante (Studierendenvisum); aceita estrangeiros | Bolsas da universidade e projetos com a indústria de bebidas | conforme edital (bolsa mensal em projetos aplicados). 2 anos | Flexível: projeto com empresa | [hs-geisenheim.de](https://www.hs-geisenheim.de/) |
+| Alemanha | Gießen (interior) | Justus Liebig University Giessen | M.Sc. Food Science / Nutritional Sciences (Mestrado) | Mestrado em Ciência de Alimentos / Nutritional Sciences | Sem propina (contribuição administrativa) | Sim | Visto de estudante (Studierendenvisum); aceita estrangeiros | Bolsas da universidade e projetos financiados pelo DFG | conforme edital (bolsa mensal em projetos). 2 anos | Flexível: permite trabalho paralelo | [uni-giessen.de](https://www.uni-giessen.de/) |
+| Alemanha | Dresden (interior) | TU Dresden | M.Sc. Computer Science (Mestrado) | Mestrado em Ciência da Computação | Sem propina (contribuição administrativa) | Sim | Visto de estudante (Studierendenvisum); aceita estrangeiros | Bolsas da universidade e bolsas DAAD | DAAD mestrado a partir de € 934/mês. 2 anos | Dedicação exclusiva | [tu-dresden.de](https://tu-dresden.de/) |
+| Alemanha | Estugarda (interior) | Universität Hohenheim | M.Sc. Food Science and Biotechnology (Mestrado) | Mestrado em Ciência de Alimentos e Biotecnologia | Sem propina (contribuição administrativa) | Sim | Visto de estudante (Studierendenvisum); aceita estrangeiros | Bolsas da universidade e projetos em parceria com a indústria alimentar | conforme edital (bolsa mensal em projetos aplicados). 2 anos | Flexível: projeto com empresa | [www.uni-hohenheim.de](https://www.uni-hohenheim.de/en) |
+| Alemanha | Karlsruhe (interior) | KIT Karlsruhe Institute of Technology | M.Sc. Informatics / Bioengineering (Mestrado) | Mestrado em Informática / Bioengineering | Sem propina (contribuição administrativa) | Sim | Visto de estudante (Studierendenvisum); aceita estrangeiros | Bolsas KIT e projetos em parceria com a indústria | conforme edital (bolsa mensal em projetos aplicados). 2 anos | Flexível: projeto com empresa | [www.kit.edu](https://www.kit.edu/english/) |
+| Alemanha | Estugarda (interior) | Universität Stuttgart | M.Sc. Computer Science / Simulation Technology (Mestrado) | Mestrado em Ciência da Computação / Simulation Technology | Sem propina (contribuição administrativa) | Sim | Visto de estudante (Studierendenvisum); aceita estrangeiros | Bolsas da universidade e doutorado industrial com o setor automotivo | conforme edital; doutorado industrial com salário de empresa. 2 anos (mestrado); até 42 meses (doutorado) | Flexível: projeto com empresa | [www.uni-stuttgart.de](https://www.uni-stuttgart.de/en/) |
+| Alemanha | Heidelberg (interior) | Universität Heidelberg | M.Sc. Scientific Computing (Mestrado) | M.Sc. Scientific Computing | Sem propina (contribuição administrativa) | Sim | Visto de estudante (Studierendenvisum); aceita estrangeiros | Bolsas da universidade e da Fundação Alemã de Pesquisa (DFG) | conforme edital (bolsa mensal em grupos de pesquisa). 2 anos | Flexível: permite trabalho paralelo | [www.uni-heidelberg.de](https://www.uni-heidelberg.de/en) |
+| Alemanha | Munique | TU Munich (TUM) | M.Sc. Informatics (Mestrado) | Mestrado em Informática | Sem propina (contribuição administrativa) | Sim | Visto de estudante (Studierendenvisum); aceita estrangeiros | Deutschlandstipendium, bolsas DAAD e doutorado industrial com empresas | Deutschlandstipendium: € 300/mês; DAAD mestrado a partir de € 934/mês; doutorado industrial: salário da empresa. 2 anos (mestrado); até 48 meses (doutorado) | Flexível: projeto com empresa | [www.tum.de](https://www.tum.de/en/) |
+| Luxemburgo | Luxemburgo | University of Luxembourg (campus de Belval) | M.Sc. in Computer Science (Mestrado) | M.Sc. in Computer Science | Sem propina (contribuição administrativa) | Sim | Autorização de estadia de estudante; aceita estrangeiros | Bolsas de pesquisa da universidade e projetos financiados pelo FNR | contrato de bolsista com subsídio mensal conforme projeto FNR. 2 anos (mestrado); até 36 meses (doutorado) | Flexível: projeto com empresa | www.uni.lu |
+| Noruega | Ås (interior) | NMBU (Norwegian University of Life Sciences) | M.Sc. Food Science / Food Technology (Mestrado) | Mestrado em Ciência de Alimentos / Food Technology | Sem propina (contribuição administrativa) | Sim | Study permit; aceita estrangeiros | Bolsas da universidade e projetos de investigação agroalimentar | conforme edital (bolsa mensal em projetos). 2 anos | Flexível: permite trabalho paralelo | [nmbu.no](https://www.nmbu.no/en) |
+| Noruega | Trondheim (interior) | NTNU | M.Sc. Computer Science / Cybersecurity (Mestrado) | Mestrado em Ciência da Computação / Cybersecurity | Sem propina (contribuição administrativa) | Sim | Study permit; aceita estrangeiros | Bolsas da universidade e projetos financiados pelo Research Council of Norway | conforme edital (bolsa mensal em projetos). 2 anos | Flexível: permite trabalho paralelo | [ntnu.edu](https://www.ntnu.edu/) |
+| França | Grenoble (interior) | Université Grenoble Alpes | Master 2 Computer Science / Génie Logiciel (Mestrado) | Mestrado 2 em Ciência da Computação / Génie Logiciel | Taxa única | Sim | VLS-TS étudiant; aceita estrangeiros | Bolsa Eiffel (Campus France), bolsas regionais e doutorado CIFRE com empresa | Eiffel mestrado: € 1.181/mês mais passagem aérea; CIFRE doutorado: contrato de trabalho com salário de empresa. 12 meses (mestrado); até 36 meses (CIFRE) | Flexível: projeto com empresa | [www.univ-grenoble-alpes.fr](https://www.univ-grenoble-alpes.fr/en/) |
+| França | Lyon | Université de Lyon (UCB Lyon 1) | Master Informatique (Mestrado) | Mestrado em Informática | Taxa única | Sim | VLS-TS étudiant; aceita estrangeiros | Bolsa Eiffel e bolsas da região Auvergne-Rhône-Alpes | Eiffel mestrado: € 1.181/mês. 12 a 24 meses | Dedicação exclusiva | [www.universite-lyon.fr](https://www.universite-lyon.fr/en/) |
+| França | Montpellier (interior) | Université de Montpellier | Master Science et Technologie des Aliments (Mestrado) | Mestrado em Ciência e Tecnologia dos Alimentos | Taxa única | Sim | VLS-TS étudiant; aceita estrangeiros | Bolsas da universidade e bolsas regionais | conforme edital (bolsa mensal em projetos). 2 anos | Flexível: permite trabalho paralelo | [www.umontpellier.fr](https://www.umontpellier.fr/en/) |
+| França | Nantes (interior) | Oniris (Nantes-Atlantique) | Master Food Science (Mestrado) | Mestrado em Ciência de Alimentos | Taxa única | Sim | VLS-TS étudiant; aceita estrangeiros | Bolsas da região Pays de la Loire e bolsas Eiffel | Eiffel mestrado: € 1.181/mês. 12 a 24 meses | Flexível: permite trabalho paralelo | [www.oniris-nantes.fr](https://www.oniris-nantes.fr/) |
+| França | Dijon (interior) | Université de Bourgogne | Master Science et Technologie des Aliments (Mestrado) | Mestrado em Ciência e Tecnologia dos Alimentos | Taxa única | Sim | VLS-TS étudiant; aceita estrangeiros | Bolsas regionais Borgonha-Franco-Condado e bolsas Eiffel | conforme edital (bolsa mensal em projetos). 2 anos | Flexível: permite trabalho paralelo | [www.u-bourgogne.fr](https://www.u-bourgogne.fr/) |
 
 ### 8.5 Modalidades da bolsa: dedicação exclusiva, projeto com empresa e trabalho paralelo
 
@@ -1204,10 +1206,10 @@ Rotas pelas quais um graduado de uma área entra em um curso de outra área, com
 
 Universidades que aceitam explicitamente graduados de outras áreas, com a condição de ingresso, o prazo, o idioma do curso e o visto de estudante correspondente. Critério desta edição: apenas instituições sem propina (com contribuição administrativa) ou com taxa única de processo; as que cobram propina anual ou mensalidade ficam de fora. A ordem vai das sem propina para as de taxa única, do maior valor para o menor. A coluna Fonte traz o portal oficial de admissão.
 
-| País | Universidade | Programa | Nível | Área de origem aceita | Condição de ingresso | Prazo | Idioma | Mensalidade | Classificação da taxa | Visto de estudante | Fonte |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Alemanha | Universidades federais alemãs (mestrados em inglês) | M.Sc. Computer Science, Data Science e Bioinformatics com módulos de complementação | Mestrado | Graduados de áreas técnicas afins; outras áreas com Auflagen (módulos obrigatórios de matemática e programação) | Bom diploma de graduação, módulos de matemática e computação avaliados individualmente pela comissão de admissão | Inverno: até 15 de julho; verão: até 15 de janeiro | Inglês (IELTS 6,5) ou alemão (B2) | Sem propina; contribuição semestral de € 150 a € 320 | Sem propina (contribuição administrativa) | §16b AufenthG com conta bloqueada de € 11.904 em 2026 e trabalho de até 140 dias cheios ou 280 meio período por ano | [Make it in Germany (BMWE)](https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying) |
-| Alemanha | Universität Hohenheim e universidades com foco em alimentos | M.Sc. Food Science and Biotechnology | Mestrado | Graduados em biotecnologia, química, engenharia de alimentos, ciências agrárias e biológicas | Avaliação de módulos de biologia, química e matemática; módulos complementares quando a formação prévia é insuficiente | Candidaturas de maio a julho para o semestre de inverno | Inglês (IELTS 6,5) | Sem propina; contribuição semestral de ~€ 190 | Sem propina (contribuição administrativa) | §16b AufenthG com conta bloqueada de € 11.904 em 2026 | [Universität Hohenheim](https://www.uni-hohenheim.de/) |
+| País | Universidade | Programa (original) | Programa em português | Nível | Área de origem aceita | Condição de ingresso | Prazo | Idioma | Mensalidade | Classificação da taxa | Visto de estudante | Fonte |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Alemanha | Universidades federais alemãs (mestrados em inglês) | M.Sc. Computer Science, Data Science e Bioinformatics com módulos de complementação | Mestrado em Ciência da Computação, Ciência de Dados e Bioinformática com módulos de complementação | Mestrado | Graduados de áreas técnicas afins; outras áreas com Auflagen (módulos obrigatórios de matemática e programação) | Bom diploma de graduação, módulos de matemática e computação avaliados individualmente pela comissão de admissão | Inverno: até 15 de julho; verão: até 15 de janeiro | Inglês (IELTS 6,5) ou alemão (B2) | Sem propina; contribuição semestral de € 150 a € 320 | Sem propina (contribuição administrativa) | §16b AufenthG com conta bloqueada de € 11.904 em 2026 e trabalho de até 140 dias cheios ou 280 meio período por ano | [Make it in Germany (BMWE)](https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying) |
+| Alemanha | Universität Hohenheim e universidades com foco em alimentos | M.Sc. Food Science and Biotechnology | Mestrado em Ciência de Alimentos e Biotecnologia | Mestrado | Graduados em biotecnologia, química, engenharia de alimentos, ciências agrárias e biológicas | Avaliação de módulos de biologia, química e matemática; módulos complementares quando a formação prévia é insuficiente | Candidaturas de maio a julho para o semestre de inverno | Inglês (IELTS 6,5) | Sem propina; contribuição semestral de ~€ 190 | Sem propina (contribuição administrativa) | §16b AufenthG com conta bloqueada de € 11.904 em 2026 | [Universität Hohenheim](https://www.uni-hohenheim.de/) |
 
 ### 10.3 Visto de estudante após a mudança de curso
 
@@ -1476,32 +1478,32 @@ Salário mínimo nacional por hora e renda estimada de quem trabalha 15 horas po
 
 Graus oficiais da Universitat Politècnica de València nas áreas de Ciência da Computação e Biotecnologia, com carga horária em ECTS, vagas, nota de corte do último acesso, preço por crédito e idioma de instrução. Todos aceitam graduados de outras áreas mediante reconhecimento de créditos.
 
-| Sigla | Curso | Área | Centro | Carga horária | Duração | Vagas | Nota de corte | Preço por crédito | Idioma de instrução | Fonte |
-|---|---|---|---|---|---|---|---|---|---|---|
-| GB | Grado en Biotecnología | Biotecnologia | ETSIAMN (Escola Tècnica Superior d'Enginyeria Agrària i del Medi Natural) | 240 ECTS | 4 cursos (2026-2027) | 100 plazas | 12,34 | 17,34 € por crédito (2026-2027) | Espanhol como língua de instrução; B2 de espanhol exigido para admissão | [Página oficial](https://www.upv.es/titulaciones/GB/indexc.html) |
-| GCD | Grado en Ciencia de Datos | Ciência da Computação | ETSINF (Escola Tècnica Superior d'Enginyeria Informàtica) | 240 ECTS | 4 cursos (2026-2027) | 120 plazas | 10,59 | 17,34 € por crédito (2026-2027) | Espanhol como língua de instrução; sem requisito B2 na lista oficial de 2026-2027 | [Página oficial](https://www.upv.es/titulaciones/GCD/indexc.html) |
-| GCTA | Grado en Ciencia y Tecnología de los Alimentos | Biotecnologia | ETSIAMN (Escola Tècnica Superior d'Enginyeria Agrària i del Medi Natural) | 240 ECTS | 4 cursos (2026-2027) | 75 plazas | 9,74 | 17,34 € por crédito (2026-2027) | Espanhol como língua de instrução; B2 de espanhol exigido para admissão | [Página oficial](https://www.upv.es/titulaciones/GCTA/indexc.html) |
-| GII | Grado en Ingeniería Informática | Ciência da Computação | ETSINF (Vera) e EPS Alcoi | 240 ECTS | 4 cursos (2026-2027) | Vagas nos dois campi, conforme calendário de admissão | Conforme prazo de admissão de cada campus | 17,34 € por crédito (2026-2027) | Espanhol como língua de instrução; B2 de espanhol exigido para admissão | [Página oficial](https://www.upv.es/estudios/grado/GII-itinerarios-es.html) |
-| GIAR | Grado en Inteligencia Artificial | Ciência da Computação | ETSINF (Vera) e EPS Alcoi | 240 ECTS | 4 cursos (2026-2027) | Vagas nos dois campi, conforme calendário de admissão | Conforme prazo de admissão de cada campus | 17,34 € por crédito (2026-2027) | Espanhol como língua de instrução; sem requisito B2 na lista oficial de 2026-2027 | [Página oficial](https://www.upv.es/estudios/grado/GIAR-itinerarios-es.html) |
-| GIOI | Grado en Ingeniería de Organización Industrial | Ciência da Computação | ETSII (Escola Tècnica Superior d'Enginyeria Industrial) | 240 ECTS | 4 cursos (2026-2027) | 80 plazas | 11,85 | 17,34 € por crédito (2026-2027) | Espanhol como língua de instrução; sem requisito B2 na lista oficial de 2026-2027 | [Página oficial](https://www.upv.es/titulaciones/GIOI/indexc.html) |
-| GIIROB | Grado en Informática Industrial y Robótica | Ciência da Computação | ETSINF (Vera) e EPS Alcoi | 240 ECTS | 4 cursos (2026-2027) | Vagas nos dois campi, conforme calendário de admissão | Conforme prazo de admissão de cada campus | 17,34 € por crédito (2026-2027) | Espanhol como língua de instrução; B2 de espanhol exigido para admissão | [Página oficial](https://www.upv.es/estudios/grado/GIIROB-itinerarios-es.html) |
+| Sigla | Curso (original) | Curso em português | Área | Centro | Carga horária | Duração | Vagas | Nota de corte | Preço por crédito | Idioma de instrução | Fonte |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| GB | Grado en Biotecnología | Graduação em Biotecnologia | Biotecnologia | ETSIAMN (Escola Tècnica Superior d'Enginyeria Agrària i del Medi Natural) | 240 ECTS | 4 cursos (2026-2027) | 100 plazas | 12,34 | 17,34 € por crédito (2026-2027) | Espanhol como língua de instrução; B2 de espanhol exigido para admissão | [Página oficial](https://www.upv.es/titulaciones/GB/indexc.html) |
+| GCD | Grado en Ciencia de Datos | Graduação em Ciência de Dados | Ciência da Computação | ETSINF (Escola Tècnica Superior d'Enginyeria Informàtica) | 240 ECTS | 4 cursos (2026-2027) | 120 plazas | 10,59 | 17,34 € por crédito (2026-2027) | Espanhol como língua de instrução; sem requisito B2 na lista oficial de 2026-2027 | [Página oficial](https://www.upv.es/titulaciones/GCD/indexc.html) |
+| GCTA | Grado en Ciencia y Tecnología de los Alimentos | Graduação em Ciência e Tecnologia de Alimentos | Biotecnologia | ETSIAMN (Escola Tècnica Superior d'Enginyeria Agrària i del Medi Natural) | 240 ECTS | 4 cursos (2026-2027) | 75 plazas | 9,74 | 17,34 € por crédito (2026-2027) | Espanhol como língua de instrução; B2 de espanhol exigido para admissão | [Página oficial](https://www.upv.es/titulaciones/GCTA/indexc.html) |
+| GII | Grado en Ingeniería Informática | Graduação em Engenharia Informática | Ciência da Computação | ETSINF (Vera) e EPS Alcoi | 240 ECTS | 4 cursos (2026-2027) | Vagas nos dois campi, conforme calendário de admissão | Conforme prazo de admissão de cada campus | 17,34 € por crédito (2026-2027) | Espanhol como língua de instrução; B2 de espanhol exigido para admissão | [Página oficial](https://www.upv.es/estudios/grado/GII-itinerarios-es.html) |
+| GIAR | Grado en Inteligencia Artificial | Graduação em Inteligência Artificial | Ciência da Computação | ETSINF (Vera) e EPS Alcoi | 240 ECTS | 4 cursos (2026-2027) | Vagas nos dois campi, conforme calendário de admissão | Conforme prazo de admissão de cada campus | 17,34 € por crédito (2026-2027) | Espanhol como língua de instrução; sem requisito B2 na lista oficial de 2026-2027 | [Página oficial](https://www.upv.es/estudios/grado/GIAR-itinerarios-es.html) |
+| GIOI | Grado en Ingeniería de Organización Industrial | Graduação em Engenharia de Organização Industrial | Ciência da Computação | ETSII (Escola Tècnica Superior d'Enginyeria Industrial) | 240 ECTS | 4 cursos (2026-2027) | 80 plazas | 11,85 | 17,34 € por crédito (2026-2027) | Espanhol como língua de instrução; sem requisito B2 na lista oficial de 2026-2027 | [Página oficial](https://www.upv.es/titulaciones/GIOI/indexc.html) |
+| GIIROB | Grado en Informática Industrial y Robótica | Graduação em Informática Industrial e Robótica | Ciência da Computação | ETSINF (Vera) e EPS Alcoi | 240 ECTS | 4 cursos (2026-2027) | Vagas nos dois campi, conforme calendário de admissão | Conforme prazo de admissão de cada campus | 17,34 € por crédito (2026-2027) | Espanhol como língua de instrução; B2 de espanhol exigido para admissão | [Página oficial](https://www.upv.es/estudios/grado/GIIROB-itinerarios-es.html) |
 
 ### 12.2 Mestrados oficiais de computação e biotecnologia
 
 Mestrados oficiais da UPV nas duas áreas, com o número de créditos, a duração em meses, as vagas oferecidas no curso 2026-2027 e o preço por crédito para residente e não residente.
 
-| Sigla | Curso | Área | Centro | Carga horária | Duração | Vagas | Nota de corte | Preço por crédito | Idioma de instrução | Fonte |
-|---|---|---|---|---|---|---|---|---|---|---|
-| MUBB | Máster Universitario en Biotecnología Biomédica | Biotecnologia | Departamento de Bioquímica (DB) | 90 ECTS | 1 ano e meio (setembro de 2026 a fevereiro de 2028) | 50 plazas | Não informada no portal do mestrado | 35,34 € por crédito (tipo 1) e 70,68 € (tipo 2, não residente) | Espanhol | [Página oficial](https://www.upv.es/estudios/master/mubb/) |
-| MUBMCP | Máster Universitario en Biotecnología Molecular y Celular de Plantas | Biotecnologia | Instituto de Biología Molecular y Celular de Plantas (IBMCP) | 90 ECTS | 1 ano e meio (setembro de 2026 a fevereiro de 2028) | 26 plazas | Não informada no portal do mestrado | 35,34 € por crédito (tipo 1); o não residente paga o dobro | Espanhol e valenciano | [Página oficial](https://www.upv.es/estudios/master/mubmcp/) |
-| MUCIA | Máster Universitario en Ciencia e Ingeniería de los Alimentos | Biotecnologia | Instituto Universitario de Ingeniería de Alimentos (FOODUPV) | 60 ECTS | 1 ano (setembro de 2026 a julho de 2027) | 44 plazas | Não informada no portal do mestrado | 35,34 € por crédito (tipo 1) e 70,68 € (tipo 2, não residente) | Espanhol e valenciano | [Página oficial](https://www.upv.es/estudios/master/mucia/) |
-| MUGSCA | Máster Universitario en Gestión de la Seguridad y Calidad Alimentaria | Biotecnologia | Instituto Universitario de Ingeniería de Alimentos (FOODUPV) | 60 ECTS | 1 ano (setembro de 2026 a julho de 2027) | 44 plazas | Não informada no portal do mestrado | 35,34 € por crédito (tipo 1); o não residente paga o dobro | Espanhol e valenciano | [Página oficial](https://www.upv.es/estudios/master/mugsca/) |
-| MUMGABR | Máster Universitario en Mejora Genética Animal y Biotecnología de la Reproducción | Biotecnologia | Departamento de Ciencia Animal (DCAN) | 120 ECTS | 2 anos (setembro de 2026 a julho de 2028) | 26 plazas | Não informada no portal do mestrado | 27,67 € por crédito (tipo 1); o não residente paga o dobro | Espanhol e valenciano | [Página oficial](https://www.upv.es/estudios/master/mumgabr/) |
-| MUIINF | Máster Universitario en Ingeniería Informática | Ciência da Computação | ETSINF (Escola Tècnica Superior d'Enginyeria Informàtica) | 120 ECTS | 2 anos (setembro de 2026 a julho de 2028) | 35 plazas | Não informada no portal do mestrado | 17,34 € por crédito (tipo 1) e 34,68 € (tipo 2, não residente) | Espanhol | [Página oficial](https://www.upv.es/estudios/master/muiinf/) |
-| MUCC | Máster Universitario en Ciberseguridad y Ciberinteligencia | Ciência da Computação | ETSINF (Escola Tècnica Superior d'Enginyeria Informàtica) | 90 ECTS | 1 ano e meio (setembro de 2026 a fevereiro de 2028) | 35 plazas | Não informada no portal do mestrado | 35,34 € por crédito (tipo 1) e 70,68 € (tipo 2, não residente) | Espanhol | [Página oficial](https://www.upv.es/estudios/master/mucc/) |
-| MUIARFID | Máster Universitario en Inteligencia Artificial, Reconocimiento de Formas e Imagen Digital | Ciência da Computação | Departamento de Sistemas Informáticos y Computación (DSIC) | 60 ECTS | 1 ano (setembro de 2026 a julho de 2027) | 39 plazas | Não informada no portal do mestrado | 35,34 € por crédito (tipo 1) e 70,68 € (tipo 2, não residente) | Espanhol e valenciano | [Página oficial](https://www.upv.es/estudios/master/muiarfid/) |
-| MUITSS | Máster Universitario en Ingeniería y Tecnología de Sistemas Software | Ciência da Computação | Departamento de Sistemas Informáticos y Computación (DSIC) | 60 ECTS | 1 ano (setembro de 2026 a julho de 2027) | 28 plazas | Não informada no portal do mestrado | 35,34 € por crédito (tipo 1) e 70,68 € (tipo 2, não residente) | Espanhol e valenciano | [Página oficial](https://www.upv.es/estudios/master/muitss/) |
-| MUIADMPTD | Máster Universitario en Ingeniería de Análisis de Datos, Mejora de Procesos y Toma de Decisiones | Ciência da Computação | Departamento de Estadística e Investigación de Operaciones (DEIO) | 60 ECTS | 1 ano (setembro de 2026 a julho de 2027) | 22 plazas | Não informada no portal do mestrado | 35,34 € por crédito (tipo 1); o não residente paga o dobro | Espanhol e valenciano | [Página oficial](https://www.upv.es/estudios/master/muiadmptd/) |
+| Sigla | Curso (original) | Curso em português | Área | Centro | Carga horária | Duração | Vagas | Nota de corte | Preço por crédito | Idioma de instrução | Fonte |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| MUBB | Máster Universitario en Biotecnología Biomédica | Máster Universitario en Biotecnología Biomédica | Biotecnologia | Departamento de Bioquímica (DB) | 90 ECTS | 1 ano e meio (setembro de 2026 a fevereiro de 2028) | 50 plazas | Não informada no portal do mestrado | 35,34 € por crédito (tipo 1) e 70,68 € (tipo 2, não residente) | Espanhol | [Página oficial](https://www.upv.es/estudios/master/mubb/) |
+| MUBMCP | Máster Universitario en Biotecnología Molecular y Celular de Plantas | Máster Universitario en Biotecnología Molecular y Celular de Plantas | Biotecnologia | Instituto de Biología Molecular y Celular de Plantas (IBMCP) | 90 ECTS | 1 ano e meio (setembro de 2026 a fevereiro de 2028) | 26 plazas | Não informada no portal do mestrado | 35,34 € por crédito (tipo 1); o não residente paga o dobro | Espanhol e valenciano | [Página oficial](https://www.upv.es/estudios/master/mubmcp/) |
+| MUCIA | Máster Universitario en Ciencia e Ingeniería de los Alimentos | Máster Universitario en Ciencia e Ingeniería de los Alimentos | Biotecnologia | Instituto Universitario de Ingeniería de Alimentos (FOODUPV) | 60 ECTS | 1 ano (setembro de 2026 a julho de 2027) | 44 plazas | Não informada no portal do mestrado | 35,34 € por crédito (tipo 1) e 70,68 € (tipo 2, não residente) | Espanhol e valenciano | [Página oficial](https://www.upv.es/estudios/master/mucia/) |
+| MUGSCA | Máster Universitario en Gestión de la Seguridad y Calidad Alimentaria | Máster Universitario en Gestión de la Segurança y Qualidade Alimentar | Biotecnologia | Instituto Universitario de Ingeniería de Alimentos (FOODUPV) | 60 ECTS | 1 ano (setembro de 2026 a julho de 2027) | 44 plazas | Não informada no portal do mestrado | 35,34 € por crédito (tipo 1); o não residente paga o dobro | Espanhol e valenciano | [Página oficial](https://www.upv.es/estudios/master/mugsca/) |
+| MUMGABR | Máster Universitario en Mejora Genética Animal y Biotecnología de la Reproducción | Máster Universitario en Mejora Genética Animal y Biotecnología de la Reproducción | Biotecnologia | Departamento de Ciencia Animal (DCAN) | 120 ECTS | 2 anos (setembro de 2026 a julho de 2028) | 26 plazas | Não informada no portal do mestrado | 27,67 € por crédito (tipo 1); o não residente paga o dobro | Espanhol e valenciano | [Página oficial](https://www.upv.es/estudios/master/mumgabr/) |
+| MUIINF | Máster Universitario en Ingeniería Informática | Máster Universitario en Ingeniería Informática | Ciência da Computação | ETSINF (Escola Tècnica Superior d'Enginyeria Informàtica) | 120 ECTS | 2 anos (setembro de 2026 a julho de 2028) | 35 plazas | Não informada no portal do mestrado | 17,34 € por crédito (tipo 1) e 34,68 € (tipo 2, não residente) | Espanhol | [Página oficial](https://www.upv.es/estudios/master/muiinf/) |
+| MUCC | Máster Universitario en Ciberseguridad y Ciberinteligencia | Máster Universitario en Ciberseguridad y Ciberinteligencia | Ciência da Computação | ETSINF (Escola Tècnica Superior d'Enginyeria Informàtica) | 90 ECTS | 1 ano e meio (setembro de 2026 a fevereiro de 2028) | 35 plazas | Não informada no portal do mestrado | 35,34 € por crédito (tipo 1) e 70,68 € (tipo 2, não residente) | Espanhol | [Página oficial](https://www.upv.es/estudios/master/mucc/) |
+| MUIARFID | Máster Universitario en Inteligencia Artificial, Reconocimiento de Formas e Imagen Digital | Máster Universitario en Inteligencia Artificial, Reconocimiento de Formas e Imagen Digital | Ciência da Computação | Departamento de Sistemas Informáticos y Computación (DSIC) | 60 ECTS | 1 ano (setembro de 2026 a julho de 2027) | 39 plazas | Não informada no portal do mestrado | 35,34 € por crédito (tipo 1) e 70,68 € (tipo 2, não residente) | Espanhol e valenciano | [Página oficial](https://www.upv.es/estudios/master/muiarfid/) |
+| MUITSS | Máster Universitario en Ingeniería y Tecnología de Sistemas Software | Máster Universitario en Ingeniería y Tecnología de Sistemas Software | Ciência da Computação | Departamento de Sistemas Informáticos y Computación (DSIC) | 60 ECTS | 1 ano (setembro de 2026 a julho de 2027) | 28 plazas | Não informada no portal do mestrado | 35,34 € por crédito (tipo 1) e 70,68 € (tipo 2, não residente) | Espanhol e valenciano | [Página oficial](https://www.upv.es/estudios/master/muitss/) |
+| MUIADMPTD | Máster Universitario en Ingeniería de Análisis de Datos, Mejora de Procesos y Toma de Decisiones | Máster Universitario en Ingeniería de Análisis de Dados, Mejora de Processos y Toma de Decisiones | Ciência da Computação | Departamento de Estadística e Investigación de Operaciones (DEIO) | 60 ECTS | 1 ano (setembro de 2026 a julho de 2027) | 22 plazas | Não informada no portal do mestrado | 35,34 € por crédito (tipo 1); o não residente paga o dobro | Espanhol e valenciano | [Página oficial](https://www.upv.es/estudios/master/muiadmptd/) |
 
 ### 12.3 Rotas de conversão de graduação para esses cursos
 
@@ -1585,78 +1587,750 @@ Catálogo oficial da UPV com 63 graus e 122 mestrados. Preços de 2026-2027 conf
 
 Grades curriculares oficiais dos graus da Universitat Politècnica de Valência nas duas áreas, extraídas do plano de estudos publicado para 2026-2027. Cada célula de disciplina traz o nome (no idioma original), os créditos ECTS e o tipo (formação básica, obrigatória ou optativa); o trabalho final de graduação fecha o plano. Todos os cursos totalizam 240 ECTS.
 
-| Sigla | Curso | Área | Centro | Carga total | Duração | Disciplinas | Idioma | Fonte |
-|---|---|---|---|---|---|---|---|---|
-| GB | Grado en Biotecnología | Biotecnologia | ETSIAMN | 240 ECTS | 4 anos | 68 | espanhol (castellano) | [Página oficial](https://www.upv.es/titulaciones/GB/indexc.html) |
-| GCD | Grado en Ciencia de Datos | Ciência de Dados | ETSINF | 240 ECTS | 4 anos | 71 | espanhol (castellano); a página oficial indica que algumas disciplinas obrigatórias e optativas são ministradas em inglês | [Página oficial](https://www.upv.es/titulaciones/GCD/indexc.html) |
-| GCTA | Grado en Ciencia y Tecnología de los Alimentos | Ciência e Tecnologia de Alimentos | ETSIAMN | 240 ECTS | 4 anos | 57 | espanhol (castellano) | [Página oficial](https://www.upv.es/titulaciones/GCTA/indexc.html) |
-| GII | Grado en Ingeniería Informática | Engenharia Informática | ETSINF (Valência) e EPSA (Alcoy) | 240 ECTS | 4 anos | 132 | espanhol (castellano) | [Página oficial](https://www.upv.es/titulaciones/GII/indexc.html) |
-| GIAR | Grado en Inteligencia Artificial | Inteligência Artificial | ETSINF (Valência) e EPSA (Alcoy) | 240 ECTS | 4 anos | 36 | espanhol (castellano) | [Página oficial](https://www.upv.es/titulaciones/GIAR/indexc.html) |
-| GIIROB | Grado en Informática Industrial y Robótica | Informática Industrial e Robótica | ETSINF (Valência) e EPSA (Alcoy) | 240 ECTS | 4 anos | 79 | espanhol (castellano) | [Página oficial](https://www.upv.es/titulaciones/GIIROB/indexc.html) |
-| GIOI | Grado en Ingeniería de Organización Industrial | Engenharia de Organização Industrial | ETSII | 240 ECTS | 4 anos | 110 | espanhol (castellano) | [Página oficial](https://www.upv.es/titulaciones/GIOI/indexc.html) |
+| Sigla | Curso (original) | Curso em português | Área | Centro | Carga total | Duração | Disciplinas | Idioma | Fonte |
+|---|---|---|---|---|---|---|---|---|---|
+| GB | Grado en Biotecnología | Graduação em Biotecnologia | Biotecnologia | ETSIAMN | 240 ECTS | 4 anos | 68 | espanhol (castellano) | [Página oficial](https://www.upv.es/titulaciones/GB/indexc.html) |
+| GCD | Grado en Ciencia de Datos | Graduação em Ciência de Dados | Ciência de Dados | ETSINF | 240 ECTS | 4 anos | 71 | espanhol (castellano); a página oficial indica que algumas disciplinas obrigatórias e optativas são ministradas em inglês | [Página oficial](https://www.upv.es/titulaciones/GCD/indexc.html) |
+| GCTA | Grado en Ciencia y Tecnología de los Alimentos | Graduação em Ciência e Tecnologia de Alimentos | Ciência e Tecnologia de Alimentos | ETSIAMN | 240 ECTS | 4 anos | 57 | espanhol (castellano) | [Página oficial](https://www.upv.es/titulaciones/GCTA/indexc.html) |
+| GII | Grado en Ingeniería Informática | Graduação em Engenharia Informática | Engenharia Informática | ETSINF (Valência) e EPSA (Alcoy) | 240 ECTS | 4 anos | 132 | espanhol (castellano) | [Página oficial](https://www.upv.es/titulaciones/GII/indexc.html) |
+| GIAR | Grado en Inteligencia Artificial | Graduação em Inteligência Artificial | Inteligência Artificial | ETSINF (Valência) e EPSA (Alcoy) | 240 ECTS | 4 anos | 36 | espanhol (castellano) | [Página oficial](https://www.upv.es/titulaciones/GIAR/indexc.html) |
+| GIIROB | Grado en Informática Industrial y Robótica | Graduação em Informática Industrial e Robótica | Informática Industrial e Robótica | ETSINF (Valência) e EPSA (Alcoy) | 240 ECTS | 4 anos | 79 | espanhol (castellano) | [Página oficial](https://www.upv.es/titulaciones/GIIROB/indexc.html) |
+| GIOI | Grado en Ingeniería de Organización Industrial | Graduação em Engenharia de Organização Industrial | Engenharia de Organização Industrial | ETSII | 240 ECTS | 4 anos | 110 | espanhol (castellano) | [Página oficial](https://www.upv.es/titulaciones/GIOI/indexc.html) |
 
 **Grado en Biotecnología (GB), 240 ECTS, ETSIAMN**
 
-| Ano | Disciplinas (nome, créditos e tipo) | Créditos do ano |
+**1º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
 |---|---|---|
-| 1º ano | Biología Celular (Biologia celular) (7.5 ECTS, formação básica); Fundamentos de Química (Fundamentos de química) (7.5 ECTS, formação básica); Genética General (Genética geral) (6 ECTS, formação básica); Matemáticas (Matemática) (7.5 ECTS, formação básica); Economía de la Empresa Biotecnológica (Economia da empresa biotecnológica) (6 ECTS, obrigatória); Fundamentos Físicos de la Biotecnología (Fundamentos físicos da biotecnologia) (6 ECTS, formação básica); Microbiología General (Microbiologia geral) (6 ECTS, formação básica); Química Biomolecular (Química biomolecular) (7.5 ECTS, obrigatória); Termodinámica y cinética química (Termodinâmica e cinética química) (6 ECTS, formação básica) | 60.0 ECTS |
-| 2º ano | Biología molecular (Biologia molecular) (4.5 ECTS, obrigatória); Bioquímica Metabólica (Bioquímica metabólica) (6 ECTS, obrigatória); Fisiología Vegetal (Fisiologia vegetal) (4.5 ECTS, obrigatória); Genética Molecular (Genética molecular) (6 ECTS, obrigatória); Ingeniería de procesos biotecnológicos I (Engenharia de processos biotecnológicos I) (4.5 ECTS, obrigatória); Enzimología General y Aplicada (Enzimologia geral e aplicada) (4.5 ECTS, obrigatória); Estadística (Estatística) (6 ECTS, formação básica); Ingeniería de procesos biotecnológicos II (Engenharia de processos biotecnológicos II) (4.5 ECTS, obrigatória); Ingeniería genética (Engenharia genética) (4.5 ECTS, obrigatória); Marcadores Moleculares (Marcadores moleculares) (6 ECTS, obrigatória); Fisiología Animal y Humana (Fisiologia animal e humana) (9 ECTS, formação básica) | 60.0 ECTS |
-| 3º ano | Alemán académico y profesional B1 (Alemão acadêmico e profissional B1) (6 ECTS, optativa); Alemán académico y profesional B2 (Alemão acadêmico e profissional B2) (6 ECTS, optativa); Bioinformática (Bioinformática) (4.5 ECTS, obrigatória); Biotecnología microbiana y ambiental (Biotecnologia microbiana e ambiental) (4.5 ECTS, obrigatória); Estructura e Ingeniería de Proteínas (Estrutura e engenharia de proteínas) (6 ECTS, obrigatória); Francés académico y profesional A1 (Francês acadêmico e profissional A1) (6 ECTS, optativa); Técnicas Instrumentales (Técnicas instrumentais) (6 ECTS, obrigatória); Virología (Virologia) (4.5 ECTS, obrigatória); Written communication in scientific and technical fields (Comunicação escrita em campos científicos e técnicos) (6 ECTS, optativa); Academic and professional English for Biotechnology (Inglês acadêmico e profissional para Biotecnologia) (6 ECTS, optativa); Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1) (6 ECTS, optativa); Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2) (6 ECTS, optativa); Alemán académico y profesional A2 (Alemão acadêmico e profissional A2) (6 ECTS, optativa); Análisis masivo de datos biológicos (Análise massiva de dados biológicos) (4.5 ECTS, obrigatória); Biorreactores (Biorreatores) (6 ECTS, obrigatória); Effective Oral Communication in the field of Agricultural and Environmental Engineering (Comunicação oral eficaz na área da Engenharia Agrária e Ambiental) (6 ECTS, optativa); Francés académico y profesional A2 (Francês acadêmico e profissional A2) (6 ECTS, optativa); Francés académico y profesional B1 (Francês acadêmico e profissional B1) (6 ECTS, optativa); Francés académico y profesional B2 (Francês acadêmico e profissional B2) (6 ECTS, optativa); Français scientifique et technique - A2 (Francês científico e técnico A2) (6 ECTS, optativa); Français scientifique et technique - B1 (Francês científico e técnico B1) (6 ECTS, optativa); Inmunología (Imunologia) (4.5 ECTS, obrigatória); Intensificación de Laboratorio (Intensificação de laboratório) (6 ECTS, optativa); Italiano académico y profesional A1 (Italiano acadêmico e profissional A1) (6 ECTS, optativa); Italiano académico y profesional A2 (Italiano acadêmico e profissional A2) (6 ECTS, optativa); Microbiología industrial (Microbiologia industrial) (4.5 ECTS, obrigatória); Valencià tècnic - C2 (Valenciano técnico C2) (6 ECTS, optativa); Genómica (Genômica) (9 ECTS, obrigatória); Valencià tècnic - C1 (Valenciano técnico C1) (6 ECTS, optativa) | 168.0 ECTS |
-| 4º ano | Aspectos Legales y Sociológicos de la Biotecnología (Aspectos legais e sociológicos da Biotecnologia) (6 ECTS, obrigatória); Bioquímica y Biología Molecular de Plantas (Bioquímica e Biologia Molecular de Plantas) (6 ECTS, optativa); Cultivos de Células y Tejidos Animales (Cultivos de células e tecidos animais) (6 ECTS, optativa); Desarrollo y Acción de Fármacos (Desenvolvimento e ação de fármacos) (4.5 ECTS, optativa); Introducción a la Biomedicina (Introdução à biomedicina) (4.5 ECTS, optativa); Mejora Genética Vegetal (Melhoramento genético vegetal) (4.5 ECTS, optativa); Procesos y Productos Biotecnológicos (Processos e produtos biotecnológicos) (7.5 ECTS, obrigatória); Proteómica y Metabolómica (Proteômica e metabolômica) (6 ECTS, obrigatória); Biología molecular del cáncer (Biologia molecular do câncer) (4.5 ECTS, optativa); Biología sintética (Biologia sintética) (4.5 ECTS, optativa); Biotecnología agroalimentaria (Biotecnologia agroalimentar) (4.5 ECTS, optativa); Biotecnología criminal y forense (Biotecnologia criminal e forense) (4.5 ECTS, optativa); Biotecnología de la reproducción (Biotecnologia da reprodução) (4.5 ECTS, optativa); Cultivo in vitro y transformación genética de plantas (Cultivo in vitro e transformação genética de plantas) (4.5 ECTS, optativa); Experimentación en biotecnología (Experimentação em biotecnologia) (4.5 ECTS, optativa); Herramientas moleculares aplicadas al diagnóstico en sanidad vegetal (Ferramentas moleculares aplicadas ao diagnóstico na sanidade vegetal) (4.5 ECTS, optativa); Los organismos como biofactorias de moléculas específicas (Os organismos como biofábricas de moléculas específicas) (4.5 ECTS, optativa); Patologia molecular humana (Patologia molecular humana) (4.5 ECTS, optativa); Trabajo Fin de Grado (Trabalho de fim de graduação) (12 ECTS, obrigatória) | 102.0 ECTS |
+| Biología Celular (Biologia celular) | 7.5 | formação básica |
+| Fundamentos de Química (Fundamentos de química) | 7.5 | formação básica |
+| Genética General (Genética geral) | 6 | formação básica |
+| Matemáticas (Matemática) | 7.5 | formação básica |
+| Economía de la Empresa Biotecnológica (Economia da empresa biotecnológica) | 6 | obrigatória |
+| Fundamentos Físicos de la Biotecnología (Fundamentos físicos da biotecnologia) | 6 | formação básica |
+| Microbiología General (Microbiologia geral) | 6 | formação básica |
+| Química Biomolecular (Química biomolecular) | 7.5 | obrigatória |
+| Termodinámica y cinética química (Termodinâmica e cinética química) | 6 | formação básica |
+| Total do 1º ano | 30 | ECTS |
+
+**2º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Biología molecular (Biologia molecular) | 4.5 | obrigatória |
+| Bioquímica Metabólica (Bioquímica metabólica) | 6 | obrigatória |
+| Fisiología Vegetal (Fisiologia vegetal) | 4.5 | obrigatória |
+| Genética Molecular (Genética molecular) | 6 | obrigatória |
+| Ingeniería de procesos biotecnológicos I (Engenharia de processos biotecnológicos I) | 4.5 | obrigatória |
+| Enzimología General y Aplicada (Enzimologia geral e aplicada) | 4.5 | obrigatória |
+| Estadística (Estatística) | 6 | formação básica |
+| Ingeniería de procesos biotecnológicos II (Engenharia de processos biotecnológicos II) | 4.5 | obrigatória |
+| Ingeniería genética (Engenharia genética) | 4.5 | obrigatória |
+| Marcadores Moleculares (Marcadores moleculares) | 6 | obrigatória |
+| Fisiología Animal y Humana (Fisiologia animal e humana) | 9 | formação básica |
+| Total do 2º ano | 33 | ECTS |
+
+**3º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Alemán académico y profesional B1 (Alemão acadêmico e profissional B1) | 6 | optativa |
+| Alemán académico y profesional B2 (Alemão acadêmico e profissional B2) | 6 | optativa |
+| Bioinformática (Bioinformática) | 4.5 | obrigatória |
+| Biotecnología microbiana y ambiental (Biotecnologia microbiana e ambiental) | 4.5 | obrigatória |
+| Estructura e Ingeniería de Proteínas (Estrutura e engenharia de proteínas) | 6 | obrigatória |
+| Francés académico y profesional A1 (Francês acadêmico e profissional A1) | 6 | optativa |
+| Técnicas Instrumentales (Técnicas instrumentais) | 6 | obrigatória |
+| Virología (Virologia) | 4.5 | obrigatória |
+| Written communication in scientific and technical fields (Comunicação escrita em campos científicos e técnicos) | 6 | optativa |
+| Academic and professional English for Biotechnology (Inglês acadêmico e profissional para Biotecnologia) | 6 | optativa |
+| Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1) | 6 | optativa |
+| Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2) | 6 | optativa |
+| Alemán académico y profesional A2 (Alemão acadêmico e profissional A2) | 6 | optativa |
+| Análisis masivo de datos biológicos (Análise massiva de dados biológicos) | 4.5 | obrigatória |
+| Biorreactores (Biorreatores) | 6 | obrigatória |
+| Effective Oral Communication in the field of Agricultural and Environmental Engineering (Comunicação oral eficaz na área da Engenharia Agrária e Ambiental) | 6 | optativa |
+| Francés académico y profesional A2 (Francês acadêmico e profissional A2) | 6 | optativa |
+| Francés académico y profesional B1 (Francês acadêmico e profissional B1) | 6 | optativa |
+| Francés académico y profesional B2 (Francês acadêmico e profissional B2) | 6 | optativa |
+| Français scientifique et technique - A2 (Francês científico e técnico A2) | 6 | optativa |
+| Français scientifique et technique - B1 (Francês científico e técnico B1) | 6 | optativa |
+| Inmunología (Imunologia) | 4.5 | obrigatória |
+| Intensificación de Laboratorio (Intensificação de laboratório) | 6 | optativa |
+| Italiano académico y profesional A1 (Italiano acadêmico e profissional A1) | 6 | optativa |
+| Italiano académico y profesional A2 (Italiano acadêmico e profissional A2) | 6 | optativa |
+| Microbiología industrial (Microbiologia industrial) | 4.5 | obrigatória |
+| Valencià tècnic - C2 (Valenciano técnico C2) | 6 | optativa |
+| Genómica (Genômica) | 9 | obrigatória |
+| Valencià tècnic - C1 (Valenciano técnico C1) | 6 | optativa |
+| Total do 3º ano | 141 | ECTS |
+
+**4º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Aspectos Legales y Sociológicos de la Biotecnología (Aspectos legais e sociológicos da Biotecnologia) | 6 | obrigatória |
+| Bioquímica y Biología Molecular de Plantas (Bioquímica e Biologia Molecular de Plantas) | 6 | optativa |
+| Cultivos de Células y Tejidos Animales (Cultivos de células e tecidos animais) | 6 | optativa |
+| Desarrollo y Acción de Fármacos (Desenvolvimento e ação de fármacos) | 4.5 | optativa |
+| Introducción a la Biomedicina (Introdução à biomedicina) | 4.5 | optativa |
+| Mejora Genética Vegetal (Melhoramento genético vegetal) | 4.5 | optativa |
+| Procesos y Productos Biotecnológicos (Processos e produtos biotecnológicos) | 7.5 | obrigatória |
+| Proteómica y Metabolómica (Proteômica e metabolômica) | 6 | obrigatória |
+| Biología molecular del cáncer (Biologia molecular do câncer) | 4.5 | optativa |
+| Biología sintética (Biologia sintética) | 4.5 | optativa |
+| Biotecnología agroalimentaria (Biotecnologia agroalimentar) | 4.5 | optativa |
+| Biotecnología criminal y forense (Biotecnologia criminal e forense) | 4.5 | optativa |
+| Biotecnología de la reproducción (Biotecnologia da reprodução) | 4.5 | optativa |
+| Cultivo in vitro y transformación genética de plantas (Cultivo in vitro e transformação genética de plantas) | 4.5 | optativa |
+| Experimentación en biotecnología (Experimentação em biotecnologia) | 4.5 | optativa |
+| Herramientas moleculares aplicadas al diagnóstico en sanidad vegetal (Ferramentas moleculares aplicadas ao diagnóstico na sanidade vegetal) | 4.5 | optativa |
+| Los organismos como biofactorias de moléculas específicas (Os organismos como biofábricas de moléculas específicas) | 4.5 | optativa |
+| Patologia molecular humana (Patologia molecular humana) | 4.5 | optativa |
+| Trabajo Fin de Grado (Trabalho de fim de graduação) | 12 | obrigatória |
+| Total do 4º ano | 36 | ECTS |
 
 **Grado en Ciencia de Datos (GCD), 240 ECTS, ETSINF**
 
-| Ano | Disciplinas (nome, créditos e tipo) | Créditos do ano |
+**1º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
 |---|---|---|
-| 1º ano | Análisis exploratorio de datos (Análise exploratória de dados) (6 ECTS, obrigatória); Análisis matemático (Análise matemática) (6 ECTS, formação básica); Fundamentos de organización de empresas (Fundamentos de organização de empresas) (6 ECTS, formação básica); Fundamentos de programación (Fundamentos de programação) (6 ECTS, formação básica); Matemática discreta (Matemática discreta) (6 ECTS, obrigatória); Fundamentos de computadores y sistemas operativos (Fundamentos de computadores e sistemas operacionais) (6 ECTS, formação básica); Modelos estadísticos para la toma de decisiones I (Modelos estatísticos para a tomada de decisões I) (6 ECTS, formação básica); Programación (Programação) (6 ECTS, formação básica); Proyecto I, comprensión de datos (Projeto I: compreensão de dados) (6 ECTS, obrigatória); Álgebra lineal (Álgebra linear) (6 ECTS, formação básica) | 60 ECTS |
-| 2º ano | Adquisición y transmisión de datos (Aquisição e transmissão de dados) (6 ECTS, formação básica); Bases de datos (Bancos de dados) (6 ECTS, obrigatória); Comportamiento económico y social (Comportamento econômico e social) (6 ECTS, obrigatória); Estructuras de datos (Estruturas de dados) (6 ECTS, formação básica); Modelos estadísticos para la toma de decisiones II (Modelos estatísticos para a tomada de decisões II) (6 ECTS, formação básica); Gestión de datos (Gestão de dados) (6 ECTS, obrigatória); Modelado discreto y teoría de la información (Modelagem discreta e teoria da informação) (6 ECTS, obrigatória); Modelos descriptivos y predictivos I (Modelos descritivos e preditivos I) (6 ECTS, obrigatória); Proyecto II, integración y preparación de datos (Projeto II: integração e preparação de dados) (6 ECTS, obrigatória); Seguridad de los datos (Segurança dos dados) (6 ECTS, obrigatória) | 60 ECTS |
-| 3º ano | Economía digital (Economia digital) (6 ECTS, obrigatória); Infraestructura para el procesamiento de datos (Infraestrutura para o processamento de dados) (6 ECTS, obrigatória); Modelos descriptivos y predictivos II (Modelos descritivos e preditivos II) (6 ECTS, obrigatória); Representación del conocimiento y razonamiento (Representação do conhecimento e raciocínio) (6 ECTS, obrigatória); Visualización (Visualização) (6 ECTS, obrigatória); Algorítmica (Algorítmica) (6 ECTS, obrigatória); Evaluación, despliegue y monitorización de modelos (Avaliação, implantação e monitoramento de modelos) (6 ECTS, obrigatória); Lenguaje natural y recuperación de la información (Linguagem natural e recuperação da informação) (6 ECTS, obrigatória); Modelado y simulación continuos (Modelagem e simulação contínuas) (6 ECTS, obrigatória); Proyecto III, análisis de datos (Projeto III: análise de dados) (6 ECTS, obrigatória) | 60 ECTS |
-| 4º ano | Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1) (4.5 ECTS, optativa); Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2) (4.5 ECTS, optativa); Alemán académico y profesional B1 (Alemão acadêmico e profissional B1) (4.5 ECTS, optativa); Alemán académico y profesional B2 (Alemão acadêmico e profissional B2) (4.5 ECTS, optativa); Análisis de imágenes y vídeos (Análise de imagens e vídeos) (4.5 ECTS, optativa); Biomedical data science (Ciência de dados biomédicos) (4.5 ECTS, optativa); Business Analytics (Análise de negócios) (4.5 ECTS, optativa); Educational Data Analysis (Análise de dados educacionais) (4.5 ECTS, optativa); Francés académico y profesional A1 (Francês acadêmico e profissional A1) (4.5 ECTS, optativa); Francés académico y profesional B1 (Francês acadêmico e profissional B1) (4.5 ECTS, optativa); Gestión de proyectos (Gestão de projetos) (4.5 ECTS, obrigatória); Intercambio Académico I (Intercâmbio acadêmico I) (3 ECTS, optativa); Intercambio Académico II (Intercâmbio acadêmico II) (3 ECTS, optativa); Intercambio Académico VI (Intercâmbio acadêmico VI) (4.5 ECTS, optativa); Intercambio Académico VII (Intercâmbio acadêmico VII) (4.5 ECTS, optativa); Intercambio Académico X (Intercâmbio acadêmico X) (6 ECTS, optativa); Italiano académico y profesional A1 (Italiano acadêmico e profissional A1) (4.5 ECTS, optativa); Marco profesional, legal y deontológico (Marco profissional, legal e deontológico) (4.5 ECTS, obrigatória); Optimización (Otimização) (6 ECTS, obrigatória); Técnicas escalables en aprendizaje automático (Técnicas escaláveis em aprendizado de máquina) (6 ECTS, obrigatória); Valencià tècnic - C1 (Valenciano técnico C1) (4.5 ECTS, optativa); Alemán académico y profesional A2 (Alemão acadêmico e profissional A2) (4.5 ECTS, optativa); Data Analysis in Security (Análise de dados em segurança) (4.5 ECTS, optativa); English B2 - Upper Intermediate English for Data Science (Inglês B2 intermediário superior para Ciência de Dados) (4.5 ECTS, optativa); Francés académico y profesional A2 (Francês acadêmico e profissional A2) (4.5 ECTS, optativa); Francés académico y profesional B2 (Francês acadêmico e profissional B2) (4.5 ECTS, optativa); Geospatial Data Processing (Processamento de dados geoespaciais) (4.5 ECTS, optativa); Intercambio Académico III (Intercâmbio acadêmico III) (3 ECTS, optativa); Intercambio Académico IV (Intercâmbio acadêmico IV) (3 ECTS, optativa); Intercambio Académico IX (Intercâmbio acadêmico IX) (4.5 ECTS, optativa); Intercambio Académico V (Intercâmbio acadêmico V) (3 ECTS, optativa); Intercambio Académico VIII (Intercâmbio acadêmico VIII) (4.5 ECTS, optativa); Intercambio Académico XI (Intercâmbio acadêmico XI) (6 ECTS, optativa); Italiano académico y profesional A2 (Italiano acadêmico e profissional A2) (4.5 ECTS, optativa); Social Network Analysis (Análise de redes sociais) (4.5 ECTS, optativa); Strategic Data Analysis for IoT in Smart Cities (Análise estratégica de dados para IoT em cidades inteligentes) (4.5 ECTS, optativa); Trabajo Fin de Grado (Trabalho de fim de graduação) (12 ECTS, obrigatória); Técnicas algorítmicas para datos masivos (Técnicas algorítmicas para dados massivos) (4.5 ECTS, optativa); Técnicas de previsión (Técnicas de previsão) (4.5 ECTS, optativa); Valencià tècnic - C2 (Valenciano técnico C2) (4.5 ECTS, optativa); Web Data Analytics (Análise de dados web) (4.5 ECTS, optativa) | 190.5 ECTS |
+| Análisis exploratorio de datos (Análise exploratória de dados) | 6 | obrigatória |
+| Análisis matemático (Análise matemática) | 6 | formação básica |
+| Fundamentos de organización de empresas (Fundamentos de organização de empresas) | 6 | formação básica |
+| Fundamentos de programación (Fundamentos de programação) | 6 | formação básica |
+| Matemática discreta (Matemática discreta) | 6 | obrigatória |
+| Fundamentos de computadores y sistemas operativos (Fundamentos de computadores e sistemas operacionais) | 6 | formação básica |
+| Modelos estadísticos para la toma de decisiones I (Modelos estatísticos para a tomada de decisões I) | 6 | formação básica |
+| Programación (Programação) | 6 | formação básica |
+| Proyecto I, comprensión de datos (Projeto I: compreensão de dados) | 6 | obrigatória |
+| Álgebra lineal (Álgebra linear) | 6 | formação básica |
+| Total do 1º ano | 60 | ECTS |
+
+**2º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Adquisición y transmisión de datos (Aquisição e transmissão de dados) | 6 | formação básica |
+| Bases de datos (Bancos de dados) | 6 | obrigatória |
+| Comportamiento económico y social (Comportamento econômico e social) | 6 | obrigatória |
+| Estructuras de datos (Estruturas de dados) | 6 | formação básica |
+| Modelos estadísticos para la toma de decisiones II (Modelos estatísticos para a tomada de decisões II) | 6 | formação básica |
+| Gestión de datos (Gestão de dados) | 6 | obrigatória |
+| Modelado discreto y teoría de la información (Modelagem discreta e teoria da informação) | 6 | obrigatória |
+| Modelos descriptivos y predictivos I (Modelos descritivos e preditivos I) | 6 | obrigatória |
+| Proyecto II, integración y preparación de datos (Projeto II: integração e preparação de dados) | 6 | obrigatória |
+| Seguridad de los datos (Segurança dos dados) | 6 | obrigatória |
+| Total do 2º ano | 60 | ECTS |
+
+**3º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Economía digital (Economia digital) | 6 | obrigatória |
+| Infraestructura para el procesamiento de datos (Infraestrutura para o processamento de dados) | 6 | obrigatória |
+| Modelos descriptivos y predictivos II (Modelos descritivos e preditivos II) | 6 | obrigatória |
+| Representación del conocimiento y razonamiento (Representação do conhecimento e raciocínio) | 6 | obrigatória |
+| Visualización (Visualização) | 6 | obrigatória |
+| Algorítmica (Algorítmica) | 6 | obrigatória |
+| Evaluación, despliegue y monitorización de modelos (Avaliação, implantação e monitoramento de modelos) | 6 | obrigatória |
+| Lenguaje natural y recuperación de la información (Linguagem natural e recuperação da informação) | 6 | obrigatória |
+| Modelado y simulación continuos (Modelagem e simulação contínuas) | 6 | obrigatória |
+| Proyecto III, análisis de datos (Projeto III: análise de dados) | 6 | obrigatória |
+| Total do 3º ano | 60 | ECTS |
+
+**4º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1) | 4.5 | optativa |
+| Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2) | 4.5 | optativa |
+| Alemán académico y profesional B1 (Alemão acadêmico e profissional B1) | 4.5 | optativa |
+| Alemán académico y profesional B2 (Alemão acadêmico e profissional B2) | 4.5 | optativa |
+| Análisis de imágenes y vídeos (Análise de imagens e vídeos) | 4.5 | optativa |
+| Biomedical data science (Ciência de dados biomédicos) | 4.5 | optativa |
+| Business Analytics (Análise de negócios) | 4.5 | optativa |
+| Educational Data Analysis (Análise de dados educacionais) | 4.5 | optativa |
+| Francés académico y profesional A1 (Francês acadêmico e profissional A1) | 4.5 | optativa |
+| Francés académico y profesional B1 (Francês acadêmico e profissional B1) | 4.5 | optativa |
+| Gestión de proyectos (Gestão de projetos) | 4.5 | obrigatória |
+| Intercambio Académico I (Intercâmbio acadêmico I) | 3 | optativa |
+| Intercambio Académico II (Intercâmbio acadêmico II) | 3 | optativa |
+| Intercambio Académico VI (Intercâmbio acadêmico VI) | 4.5 | optativa |
+| Intercambio Académico VII (Intercâmbio acadêmico VII) | 4.5 | optativa |
+| Intercambio Académico X (Intercâmbio acadêmico X) | 6 | optativa |
+| Italiano académico y profesional A1 (Italiano acadêmico e profissional A1) | 4.5 | optativa |
+| Marco profesional, legal y deontológico (Marco profissional, legal e deontológico) | 4.5 | obrigatória |
+| Optimización (Otimização) | 6 | obrigatória |
+| Técnicas escalables en aprendizaje automático (Técnicas escaláveis em aprendizado de máquina) | 6 | obrigatória |
+| Valencià tècnic - C1 (Valenciano técnico C1) | 4.5 | optativa |
+| Alemán académico y profesional A2 (Alemão acadêmico e profissional A2) | 4.5 | optativa |
+| Data Analysis in Security (Análise de dados em segurança) | 4.5 | optativa |
+| English B2 - Upper Intermediate English for Data Science (Inglês B2 intermediário superior para Ciência de Dados) | 4.5 | optativa |
+| Francés académico y profesional A2 (Francês acadêmico e profissional A2) | 4.5 | optativa |
+| Francés académico y profesional B2 (Francês acadêmico e profissional B2) | 4.5 | optativa |
+| Geospatial Data Processing (Processamento de dados geoespaciais) | 4.5 | optativa |
+| Intercambio Académico III (Intercâmbio acadêmico III) | 3 | optativa |
+| Intercambio Académico IV (Intercâmbio acadêmico IV) | 3 | optativa |
+| Intercambio Académico IX (Intercâmbio acadêmico IX) | 4.5 | optativa |
+| Intercambio Académico V (Intercâmbio acadêmico V) | 3 | optativa |
+| Intercambio Académico VIII (Intercâmbio acadêmico VIII) | 4.5 | optativa |
+| Intercambio Académico XI (Intercâmbio acadêmico XI) | 6 | optativa |
+| Italiano académico y profesional A2 (Italiano acadêmico e profissional A2) | 4.5 | optativa |
+| Social Network Analysis (Análise de redes sociais) | 4.5 | optativa |
+| Strategic Data Analysis for IoT in Smart Cities (Análise estratégica de dados para IoT em cidades inteligentes) | 4.5 | optativa |
+| Trabajo Fin de Grado (Trabalho de fim de graduação) | 12 | obrigatória |
+| Técnicas algorítmicas para datos masivos (Técnicas algorítmicas para dados massivos) | 4.5 | optativa |
+| Técnicas de previsión (Técnicas de previsão) | 4.5 | optativa |
+| Valencià tècnic - C2 (Valenciano técnico C2) | 4.5 | optativa |
+| Web Data Analytics (Análise de dados web) | 4.5 | optativa |
+| Total do 4º ano | 51 | ECTS |
 
 **Grado en Ciencia y Tecnología de los Alimentos (GCTA), 240 ECTS, ETSIAMN**
 
-| Ano | Disciplinas (nome, créditos e tipo) | Créditos do ano |
+**1º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
 |---|---|---|
-| 1º ano | Alimentación y Cultura (Alimentação e cultura) (4.5 ECTS, obrigatória); Fundamentos físicos para la ciencia y tecnología de alimentos (Fundamentos físicos para a ciência e tecnologia de alimentos) (6 ECTS, formação básica); Fundamentos matemáticos (Fundamentos matemáticos) (6 ECTS, formação básica); Bioquímica (Bioquímica) (6 ECTS, formação básica); Fisiología Humana (Fisiologia humana) (4.5 ECTS, obrigatória); Fundamentos de la Ingenieria de Alimentos (Fundamentos da engenharia de alimentos) (7.5 ECTS, formação básica); Producción de materias primas de origen animal (Produção de matérias-primas de origem animal) (4.5 ECTS, obrigatória); Biología de los microorganismos y de las plantas (Biologia dos microrganismos e das plantas) (9 ECTS, formação básica); Fundamentos químicos para la ciencia y tecnología de alimentos (Fundamentos químicos para a ciência e tecnologia de alimentos) (12 ECTS, formação básica) | 60.0 ECTS |
-| 2º ano | Bioestadística (Bioestatística) (6 ECTS, formação básica); Composición química de los alimentos (Composição química dos alimentos) (6 ECTS, formação básica); Operaciones básicas en la industria alimentaria I (Operações básicas na indústria alimentar I) (6 ECTS, obrigatória); Producción de materias primas de origen vegetal (Produção de matérias-primas de origem vegetal) (4.5 ECTS, obrigatória); Propiedades físicas de los alimentos I (Propriedades físicas dos alimentos I) (6 ECTS, obrigatória); Análisis químico I (Análise química I) (4.5 ECTS, obrigatória); Economía y Gestión de la Empresa Alimentaria (Economia e gestão da empresa alimentar) (6 ECTS, formação básica); Nutrición Humana (Nutrição humana) (7.5 ECTS, obrigatória); Operaciones básicas en la industria alimentaria II (Operações básicas na indústria alimentar II) (6 ECTS, obrigatória); Propiedades físicas de los alimentos II (Propriedades físicas dos alimentos II) (7.5 ECTS, obrigatória) | 60.0 ECTS |
-| 3º ano | Análisis químico II (Análise química II) (4.5 ECTS, obrigatória); Análisis y control de calidad de alimentos I (Análise e controle de qualidade de alimentos I) (6 ECTS, obrigatória); Dietética (Dietética) (4.5 ECTS, obrigatória); Microbiología e higiene de alimentos I (Microbiologia e higiene de alimentos I) (4.5 ECTS, obrigatória); Salud Pública (Saúde pública) (4.5 ECTS, obrigatória); Transformaciones químicas en el procesado de alimentos (Transformações químicas no processamento de alimentos) (7.5 ECTS, obrigatória); Análisis y control de calidad de alimentos II (Análise e controle de qualidade de alimentos II) (4.5 ECTS, obrigatória); Gestión de la calidad en la industria alimentaria (Gestão da qualidade na indústria alimentar) (4.5 ECTS, obrigatória); Ingeniería de la calidad en la industria alimentaria (Engenharia da qualidade na indústria alimentar) (4.5 ECTS, obrigatória); Microbiología e higiene de los alimentos II (Microbiologia e higiene de alimentos II) (4.5 ECTS, obrigatória); Normalización y Legislación Alimentaria (Normalização e legislação alimentar) (4.5 ECTS, obrigatória); Procesado de alimentos I (Processamento de alimentos I) (6 ECTS, obrigatória) | 60.0 ECTS |
-| 4º ano | Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1) (6 ECTS, optativa); Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2) (6 ECTS, optativa); Alemán académico y profesional A2 (Alemão acadêmico e profissional A2) (6 ECTS, optativa); Alemán académico y profesional B1 (Alemão acadêmico e profissional B1) (6 ECTS, optativa); Alemán académico y profesional B2 (Alemão acadêmico e profissional B2) (6 ECTS, optativa); Biotecnología alimentaria (Biotecnologia alimentar) (4.5 ECTS, obrigatória); Envases y embalajes (Embalagens e envases) (4.5 ECTS, obrigatória); Francés académico y profesional A1 (Francês acadêmico e profissional A1) (6 ECTS, optativa); Francés académico y profesional A2 (Francês acadêmico e profissional A2) (6 ECTS, optativa); Francés académico y profesional B1 (Francês acadêmico e profissional B1) (6 ECTS, optativa); Francés académico y profesional B2 (Francês acadêmico e profissional B2) (6 ECTS, optativa); Gestión medioambiental en la industria alimentaria (Gestão ambiental na indústria alimentar) (4.5 ECTS, obrigatória); Inglés B2 para ciencia y tecnología de los alimentos y enología (Inglês B2 para ciência e tecnologia de alimentos e enologia) (6 ECTS, optativa); Procesado de alimentos II (Processamento de alimentos II) (6 ECTS, obrigatória); Toxicología en Procesos Industriales Alimentarios (Toxicologia em processos industriais alimentares) (4.5 ECTS, obrigatória); Valencià tècnic - C1 (Valenciano técnico C1) (6 ECTS, optativa); Valencià tècnic - C2 (Valenciano técnico C2) (6 ECTS, optativa); Alimentos procedentes de organismos modificados geneticamente (Alimentos provenientes de organismos geneticamente modificados) (4.5 ECTS, optativa); Ciencia Culinaria para la Industria Alimentaria (Ciência culinária para a indústria alimentar) (4.5 ECTS, optativa); Evaluación de riesgos microbiológicos en alimentos (Avaliação de riscos microbiológicos em alimentos) (4.5 ECTS, optativa); Gestión de Laboratorios Químicos: Calidad, Medioambiente y Seguridad (Gestão de laboratórios químicos: qualidade, meio ambiente e segurança) (4.5 ECTS, optativa); Herramientas digitales para biosistemas (Ferramentas digitais para biossistemas) (6 ECTS, optativa); Industrias de bebidas (Indústrias de bebidas) (4.5 ECTS, optativa); Laboratorio de análisis microbiológico de alimentos (Laboratório de análise microbiológica de alimentos) (4.5 ECTS, optativa); Marketing alimentario (Marketing alimentar) (4.5 ECTS, optativa); Trabajo final de grado (Trabalho de fim de graduação) (12 ECTS, obrigatória) | 145.5 ECTS |
+| Alimentación y Cultura (Alimentação e cultura) | 4.5 | obrigatória |
+| Fundamentos físicos para la ciencia y tecnología de alimentos (Fundamentos físicos para a ciência e tecnologia de alimentos) | 6 | formação básica |
+| Fundamentos matemáticos (Fundamentos matemáticos) | 6 | formação básica |
+| Bioquímica (Bioquímica) | 6 | formação básica |
+| Fisiología Humana (Fisiologia humana) | 4.5 | obrigatória |
+| Fundamentos de la Ingenieria de Alimentos (Fundamentos da engenharia de alimentos) | 7.5 | formação básica |
+| Producción de materias primas de origen animal (Produção de matérias-primas de origem animal) | 4.5 | obrigatória |
+| Biología de los microorganismos y de las plantas (Biologia dos microrganismos e das plantas) | 9 | formação básica |
+| Fundamentos químicos para la ciencia y tecnología de alimentos (Fundamentos químicos para a ciência e tecnologia de alimentos) | 12 | formação básica |
+| Total do 1º ano | 39 | ECTS |
+
+**2º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Bioestadística (Bioestatística) | 6 | formação básica |
+| Composición química de los alimentos (Composição química dos alimentos) | 6 | formação básica |
+| Operaciones básicas en la industria alimentaria I (Operações básicas na indústria alimentar I) | 6 | obrigatória |
+| Producción de materias primas de origen vegetal (Produção de matérias-primas de origem vegetal) | 4.5 | obrigatória |
+| Propiedades físicas de los alimentos I (Propriedades físicas dos alimentos I) | 6 | obrigatória |
+| Análisis químico I (Análise química I) | 4.5 | obrigatória |
+| Economía y Gestión de la Empresa Alimentaria (Economia e gestão da empresa alimentar) | 6 | formação básica |
+| Nutrición Humana (Nutrição humana) | 7.5 | obrigatória |
+| Operaciones básicas en la industria alimentaria II (Operações básicas na indústria alimentar II) | 6 | obrigatória |
+| Propiedades físicas de los alimentos II (Propriedades físicas dos alimentos II) | 7.5 | obrigatória |
+| Total do 2º ano | 36 | ECTS |
+
+**3º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Análisis químico II (Análise química II) | 4.5 | obrigatória |
+| Análisis y control de calidad de alimentos I (Análise e controle de qualidade de alimentos I) | 6 | obrigatória |
+| Dietética (Dietética) | 4.5 | obrigatória |
+| Microbiología e higiene de alimentos I (Microbiologia e higiene de alimentos I) | 4.5 | obrigatória |
+| Salud Pública (Saúde pública) | 4.5 | obrigatória |
+| Transformaciones químicas en el procesado de alimentos (Transformações químicas no processamento de alimentos) | 7.5 | obrigatória |
+| Análisis y control de calidad de alimentos II (Análise e controle de qualidade de alimentos II) | 4.5 | obrigatória |
+| Gestión de la calidad en la industria alimentaria (Gestão da qualidade na indústria alimentar) | 4.5 | obrigatória |
+| Ingeniería de la calidad en la industria alimentaria (Engenharia da qualidade na indústria alimentar) | 4.5 | obrigatória |
+| Microbiología e higiene de los alimentos II (Microbiologia e higiene de alimentos II) | 4.5 | obrigatória |
+| Normalización y Legislación Alimentaria (Normalização e legislação alimentar) | 4.5 | obrigatória |
+| Procesado de alimentos I (Processamento de alimentos I) | 6 | obrigatória |
+| Total do 3º ano | 12 | ECTS |
+
+**4º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1) | 6 | optativa |
+| Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2) | 6 | optativa |
+| Alemán académico y profesional A2 (Alemão acadêmico e profissional A2) | 6 | optativa |
+| Alemán académico y profesional B1 (Alemão acadêmico e profissional B1) | 6 | optativa |
+| Alemán académico y profesional B2 (Alemão acadêmico e profissional B2) | 6 | optativa |
+| Biotecnología alimentaria (Biotecnologia alimentar) | 4.5 | obrigatória |
+| Envases y embalajes (Embalagens e envases) | 4.5 | obrigatória |
+| Francés académico y profesional A1 (Francês acadêmico e profissional A1) | 6 | optativa |
+| Francés académico y profesional A2 (Francês acadêmico e profissional A2) | 6 | optativa |
+| Francés académico y profesional B1 (Francês acadêmico e profissional B1) | 6 | optativa |
+| Francés académico y profesional B2 (Francês acadêmico e profissional B2) | 6 | optativa |
+| Gestión medioambiental en la industria alimentaria (Gestão ambiental na indústria alimentar) | 4.5 | obrigatória |
+| Inglés B2 para ciencia y tecnología de los alimentos y enología (Inglês B2 para ciência e tecnologia de alimentos e enologia) | 6 | optativa |
+| Procesado de alimentos II (Processamento de alimentos II) | 6 | obrigatória |
+| Toxicología en Procesos Industriales Alimentarios (Toxicologia em processos industriais alimentares) | 4.5 | obrigatória |
+| Valencià tècnic - C1 (Valenciano técnico C1) | 6 | optativa |
+| Valencià tècnic - C2 (Valenciano técnico C2) | 6 | optativa |
+| Alimentos procedentes de organismos modificados geneticamente (Alimentos provenientes de organismos geneticamente modificados) | 4.5 | optativa |
+| Ciencia Culinaria para la Industria Alimentaria (Ciência culinária para a indústria alimentar) | 4.5 | optativa |
+| Evaluación de riesgos microbiológicos en alimentos (Avaliação de riscos microbiológicos em alimentos) | 4.5 | optativa |
+| Gestión de Laboratorios Químicos: Calidad, Medioambiente y Seguridad (Gestão de laboratórios químicos: qualidade, meio ambiente e segurança) | 4.5 | optativa |
+| Herramientas digitales para biosistemas (Ferramentas digitais para biossistemas) | 6 | optativa |
+| Industrias de bebidas (Indústrias de bebidas) | 4.5 | optativa |
+| Laboratorio de análisis microbiológico de alimentos (Laboratório de análise microbiológica de alimentos) | 4.5 | optativa |
+| Marketing alimentario (Marketing alimentar) | 4.5 | optativa |
+| Trabajo final de grado (Trabalho de fim de graduação) | 12 | obrigatória |
+| Total do 4º ano | 96 | ECTS |
 
 **Grado en Ingeniería Informática (GII), 240 ECTS, ETSINF (Valência) e EPSA (Alcoy)**
 
-| Ano | Disciplinas (nome, créditos e tipo) | Créditos do ano |
+**1º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
 |---|---|---|
-| 1º ano | Análisis matemático (Análise matemática) (6 ECTS, formação básica); Fundamentos de computadores (Fundamentos de computadores) (6 ECTS, formação básica); Fundamentos Físicos de la Informática (Fundamentos físicos da informática) (6 ECTS, formação básica); Introducción a la informática y a la programación (Introdução à informática e à programação) (6 ECTS, formação básica); Matemática discreta (Matemática discreta) (6 ECTS, formação básica); Algebra (Álgebra) (6 ECTS, formação básica); Estadística (Estatística) (6 ECTS, formação básica); Fundamentos de organización de empresas (Fundamentos de organização de empresas) (6 ECTS, formação básica); Programación (Programação) (6 ECTS, formação básica); Tecnología de computadores (Tecnologia de computadores) (6 ECTS, formação básica) | 60 ECTS |
-| 2º ano | English for Computing (B1) (Inglês para computação B1) (4.5 ECTS, optativa); English for Computing (B2) (Inglês para computação B2) (4.5 ECTS, optativa); Fundamentos de sistemas operativos (Fundamentos de sistemas operacionais) (6 ECTS, obrigatória); Lenguajes, tecnologías y paradigmas de la programación (Linguagens, tecnologias e paradigmas da programação) (6 ECTS, obrigatória); Teoría de autómatas y lenguajes formales (Teoria de autômatos e linguagens formais) (4.5 ECTS, obrigatória); Concurrencia y sistemas distribuidos (Concorrência e sistemas distribuídos) (6 ECTS, obrigatória); Deontología y profesionalismo (Deontologia e profissionalismo) (4.5 ECTS, obrigatória); Estructuras de datos y algoritmos (Estruturas de dados e algoritmos) (6 ECTS, obrigatória); Interfaces persona computador (Interfaces pessoa-computador) (4.5 ECTS, obrigatória); Estructura de computadores (Arquitetura de computadores) (9 ECTS, obrigatória); Redes de computadores (Redes de computadores) (9 ECTS, obrigatória) | 64.5 ECTS |
-| 3º ano | Arquitectura e ingeniería de computadores (Arquitetura e engenharia de computadores) (6 ECTS, obrigatória); Bases de datos y sistemas de información (Bancos de dados e sistemas de informação) (6 ECTS, obrigatória); Computación paralela (Computação paralela) (4.5 ECTS, obrigatória); Ingeniería del software (Engenharia de software) (6 ECTS, obrigatória); Sistemas inteligentes (Sistemas inteligentes) (4.5 ECTS, obrigatória); Tecnología de sistemas de información en la red (Tecnologia de sistemas de informação em rede) (6 ECTS, obrigatória); Administración de sistemas (Administração de sistemas) (4.5 ECTS, optativa); Agentes inteligentes (Agentes inteligentes) (4.5 ECTS, optativa); Análisis de requisitos de negocio (Análise de requisitos de negócio) (4.5 ECTS, optativa); Automatización y Robótica para la Industria Digital (Automação e robótica para a indústria digital) (4.5 ECTS, optativa); Calidad de software (Qualidade de software) (4.5 ECTS, optativa); Ciberseguridad (Cibersegurança) (4.5 ECTS, optativa); Comportamiento organizativo y gestión del cambio (Comportamento organizacional e gestão da mudança) (4.5 ECTS, optativa); Computabilidad y complejidad (Computabilidade e complexidade) (4.5 ECTS, optativa); Desarrollo de software dirigido por modelos (Desenvolvimento de software dirigido por modelos) (4.5 ECTS, optativa); Desarrollo web (Desenvolvimento web) (4.5 ECTS, optativa); Diseño de software (Projeto de software) (4.5 ECTS, optativa); Diseño y configuración de redes de área local (Projeto e configuração de redes locais) (4.5 ECTS, optativa); Diseño, configuración y evaluación de los sistemas informáticos (Projeto, configuração e avaliação dos sistemas informáticos) (4.5 ECTS, optativa); Gestión de las tecnologías de la información (Gestão das tecnologias da informação) (4.5 ECTS, optativa); Gestión de proyectos (Gestão de projetos) (4.5 ECTS, obrigatória); Gestión de Recursos en la nube (Gestão de recursos na nuvem) (4.5 ECTS, optativa); Gestión de servicios de SI TI (Gestão de serviços de SI/TI) (4.5 ECTS, optativa); Gestión y configuración de la arquitectura de los sistemas de información (Gestão e configuração da arquitetura dos sistemas de informação) (4.5 ECTS, optativa); Intercambio académico IX (Intercâmbio acadêmico IX) (3 ECTS, optativa); Intercambio académico VII (Intercâmbio acadêmico VII) (3 ECTS, optativa); Intercambio académico X (Intercâmbio acadêmico X) (3 ECTS, optativa); Internet de las Cosas (Internet das coisas) (4.5 ECTS, optativa); Métodos formales industriales (Métodos formais industriais) (4.5 ECTS, optativa); Percepción (Percepção) (4.5 ECTS, optativa); Proceso de software (Processo de software) (4.5 ECTS, optativa); Sistemas basados en Deep Learning para la Industria (Sistemas baseados em deep learning para a indústria) (4.5 ECTS, optativa); Sistemas de almacenamiento y recuperación de información (Sistemas de armazenamento e recuperação da informação) (4.5 ECTS, optativa); Tecnología de bases de datos (Tecnologia de bancos de dados) (4.5 ECTS, optativa); Técnicas de optimización (Técnicas de otimização) (4.5 ECTS, optativa) | 159.0 ECTS |
-| 4º ano | Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1) (4.5 ECTS, optativa); Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2) (4.5 ECTS, optativa); Alemán académico y profesional A2 (Alemão acadêmico e profissional A2) (4.5 ECTS, optativa); Alemán académico y profesional B1 (Alemão acadêmico e profissional B1) (4.5 ECTS, optativa); Alemán académico y profesional B2 (Alemão acadêmico e profissional B2) (4.5 ECTS, optativa); Algorítmica (Algorítmica) (4.5 ECTS, optativa); Análisis y especificación de requisitos (Análise e especificação de requisitos) (6 ECTS, optativa); Análisis, validación y depuración de software (Análise, validação e depuração de software) (4.5 ECTS, optativa); Aprendizaje automático (Aprendizado de máquina) (4.5 ECTS, optativa); Bioinformática (Bioinformática) (4.5 ECTS, optativa); Calidad y optimización (Qualidade e otimização) (4.5 ECTS, optativa); Computación en la Nube y de Altas Prestaciones (Computação na nuvem e de alto desempenho) (4.5 ECTS, optativa); Criptografía (Criptografia) (4.5 ECTS, optativa); Desarrollo centrado en el usuario (Desenvolvimento centrado no usuário) (4.5 ECTS, optativa); Desarrollo de Videojuegos 3D (Desenvolvimento de videogames 3D) (4.5 ECTS, optativa); Diseño de sistemas basados en FPGA (Projeto de sistemas baseados em FPGA) (4.5 ECTS, optativa); Diseño y gestión de bases de datos (Projeto e gestão de bancos de dados) (6 ECTS, optativa); Edición y postproducción de vídeo digital (Edição e pós-produção de vídeo digital) (4.5 ECTS, optativa); Francés académico y profesional A1 (Francês acadêmico e profissional A1) (4.5 ECTS, optativa); Francés académico y profesional A2 (Francês acadêmico e profissional A2) (4.5 ECTS, optativa); Francés académico y profesional B1 (Francês acadêmico e profissional B1) (4.5 ECTS, optativa); Francés académico y profesional B2 (Francês acadêmico e profissional B2) (4.5 ECTS, optativa); Français scientifique et technique - A2 (Francês científico e técnico A2) (4.5 ECTS, optativa); Français scientifique et technique - B1 (Francês científico e técnico B1) (4.5 ECTS, optativa); Integración de aplicaciones (Integração de aplicações) (4.5 ECTS, optativa); Integración e interoperabilidad (Integração e interoperabilidade) (4.5 ECTS, optativa); Intercambio académico I (Intercâmbio acadêmico I) (4.5 ECTS, optativa); Introducción a los sistemas gráficos interactivos (Introdução aos sistemas gráficos interativos) (6 ECTS, optativa); Italiano académico y profesional A1 (Italiano acadêmico e profissional A1) (4.5 ECTS, optativa); Lenguajes de programación y procesadores de lenguajes (Linguagens de programação e processadores de linguagens) (6 ECTS, optativa); Mantenimiento y evolución de software (Manutenção e evolução de software) (4.5 ECTS, optativa); Modelos de negocio y áreas funcionales de la organización (Modelos de negócio e áreas funcionais da organização) (6 ECTS, optativa); Programación de Sistemas Distribuidos (Programação de sistemas distribuídos) (4.5 ECTS, optativa); Programación de Sistemas Empotrados (Programação de sistemas embarcados) (6 ECTS, optativa); Proyecto de ingeniería de software (Projeto de engenharia de software) (6 ECTS, optativa); Redes corporativas (Redes corporativas) (6 ECTS, optativa); Seguridad en los sistemas informáticos (Segurança nos sistemas informáticos) (4.5 ECTS, optativa); Seguridad en redes y sistemas informáticos (Segurança em redes e sistemas informáticos) (4.5 ECTS, optativa); Sistemas de información estratégicos (Sistemas de informação estratégicos) (4.5 ECTS, optativa); Sistemas integrados de información en las organizaciones (Sistemas integrados de informação nas organizações) (4.5 ECTS, optativa); Sistemas robotizados (Sistemas robotizados) (4.5 ECTS, optativa); Sistemas y servicios en red (Sistemas e serviços em rede) (6 ECTS, optativa); Tecnologías avanzadas para redes corporativas y Datacenters (Tecnologias avançadas para redes corporativas e datacenters) (6 ECTS, optativa); Técnicas, entornos y aplicaciones de inteligencia artificial (Técnicas, ambientes e aplicações de inteligência artificial) (4.5 ECTS, optativa); Valencià tècnic - C1 (Valenciano técnico C1) (4.5 ECTS, optativa); Animation and design of videogames (Animação e design de videogames) (4.5 ECTS, optativa); Análisis avanzado de datos en Ingeniería Informática (Análise avançada de dados em Engenharia Informática) (4.5 ECTS, optativa); Arquitectura y entornos de desarrollo para videoconsolas (Arquitetura e ambientes de desenvolvimento para videoconsoles) (4.5 ECTS, optativa); Ciberseguridad en dispositivos móviles (Cibersegurança em dispositivos móveis) (4.5 ECTS, optativa); Competición de programación (Competição de programação) (4.5 ECTS, optativa); Computación científica (Computação científica) (4.5 ECTS, optativa); Desarrollo de aplicaciones para dispositivos móviles (Desenvolvimento de aplicativos para dispositivos móveis) (4.5 ECTS, optativa); Desarrollo de Videojuegos 2D (Desenvolvimento de videogames 2D) (4.5 ECTS, optativa); Diseño de sitios web (Projeto de sites web) (4.5 ECTS, optativa); Diseño y gestión de sistemas de información genómicos (Projeto e gestão de sistemas de informação genômicos) (4.5 ECTS, optativa); Diseño y Modelado 3D (Modelagem 3D) (4.5 ECTS, optativa); Gestión de la innovación y tecnología en salud (Gestão da inovação e tecnologia em saúde) (4.5 ECTS, optativa); Hacking ético (Hacking ético) (4.5 ECTS, optativa); Impresión 3D (Impressão 3D) (4.5 ECTS, optativa); Informática médica (Informática médica) (4.5 ECTS, optativa); Intercambio académico II (Intercâmbio acadêmico II) (4.5 ECTS, optativa); Intercambio académico III (Intercâmbio acadêmico III) (4.5 ECTS, optativa); Intercambio académico IV (Intercâmbio acadêmico IV) (4.5 ECTS, optativa); Intercambio académico IX (Intercâmbio acadêmico IX) (7.5 ECTS, optativa); Intercambio académico V (Intercâmbio acadêmico V) (4.5 ECTS, optativa); Intercambio académico VI (Intercâmbio acadêmico VI) (6 ECTS, optativa); Intercambio académico VIII (Intercâmbio acadêmico VIII) (6 ECTS, optativa); Italiano académico y profesional A2 (Italiano acadêmico e profissional A2) (4.5 ECTS, optativa); Mecatrónica (Mecatrônica) (4.5 ECTS, optativa); Quantum computing (Computação quântica) (4.5 ECTS, optativa); Redes multimedia (Redes multimídia) (4.5 ECTS, optativa); Seguridad web (Segurança web) (4.5 ECTS, optativa); Sistemas multimedia interactivos e inmersivos (Sistemas multimídia interativos e imersivos) (4.5 ECTS, optativa); Social web behaviour & network analysis (Comportamento social na web e análise de redes) (4.5 ECTS, optativa); Trabajo de fin de Grado (Trabalho de fim de graduação) (12 ECTS, obrigatória); Valencià tècnic - C2 (Valenciano técnico C2) (4.5 ECTS, optativa) | 370.5 ECTS |
+| Análisis matemático (Análise matemática) | 6 | formação básica |
+| Fundamentos de computadores (Fundamentos de computadores) | 6 | formação básica |
+| Fundamentos Físicos de la Informática (Fundamentos físicos da informática) | 6 | formação básica |
+| Introducción a la informática y a la programación (Introdução à informática e à programação) | 6 | formação básica |
+| Matemática discreta (Matemática discreta) | 6 | formação básica |
+| Algebra (Álgebra) | 6 | formação básica |
+| Estadística (Estatística) | 6 | formação básica |
+| Fundamentos de organización de empresas (Fundamentos de organização de empresas) | 6 | formação básica |
+| Programación (Programação) | 6 | formação básica |
+| Tecnología de computadores (Tecnologia de computadores) | 6 | formação básica |
+| Total do 1º ano | 60 | ECTS |
+
+**2º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| English for Computing (B1) (Inglês para computação B1) | 4.5 | optativa |
+| English for Computing (B2) (Inglês para computação B2) | 4.5 | optativa |
+| Fundamentos de sistemas operativos (Fundamentos de sistemas operacionais) | 6 | obrigatória |
+| Lenguajes, tecnologías y paradigmas de la programación (Linguagens, tecnologias e paradigmas da programação) | 6 | obrigatória |
+| Teoría de autómatas y lenguajes formales (Teoria de autômatos e linguagens formais) | 4.5 | obrigatória |
+| Concurrencia y sistemas distribuidos (Concorrência e sistemas distribuídos) | 6 | obrigatória |
+| Deontología y profesionalismo (Deontologia e profissionalismo) | 4.5 | obrigatória |
+| Estructuras de datos y algoritmos (Estruturas de dados e algoritmos) | 6 | obrigatória |
+| Interfaces persona computador (Interfaces pessoa-computador) | 4.5 | obrigatória |
+| Estructura de computadores (Arquitetura de computadores) | 9 | obrigatória |
+| Redes de computadores (Redes de computadores) | 9 | obrigatória |
+| Total do 2º ano | 42 | ECTS |
+
+**3º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Arquitectura e ingeniería de computadores (Arquitetura e engenharia de computadores) | 6 | obrigatória |
+| Bases de datos y sistemas de información (Bancos de dados e sistemas de informação) | 6 | obrigatória |
+| Computación paralela (Computação paralela) | 4.5 | obrigatória |
+| Ingeniería del software (Engenharia de software) | 6 | obrigatória |
+| Sistemas inteligentes (Sistemas inteligentes) | 4.5 | obrigatória |
+| Tecnología de sistemas de información en la red (Tecnologia de sistemas de informação em rede) | 6 | obrigatória |
+| Administración de sistemas (Administração de sistemas) | 4.5 | optativa |
+| Agentes inteligentes (Agentes inteligentes) | 4.5 | optativa |
+| Análisis de requisitos de negocio (Análise de requisitos de negócio) | 4.5 | optativa |
+| Automatización y Robótica para la Industria Digital (Automação e robótica para a indústria digital) | 4.5 | optativa |
+| Calidad de software (Qualidade de software) | 4.5 | optativa |
+| Ciberseguridad (Cibersegurança) | 4.5 | optativa |
+| Comportamiento organizativo y gestión del cambio (Comportamento organizacional e gestão da mudança) | 4.5 | optativa |
+| Computabilidad y complejidad (Computabilidade e complexidade) | 4.5 | optativa |
+| Desarrollo de software dirigido por modelos (Desenvolvimento de software dirigido por modelos) | 4.5 | optativa |
+| Desarrollo web (Desenvolvimento web) | 4.5 | optativa |
+| Diseño de software (Projeto de software) | 4.5 | optativa |
+| Diseño y configuración de redes de área local (Projeto e configuração de redes locais) | 4.5 | optativa |
+| Diseño, configuración y evaluación de los sistemas informáticos (Projeto, configuração e avaliação dos sistemas informáticos) | 4.5 | optativa |
+| Gestión de las tecnologías de la información (Gestão das tecnologias da informação) | 4.5 | optativa |
+| Gestión de proyectos (Gestão de projetos) | 4.5 | obrigatória |
+| Gestión de Recursos en la nube (Gestão de recursos na nuvem) | 4.5 | optativa |
+| Gestión de servicios de SI TI (Gestão de serviços de SI/TI) | 4.5 | optativa |
+| Gestión y configuración de la arquitectura de los sistemas de información (Gestão e configuração da arquitetura dos sistemas de informação) | 4.5 | optativa |
+| Intercambio académico IX (Intercâmbio acadêmico IX) | 3 | optativa |
+| Intercambio académico VII (Intercâmbio acadêmico VII) | 3 | optativa |
+| Intercambio académico X (Intercâmbio acadêmico X) | 3 | optativa |
+| Internet de las Cosas (Internet das coisas) | 4.5 | optativa |
+| Métodos formales industriales (Métodos formais industriais) | 4.5 | optativa |
+| Percepción (Percepção) | 4.5 | optativa |
+| Proceso de software (Processo de software) | 4.5 | optativa |
+| Sistemas basados en Deep Learning para la Industria (Sistemas baseados em deep learning para a indústria) | 4.5 | optativa |
+| Sistemas de almacenamiento y recuperación de información (Sistemas de armazenamento e recuperação da informação) | 4.5 | optativa |
+| Tecnología de bases de datos (Tecnologia de bancos de dados) | 4.5 | optativa |
+| Técnicas de optimización (Técnicas de otimização) | 4.5 | optativa |
+| Total do 3º ano | 33 | ECTS |
+
+**4º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1) | 4.5 | optativa |
+| Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2) | 4.5 | optativa |
+| Alemán académico y profesional A2 (Alemão acadêmico e profissional A2) | 4.5 | optativa |
+| Alemán académico y profesional B1 (Alemão acadêmico e profissional B1) | 4.5 | optativa |
+| Alemán académico y profesional B2 (Alemão acadêmico e profissional B2) | 4.5 | optativa |
+| Algorítmica (Algorítmica) | 4.5 | optativa |
+| Análisis y especificación de requisitos (Análise e especificação de requisitos) | 6 | optativa |
+| Análisis, validación y depuración de software (Análise, validação e depuração de software) | 4.5 | optativa |
+| Aprendizaje automático (Aprendizado de máquina) | 4.5 | optativa |
+| Bioinformática (Bioinformática) | 4.5 | optativa |
+| Calidad y optimización (Qualidade e otimização) | 4.5 | optativa |
+| Computación en la Nube y de Altas Prestaciones (Computação na nuvem e de alto desempenho) | 4.5 | optativa |
+| Criptografía (Criptografia) | 4.5 | optativa |
+| Desarrollo centrado en el usuario (Desenvolvimento centrado no usuário) | 4.5 | optativa |
+| Desarrollo de Videojuegos 3D (Desenvolvimento de videogames 3D) | 4.5 | optativa |
+| Diseño de sistemas basados en FPGA (Projeto de sistemas baseados em FPGA) | 4.5 | optativa |
+| Diseño y gestión de bases de datos (Projeto e gestão de bancos de dados) | 6 | optativa |
+| Edición y postproducción de vídeo digital (Edição e pós-produção de vídeo digital) | 4.5 | optativa |
+| Francés académico y profesional A1 (Francês acadêmico e profissional A1) | 4.5 | optativa |
+| Francés académico y profesional A2 (Francês acadêmico e profissional A2) | 4.5 | optativa |
+| Francés académico y profesional B1 (Francês acadêmico e profissional B1) | 4.5 | optativa |
+| Francés académico y profesional B2 (Francês acadêmico e profissional B2) | 4.5 | optativa |
+| Français scientifique et technique - A2 (Francês científico e técnico A2) | 4.5 | optativa |
+| Français scientifique et technique - B1 (Francês científico e técnico B1) | 4.5 | optativa |
+| Integración de aplicaciones (Integração de aplicações) | 4.5 | optativa |
+| Integración e interoperabilidad (Integração e interoperabilidade) | 4.5 | optativa |
+| Intercambio académico I (Intercâmbio acadêmico I) | 4.5 | optativa |
+| Introducción a los sistemas gráficos interactivos (Introdução aos sistemas gráficos interativos) | 6 | optativa |
+| Italiano académico y profesional A1 (Italiano acadêmico e profissional A1) | 4.5 | optativa |
+| Lenguajes de programación y procesadores de lenguajes (Linguagens de programação e processadores de linguagens) | 6 | optativa |
+| Mantenimiento y evolución de software (Manutenção e evolução de software) | 4.5 | optativa |
+| Modelos de negocio y áreas funcionales de la organización (Modelos de negócio e áreas funcionais da organização) | 6 | optativa |
+| Programación de Sistemas Distribuidos (Programação de sistemas distribuídos) | 4.5 | optativa |
+| Programación de Sistemas Empotrados (Programação de sistemas embarcados) | 6 | optativa |
+| Proyecto de ingeniería de software (Projeto de engenharia de software) | 6 | optativa |
+| Redes corporativas (Redes corporativas) | 6 | optativa |
+| Seguridad en los sistemas informáticos (Segurança nos sistemas informáticos) | 4.5 | optativa |
+| Seguridad en redes y sistemas informáticos (Segurança em redes e sistemas informáticos) | 4.5 | optativa |
+| Sistemas de información estratégicos (Sistemas de informação estratégicos) | 4.5 | optativa |
+| Sistemas integrados de información en las organizaciones (Sistemas integrados de informação nas organizações) | 4.5 | optativa |
+| Sistemas robotizados (Sistemas robotizados) | 4.5 | optativa |
+| Sistemas y servicios en red (Sistemas e serviços em rede) | 6 | optativa |
+| Tecnologías avanzadas para redes corporativas y Datacenters (Tecnologias avançadas para redes corporativas e datacenters) | 6 | optativa |
+| Técnicas, entornos y aplicaciones de inteligencia artificial (Técnicas, ambientes e aplicações de inteligência artificial) | 4.5 | optativa |
+| Valencià tècnic - C1 (Valenciano técnico C1) | 4.5 | optativa |
+| Animation and design of videogames (Animação e design de videogames) | 4.5 | optativa |
+| Análisis avanzado de datos en Ingeniería Informática (Análise avançada de dados em Engenharia Informática) | 4.5 | optativa |
+| Arquitectura y entornos de desarrollo para videoconsolas (Arquitetura e ambientes de desenvolvimento para videoconsoles) | 4.5 | optativa |
+| Ciberseguridad en dispositivos móviles (Cibersegurança em dispositivos móveis) | 4.5 | optativa |
+| Competición de programación (Competição de programação) | 4.5 | optativa |
+| Computación científica (Computação científica) | 4.5 | optativa |
+| Desarrollo de aplicaciones para dispositivos móviles (Desenvolvimento de aplicativos para dispositivos móveis) | 4.5 | optativa |
+| Desarrollo de Videojuegos 2D (Desenvolvimento de videogames 2D) | 4.5 | optativa |
+| Diseño de sitios web (Projeto de sites web) | 4.5 | optativa |
+| Diseño y gestión de sistemas de información genómicos (Projeto e gestão de sistemas de informação genômicos) | 4.5 | optativa |
+| Diseño y Modelado 3D (Modelagem 3D) | 4.5 | optativa |
+| Gestión de la innovación y tecnología en salud (Gestão da inovação e tecnologia em saúde) | 4.5 | optativa |
+| Hacking ético (Hacking ético) | 4.5 | optativa |
+| Impresión 3D (Impressão 3D) | 4.5 | optativa |
+| Informática médica (Informática médica) | 4.5 | optativa |
+| Intercambio académico II (Intercâmbio acadêmico II) | 4.5 | optativa |
+| Intercambio académico III (Intercâmbio acadêmico III) | 4.5 | optativa |
+| Intercambio académico IV (Intercâmbio acadêmico IV) | 4.5 | optativa |
+| Intercambio académico IX (Intercâmbio acadêmico IX) | 7.5 | optativa |
+| Intercambio académico V (Intercâmbio acadêmico V) | 4.5 | optativa |
+| Intercambio académico VI (Intercâmbio acadêmico VI) | 6 | optativa |
+| Intercambio académico VIII (Intercâmbio acadêmico VIII) | 6 | optativa |
+| Italiano académico y profesional A2 (Italiano acadêmico e profissional A2) | 4.5 | optativa |
+| Mecatrónica (Mecatrônica) | 4.5 | optativa |
+| Quantum computing (Computação quântica) | 4.5 | optativa |
+| Redes multimedia (Redes multimídia) | 4.5 | optativa |
+| Seguridad web (Segurança web) | 4.5 | optativa |
+| Sistemas multimedia interactivos e inmersivos (Sistemas multimídia interativos e imersivos) | 4.5 | optativa |
+| Social web behaviour & network analysis (Comportamento social na web e análise de redes) | 4.5 | optativa |
+| Trabajo de fin de Grado (Trabalho de fim de graduação) | 12 | obrigatória |
+| Valencià tècnic - C2 (Valenciano técnico C2) | 4.5 | optativa |
+| Total do 4º ano | 84 | ECTS |
 
 **Grado en Inteligencia Artificial (GIAR), 240 ECTS, ETSINF (Valência) e EPSA (Alcoy)**
 
-| Ano | Disciplinas (nome, créditos e tipo) | Créditos do ano |
+**1º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
 |---|---|---|
-| 1º ano | Estadística y probabilidad (Estatística e probabilidade) (6 ECTS, formação básica); Fundamentos de Matemática Discreta (Fundamentos de matemática discreta) (6 ECTS, formação básica); Fundamentos de programación (Fundamentos de programação) (6 ECTS, formação básica); Introducción a la IA (Introdução à IA) (6 ECTS, formação básica); Álgebra lineal (Álgebra linear) (6 ECTS, formação básica); Análisis de una y varias variables (Análise de uma e várias variáveis) (6 ECTS, formação básica); Fundamentos de Computadores y Sistemas Operativos (Fundamentos de computadores e sistemas operacionais) (6 ECTS, formação básica); Modelos de regresión (Modelos de regressão) (6 ECTS, formação básica); Programación (Programação) (6 ECTS, formação básica); Proyecto I: Introducción a la IA (Projeto I: introdução à IA) (6 ECTS, obrigatória) | 60 ECTS |
-| 2º ano | Aprendizaje automático (Aprendizado de máquina) (6 ECTS, obrigatória); Arquitectura e Ingeniería de Computadores para IA (Arquitetura e Engenharia de Computadores para IA) (6 ECTS, obrigatória); Bases de datos (Bancos de dados) (6 ECTS, obrigatória); Estructuras de Datos (Estruturas de dados) (6 ECTS, formação básica); Representación del Conocimiento y Razonamiento (Representação do conhecimento e raciocínio) (6 ECTS, obrigatória); Algorítmica (Algorítmica) (6 ECTS, obrigatória); Aprendizaje Estadístico (Aprendizado estatístico) (6 ECTS, obrigatória); Aprendizaje profundo (Aprendizado profundo) (6 ECTS, obrigatória); Gestión de datos (Gestão de dados) (6 ECTS, obrigatória); Proyecto II: Desarrollo y Programación de la IA (Projeto II: desenvolvimento e programação da IA) (6 ECTS, obrigatória) | 60 ECTS |
-| 3º ano | Marco normativo y ético de la IA (Marco normativo e ético da IA) (6 ECTS, obrigatória); Modelos generativos (Modelos generativos) (6 ECTS, obrigatória); Resolución de problemas mediante búsqueda (Resolução de problemas mediante busca) (6 ECTS, obrigatória); Sistemas de Altas Prestaciones para IA (Sistemas de alto desempenho para IA) (6 ECTS, obrigatória); Teoría de Lenguajes y Computabilidad (Teoria de linguagens e computabilidade) (6 ECTS, obrigatória); Big Data (Big Data) (6 ECTS, obrigatória); Inteligencia Artificial Distribuida (Inteligência artificial distribuída) (6 ECTS, obrigatória); Modelos fundacionales (Modelos fundacionais) (6 ECTS, obrigatória); Procesamiento de Lenguaje Natural y Recuperación de Información (Processamento de linguagem natural e recuperação da informação) (6 ECTS, obrigatória); Proyecto III: Tecnologías e implantación de la IA (Projeto III: tecnologias e implantação da IA) (6 ECTS, obrigatória) | 60 ECTS |
-| 4º ano | Aplicaciones del Procesamiento del Lenguaje Natural (Aplicações do Processamento de Linguagem Natural) (6 ECTS, obrigatória); Aprendizaje por refuerzo (Aprendizado por reforço) (6 ECTS, obrigatória); Metaheurísticas (Meta-heurísticas) (6 ECTS, obrigatória); Percepción Visual (Percepção visual) (6 ECTS, obrigatória); Robótica Inteligente (Robótica inteligente) (6 ECTS, obrigatória); Trabajo Fin de Grado (Trabalho de fim de graduação) (12 ECTS, obrigatória) | 42 ECTS |
+| Estadística y probabilidad (Estatística e probabilidade) | 6 | formação básica |
+| Fundamentos de Matemática Discreta (Fundamentos de matemática discreta) | 6 | formação básica |
+| Fundamentos de programación (Fundamentos de programação) | 6 | formação básica |
+| Introducción a la IA (Introdução à IA) | 6 | formação básica |
+| Álgebra lineal (Álgebra linear) | 6 | formação básica |
+| Análisis de una y varias variables (Análise de uma e várias variáveis) | 6 | formação básica |
+| Fundamentos de Computadores y Sistemas Operativos (Fundamentos de computadores e sistemas operacionais) | 6 | formação básica |
+| Modelos de regresión (Modelos de regressão) | 6 | formação básica |
+| Programación (Programação) | 6 | formação básica |
+| Proyecto I: Introducción a la IA (Projeto I: introdução à IA) | 6 | obrigatória |
+| Total do 1º ano | 60 | ECTS |
+
+**2º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Aprendizaje automático (Aprendizado de máquina) | 6 | obrigatória |
+| Arquitectura e Ingeniería de Computadores para IA (Arquitetura e Engenharia de Computadores para IA) | 6 | obrigatória |
+| Bases de datos (Bancos de dados) | 6 | obrigatória |
+| Estructuras de Datos (Estruturas de dados) | 6 | formação básica |
+| Representación del Conocimiento y Razonamiento (Representação do conhecimento e raciocínio) | 6 | obrigatória |
+| Algorítmica (Algorítmica) | 6 | obrigatória |
+| Aprendizaje Estadístico (Aprendizado estatístico) | 6 | obrigatória |
+| Aprendizaje profundo (Aprendizado profundo) | 6 | obrigatória |
+| Gestión de datos (Gestão de dados) | 6 | obrigatória |
+| Proyecto II: Desarrollo y Programación de la IA (Projeto II: desenvolvimento e programação da IA) | 6 | obrigatória |
+| Total do 2º ano | 60 | ECTS |
+
+**3º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Marco normativo y ético de la IA (Marco normativo e ético da IA) | 6 | obrigatória |
+| Modelos generativos (Modelos generativos) | 6 | obrigatória |
+| Resolución de problemas mediante búsqueda (Resolução de problemas mediante busca) | 6 | obrigatória |
+| Sistemas de Altas Prestaciones para IA (Sistemas de alto desempenho para IA) | 6 | obrigatória |
+| Teoría de Lenguajes y Computabilidad (Teoria de linguagens e computabilidade) | 6 | obrigatória |
+| Big Data (Big Data) | 6 | obrigatória |
+| Inteligencia Artificial Distribuida (Inteligência artificial distribuída) | 6 | obrigatória |
+| Modelos fundacionales (Modelos fundacionais) | 6 | obrigatória |
+| Procesamiento de Lenguaje Natural y Recuperación de Información (Processamento de linguagem natural e recuperação da informação) | 6 | obrigatória |
+| Proyecto III: Tecnologías e implantación de la IA (Projeto III: tecnologias e implantação da IA) | 6 | obrigatória |
+| Total do 3º ano | 60 | ECTS |
+
+**4º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Aplicaciones del Procesamiento del Lenguaje Natural (Aplicações do Processamento de Linguagem Natural) | 6 | obrigatória |
+| Aprendizaje por refuerzo (Aprendizado por reforço) | 6 | obrigatória |
+| Metaheurísticas (Meta-heurísticas) | 6 | obrigatória |
+| Percepción Visual (Percepção visual) | 6 | obrigatória |
+| Robótica Inteligente (Robótica inteligente) | 6 | obrigatória |
+| Trabajo Fin de Grado (Trabalho de fim de graduação) | 12 | obrigatória |
+| Total do 4º ano | 42 | ECTS |
 
 **Grado en Informática Industrial y Robótica (GIIROB), 240 ECTS, ETSINF (Valência) e EPSA (Alcoy)**
 
-| Ano | Disciplinas (nome, créditos e tipo) | Créditos do ano |
+**1º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
 |---|---|---|
-| 1º ano | Análisis Matemático (Análise matemática) (6 ECTS, formação básica); Fundamentos de Organización de Empresas (Fundamentos de organização de empresas) (6 ECTS, formação básica); Introducción a la Programación (Introdução à programação) (6 ECTS, formação básica); Principios de Computadores (Princípios de computadores) (6 ECTS, formação básica); Álgebra y Geometría (Álgebra e geometria) (6 ECTS, formação básica); Fundamentos Físicos de la Robótica (Fundamentos físicos da robótica) (6 ECTS, formação básica); Programación (Programação) (6 ECTS, formação básica); Proyecto RII 1:Organización y Escenarios (Projeto RII 1: organização e cenários) (6 ECTS, obrigatória); Robótica Industrial y de Servicios (Robótica industrial e de serviços) (6 ECTS, obrigatória); Tecnología de Circuitos (Tecnologia de circuitos) (6 ECTS, formação básica) | 60 ECTS |
-| 2º ano | Estadística (Estatística) (6 ECTS, formação básica); Instrumentación Industrial y Sensores (Instrumentação industrial e sensores) (4.5 ECTS, obrigatória); Programación Avanzada (Programação avançada) (4.5 ECTS, obrigatória); Programación de Robots (Programação de robôs) (4.5 ECTS, obrigatória); Sistemas Operativos (Sistemas operacionais) (6 ECTS, obrigatória); Gestión de Datos para la Industria (Gestão de dados para a indústria) (4.5 ECTS, obrigatória); Informática Gráfica (Informática gráfica) (4.5 ECTS, obrigatória); Marco Legal de la Empresa (Marco legal da empresa) (6 ECTS, formação básica); Sistemas de Tiempo Real (Sistemas de tempo real) (4.5 ECTS, obrigatória); Sistemas Empotrados (Sistemas embarcados) (6 ECTS, obrigatória); Proyecto RII 2: Desarrollo y Programación (Projeto RII 2: desenvolvimento e programação) (9 ECTS, obrigatória) | 60.0 ECTS |
-| 3º ano | Entornos Operativos para Robótica e Informática Industrial (Ambientes operacionais para robótica e informática industrial) (4.5 ECTS, obrigatória); Interfaces Humano-Máquina (Interfaces humano-máquina) (4.5 ECTS, obrigatória); Logística Industrial y Optimización (Logística industrial e otimização) (6 ECTS, obrigatória); Sistemas Inteligentes (Sistemas inteligentes) (4.5 ECTS, obrigatória); Visión por Computador (Visão por computador) (4.5 ECTS, obrigatória); Agentes Inteligentes (Agentes inteligentes) (4.5 ECTS, obrigatória); Control Discreto de Procesos Industriales (Controle discreto de processos industriais) (4.5 ECTS, obrigatória); Redes Industriales (Redes industriais) (6 ECTS, obrigatória); Robótica Móvil (Robótica móvel) (4.5 ECTS, obrigatória); Visión 3D (Visão 3D) (4.5 ECTS, obrigatória); Proyecto RII 3: Robots Inteligentes (Projeto RII 3: robôs inteligentes) (12 ECTS, obrigatória) | 60.0 ECTS |
-| 4º ano | Alemán académico y profesional B1 (Alemão acadêmico e profissional B1) (4.5 ECTS, optativa); Alemán académico y profesional B2 (Alemão acadêmico e profissional B2) (4.5 ECTS, optativa); Aprendizaje Automático (Aprendizado de máquina) (4.5 ECTS, obrigatória); Automatización Industrial (Automação industrial) (6 ECTS, obrigatória); Ciberseguridad Industrial (Cibersegurança industrial) (6 ECTS, obrigatória); Diseño e Impresión 3D (Projeto e impressão 3D) (4.5 ECTS, obrigatória); Francés académico y profesional A1 (Francês acadêmico e profissional A1) (4.5 ECTS, optativa); Infraestructura Informática para Centros de Datos (Infraestrutura informática para centros de dados) (4.5 ECTS, obrigatória); Italiano académico y profesional A1 (Italiano acadêmico e profissional A1) (4.5 ECTS, optativa); Modelado y Control de Robots (Modelagem e controle de robôs) (4.5 ECTS, obrigatória); Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1) (4.5 ECTS, optativa); Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2) (4.5 ECTS, optativa); Alemán académico y profesional A2 (Alemão acadêmico e profissional A2) (4.5 ECTS, optativa); Análisis avanzado de datos en Ingeniería Informática (Análise avançada de dados em Engenharia Informática) (4.5 ECTS, optativa); Business Analytics (Análise de negócios) (4.5 ECTS, optativa); Computación científica (Computação científica) (4.5 ECTS, optativa); English B2-Upper Intermediate English (Inglês B2 intermediário superior) (4.5 ECTS, optativa); Francés académico y profesional A2 (Francês acadêmico e profissional A2) (4.5 ECTS, optativa); Francés académico y profesional B1 (Francês acadêmico e profissional B1) (4.5 ECTS, optativa); Francés académico y profesional B2 (Francês acadêmico e profissional B2) (4.5 ECTS, optativa); Français scientifique et technique - B1 (Francês científico e técnico B1) (4.5 ECTS, optativa); Fábricas del Futuro (Fábricas do futuro) (4.5 ECTS, optativa); Intercambio Académico I (Intercâmbio acadêmico I) (3 ECTS, optativa); Intercambio Académico II (Intercâmbio acadêmico II) (3 ECTS, optativa); Intercambio Académico III (Intercâmbio acadêmico III) (3 ECTS, optativa); Intercambio Académico IV (Intercâmbio acadêmico IV) (3 ECTS, optativa); Intercambio Académico IX (Intercâmbio acadêmico IX) (4.5 ECTS, optativa); Intercambio Académico V (Intercâmbio acadêmico V) (3 ECTS, optativa); Intercambio Académico VI (Intercâmbio acadêmico VI) (4.5 ECTS, optativa); Intercambio Académico VII (Intercâmbio acadêmico VII) (4.5 ECTS, optativa); Intercambio Académico VIII (Intercâmbio acadêmico VIII) (4.5 ECTS, optativa); Intercambio Académico X (Intercâmbio acadêmico X) (6 ECTS, optativa); Intercambio Académico XI (Intercâmbio acadêmico XI) (6 ECTS, optativa); Italiano académico y profesional A2 (Italiano acadêmico e profissional A2) (4.5 ECTS, optativa); Métodos Avanzados de Aprendizaje Automático para Robótica (Métodos avançados de aprendizado de máquina para robótica) (4.5 ECTS, optativa); Quantum computing (Computação quântica) (4.5 ECTS, optativa); Robótica Blanda (Robótica soft) (4.5 ECTS, optativa); Robótica Médica y Asistencial (Robótica médica e assistencial) (4.5 ECTS, optativa); Seguridad web (Segurança web) (4.5 ECTS, optativa); Sistemas Aéreos no Tripulados (Sistemas aéreos não tripulados) (4.5 ECTS, optativa); Sistemas multimedia interactivos e inmersivos (Sistemas multimídia interativos e imersivos) (4.5 ECTS, optativa); Strategic Data Analysis for IoT in Smart Cities (Análise estratégica de dados para IoT em cidades inteligentes) (4.5 ECTS, optativa); Trabajo Fin de Grado (Trabalho de fim de graduação) (12 ECTS, obrigatória); Técnicas de previsión (Técnicas de previsão) (4.5 ECTS, optativa); Valencià tècnic - C1 (Valenciano técnico C1) (4.5 ECTS, optativa); Valencià tècnic - C2 (Valenciano técnico C2) (4.5 ECTS, optativa); Web Data Analytics (Análise de dados web) (4.5 ECTS, optativa) | 217.5 ECTS |
+| Análisis Matemático (Análise matemática) | 6 | formação básica |
+| Fundamentos de Organización de Empresas (Fundamentos de organização de empresas) | 6 | formação básica |
+| Introducción a la Programación (Introdução à programação) | 6 | formação básica |
+| Principios de Computadores (Princípios de computadores) | 6 | formação básica |
+| Álgebra y Geometría (Álgebra e geometria) | 6 | formação básica |
+| Fundamentos Físicos de la Robótica (Fundamentos físicos da robótica) | 6 | formação básica |
+| Programación (Programação) | 6 | formação básica |
+| Proyecto RII 1:Organización y Escenarios (Projeto RII 1: organização e cenários) | 6 | obrigatória |
+| Robótica Industrial y de Servicios (Robótica industrial e de serviços) | 6 | obrigatória |
+| Tecnología de Circuitos (Tecnologia de circuitos) | 6 | formação básica |
+| Total do 1º ano | 60 | ECTS |
+
+**2º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Estadística (Estatística) | 6 | formação básica |
+| Instrumentación Industrial y Sensores (Instrumentação industrial e sensores) | 4.5 | obrigatória |
+| Programación Avanzada (Programação avançada) | 4.5 | obrigatória |
+| Programación de Robots (Programação de robôs) | 4.5 | obrigatória |
+| Sistemas Operativos (Sistemas operacionais) | 6 | obrigatória |
+| Gestión de Datos para la Industria (Gestão de dados para a indústria) | 4.5 | obrigatória |
+| Informática Gráfica (Informática gráfica) | 4.5 | obrigatória |
+| Marco Legal de la Empresa (Marco legal da empresa) | 6 | formação básica |
+| Sistemas de Tiempo Real (Sistemas de tempo real) | 4.5 | obrigatória |
+| Sistemas Empotrados (Sistemas embarcados) | 6 | obrigatória |
+| Proyecto RII 2: Desarrollo y Programación (Projeto RII 2: desenvolvimento e programação) | 9 | obrigatória |
+| Total do 2º ano | 33 | ECTS |
+
+**3º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Entornos Operativos para Robótica e Informática Industrial (Ambientes operacionais para robótica e informática industrial) | 4.5 | obrigatória |
+| Interfaces Humano-Máquina (Interfaces humano-máquina) | 4.5 | obrigatória |
+| Logística Industrial y Optimización (Logística industrial e otimização) | 6 | obrigatória |
+| Sistemas Inteligentes (Sistemas inteligentes) | 4.5 | obrigatória |
+| Visión por Computador (Visão por computador) | 4.5 | obrigatória |
+| Agentes Inteligentes (Agentes inteligentes) | 4.5 | obrigatória |
+| Control Discreto de Procesos Industriales (Controle discreto de processos industriais) | 4.5 | obrigatória |
+| Redes Industriales (Redes industriais) | 6 | obrigatória |
+| Robótica Móvil (Robótica móvel) | 4.5 | obrigatória |
+| Visión 3D (Visão 3D) | 4.5 | obrigatória |
+| Proyecto RII 3: Robots Inteligentes (Projeto RII 3: robôs inteligentes) | 12 | obrigatória |
+| Total do 3º ano | 24 | ECTS |
+
+**4º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Alemán académico y profesional B1 (Alemão acadêmico e profissional B1) | 4.5 | optativa |
+| Alemán académico y profesional B2 (Alemão acadêmico e profissional B2) | 4.5 | optativa |
+| Aprendizaje Automático (Aprendizado de máquina) | 4.5 | obrigatória |
+| Automatización Industrial (Automação industrial) | 6 | obrigatória |
+| Ciberseguridad Industrial (Cibersegurança industrial) | 6 | obrigatória |
+| Diseño e Impresión 3D (Projeto e impressão 3D) | 4.5 | obrigatória |
+| Francés académico y profesional A1 (Francês acadêmico e profissional A1) | 4.5 | optativa |
+| Infraestructura Informática para Centros de Datos (Infraestrutura informática para centros de dados) | 4.5 | obrigatória |
+| Italiano académico y profesional A1 (Italiano acadêmico e profissional A1) | 4.5 | optativa |
+| Modelado y Control de Robots (Modelagem e controle de robôs) | 4.5 | obrigatória |
+| Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1) | 4.5 | optativa |
+| Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2) | 4.5 | optativa |
+| Alemán académico y profesional A2 (Alemão acadêmico e profissional A2) | 4.5 | optativa |
+| Análisis avanzado de datos en Ingeniería Informática (Análise avançada de dados em Engenharia Informática) | 4.5 | optativa |
+| Business Analytics (Análise de negócios) | 4.5 | optativa |
+| Computación científica (Computação científica) | 4.5 | optativa |
+| English B2-Upper Intermediate English (Inglês B2 intermediário superior) | 4.5 | optativa |
+| Francés académico y profesional A2 (Francês acadêmico e profissional A2) | 4.5 | optativa |
+| Francés académico y profesional B1 (Francês acadêmico e profissional B1) | 4.5 | optativa |
+| Francés académico y profesional B2 (Francês acadêmico e profissional B2) | 4.5 | optativa |
+| Français scientifique et technique - B1 (Francês científico e técnico B1) | 4.5 | optativa |
+| Fábricas del Futuro (Fábricas do futuro) | 4.5 | optativa |
+| Intercambio Académico I (Intercâmbio acadêmico I) | 3 | optativa |
+| Intercambio Académico II (Intercâmbio acadêmico II) | 3 | optativa |
+| Intercambio Académico III (Intercâmbio acadêmico III) | 3 | optativa |
+| Intercambio Académico IV (Intercâmbio acadêmico IV) | 3 | optativa |
+| Intercambio Académico IX (Intercâmbio acadêmico IX) | 4.5 | optativa |
+| Intercambio Académico V (Intercâmbio acadêmico V) | 3 | optativa |
+| Intercambio Académico VI (Intercâmbio acadêmico VI) | 4.5 | optativa |
+| Intercambio Académico VII (Intercâmbio acadêmico VII) | 4.5 | optativa |
+| Intercambio Académico VIII (Intercâmbio acadêmico VIII) | 4.5 | optativa |
+| Intercambio Académico X (Intercâmbio acadêmico X) | 6 | optativa |
+| Intercambio Académico XI (Intercâmbio acadêmico XI) | 6 | optativa |
+| Italiano académico y profesional A2 (Italiano acadêmico e profissional A2) | 4.5 | optativa |
+| Métodos Avanzados de Aprendizaje Automático para Robótica (Métodos avançados de aprendizado de máquina para robótica) | 4.5 | optativa |
+| Quantum computing (Computação quântica) | 4.5 | optativa |
+| Robótica Blanda (Robótica soft) | 4.5 | optativa |
+| Robótica Médica y Asistencial (Robótica médica e assistencial) | 4.5 | optativa |
+| Seguridad web (Segurança web) | 4.5 | optativa |
+| Sistemas Aéreos no Tripulados (Sistemas aéreos não tripulados) | 4.5 | optativa |
+| Sistemas multimedia interactivos e inmersivos (Sistemas multimídia interativos e imersivos) | 4.5 | optativa |
+| Strategic Data Analysis for IoT in Smart Cities (Análise estratégica de dados para IoT em cidades inteligentes) | 4.5 | optativa |
+| Trabajo Fin de Grado (Trabalho de fim de graduação) | 12 | obrigatória |
+| Técnicas de previsión (Técnicas de previsão) | 4.5 | optativa |
+| Valencià tècnic - C1 (Valenciano técnico C1) | 4.5 | optativa |
+| Valencià tècnic - C2 (Valenciano técnico C2) | 4.5 | optativa |
+| Web Data Analytics (Análise de dados web) | 4.5 | optativa |
+| Total do 4º ano | 51 | ECTS |
 
 **Grado en Ingeniería de Organización Industrial (GIOI), 240 ECTS, ETSII**
 
-| Ano | Disciplinas (nome, créditos e tipo) | Créditos do ano |
+**1º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
 |---|---|---|
-| 1º ano | Expresión Gráfica (Expressão gráfica) (6 ECTS, formação básica); Física I (Física I) (9 ECTS, formação básica); Matemáticas I (Matemática I) (9 ECTS, formação básica); Química (Química) (6 ECTS, formação básica); Empresa y Economía Industrial (Empresa e economia industrial) (6 ECTS, formação básica); Estadística (Estatística) (6 ECTS, formação básica); Física II (Física II) (6 ECTS, formação básica); Informática (Informática) (6 ECTS, formação básica); Matemáticas II (Matemática II) (6 ECTS, formação básica) | 60 ECTS |
-| 2º ano | Ciencia de materiales (Ciência dos materiais) (4.5 ECTS, obrigatória); Estudio del Trabajo (Estudo do trabalho) (4.5 ECTS, obrigatória); Fundamentos de Organización de Empresas (Fundamentos de organização de empresas) (4.5 ECTS, obrigatória); Sistemas automáticos (Sistemas automáticos) (4.5 ECTS, obrigatória); Sistemas de Producción y Fabricación (Sistemas de produção e fabricação) (4.5 ECTS, obrigatória); Tecnología del medio ambiente (Tecnologia do meio ambiente) (4.5 ECTS, obrigatória); Termodinámica (Termodinâmica) (4.5 ECTS, obrigatória); Diseño de Sistemas Productivos y Logísticos (Projeto de sistemas produtivos e logísticos) (6 ECTS, obrigatória); Elasticidad y resistencia de materiales (Elasticidade e resistência dos materiais) (4.5 ECTS, obrigatória); Mecánica de fluidos (Mecânica dos fluidos) (4.5 ECTS, obrigatória); Teoría de circuitos (Teoria de circuitos) (4.5 ECTS, obrigatória); Teoría de máquinas (Teoria de máquinas) (4.5 ECTS, obrigatória); Transmisión de calor (Transmissão de calor) (4.5 ECTS, obrigatória) | 60.0 ECTS |
-| 3º ano | Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1) (4.5 ECTS, optativa); Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2) (4.5 ECTS, optativa); Alemán académico y profesional A2 (Alemão acadêmico e profissional A2) (4.5 ECTS, optativa); Alemán académico y profesional B1 (Alemão acadêmico e profissional B1) (4.5 ECTS, optativa); Alemán académico y profesional B2 (Alemão acadêmico e profissional B2) (4.5 ECTS, optativa); Análisis contable y financiero para la Organización industrial (Análise contábil e financeira para a Organização Industrial) (4.5 ECTS, obrigatória); Análisis y comercialización de productos y servicios de base tecnológica (Análise e comercialização de produtos e serviços de base tecnológica) (4.5 ECTS, obrigatória); Francés académico y profesional A1 (Francês acadêmico e profissional A1) (4.5 ECTS, optativa); Francés académico y profesional A2 (Francês acadêmico e profissional A2) (4.5 ECTS, optativa); Francés académico y profesional B1 (Francês acadêmico e profissional B1) (4.5 ECTS, optativa); Francés académico y profesional B2 (Francês acadêmico e profissional B2) (4.5 ECTS, optativa); Français scientifique et technique - A2 (Francês científico e técnico A2) (4.5 ECTS, optativa); Français scientifique et technique - B1 (Francês científico e técnico B1) (4.5 ECTS, optativa); Inglés profesional para la ingeniería (B2)-A (Inglês profissional para engenharia B2-A) (4.5 ECTS, optativa); Inglés técnico para la ingeniería (B1)-A (Inglês técnico para engenharia B1-A) (4.5 ECTS, optativa); Italiano académico y profesional A1 (Italiano acadêmico e profissional A1) (4.5 ECTS, optativa); Planificación de Producción e Inventario (Planejamento de produção e inventário) (4.5 ECTS, obrigatória); Recursos Humanos en empresas industriales (Recursos humanos em empresas industriais) (4.5 ECTS, obrigatória); Sistemas electrónicos (Sistemas eletrônicos) (4.5 ECTS, obrigatória); Valencià tècnic - C1 (Valenciano técnico C1) (4.5 ECTS, optativa); Valencià tècnic - C2 (Valenciano técnico C2) (4.5 ECTS, optativa); Análisis de costes y selección de inversiones industriales (Análise de custos e seleção de investimentos industriais) (4.5 ECTS, obrigatória); Competitividad e innovación en la empresa (Competitividade e inovação na empresa) (4.5 ECTS, obrigatória); Comunicación efectiva y trabajo en equipo (Comunicação eficaz e trabalho em equipe) (4.5 ECTS, optativa); Control Estadístico de la Calidad (Controle estatístico da qualidade) (4.5 ECTS, obrigatória); Inglés profesional para la ingeniería (B2)-B (Inglês profissional para engenharia B2-B) (4.5 ECTS, optativa); Inglés técnico para la ingeniería (B1)-B (Inglês técnico para engenharia B1-B) (4.5 ECTS, optativa); Italiano académico y profesional A2 (Italiano acadêmico e profissional A2) (4.5 ECTS, optativa); Programación y Control de Producción y Operaciones (Programação e controle de produção e operações) (4.5 ECTS, obrigatória); Sistemas Integrados de información para la Organización Industrial (Sistemas integrados de informação para a Organização Industrial) (6 ECTS, obrigatória); Métodos cuantitativos de Organización Industrial (Métodos quantitativos de Organização Industrial) (9 ECTS, obrigatória) | 145.5 ECTS |
-| 4º ano | Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1) (6 ECTS, optativa); Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2) (6 ECTS, optativa); Alemán académico y profesional A2 (Alemão acadêmico e profissional A2) (6 ECTS, optativa); Alemán académico y profesional B1 (Alemão acadêmico e profissional B1) (6 ECTS, optativa); Alemán académico y profesional B2 (Alemão acadêmico e profissional B2) (6 ECTS, optativa); Computer Simulation, Innovation and Enterpreneurship (Simulação computacional, inovação e empreendedorismo) (4.5 ECTS, optativa); Dirección estratégica (Direção estratégica) (4.5 ECTS, optativa); Equipos de alto rendimiento para la mejora continua (Equipes de alto desempenho para a melhoria contínua) (4.5 ECTS, optativa); Estructuras (Estruturas) (6 ECTS, optativa); Francés académico y profesional A1 (Francês acadêmico e profissional A1) (6 ECTS, optativa); Francés académico y profesional A2 (Francês acadêmico e profissional A2) (6 ECTS, optativa); Francés académico y profesional B1 (Francês acadêmico e profissional B1) (6 ECTS, optativa); Francés académico y profesional B2 (Francês acadêmico e profissional B2) (6 ECTS, optativa); Français scientifique et technique - A2 (Francês científico e técnico A2) (6 ECTS, optativa); Français scientifique et technique - B1 (Francês científico e técnico B1) (6 ECTS, optativa); Gestión de la Calidad Total (Gestão da qualidade total) (4.5 ECTS, optativa); GIOI Intercambio Académico I (Intercâmbio acadêmico GIOI I) (4.5 ECTS, optativa); GIOI Intercambio Académico II (Intercâmbio acadêmico GIOI II) (4.5 ECTS, optativa); GIOI Intercambio Académico III (Intercâmbio acadêmico GIOI III) (6 ECTS, optativa); Ingeniería Gráfica (Engenharia gráfica) (4.5 ECTS, optativa); Inglés profesional para la ingeniería (B2)-A (Inglês profissional para engenharia B2-A) (6 ECTS, optativa); Italiano académico y profesional A1 (Italiano acadêmico e profissional A1) (6 ECTS, optativa); Máquinas Hidráulicas (Máquinas hidráulicas) (4.5 ECTS, optativa); Proyectos (Projetos) (6 ECTS, obrigatória); Seguridad y Prevención de Riesgos Laborales. Legislación Básica para Empresas industriales (Segurança e prevenção de riscos laborais: legislação básica para empresas industriais) (4.5 ECTS, optativa); Tecnología de la Construcción (Tecnologia da construção) (4.5 ECTS, optativa); Tecnología de máquinas (Tecnologia de máquinas) (6 ECTS, optativa); Tecnología Eléctrica (Tecnologia elétrica) (6 ECTS, optativa); Tecnología Energética (Tecnologia energética) (4.5 ECTS, optativa); Valencià tècnic - C1 (Valenciano técnico C1) (6 ECTS, optativa); Valencià tècnic - C2 (Valenciano técnico C2) (6 ECTS, optativa); Consultoría estratégica y Creación de Empresas (Consultoria estratégica e criação de empresas) (6 ECTS, optativa); Diseño Avanzado de Sistemas de Producción (Projeto avançado de sistemas de produção) (4.5 ECTS, optativa); Diseño y Gestión de almacenes (Projeto e gestão de armazéns) (6 ECTS, optativa); Fabricación Asistida por Ordenador (Fabricação assistida por computador) (6 ECTS, optativa); Física Cuántica para Ingeniería (Física quântica para engenharia) (4.5 ECTS, optativa); Gestión por Procesos de negocio. Implantación, Desarrollo y Simulación (Gestão por processos de negócio: implantação, desenvolvimento e simulação) (6 ECTS, optativa); Inglés profesional para la ingeniería (B2)-B (Inglês profissional para engenharia B2-B) (6 ECTS, optativa); Integración de Sistemas Informáticos en la industria (Integração de sistemas informáticos na indústria) (4.5 ECTS, optativa); Inteligencia competitiva y Vigilancia Tecnológica (Inteligência competitiva e vigilância tecnológica) (6 ECTS, optativa); Introduction to Quantum Technologies - B (Introdução às tecnologias quânticas B) (4.5 ECTS, optativa); Italiano académico y profesional A2 (Italiano acadêmico e profissional A2) (6 ECTS, optativa); Logística de distribución directa e inversa (Logística de distribuição direta e reversa) (6 ECTS, optativa); Mantenimiento de Sistemas Productivos (Manutenção de sistemas produtivos) (6 ECTS, optativa); Máquinas Eléctricas (Máquinas elétricas) (4.5 ECTS, optativa); Máquinas Térmicas (Máquinas térmicas) (4.5 ECTS, optativa); Plantas Industriales. Distribución en Planta y exigencias ambientales (Plantas industriais: distribuição em planta e exigências ambientais) (7.5 ECTS, optativa); Proyectos de Plantas Industriales (Projetos de plantas industriais) (6 ECTS, optativa); Sistemas de Información y Gestión del Conocimiento (Sistemas de informação e gestão do conhecimento) (6 ECTS, optativa); Sistemas de Producción Automatizados (Sistemas de produção automatizados) (7.5 ECTS, optativa); Sistemas Integrados de Información en Empresas industriales (Sistemas integrados de informação em empresas industriais) (6 ECTS, optativa); Tecnología Automática (Tecnologia automática) (6 ECTS, optativa); Tecnología de Materiales (Tecnologia de materiais) (4.5 ECTS, optativa); Tecnología Electrónica (Tecnologia eletrônica) (6 ECTS, optativa); Tecnología Informática Industrial (Tecnologia informática industrial) (4.5 ECTS, optativa); Trabajo Fin de Grado (Trabalho de fim de graduação) (12 ECTS, obrigatória); Valoración de intangibles y Protección de la Innovación industrial (Valoração de intangíveis e proteção da inovação industrial) (6 ECTS, optativa) | 322.5 ECTS |
+| Expresión Gráfica (Expressão gráfica) | 6 | formação básica |
+| Física I (Física I) | 9 | formação básica |
+| Matemáticas I (Matemática I) | 9 | formação básica |
+| Química (Química) | 6 | formação básica |
+| Empresa y Economía Industrial (Empresa e economia industrial) | 6 | formação básica |
+| Estadística (Estatística) | 6 | formação básica |
+| Física II (Física II) | 6 | formação básica |
+| Informática (Informática) | 6 | formação básica |
+| Matemáticas II (Matemática II) | 6 | formação básica |
+| Total do 1º ano | 60 | ECTS |
+
+**2º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Ciencia de materiales (Ciência dos materiais) | 4.5 | obrigatória |
+| Estudio del Trabajo (Estudo do trabalho) | 4.5 | obrigatória |
+| Fundamentos de Organización de Empresas (Fundamentos de organização de empresas) | 4.5 | obrigatória |
+| Sistemas automáticos (Sistemas automáticos) | 4.5 | obrigatória |
+| Sistemas de Producción y Fabricación (Sistemas de produção e fabricação) | 4.5 | obrigatória |
+| Tecnología del medio ambiente (Tecnologia do meio ambiente) | 4.5 | obrigatória |
+| Termodinámica (Termodinâmica) | 4.5 | obrigatória |
+| Diseño de Sistemas Productivos y Logísticos (Projeto de sistemas produtivos e logísticos) | 6 | obrigatória |
+| Elasticidad y resistencia de materiales (Elasticidade e resistência dos materiais) | 4.5 | obrigatória |
+| Mecánica de fluidos (Mecânica dos fluidos) | 4.5 | obrigatória |
+| Teoría de circuitos (Teoria de circuitos) | 4.5 | obrigatória |
+| Teoría de máquinas (Teoria de máquinas) | 4.5 | obrigatória |
+| Transmisión de calor (Transmissão de calor) | 4.5 | obrigatória |
+| Total do 2º ano | 6 | ECTS |
+
+**3º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1) | 4.5 | optativa |
+| Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2) | 4.5 | optativa |
+| Alemán académico y profesional A2 (Alemão acadêmico e profissional A2) | 4.5 | optativa |
+| Alemán académico y profesional B1 (Alemão acadêmico e profissional B1) | 4.5 | optativa |
+| Alemán académico y profesional B2 (Alemão acadêmico e profissional B2) | 4.5 | optativa |
+| Análisis contable y financiero para la Organización industrial (Análise contábil e financeira para a Organização Industrial) | 4.5 | obrigatória |
+| Análisis y comercialización de productos y servicios de base tecnológica (Análise e comercialização de produtos e serviços de base tecnológica) | 4.5 | obrigatória |
+| Francés académico y profesional A1 (Francês acadêmico e profissional A1) | 4.5 | optativa |
+| Francés académico y profesional A2 (Francês acadêmico e profissional A2) | 4.5 | optativa |
+| Francés académico y profesional B1 (Francês acadêmico e profissional B1) | 4.5 | optativa |
+| Francés académico y profesional B2 (Francês acadêmico e profissional B2) | 4.5 | optativa |
+| Français scientifique et technique - A2 (Francês científico e técnico A2) | 4.5 | optativa |
+| Français scientifique et technique - B1 (Francês científico e técnico B1) | 4.5 | optativa |
+| Inglés profesional para la ingeniería (B2)-A (Inglês profissional para engenharia B2-A) | 4.5 | optativa |
+| Inglés técnico para la ingeniería (B1)-A (Inglês técnico para engenharia B1-A) | 4.5 | optativa |
+| Italiano académico y profesional A1 (Italiano acadêmico e profissional A1) | 4.5 | optativa |
+| Planificación de Producción e Inventario (Planejamento de produção e inventário) | 4.5 | obrigatória |
+| Recursos Humanos en empresas industriales (Recursos humanos em empresas industriais) | 4.5 | obrigatória |
+| Sistemas electrónicos (Sistemas eletrônicos) | 4.5 | obrigatória |
+| Valencià tècnic - C1 (Valenciano técnico C1) | 4.5 | optativa |
+| Valencià tècnic - C2 (Valenciano técnico C2) | 4.5 | optativa |
+| Análisis de costes y selección de inversiones industriales (Análise de custos e seleção de investimentos industriais) | 4.5 | obrigatória |
+| Competitividad e innovación en la empresa (Competitividade e inovação na empresa) | 4.5 | obrigatória |
+| Comunicación efectiva y trabajo en equipo (Comunicação eficaz e trabalho em equipe) | 4.5 | optativa |
+| Control Estadístico de la Calidad (Controle estatístico da qualidade) | 4.5 | obrigatória |
+| Inglés profesional para la ingeniería (B2)-B (Inglês profissional para engenharia B2-B) | 4.5 | optativa |
+| Inglés técnico para la ingeniería (B1)-B (Inglês técnico para engenharia B1-B) | 4.5 | optativa |
+| Italiano académico y profesional A2 (Italiano acadêmico e profissional A2) | 4.5 | optativa |
+| Programación y Control de Producción y Operaciones (Programação e controle de produção e operações) | 4.5 | obrigatória |
+| Sistemas Integrados de información para la Organización Industrial (Sistemas integrados de informação para a Organização Industrial) | 6 | obrigatória |
+| Métodos cuantitativos de Organización Industrial (Métodos quantitativos de Organização Industrial) | 9 | obrigatória |
+| Total do 3º ano | 15 | ECTS |
+
+**4º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Alemán académico y profesional A1.1 (Alemão acadêmico e profissional A1.1) | 6 | optativa |
+| Alemán académico y profesional A1.2 (Alemão acadêmico e profissional A1.2) | 6 | optativa |
+| Alemán académico y profesional A2 (Alemão acadêmico e profissional A2) | 6 | optativa |
+| Alemán académico y profesional B1 (Alemão acadêmico e profissional B1) | 6 | optativa |
+| Alemán académico y profesional B2 (Alemão acadêmico e profissional B2) | 6 | optativa |
+| Computer Simulation, Innovation and Enterpreneurship (Simulação computacional, inovação e empreendedorismo) | 4.5 | optativa |
+| Dirección estratégica (Direção estratégica) | 4.5 | optativa |
+| Equipos de alto rendimiento para la mejora continua (Equipes de alto desempenho para a melhoria contínua) | 4.5 | optativa |
+| Estructuras (Estruturas) | 6 | optativa |
+| Francés académico y profesional A1 (Francês acadêmico e profissional A1) | 6 | optativa |
+| Francés académico y profesional A2 (Francês acadêmico e profissional A2) | 6 | optativa |
+| Francés académico y profesional B1 (Francês acadêmico e profissional B1) | 6 | optativa |
+| Francés académico y profesional B2 (Francês acadêmico e profissional B2) | 6 | optativa |
+| Français scientifique et technique - A2 (Francês científico e técnico A2) | 6 | optativa |
+| Français scientifique et technique - B1 (Francês científico e técnico B1) | 6 | optativa |
+| Gestión de la Calidad Total (Gestão da qualidade total) | 4.5 | optativa |
+| GIOI Intercambio Académico I (Intercâmbio acadêmico GIOI I) | 4.5 | optativa |
+| GIOI Intercambio Académico II (Intercâmbio acadêmico GIOI II) | 4.5 | optativa |
+| GIOI Intercambio Académico III (Intercâmbio acadêmico GIOI III) | 6 | optativa |
+| Ingeniería Gráfica (Engenharia gráfica) | 4.5 | optativa |
+| Inglés profesional para la ingeniería (B2)-A (Inglês profissional para engenharia B2-A) | 6 | optativa |
+| Italiano académico y profesional A1 (Italiano acadêmico e profissional A1) | 6 | optativa |
+| Máquinas Hidráulicas (Máquinas hidráulicas) | 4.5 | optativa |
+| Proyectos (Projetos) | 6 | obrigatória |
+| Seguridad y Prevención de Riesgos Laborales. Legislación Básica para Empresas industriales (Segurança e prevenção de riscos laborais: legislação básica para empresas industriais) | 4.5 | optativa |
+| Tecnología de la Construcción (Tecnologia da construção) | 4.5 | optativa |
+| Tecnología de máquinas (Tecnologia de máquinas) | 6 | optativa |
+| Tecnología Eléctrica (Tecnologia elétrica) | 6 | optativa |
+| Tecnología Energética (Tecnologia energética) | 4.5 | optativa |
+| Valencià tècnic - C1 (Valenciano técnico C1) | 6 | optativa |
+| Valencià tècnic - C2 (Valenciano técnico C2) | 6 | optativa |
+| Consultoría estratégica y Creación de Empresas (Consultoria estratégica e criação de empresas) | 6 | optativa |
+| Diseño Avanzado de Sistemas de Producción (Projeto avançado de sistemas de produção) | 4.5 | optativa |
+| Diseño y Gestión de almacenes (Projeto e gestão de armazéns) | 6 | optativa |
+| Fabricación Asistida por Ordenador (Fabricação assistida por computador) | 6 | optativa |
+| Física Cuántica para Ingeniería (Física quântica para engenharia) | 4.5 | optativa |
+| Gestión por Procesos de negocio. Implantación, Desarrollo y Simulación (Gestão por processos de negócio: implantação, desenvolvimento e simulação) | 6 | optativa |
+| Inglés profesional para la ingeniería (B2)-B (Inglês profissional para engenharia B2-B) | 6 | optativa |
+| Integración de Sistemas Informáticos en la industria (Integração de sistemas informáticos na indústria) | 4.5 | optativa |
+| Inteligencia competitiva y Vigilancia Tecnológica (Inteligência competitiva e vigilância tecnológica) | 6 | optativa |
+| Introduction to Quantum Technologies - B (Introdução às tecnologias quânticas B) | 4.5 | optativa |
+| Italiano académico y profesional A2 (Italiano acadêmico e profissional A2) | 6 | optativa |
+| Logística de distribución directa e inversa (Logística de distribuição direta e reversa) | 6 | optativa |
+| Mantenimiento de Sistemas Productivos (Manutenção de sistemas produtivos) | 6 | optativa |
+| Máquinas Eléctricas (Máquinas elétricas) | 4.5 | optativa |
+| Máquinas Térmicas (Máquinas térmicas) | 4.5 | optativa |
+| Plantas Industriales. Distribución en Planta y exigencias ambientales (Plantas industriais: distribuição em planta e exigências ambientais) | 7.5 | optativa |
+| Proyectos de Plantas Industriales (Projetos de plantas industriais) | 6 | optativa |
+| Sistemas de Información y Gestión del Conocimiento (Sistemas de informação e gestão do conhecimento) | 6 | optativa |
+| Sistemas de Producción Automatizados (Sistemas de produção automatizados) | 7.5 | optativa |
+| Sistemas Integrados de Información en Empresas industriales (Sistemas integrados de informação em empresas industriais) | 6 | optativa |
+| Tecnología Automática (Tecnologia automática) | 6 | optativa |
+| Tecnología de Materiales (Tecnologia de materiais) | 4.5 | optativa |
+| Tecnología Electrónica (Tecnologia eletrônica) | 6 | optativa |
+| Tecnología Informática Industrial (Tecnologia informática industrial) | 4.5 | optativa |
+| Trabajo Fin de Grado (Trabalho de fim de graduação) | 12 | obrigatória |
+| Valoración de intangibles y Protección de la Innovación industrial (Valoração de intangíveis e proteção da inovação industrial) | 6 | optativa |
+| Total do 4º ano | 222 | ECTS |
 
 **Lacunas declaradas:** GB: Idioma de docência não indicado de forma global na página oficial: a UPV informa a língua disciplina a disciplina (castellano/inglês/valenciano). A lista de optativas é maior do que os ECTS optativos exigidos (o aluno escolhe um subconjunto); as optativas incluem intercâmbio acadêmico e disciplinas de idiomas de outras escolas. Não foram encontradas lacunas de disciplinas: obrigatórias, formação básica e TFG completos e conferidos com o quadro oficial de créditos.; GCD: Idioma de docência não indicado de forma global na página oficial: a UPV informa a língua disciplina a disciplina (castellano/inglês/valenciano). A lista de optativas é maior do que os ECTS optativos exigidos (o aluno escolhe um subconjunto); as optativas incluem intercâmbio acadêmico e disciplinas de idiomas de outras escolas. Não foram encontradas lacunas de disciplinas: obrigatórias, formação básica e TFG completos e conferidos com o quadro oficial de créditos.; GCTA: Idioma de docência não indicado de forma global na página oficial: a UPV informa a língua disciplina a disciplina (castellano/inglês/valenciano). A lista de optativas é maior do que os ECTS optativos exigidos (o aluno escolhe um subconjunto); as optativas incluem intercâmbio acadêmico e disciplinas de idiomas de outras escolas. Não foram encontradas lacunas de disciplinas: obrigatórias, formação básica e TFG completos e conferidos com o quadro oficial de créditos.; GII: Idioma de docência não indicado de forma global na página oficial: a UPV informa a língua disciplina a disciplina (castellano/inglês/valenciano). A lista de optativas é maior do que os ECTS optativos exigidos (o aluno escolhe um subconjunto); as optativas incluem intercâmbio acadêmico e disciplinas de idiomas de outras escolas. Não foram encontradas lacunas de disciplinas: obrigatórias, formação básica e TFG completos e conferidos com o quadro oficial de créditos.; GIAR: O quadro oficial de créditos declara 18 ECTS de optativos, mas o plano público de 2026-2027 não lista nenhuma disciplina optativa (optatividade presumivelmente ainda não publicada). Todas as disciplinas de formação básica e obrigatórias foram obtidas e conferidas. Idioma de docência não indicado de forma global na página oficial: a UPV informa a língua disciplina a disciplina (castellano/inglês/valenciano). A lista de optativas é maior do que os ECTS optativos exigidos (o aluno escolhe um subconjunto); as optativas incluem intercâmbio acadêmico e disciplinas de idiomas de outras escolas.; GIIROB: Idioma de docência não indicado de forma global na página oficial: a UPV informa a língua disciplina a disciplina (castellano/inglês/valenciano). A lista de optativas é maior do que os ECTS optativos exigidos (o aluno escolhe um subconjunto); as optativas incluem intercâmbio acadêmico e disciplinas de idiomas de outras escolas. Não foram encontradas lacunas de disciplinas: obrigatórias, formação básica e TFG completos e conferidos com o quadro oficial de créditos.; GIOI: Idioma de docência não indicado de forma global na página oficial: a UPV informa a língua disciplina a disciplina (castellano/inglês/valenciano). A lista de optativas é maior do que os ECTS optativos exigidos (o aluno escolhe um subconjunto); as optativas incluem intercâmbio acadêmico e disciplinas de idiomas de outras escolas. Não foram encontradas lacunas de disciplinas: obrigatórias, formação básica e TFG completos e conferidos com o quadro oficial de créditos.
 
@@ -1665,163 +2339,822 @@ Grades curriculares oficiais dos graus da Universitat Politècnica de Valência 
 
 Grades curriculares de cursos correlatos (ciência de dados, informática, inteligência artificial, biotecnologia e ciência e tecnologia de alimentos) em universidades públicas europeias sem propina para estudantes estrangeiros, admitida apenas contribuição administrativa. As listas seguem a nomenclatura original de cada instituição, com os créditos de cada disciplina.
 
-| País | Universidade | Curso | Área | Duração | Carga | Propina | Idioma | Fonte |
-|---|---|---|---|---|---|---|---|---|
-| Alemanha | Rheinische Friedrich-Wilhelms-Universität Bonn (Universität Bonn) | B.Sc. Informatik (Bachelor of Science em Ciência da Computação) | Ciência da Computação / Informática | 3 anos (6 semestres; 180 ECTS) | 180 | sem propina (universidade pública); Beitrag Sozial (contribuição semestral estudantil) de 363,07 € no WS 2026/27 (inclui bilhete semestral da Alemanha) | alemão (língua de instrução) | [Página oficial](https://www.informatik.uni-bonn.de/de/studium/bachelor/informatik-bsc/informatik-bachelor) |
-| Alemanha | Technische Universität Dresden (TU Dresden) | B.Sc. Informatik (Bachelor of Science em Ciência da Computação - regulamento PO 2025) | Ciência da Computação / Informática | 3 anos (6 semestres; 180 LP/ECTS) | 180 | sem propina (universidade pública); Semesterbeitrag (contribuição semestral) de 361,00 € no WS 2026/27 (inclui bilhete semestral) | alemão (língua de instrução) | [Página oficial](https://tu-dresden.de/ing/informatik/studium/studienangebot/bachelor-studiengaenge/informatik-po-2025) |
-| Itália | Alma Mater Studiorum - Università di Bologna | Corso di Laurea (Triennale) in Informatica | Ciência da Computação / Informática | 3 anos (180 CFU) | 180 | sem mensalidade, mas há contribuição anual: quota fixa de 157,04 €/ano + parte variável calculada sobre o ISEE; isenção total da parte variável com ISEE ≤ 27.000 €; máximo definido por curso (ver lista de importos) | italiano | [Página oficial](https://corsi.unibo.it/laurea/informatica/insegnamenti/piano/2026/6640/000/000/2026) |
-| Itália | Alma Mater Studiorum - Università di Bologna | Corso di Laurea (Triennale) in Biotecnologie (classe L-2) | Biotecnologia / Ciências da Vida | 3 anos (180 CFU) | 180 | sem mensalidade, mas há contribuição anual: quota fixa de 157,04 €/ano + parte variável calculada sobre o ISEE; isenção total da parte variável com ISEE ≤ 27.000 €; máximo definido por curso (ver lista de importos) | italiano | [Página oficial](https://corsi.unibo.it/laurea/Biotecnologie/insegnamenti/piano/2026/6337/000/000/2026) |
-| Itália | Alma Mater Studiorum - Università di Bologna | Corso di Laurea (Triennale) in Ingegneria Informatica | Engenharia Informática (Ciência da Computação aplicada) | 3 anos (180 CFU) | 180 | sem mensalidade, mas há contribuição anual: quota fixa de 157,04 €/ano + parte variável calculada sobre o ISEE; isenção total da parte variável com ISEE ≤ 27.000 €; máximo definido por curso (ver lista de importos) | italiano | [Página oficial](https://corsi.unibo.it/laurea/IngegneriaInformatica/insegnamenti/piano/2026/6668/000/000/2026) |
-| França | Université Paris-Saclay (université publique) | Licence Informatique (L1 Portail Mathématiques-Informatique, L2 Informatique, L3 Informatique) | Ciência da Computação / Informática | 3 anos (180 ECTS) | 180 | direitos de inscrição nacionais 2026/27: 178 €/ano (cursus Licence) para estudantes da UE/EEE/Suíça; direitos diferenciados para extracomunitários: 2.902 €/ano no 1.º ciclo (licence); isenções possíveis (bolsas, recursos, acordos) | francês | [Página oficial](https://www.universite-paris-saclay.fr/formation/licence/informatique) |
-| França | Université Paris-Saclay (université publique) | Licence Sciences de la Vie - percurso L1 Portail BCST, L2 Interface Biologie-Chimie, L3 Aspects Moléculaires et Cellulaires du Vivant | Biotecnologia / Ciências da Vida | 3 anos (180 ECTS) | 180 | direitos de inscrição nacionais 2026/27: 178 €/ano (cursus Licence) para estudantes da UE/EEE/Suíça; direitos diferenciados para extracomunitários: 2.902 €/ano no 1.º ciclo (licence); isenções possíveis (bolsas, recursos, acordos) | francês | [Página oficial](https://www.universite-paris-saclay.fr/formation/licence/sciences-de-la-vie) |
-| Espanha | Universidad de Granada (universidade pública) | Grado en Ingeniería Informática | Ciência da Computação / Engenharia Informática | 4 anos (240 ECTS) | 240 | não há propina mensal; aplicam-se preços públicos por crédito ECTS definidos por decreto da Junta de Andaluzia para as universidades públicas andaluzas (pagamento por ECTS matriculados) | espanhol | [Página oficial](https://grados.ugr.es/informatica/docencia/plan-estudios) |
-| Espanha | Universidad de Granada (universidade pública) | Grado en Biotecnología | Biotecnologia / Ciências da Vida | 4 anos (240 ECTS) | 240 | não há propina mensal; aplicam-se preços públicos por crédito ECTS definidos por decreto da Junta de Andaluzia para as universidades públicas andaluzas (pagamento por ECTS matriculados) | espanhol | [Página oficial](https://grados.ugr.es/biotecnologia/docencia/plan-estudios) |
-| Alemanha | Technische Universität Darmstadt (TU Darmstadt) | B.Sc. Informatik (Bachelor of Science em Ciência da Computação) - Studienplan PO 2023 (em vigor desde 01.10.2023) | Ciência da Computação / Informática | 3 anos (6 semestres; 180 CP) | 180 | sem propina (universidade pública de Hessen); contribuição semestral (Semesterbeitrag) de aprox. 383 € por semestre, que inclui o bilhete semestral da Alemanha (valor aproximado publicado pelo Studierendenwerk Darmstadt) | alemão (língua de instrução) | [Página oficial](https://www.tu-darmstadt.de/studieren/abschluesse/bachelor/informatik-bsc.de.jsp) |
-| Alemanha | Technische Universität Darmstadt (TU Darmstadt) | B.Sc. Cognitive Science (Bachelor of Science em Ciência Cognitiva) - Satzungsbeilage 2019_II (plano atualizado em 21.05.2025) | Ciência Cognitiva / Inteligência Artificial (área correlata) | 3 anos (6 semestres; 180 CP) | 180 | sem propina (universidade pública de Hessen); contribuição semestral (Semesterbeitrag) de aprox. 383 € por semestre, que inclui o bilhete semestral da Alemanha (valor aproximado publicado pelo Studierendenwerk Darmstadt) | alemão (língua de instrução) | [Página oficial](https://www.tu-darmstadt.de/studieren/abschluesse/bachelor/cognitivesciencebsc.de.jsp) |
-| Alemanha | Rheinisch-Westfälische Technische Hochschule Aachen (RWTH Aachen University) | B.Sc. Informatik (Bachelor of Science em Ciência da Computação) - regulamento PO 2022 | Ciência da Computação / Informática | 3 anos (6 semestres; 180 CP) | 180 | sem propina (universidade pública da Renânia do Norte-Vestfália); contribuição semestral obrigatória (Studierendenschafts- und Sozialbeitrag, 'Semesterbeitrag', que inclui o bilhete semestral) - valor exato comunicado apenas no sistema RWTHonline no momento da matrícula (não publicado em página pública) | alemão (língua de instrução) | [Página oficial](https://sc.informatik.rwth-aachen.de/en/studium/bachelor/informatik/aufbau-und-ablauf/) |
-| Alemanha | Universität Duisburg-Essen (UDE) | B.Sc. (Angewandte) Informatik (Bachelor of Science em Informática) - PO 2019/2025 (Stand 18.03.2026, com 8.ª ordem de alteração) | Ciência da Computação / Informática | 3 anos (6 semestres; 180 LP) | 180 | sem propina (universidade pública da Renânia do Norte-Vestfália); Sozial- und Studierendenschaftsbeitrag (contribuição semestral) de 367,80 € no WS 2026/27, composto por: 226,80 € de bilhete semestral da Alemanha + 125,00 € de contribuição ao Studierendenwerk + 16,00 € de contribuição da associação estudantil | alemão (língua de instrução) | [Página oficial](https://www.uni-due.de/bmai/) |
-| Alemanha | Christian-Albrechts-Universität zu Kiel (CAU Kiel) | B.Sc. Informatik (Ein-Fach-Bachelorstudiengang; Bachelor of Science em Ciência da Computação) - FPO 2025 (Stand 17.04.2025) | Ciência da Computação / Informática | 3 anos (6 semestres; 180 LP) | 180 | sem propina (universidade pública de Schleswig-Holstein); Semesterbeitrag de 403,00 € no Sommersemester 2027 (pago ao Studentenwerk Schleswig-Holstein; inclui bilhete semestral; valor reajustado a cada semestre) | alemão (língua de instrução) | [Página oficial](https://www.studium.uni-kiel.de/de/studienangebot/studienfaecher/informatik-ba) |
-| Alemanha | Christian-Albrechts-Universität zu Kiel (CAU Kiel) | B.Sc. Data Science (Zwei-Fächer-Bachelorstudiengang, Profil Applied Data Science; Bacharelado em Ciência de Dados) - FPO 2026 (Stand 17.04.2026) | Ciência de Dados | 3 anos (6 semestres; 180 LP no B.Sc. completo, dos quais 70 LP no componente Data Science) | 180 | sem propina (universidade pública de Schleswig-Holstein); Semesterbeitrag de 403,00 € no Sommersemester 2027 (pago ao Studentenwerk Schleswig-Holstein; inclui bilhete semestral; valor reajustado a cada semestre) | alemão (língua de instrução) | [Página oficial](https://www.studium.uni-kiel.de/de/studienangebot/studienfaecher/data-science-ba-profil-applied-data-science) |
-| Alemanha | Christian-Albrechts-Universität zu Kiel (CAU Kiel) | B.Sc. Ökotrophologie, direção Ernährungs- und Lebensmittelwissenschaften (Bachelor of Science em Nutrição - Ciência e Tecnologia de Alimentos) - FPO 2021 (planos Stand 21.06.2024) | Ciência e Tecnologia de Alimentos / Nutrição | 3 anos (6 semestres; 180 LP) | 180 | sem propina (universidade pública de Schleswig-Holstein); Semesterbeitrag de 403,00 € no Sommersemester 2027 (pago ao Studentenwerk Schleswig-Holstein; inclui bilhete semestral; valor reajustado a cada semestre) | alemão (língua de instrução) | [Página oficial](https://www.studium.uni-kiel.de/de/studienangebot/studienfaecher/oekotrophologie-ba) |
-| Alemanha | Martin-Luther-Universität Halle-Wittenberg (MLU Halle) | B.Sc. Bioinformatik (Bachelor of Science em Bioinformática) - Regelstudienplan PO 2023 (WS 2023/24) | Bioinformática / Biotecnologia (ciências da vida + informática) | 3 anos (6 semestres; 180 LP) | 180 | sem propina (universidade pública da Saxônia-Anhalt); Semesterbeitrag de 315,30 € por semestre, composto por: 90,00 € de contribuição ao Studentenwerk + 208,80 € de bilhete semestral da Alemanha + 16,50 € de contribuição da associação estudantil (valores das Beitragsordnungen oficiais de 2025; a contribuição estudantil de 16,50 € aplica-se a partir do semestre de verão de 2026) | alemão (língua de instrução) | [Página oficial](https://www.informatik.uni-halle.de/studium/studiengaenge/bachelor_bioinformatik/) |
+| País | Universidade | Curso (original) | Curso em português | Área | Duração | Carga | Propina | Idioma | Fonte |
+|---|---|---|---|---|---|---|---|---|---|
+| Alemanha | Rheinische Friedrich-Wilhelms-Universität Bonn (Universität Bonn) | B.Sc. Informatik (Bachelor of Science em Ciência da Computação) | Bacharelado em Ciência da Computação | Ciência da Computação / Informática | 3 anos (6 semestres; 180 ECTS) | 180 | sem propina (universidade pública); Beitrag Sozial (contribuição semestral estudantil) de 363,07 € no WS 2026/27 (inclui bilhete semestral da Alemanha) | alemão (língua de instrução) | [Página oficial](https://www.informatik.uni-bonn.de/de/studium/bachelor/informatik-bsc/informatik-bachelor) |
+| Alemanha | Technische Universität Dresden (TU Dresden) | B.Sc. Informatik (Bachelor of Science em Ciência da Computação - regulamento PO 2025) | Bacharelado em Ciência da Computação | Ciência da Computação / Informática | 3 anos (6 semestres; 180 LP/ECTS) | 180 | sem propina (universidade pública); Semesterbeitrag (contribuição semestral) de 361,00 € no WS 2026/27 (inclui bilhete semestral) | alemão (língua de instrução) | [Página oficial](https://tu-dresden.de/ing/informatik/studium/studienangebot/bachelor-studiengaenge/informatik-po-2025) |
+| Itália | Alma Mater Studiorum - Università di Bologna | Corso di Laurea (Triennale) in Informatica | Graduação (3 anos) em Informática | Ciência da Computação / Informática | 3 anos (180 CFU) | 180 | sem mensalidade, mas há contribuição anual: quota fixa de 157,04 €/ano + parte variável calculada sobre o ISEE; isenção total da parte variável com ISEE ≤ 27.000 €; máximo definido por curso (ver lista de importos) | italiano | [Página oficial](https://corsi.unibo.it/laurea/informatica/insegnamenti/piano/2026/6640/000/000/2026) |
+| Itália | Alma Mater Studiorum - Università di Bologna | Corso di Laurea (Triennale) in Biotecnologie (classe L-2) | Graduação (3 anos) em Biotecnologia (classe L-2) | Biotecnologia / Ciências da Vida | 3 anos (180 CFU) | 180 | sem mensalidade, mas há contribuição anual: quota fixa de 157,04 €/ano + parte variável calculada sobre o ISEE; isenção total da parte variável com ISEE ≤ 27.000 €; máximo definido por curso (ver lista de importos) | italiano | [Página oficial](https://corsi.unibo.it/laurea/Biotecnologie/insegnamenti/piano/2026/6337/000/000/2026) |
+| Itália | Alma Mater Studiorum - Università di Bologna | Corso di Laurea (Triennale) in Ingegneria Informatica | Graduação (3 anos) em Engenharia Informática | Engenharia Informática (Ciência da Computação aplicada) | 3 anos (180 CFU) | 180 | sem mensalidade, mas há contribuição anual: quota fixa de 157,04 €/ano + parte variável calculada sobre o ISEE; isenção total da parte variável com ISEE ≤ 27.000 €; máximo definido por curso (ver lista de importos) | italiano | [Página oficial](https://corsi.unibo.it/laurea/IngegneriaInformatica/insegnamenti/piano/2026/6668/000/000/2026) |
+| França | Université Paris-Saclay (université publique) | Licence Informatique (L1 Portail Mathématiques-Informatique, L2 Informatique, L3 Informatique) | Licenciatura em Informática | Ciência da Computação / Informática | 3 anos (180 ECTS) | 180 | direitos de inscrição nacionais 2026/27: 178 €/ano (cursus Licence) para estudantes da UE/EEE/Suíça; direitos diferenciados para extracomunitários: 2.902 €/ano no 1.º ciclo (licence); isenções possíveis (bolsas, recursos, acordos) | francês | [Página oficial](https://www.universite-paris-saclay.fr/formation/licence/informatique) |
+| França | Université Paris-Saclay (université publique) | Licence Sciences de la Vie - percurso L1 Portail BCST, L2 Interface Biologie-Chimie, L3 Aspects Moléculaires et Cellulaires du Vivant | Licenciatura em Ciências da Vida - percurso L1 Portail BCST, L2 Interface Biologie-Chimie, L3 Aspects Moléculaires et Cellulaires du Vivant | Biotecnologia / Ciências da Vida | 3 anos (180 ECTS) | 180 | direitos de inscrição nacionais 2026/27: 178 €/ano (cursus Licence) para estudantes da UE/EEE/Suíça; direitos diferenciados para extracomunitários: 2.902 €/ano no 1.º ciclo (licence); isenções possíveis (bolsas, recursos, acordos) | francês | [Página oficial](https://www.universite-paris-saclay.fr/formation/licence/sciences-de-la-vie) |
+| Espanha | Universidad de Granada (universidade pública) | Grado en Ingeniería Informática | Graduação em Engenharia Informática | Ciência da Computação / Engenharia Informática | 4 anos (240 ECTS) | 240 | não há propina mensal; aplicam-se preços públicos por crédito ECTS definidos por decreto da Junta de Andaluzia para as universidades públicas andaluzas (pagamento por ECTS matriculados) | espanhol | [Página oficial](https://grados.ugr.es/informatica/docencia/plan-estudios) |
+| Espanha | Universidad de Granada (universidade pública) | Grado en Biotecnología | Graduação em Biotecnologia | Biotecnologia / Ciências da Vida | 4 anos (240 ECTS) | 240 | não há propina mensal; aplicam-se preços públicos por crédito ECTS definidos por decreto da Junta de Andaluzia para as universidades públicas andaluzas (pagamento por ECTS matriculados) | espanhol | [Página oficial](https://grados.ugr.es/biotecnologia/docencia/plan-estudios) |
+| Alemanha | Technische Universität Darmstadt (TU Darmstadt) | B.Sc. Informatik (Bachelor of Science em Ciência da Computação) - Studienplan PO 2023 (em vigor desde 01.10.2023) | Bacharelado em Ciência da Computação - Studienplan PO 2023 (em vigor desde 01.10.2023) | Ciência da Computação / Informática | 3 anos (6 semestres; 180 CP) | 180 | sem propina (universidade pública de Hessen); contribuição semestral (Semesterbeitrag) de aprox. 383 € por semestre, que inclui o bilhete semestral da Alemanha (valor aproximado publicado pelo Studierendenwerk Darmstadt) | alemão (língua de instrução) | [Página oficial](https://www.tu-darmstadt.de/studieren/abschluesse/bachelor/informatik-bsc.de.jsp) |
+| Alemanha | Technische Universität Darmstadt (TU Darmstadt) | B.Sc. Cognitive Science (Bachelor of Science em Ciência Cognitiva) - Satzungsbeilage 2019_II (plano atualizado em 21.05.2025) | Bacharelado em Ciências Cognitivas (Bachelor of Science em Ciência Cognitiva) - Satzungsbeilage 2019_II (plano atualizado em 21.05.2025) | Ciência Cognitiva / Inteligência Artificial (área correlata) | 3 anos (6 semestres; 180 CP) | 180 | sem propina (universidade pública de Hessen); contribuição semestral (Semesterbeitrag) de aprox. 383 € por semestre, que inclui o bilhete semestral da Alemanha (valor aproximado publicado pelo Studierendenwerk Darmstadt) | alemão (língua de instrução) | [Página oficial](https://www.tu-darmstadt.de/studieren/abschluesse/bachelor/cognitivesciencebsc.de.jsp) |
+| Alemanha | Rheinisch-Westfälische Technische Hochschule Aachen (RWTH Aachen University) | B.Sc. Informatik (Bachelor of Science em Ciência da Computação) - regulamento PO 2022 | Bacharelado em Ciência da Computação - regulamento PO 2022 | Ciência da Computação / Informática | 3 anos (6 semestres; 180 CP) | 180 | sem propina (universidade pública da Renânia do Norte-Vestfália); contribuição semestral obrigatória (Studierendenschafts- und Sozialbeitrag, 'Semesterbeitrag', que inclui o bilhete semestral) - valor exato comunicado apenas no sistema RWTHonline no momento da matrícula (não publicado em página pública) | alemão (língua de instrução) | [Página oficial](https://sc.informatik.rwth-aachen.de/en/studium/bachelor/informatik/aufbau-und-ablauf/) |
+| Alemanha | Universität Duisburg-Essen (UDE) | B.Sc. (Angewandte) Informatik (Bachelor of Science em Informática) - PO 2019/2025 (Stand 18.03.2026, com 8.ª ordem de alteração) | B.Sc. Angewandte) Informatik (Bachelor of Science em Informática - PO 2019/2025 (Stand 18.03.2026, com 8.ª ordem de alteração) | Ciência da Computação / Informática | 3 anos (6 semestres; 180 LP) | 180 | sem propina (universidade pública da Renânia do Norte-Vestfália); Sozial- und Studierendenschaftsbeitrag (contribuição semestral) de 367,80 € no WS 2026/27, composto por: 226,80 € de bilhete semestral da Alemanha + 125,00 € de contribuição ao Studierendenwerk + 16,00 € de contribuição da associação estudantil | alemão (língua de instrução) | [Página oficial](https://www.uni-due.de/bmai/) |
+| Alemanha | Christian-Albrechts-Universität zu Kiel (CAU Kiel) | B.Sc. Informatik (Ein-Fach-Bachelorstudiengang; Bachelor of Science em Ciência da Computação) - FPO 2025 (Stand 17.04.2025) | Bacharelado em Ciência da Computação (Ein-Fach-Bachelorstudiengang; Bacharelado em Ciência da Computação) - FPO 2025 (Stand 17.04.2025) | Ciência da Computação / Informática | 3 anos (6 semestres; 180 LP) | 180 | sem propina (universidade pública de Schleswig-Holstein); Semesterbeitrag de 403,00 € no Sommersemester 2027 (pago ao Studentenwerk Schleswig-Holstein; inclui bilhete semestral; valor reajustado a cada semestre) | alemão (língua de instrução) | [Página oficial](https://www.studium.uni-kiel.de/de/studienangebot/studienfaecher/informatik-ba) |
+| Alemanha | Christian-Albrechts-Universität zu Kiel (CAU Kiel) | B.Sc. Data Science (Zwei-Fächer-Bachelorstudiengang, Profil Applied Data Science; Bacharelado em Ciência de Dados) - FPO 2026 (Stand 17.04.2026) | Bacharelado em Ciência de Dados (Zwei-Fächer-Bachelorstudiengang, Profil Applied Data Science; Bacharelado em Ciência de Dados) - FPO 2026 (Stand 17.04.2026) | Ciência de Dados | 3 anos (6 semestres; 180 LP no B.Sc. completo, dos quais 70 LP no componente Data Science) | 180 | sem propina (universidade pública de Schleswig-Holstein); Semesterbeitrag de 403,00 € no Sommersemester 2027 (pago ao Studentenwerk Schleswig-Holstein; inclui bilhete semestral; valor reajustado a cada semestre) | alemão (língua de instrução) | [Página oficial](https://www.studium.uni-kiel.de/de/studienangebot/studienfaecher/data-science-ba-profil-applied-data-science) |
+| Alemanha | Christian-Albrechts-Universität zu Kiel (CAU Kiel) | B.Sc. Ökotrophologie, direção Ernährungs- und Lebensmittelwissenschaften (Bachelor of Science em Nutrição - Ciência e Tecnologia de Alimentos) - FPO 2021 (planos Stand 21.06.2024) | Bacharelado em Nutrição e Ciências Alimentares, direção Ernährungs- und Lebensmittelwissenschaften (Bachelor of Science em Nutrição - Ciência e Tecnologia de Alimentos) - FPO 2021 (planos Stand 21.06.2024) | Ciência e Tecnologia de Alimentos / Nutrição | 3 anos (6 semestres; 180 LP) | 180 | sem propina (universidade pública de Schleswig-Holstein); Semesterbeitrag de 403,00 € no Sommersemester 2027 (pago ao Studentenwerk Schleswig-Holstein; inclui bilhete semestral; valor reajustado a cada semestre) | alemão (língua de instrução) | [Página oficial](https://www.studium.uni-kiel.de/de/studienangebot/studienfaecher/oekotrophologie-ba) |
+| Alemanha | Martin-Luther-Universität Halle-Wittenberg (MLU Halle) | B.Sc. Bioinformatik (Bachelor of Science em Bioinformática) - Regelstudienplan PO 2023 (WS 2023/24) | B.Sc. Bioinformática (Bachelor of Science em Bioinformática) - Regelstudienplan PO 2023 (WS 2023/24) | Bioinformática / Biotecnologia (ciências da vida + informática) | 3 anos (6 semestres; 180 LP) | 180 | sem propina (universidade pública da Saxônia-Anhalt); Semesterbeitrag de 315,30 € por semestre, composto por: 90,00 € de contribuição ao Studentenwerk + 208,80 € de bilhete semestral da Alemanha + 16,50 € de contribuição da associação estudantil (valores das Beitragsordnungen oficiais de 2025; a contribuição estudantil de 16,50 € aplica-se a partir do semestre de verão de 2026) | alemão (língua de instrução) | [Página oficial](https://www.informatik.uni-halle.de/studium/studiengaenge/bachelor_bioinformatik/) |
 
 **Rheinische Friedrich-Wilhelms-Universität Bonn (Universität Bonn) (DE): B.Sc. Informatik (Bachelor of Science em Ciência da Computação), 180 ECTS, sem propina (universidade pública); Beitrag Sozial (contribuição semestral estudantil) de 363,07 € no WS 2026/27 (inclui bilhete semestral da Alemanha)**
 
-| Ano | Disciplinas (nome, créditos e tipo) | Créditos do ano |
+**1º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
 |---|---|---|
-| 1º ano | BA-INF 011 - Logik und diskrete Strukturen (Lógica e estruturas discretas) (9 ECTS, obrigatória); BA-INF 013 - Technische Informatik (Informática técnica) (9 ECTS, obrigatória); BA-INF 016 - Algorithmen und Programmierung (Algoritmos e programação) (9 ECTS, obrigatória); BA-INF 021 - Lineare Algebra (Álgebra linear) (9 ECTS, obrigatória); BA-INF 022 - Analysis (Análise/Cálculo) (9 ECTS, obrigatória); BA-INF 023 - Systemnahe Informatik (Informática de baixo nível/sistemas) (6 ECTS, obrigatória); BA-INF 025 - Praktikum Objektorientierte Softwareentwicklung (Prática de desenvolvimento de software orientado a objetos) (6 ECTS, obrigatória) | 57 ECTS |
-| 2º ano | BA-INF 127 - Angewandte Mathematik: Numerik (Matemática aplicada: métodos numéricos) (6 ECTS, obrigatória (alternativa a BA-INF 128)); BA-INF 032 - Algorithmen und Berechnungskomplexität I (9 ECTS, obrigatória); BA-INF 035 - Datenzentrierte Informatik (Informática centrada em dados) (6 ECTS, obrigatória); BA-INF 036 - Softwaretechnologie (Tecnologia de software) (6 ECTS, obrigatória); BA-INF 128 - Angewandte Mathematik: Stochastik (Matemática aplicada: estocástica) (6 ECTS, obrigatória (alternativa a BA-INF 127)); BA-INF 041 - Algorithmen und Berechnungskomplexität II (6 ECTS, obrigatória); BA-INF 015 - Techniken des wissenschaftlichen Arbeitens (Técnicas de trabalho científico) (4 ECTS, obrigatória); Wahlpflichtmodule / fachfremde Wahlpflichtmodule (módulos de opção em Informática e em áreas afins) (27 ECTS, optativa (Wahlpflicht)) | 70 ECTS |
-| 3º ano | BA-INF 051 - Projektgruppe (Grupo de projeto) (9 ECTS, obrigatória); BA-INF 061 - Bachelorarbeit (Tese de bacharelado) (12 ECTS, obrigatória); BA-INF 062 - Begleitseminar zur Bachelorarbeit (Seminário de acompanhamento da tese) (2 ECTS, obrigatória); Wahlpflichtmodule / fachfremde Wahlpflichtmodule (38 ECTS, optativa (Wahlpflicht)) | 61 ECTS |
+| BA-INF 011 - Logik und diskrete Strukturen (Lógica e estruturas discretas) | 9 | obrigatória |
+| BA-INF 013 - Technische Informatik (Informática técnica) | 9 | obrigatória |
+| BA-INF 016 - Algorithmen und Programmierung (Algoritmos e programação) | 9 | obrigatória |
+| BA-INF 021 - Lineare Algebra (Álgebra linear) | 9 | obrigatória |
+| BA-INF 022 - Analysis (Análise/Cálculo) | 9 | obrigatória |
+| BA-INF 023 - Systemnahe Informatik (Informática de baixo nível/sistemas) | 6 | obrigatória |
+| BA-INF 025 - Praktikum Objektorientierte Softwareentwicklung (Prática de desenvolvimento de software orientado a objetos) | 6 | obrigatória |
+| Total do 1º ano | 57 | ECTS |
+
+**2º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| BA-INF 127 - Angewandte Mathematik: Numerik (Matemática aplicada: métodos numéricos) | 6 | obrigatória (alternativa a BA-INF 128) |
+| BA-INF 032 - Algorithmen und Berechnungskomplexität I | 9 | obrigatória |
+| BA-INF 035 - Datenzentrierte Informatik (Informática centrada em dados) | 6 | obrigatória |
+| BA-INF 036 - Softwaretechnologie (Tecnologia de software) | 6 | obrigatória |
+| BA-INF 128 - Angewandte Mathematik: Stochastik (Matemática aplicada: estocástica) | 6 | obrigatória (alternativa a BA-INF 127) |
+| BA-INF 041 - Algorithmen und Berechnungskomplexität II | 6 | obrigatória |
+| BA-INF 015 - Techniken des wissenschaftlichen Arbeitens (Técnicas de trabalho científico) | 4 | obrigatória |
+| Wahlpflichtmodule / fachfremde Wahlpflichtmodule (módulos de opção em Informática e em áreas afins) | 27 | optativa (Wahlpflicht) |
+| Total do 2º ano | 70 | ECTS |
+
+**3º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| BA-INF 051 - Projektgruppe (Grupo de projeto) | 9 | obrigatória |
+| BA-INF 061 - Bachelorarbeit (Tese de bacharelado) | 12 | obrigatória |
+| BA-INF 062 - Begleitseminar zur Bachelorarbeit (Seminário de acompanhamento da tese) | 2 | obrigatória |
+| Wahlpflichtmodule / fachfremde Wahlpflichtmodule | 38 | optativa (Wahlpflicht) |
+| Total do 3º ano | 61 | ECTS |
 
 **Technische Universität Dresden (TU Dresden) (DE): B.Sc. Informatik (Bachelor of Science em Ciência da Computação - regulamento PO 2025), 180 ECTS (LP - Leistungspunkte), sem propina (universidade pública); Semesterbeitrag (contribuição semestral) de 361,00 € no WS 2026/27 (inclui bilhete semestral)**
 
-| Ano | Disciplinas (nome, créditos e tipo) | Créditos do ano |
+**1º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
 |---|---|---|
-| 1º ano | INF-25-Ba-Ma1 - Lineare Algebra und Analysis (Álgebra linear e análise) (9 ECTS, obrigatória); INF-25-Ba-GTI - Grundlagen der Technischen Informatik (Fundamentos de informática técnica) (5 ECTS, obrigatória); INF-25-Ba-Prg - Programmierung und RoboLab (Programação e laboratório de robótica) (9 ECTS, obrigatória); INF-25-Ba-MCI - Grundlagen der Mensch-Computer-Interaktion (Fundamentos de interação homem-computador) (5 ECTS, obrigatória); INF-25-Ba-SK - Schlüsselkompetenzen (Competências-chave; transcorre nos 1.º e 2.º semestres) (5 ECTS, obrigatória); INF-25-Ba-Ma2 - Diskrete Strukturen (Estruturas discretas) (7 ECTS, obrigatória); INF-25-Ba-AuD - Algorithmen und Datenstrukturen (Algoritmos e estruturas de dados) (6 ECTS, obrigatória); INF-25-Ba-SWT - Softwaretechnologie (Tecnologia de software) (5 ECTS, obrigatória); INF-25-Ba-RA - Rechnerarchitektur und Hardwarelabor (Arquitetura de computadores e laboratório de hardware) (9 ECTS, obrigatória) | 60 ECTS |
-| 2º ano | INF-25-Ba-Ma3 - Algebra (Álgebra) (6 ECTS, obrigatória); INF-25-Ba-AuB - Automaten- und Berechenbarkeitstheorie (Teoria de autômatos e computabilidade) (9 ECTS, obrigatória); INF-25-Ba-BS - Betriebssysteme (Sistemas operacionais) (5 ECTS, obrigatória); INF-25-Ba-Si - Sicherheit (Segurança) (5 ECTS, obrigatória); INF-25-Ba-Ma4 - Wahrscheinlichkeitstheorie und Statistik (Teoria das probabilidades e estatística) (6 ECTS, obrigatória); INF-25-Ba-LuK - Logik und Komplexität (Lógica e complexidade) (9 ECTS, obrigatória); INF-25-Ba-DMF - Data Management Foundations (Fundamentos de gestão de dados) (5 ECTS, obrigatória); INF-25-Ba-RN - Rechnernetze (Redes de computadores) (5 ECTS, obrigatória); INF-25-Ba-KI - Künstliche Intelligenz (Inteligência artificial) (5 ECTS, obrigatória) | 55 ECTS |
-| 3º ano | INF-25-Ba-SWTP - Softwaretechnologie-Projekt (Projeto de tecnologia de software) (6 ECTS, obrigatória); INF-25-Ba-WIA - Wissenschaftliches Arbeiten (Trabalho científico) (5 ECTS, obrigatória); INF-25-Ba-IuG - Informatik und Gesellschaft (Informática e sociedade) (3 ECTS, obrigatória); INF-25-Ba-BaSe - Bachelorseminar (Seminário de bacharelado) (5 ECTS, obrigatória); Abschlussarbeit (Tese de bacharelado) (10 ECTS, obrigatória); Kolloquium (Colóquio de defesa) (1 ECTS, obrigatória); INF-25-Ba-ÜQu - Überfachliche Qualifikationen (Qualificações interdisciplinares; escolha de 1 entre 80 módulos) (5 ECTS, optativa (Wahlpflicht)); Bachelorpraktikum (escolha de 1 entre 6 labs: CPSM, Compilerbau Lab, Data Management Lab, IMMT, HCI Lab, Computer- und robotergestützte Chirurgie Lab, KBS Lab, Distributed and Networked Systems Lab, Systems Programming Lab, Softwaretechnologie Lab, OUTPUT.DD Lab, Kryptographie und Datenschutz Lab, Algorithmen Lab) (6 ECTS, optativa (Wahlpflicht)); Fachliche Vertiefung (Aprofundamento temático; 24 LP no total, ex.: Digitale Signalverarbeitung, Informations- und Kodierungstheorie, High Performance Computing, Advanced Computer Networks, Foundations of Data Visualisation, Model Checking, Compilerbau) (24 ECTS, optativa (Wahlpflicht)) | 65 ECTS |
+| INF-25-Ba-Ma1 - Lineare Algebra und Analysis (Álgebra linear e análise) | 9 | obrigatória |
+| INF-25-Ba-GTI - Grundlagen der Technischen Informatik (Fundamentos de informática técnica) | 5 | obrigatória |
+| INF-25-Ba-Prg - Programmierung und RoboLab (Programação e laboratório de robótica) | 9 | obrigatória |
+| INF-25-Ba-MCI - Grundlagen der Mensch-Computer-Interaktion (Fundamentos de interação homem-computador) | 5 | obrigatória |
+| INF-25-Ba-SK - Schlüsselkompetenzen (Competências-chave; transcorre nos 1.º e 2.º semestres) | 5 | obrigatória |
+| INF-25-Ba-Ma2 - Diskrete Strukturen (Estruturas discretas) | 7 | obrigatória |
+| INF-25-Ba-AuD - Algorithmen und Datenstrukturen (Algoritmos e estruturas de dados) | 6 | obrigatória |
+| INF-25-Ba-SWT - Softwaretechnologie (Tecnologia de software) | 5 | obrigatória |
+| INF-25-Ba-RA - Rechnerarchitektur und Hardwarelabor (Arquitetura de computadores e laboratório de hardware) | 9 | obrigatória |
+| Total do 1º ano | 60 | ECTS |
+
+**2º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| INF-25-Ba-Ma3 - Algebra (Álgebra) | 6 | obrigatória |
+| INF-25-Ba-AuB - Automaten- und Berechenbarkeitstheorie (Teoria de autômatos e computabilidade) | 9 | obrigatória |
+| INF-25-Ba-BS - Betriebssysteme (Sistemas operacionais) | 5 | obrigatória |
+| INF-25-Ba-Si - Sicherheit (Segurança) | 5 | obrigatória |
+| INF-25-Ba-Ma4 - Wahrscheinlichkeitstheorie und Statistik (Teoria das probabilidades e estatística) | 6 | obrigatória |
+| INF-25-Ba-LuK - Logik und Komplexität (Lógica e complexidade) | 9 | obrigatória |
+| INF-25-Ba-DMF - Data Management Foundations (Fundamentos de gestão de dados) | 5 | obrigatória |
+| INF-25-Ba-RN - Rechnernetze (Redes de computadores) | 5 | obrigatória |
+| INF-25-Ba-KI - Künstliche Intelligenz (Inteligência artificial) | 5 | obrigatória |
+| Total do 2º ano | 55 | ECTS |
+
+**3º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| INF-25-Ba-SWTP - Softwaretechnologie-Projekt (Projeto de tecnologia de software) | 6 | obrigatória |
+| INF-25-Ba-WIA - Wissenschaftliches Arbeiten (Trabalho científico) | 5 | obrigatória |
+| INF-25-Ba-IuG - Informatik und Gesellschaft (Informática e sociedade) | 3 | obrigatória |
+| INF-25-Ba-BaSe - Bachelorseminar (Seminário de bacharelado) | 5 | obrigatória |
+| Abschlussarbeit (Tese de bacharelado) | 10 | obrigatória |
+| Kolloquium (Colóquio de defesa) | 1 | obrigatória |
+| INF-25-Ba-ÜQu - Überfachliche Qualifikationen (Qualificações interdisciplinares; escolha de 1 entre 80 módulos) | 5 | optativa (Wahlpflicht) |
+| Bachelorpraktikum (escolha de 1 entre 6 labs: CPSM, Compilerbau Lab, Data Management Lab, IMMT, HCI Lab, Computer- und robotergestützte Chirurgie Lab, KBS Lab, Distributed and Networked Systems Lab, Systems Programming Lab, Softwaretechnologie Lab, OUTPUT.DD Lab, Kryptographie und Datenschutz Lab, Algorithmen Lab) | 6 | optativa (Wahlpflicht) |
+| Fachliche Vertiefung (Aprofundamento temático; 24 LP no total, ex.: Digitale Signalverarbeitung, Informations- und Kodierungstheorie, High Performance Computing, Advanced Computer Networks, Foundations of Data Visualisation, Model Checking, Compilerbau) | 24 | optativa (Wahlpflicht) |
+| Total do 3º ano | 65 | ECTS |
 
 **Alma Mater Studiorum - Università di Bologna (IT): Corso di Laurea (Triennale) in Informatica, 180 CFU (crediti formativi universitari = ECTS), sem mensalidade, mas há contribuição anual: quota fixa de 157,04 €/ano + parte variável calculada sobre o ISEE; isenção total da parte variável com ISEE ≤ 27.000 €; máximo definido por curso (ver lista de importos)**
 
-| Ano | Disciplinas (nome, créditos e tipo) | Créditos do ano |
+**1º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
 |---|---|---|
-| 1º ano | Architettura degli elaboratori (Arquitetura de computadores) (6 ECTS, obrigatória); Idoneità lingua inglese B-2 (Proficiência em língua inglesa B2) (6 ECTS, obrigatória); Logica per l'informatica (Lógica para informática) (6 ECTS, obrigatória); Programmazione (Programação) (12 ECTS, obrigatória); Algebra e geometria (Álgebra e geometria) (6 ECTS, obrigatória); Algoritmi e strutture di dati (Algoritmos e estruturas de dados) (12 ECTS, obrigatória); Analisi matematica (Análise matemática) (12 ECTS, obrigatória) | 60 ECTS |
-| 2º ano | Metodi numerici per l'analisi dei dati (Métodos numéricos para análise de dados) (6 ECTS, obrigatória); Tecnologie web (Tecnologias web; 9 CFU) (9 ECTS, obrigatória); Calcolo delle probabilità e statistica (Cálculo de probabilidades e estatística) (6 ECTS, obrigatória); Ottimizzazione combinatoria (Otimização combinatória) (6 ECTS, obrigatória); Linguaggi di programmazione (Linguagens de programação) (12 ECTS, obrigatória); Reti di calcolatori (Redes de computadores; 12 CFU) (12 ECTS, obrigatória); Sistemi operativi (Sistemas operacionais) (12 ECTS, obrigatória) | 63 ECTS |
-| 3º ano | Basi di dati (Bases de dados; 9 CFU) (9 ECTS, obrigatória); Ingegneria del software (Engenharia de software) (9 ECTS, obrigatória); Introduzione all'apprendimento automatico (Introdução ao aprendizado automático) (6 ECTS, obrigatória); Prova finale (Prova final) (3 ECTS, obrigatória); Tirocinio (Estágio; 6 CFU) (6 ECTS, obrigatória); Fondamenti di cybersecurity (Fundamentos de cibersegurança) (6 ECTS, obrigatória); Informatica teorica (Informática teórica; 6 CFU) (6 ECTS, obrigatória); A scelta dello studente (escolha do estudante, 12 CFU): Progetto di sistemi virtuali, Laboratorio di applicazioni mobili, Laboratorio di making, Storia dell'informatica e dei dispositivi di calcolo, Strategia aziendale (12 ECTS, optativa) | 57 ECTS |
+| Architettura degli elaboratori (Arquitetura de computadores) | 6 | obrigatória |
+| Idoneità lingua inglese B-2 (Proficiência em língua inglesa B2) | 6 | obrigatória |
+| Logica per l'informatica (Lógica para informática) | 6 | obrigatória |
+| Programmazione (Programação) | 12 | obrigatória |
+| Algebra e geometria (Álgebra e geometria) | 6 | obrigatória |
+| Algoritmi e strutture di dati (Algoritmos e estruturas de dados) | 12 | obrigatória |
+| Analisi matematica (Análise matemática) | 12 | obrigatória |
+| Total do 1º ano | 60 | ECTS |
+
+**2º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Metodi numerici per l'analisi dei dati (Métodos numéricos para análise de dados) | 6 | obrigatória |
+| Tecnologie web (Tecnologias web; 9 CFU) | 9 | obrigatória |
+| Calcolo delle probabilità e statistica (Cálculo de probabilidades e estatística) | 6 | obrigatória |
+| Ottimizzazione combinatoria (Otimização combinatória) | 6 | obrigatória |
+| Linguaggi di programmazione (Linguagens de programação) | 12 | obrigatória |
+| Reti di calcolatori (Redes de computadores; 12 CFU) | 12 | obrigatória |
+| Sistemi operativi (Sistemas operacionais) | 12 | obrigatória |
+| Total do 2º ano | 63 | ECTS |
+
+**3º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Basi di dati (Bases de dados; 9 CFU) | 9 | obrigatória |
+| Ingegneria del software (Engenharia de software) | 9 | obrigatória |
+| Introduzione all'apprendimento automatico (Introdução ao aprendizado automático) | 6 | obrigatória |
+| Prova finale (Prova final) | 3 | obrigatória |
+| Tirocinio (Estágio; 6 CFU) | 6 | obrigatória |
+| Fondamenti di cybersecurity (Fundamentos de cibersegurança) | 6 | obrigatória |
+| Informatica teorica (Informática teórica; 6 CFU) | 6 | obrigatória |
+| A scelta dello studente (escolha do estudante, 12 CFU): Progetto di sistemi virtuali, Laboratorio di applicazioni mobili, Laboratorio di making, Storia dell'informatica e dei dispositivi di calcolo, Strategia aziendale | 12 | optativa |
+| Total do 3º ano | 57 | ECTS |
 
 **Alma Mater Studiorum - Università di Bologna (IT): Corso di Laurea (Triennale) in Biotecnologie (classe L-2), 180 CFU (crediti formativi universitari = ECTS), sem mensalidade, mas há contribuição anual: quota fixa de 157,04 €/ano + parte variável calculada sobre o ISEE; isenção total da parte variável com ISEE ≤ 27.000 €; máximo definido por curso (ver lista de importos)**
 
-| Ano | Disciplinas (nome, créditos e tipo) | Créditos do ano |
+**1º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
 |---|---|---|
-| 1º ano | Chimica generale e inorganica (Química geral e inorgânica) (6 ECTS, obrigatória); Chimica organica (Química orgânica) (8 ECTS, obrigatória); Introduzione alla biologia (Introdução à biologia) (8 ECTS, obrigatória); Laboratorio di biologia cellulare (Laboratório de biologia celular) (7 ECTS, obrigatória); Matematica applicata e statistica (Matemática aplicada e estatística) (10 ECTS, obrigatória); Fisica applicata (Física aplicada) (6 ECTS, obrigatória); Genetica generale (Genética geral) (6 ECTS, obrigatória); Istologia e anatomia (Histologia e anatomia) (6 ECTS, obrigatória) | 57 ECTS |
-| 2º ano | Biochimica (Bioquímica) (8 ECTS, obrigatória); Fisiologia cellulare (Fisiologia celular) (6 ECTS, obrigatória); Biotecnologie genetiche vegetali (Biotecnologias genéticas vegetais) (8 ECTS, obrigatória); Chimica bioanalitica (Química bioanalítica) (6 ECTS, obrigatória); Biotecnologie delle fermentazioni (Biotecnologias das fermentações) (6 ECTS, obrigatória); Microbiologia e virologia (Microbiologia e virologia) (8 ECTS, obrigatória); Biologia molecolare (Biologia molecular) (13 ECTS, obrigatória); Biotecnologie farmacologiche (Biotecnologias farmacológicas) (6 ECTS, obrigatória) | 61 ECTS |
-| 3º ano | Biochimica delle proteine (Bioquímica das proteínas) (8 ECTS, obrigatória); Bioinformatica (Bioinformática) (6 ECTS, obrigatória); Idoneità lingua inglese B-2 (Proficiência em língua inglesa B2) (6 ECTS, obrigatória); Patologia generale e immunologia (Patologia geral e imunologia) (6 ECTS, obrigatória); Proprietà intellettuale e bioetica (Propriedade intelectual e bioética) (6 ECTS, obrigatória); Prova finale (Prova final) (3 ECTS, obrigatória); Tirocinio (Estágio curricular; 9 CFU) (9 ECTS, obrigatória); Attività opzionali (1 entre 2, 6 CFU): Biotecnologie e modelli animali; Genetica molecolare (6 ECTS, optativa); Attività formative a scelta dello studente (mín. 12 CFU): Biotecnologie cellulari, Biotecnologie agroambientali e alimentari, Biotecnologie della produzione animale, Biotecnologie vegetali per la produzione di bioenergia, Biotecnologie virali e microbiche, Chimica farmaceutica e tecnologie per la proteomica, Patologia molecolare e diagnostica, Tecniche e metodi di biologia molecolare, Tirocinio a scelta (12 ECTS, optativa) | 62 ECTS |
+| Chimica generale e inorganica (Química geral e inorgânica) | 6 | obrigatória |
+| Chimica organica (Química orgânica) | 8 | obrigatória |
+| Introduzione alla biologia (Introdução à biologia) | 8 | obrigatória |
+| Laboratorio di biologia cellulare (Laboratório de biologia celular) | 7 | obrigatória |
+| Matematica applicata e statistica (Matemática aplicada e estatística) | 10 | obrigatória |
+| Fisica applicata (Física aplicada) | 6 | obrigatória |
+| Genetica generale (Genética geral) | 6 | obrigatória |
+| Istologia e anatomia (Histologia e anatomia) | 6 | obrigatória |
+| Total do 1º ano | 57 | ECTS |
+
+**2º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Biochimica (Bioquímica) | 8 | obrigatória |
+| Fisiologia cellulare (Fisiologia celular) | 6 | obrigatória |
+| Biotecnologie genetiche vegetali (Biotecnologias genéticas vegetais) | 8 | obrigatória |
+| Chimica bioanalitica (Química bioanalítica) | 6 | obrigatória |
+| Biotecnologie delle fermentazioni (Biotecnologias das fermentações) | 6 | obrigatória |
+| Microbiologia e virologia (Microbiologia e virologia) | 8 | obrigatória |
+| Biologia molecolare (Biologia molecular) | 13 | obrigatória |
+| Biotecnologie farmacologiche (Biotecnologias farmacológicas) | 6 | obrigatória |
+| Total do 2º ano | 61 | ECTS |
+
+**3º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Biochimica delle proteine (Bioquímica das proteínas) | 8 | obrigatória |
+| Bioinformatica (Bioinformática) | 6 | obrigatória |
+| Idoneità lingua inglese B-2 (Proficiência em língua inglesa B2) | 6 | obrigatória |
+| Patologia generale e immunologia (Patologia geral e imunologia) | 6 | obrigatória |
+| Proprietà intellettuale e bioetica (Propriedade intelectual e bioética) | 6 | obrigatória |
+| Prova finale (Prova final) | 3 | obrigatória |
+| Tirocinio (Estágio curricular; 9 CFU) | 9 | obrigatória |
+| Attività opzionali (1 entre 2, 6 CFU): Biotecnologie e modelli animali; Genetica molecolare | 6 | optativa |
+| Attività formative a scelta dello studente (mín. 12 CFU): Biotecnologie cellulari, Biotecnologie agroambientali e alimentari, Biotecnologie della produzione animale, Biotecnologie vegetali per la produzione di bioenergia, Biotecnologie virali e microbiche, Chimica farmaceutica e tecnologie per la proteomica, Patologia molecolare e diagnostica, Tecniche e metodi di biologia molecolare, Tirocinio a scelta | 12 | optativa |
+| Total do 3º ano | 62 | ECTS |
 
 **Alma Mater Studiorum - Università di Bologna (IT): Corso di Laurea (Triennale) in Ingegneria Informatica, 180 CFU (crediti formativi universitari = ECTS), sem mensalidade, mas há contribuição anual: quota fixa de 157,04 €/ano + parte variável calculada sobre o ISEE; isenção total da parte variável com ISEE ≤ 27.000 €; máximo definido por curso (ver lista de importos)**
 
-| Ano | Disciplinas (nome, créditos e tipo) | Créditos do ano |
+**1º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
 |---|---|---|
-| 1º ano | Analisi matematica T-1 (Análise matemática) (9 ECTS, obrigatória); Fondamenti di informatica T (Fundamentos de informática) (12 ECTS, obrigatória); Geometria e algebra T (Geometria e álgebra) (6 ECTS, obrigatória); Idoneità lingua inglese B-2 (Proficiência em língua inglesa B2) (6 ECTS, obrigatória); Analisi matematica T-2 (6 ECTS, obrigatória); Reti logiche T (Redes lógicas) (6 ECTS, obrigatória); Sistemi software a oggetti T (Sistemas de software orientados a objetos) (12 ECTS, obrigatória) | 57 ECTS |
-| 2º ano | Architetture dei calcolatori T (Arquiteturas de computadores) (6 ECTS, obrigatória); Basi di dati T (Bases de dados) (9 ECTS, obrigatória); Fisica generale T (Física geral) (9 ECTS, obrigatória); Matematica applicata T (Matemática aplicada) (6 ECTS, obrigatória); Economia e organizzazione aziendale T (Economia e organização empresarial) (6 ECTS, obrigatória); Elettrotecnica T (Eletrotécnica) (6 ECTS, obrigatória); Fondamenti di telecomunicazioni T (Fundamentos de telecomunicações) (9 ECTS, obrigatória); Sistemi operativi T (Sistemas operacionais) (9 ECTS, obrigatória) | 60 ECTS |
-| 3º ano | Controlli automatici T (Controles automáticos) (9 ECTS, obrigatória); Elettronica T (Eletrônica) (6 ECTS, obrigatória); Reti di calcolatori T (Redes de computadores) (9 ECTS, obrigatória); Tecnologie web T (Tecnologias web) (9 ECTS, obrigatória); Ingegneria del software T (Engenharia de software) (9 ECTS, obrigatória); Prova finale (Prova final) (3 ECTS, obrigatória); A scelta dello studente (12 CFU, escolha 2 de 6): Laboratorio di intelligenza artificiale e machine learning, Laboratorio di amministrazione di sistemi, Laboratorio di cybersecurity ed ethical hacking, Tirocinio, Affidabilità e controllo della qualità, Diritto dell'informatica, Progettazione di applicazioni web (12 ECTS, optativa) | 57 ECTS |
+| Analisi matematica T-1 (Análise matemática) | 9 | obrigatória |
+| Fondamenti di informatica T (Fundamentos de informática) | 12 | obrigatória |
+| Geometria e algebra T (Geometria e álgebra) | 6 | obrigatória |
+| Idoneità lingua inglese B-2 (Proficiência em língua inglesa B2) | 6 | obrigatória |
+| Analisi matematica T-2 | 6 | obrigatória |
+| Reti logiche T (Redes lógicas) | 6 | obrigatória |
+| Sistemi software a oggetti T (Sistemas de software orientados a objetos) | 12 | obrigatória |
+| Total do 1º ano | 57 | ECTS |
+
+**2º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Architetture dei calcolatori T (Arquiteturas de computadores) | 6 | obrigatória |
+| Basi di dati T (Bases de dados) | 9 | obrigatória |
+| Fisica generale T (Física geral) | 9 | obrigatória |
+| Matematica applicata T (Matemática aplicada) | 6 | obrigatória |
+| Economia e organizzazione aziendale T (Economia e organização empresarial) | 6 | obrigatória |
+| Elettrotecnica T (Eletrotécnica) | 6 | obrigatória |
+| Fondamenti di telecomunicazioni T (Fundamentos de telecomunicações) | 9 | obrigatória |
+| Sistemi operativi T (Sistemas operacionais) | 9 | obrigatória |
+| Total do 2º ano | 60 | ECTS |
+
+**3º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Controlli automatici T (Controles automáticos) | 9 | obrigatória |
+| Elettronica T (Eletrônica) | 6 | obrigatória |
+| Reti di calcolatori T (Redes de computadores) | 9 | obrigatória |
+| Tecnologie web T (Tecnologias web) | 9 | obrigatória |
+| Ingegneria del software T (Engenharia de software) | 9 | obrigatória |
+| Prova finale (Prova final) | 3 | obrigatória |
+| A scelta dello studente (12 CFU, escolha 2 de 6): Laboratorio di intelligenza artificiale e machine learning, Laboratorio di amministrazione di sistemi, Laboratorio di cybersecurity ed ethical hacking, Tirocinio, Affidabilità e controllo della qualità, Diritto dell'informatica, Progettazione di applicazioni web | 12 | optativa |
+| Total do 3º ano | 57 | ECTS |
 
 **Université Paris-Saclay (université publique) (FR): Licence Informatique (L1 Portail Mathématiques-Informatique, L2 Informatique, L3 Informatique), 180 ECTS, direitos de inscrição nacionais 2026/27: 178 €/ano (cursus Licence) para estudantes da UE/EEE/Suíça; direitos diferenciados para extracomunitários: 2.902 €/ano no 1.º ciclo (licence); isenções possíveis (bolsas, recursos, acordos)**
 
-| Ano | Disciplinas (nome, créditos e tipo) | Créditos do ano |
+**1º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
 |---|---|---|
-| 1º ano | Introduction à l'informatique (Introdução à informática) (5.5 ECTS, obrigatória); Introduction à la programmation (Introdução à programação) (6 ECTS, obrigatória); Maths 1 - Calculus (6 ECTS, obrigatória); Maths 2 - Algèbre et géométrie (5 ECTS, obrigatória); Algorithmique 1 (6 ECTS, obrigatória); Maths 3 - Analyse 1 (6 ECTS, obrigatória); Maths 4 - Algèbre linéaire 1 (5.5 ECTS, obrigatória); Programmation modulaire (Programação modular) (5.5 ECTS, obrigatória); Introduction à l'apprentissage automatique (Introdução ao aprendizado automático) (4 ECTS, obrigatória); UE transverses: 1 UE à choisir au S1 (2,5 ECTS: À la découverte de l'IA, Expression écrite et orale, Informatique graphique, LV2b, Soutien maths, UE libre) + 1 UE à choisir au S2 (1,5 ECTS) + Anglais FSO L1 S2 (2 ECTS, 1 UE entre 6) + SPOC Sens critique (1) + PPEI (1,5 e 2) (10.5 ECTS, optativa (transversal)) | 60.0 ECTS |
-| 2º ano | Mathématiques pour l'informatique (4.5 ECTS, obrigatória); Algorithmique 2 (4.5 ECTS, obrigatória); Langages formels (Linguagens formais) (4.5 ECTS, obrigatória); Architecture des ordinateurs (4.5 ECTS, obrigatória); Bases de données 1 (4.5 ECTS, obrigatória); Réseaux 1 (4.5 ECTS, obrigatória); Introduction à la programmation objet (Programação orientada a objetos) (4.5 ECTS, obrigatória); Introduction à la programmation fonctionnelle (2.5 ECTS, obrigatória); Programmation web (2.5 ECTS, obrigatória); Programmation objet et génie logiciel (4.5 ECTS, obrigatória); Interaction humain-machine (4.5 ECTS, obrigatória); Projet apprentissage automatique (2.5 ECTS, obrigatória); Transverse: PPEI Entreprise 360 (1), PPEI L2 Info (1,5), SPOC transition écologique (3), Anglais FSO L2 (2,5, 1 UE entre 6), 1 UE au choix (2,5: Introduction à l'économie, LV2, Programmation compétitive, UE libre) (10.5 ECTS, obrigatória/optativa) | 58.5 ECTS |
-| 3º ano | Algorithmique 3 (5 ECTS, obrigatória); Logique pour l'informatique (5 ECTS, obrigatória); Fondements de l'apprentissage statistique (5 ECTS, obrigatória); Langages de programmation et compilation (5 ECTS, obrigatória); Programmation fonctionnelle avancée (5 ECTS, obrigatória); Génie logiciel avancé (5 ECTS, obrigatória); Systèmes d'exploitation et programmation concurrente (5 ECTS, obrigatória); Bases de données 2 (5 ECTS, obrigatória); Réseaux 2 (5 ECTS, obrigatória); 2 UE au choix S6 (5 ECTS cada): Analyse informatique de données biologiques, IA symbolique, Fairness en IA, Programmation jeux vidéo 3D, Informatique théorique, Introduction à l'optimisation combinatoire, Interaction centrée sur l'humain, Introduction à la sécurité informatique (10 ECTS, optativa); Projet (5 ECTS, obrigatória); UE libre + Anglais - FSO - L3 S6 (2,5 ECTS, 1 UE entre 6) (2.5 ECTS, transversal) | 62.5 ECTS |
+| Introduction à l'informatique (Introdução à informática) | 5.5 | obrigatória |
+| Introduction à la programmation (Introdução à programação) | 6 | obrigatória |
+| Maths 1 - Calculus | 6 | obrigatória |
+| Maths 2 - Algèbre et géométrie | 5 | obrigatória |
+| Algorithmique 1 | 6 | obrigatória |
+| Maths 3 - Analyse 1 | 6 | obrigatória |
+| Maths 4 - Algèbre linéaire 1 | 5.5 | obrigatória |
+| Programmation modulaire (Programação modular) | 5.5 | obrigatória |
+| Introduction à l'apprentissage automatique (Introdução ao aprendizado automático) | 4 | obrigatória |
+| UE transverses: 1 UE à choisir au S1 (2,5 ECTS: À la découverte de l'IA, Expression écrite et orale, Informatique graphique, LV2b, Soutien maths, UE libre) + 1 UE à choisir au S2 (1,5 ECTS) + Anglais FSO L1 S2 (2 ECTS, 1 UE entre 6) + SPOC Sens critique (1) + PPEI (1,5 e 2) | 10.5 | optativa (transversal) |
+| Total do 1º ano | 33 | ECTS |
+
+**2º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Mathématiques pour l'informatique | 4.5 | obrigatória |
+| Algorithmique 2 | 4.5 | obrigatória |
+| Langages formels (Linguagens formais) | 4.5 | obrigatória |
+| Architecture des ordinateurs | 4.5 | obrigatória |
+| Bases de données 1 | 4.5 | obrigatória |
+| Réseaux 1 | 4.5 | obrigatória |
+| Introduction à la programmation objet (Programação orientada a objetos) | 4.5 | obrigatória |
+| Introduction à la programmation fonctionnelle | 2.5 | obrigatória |
+| Programmation web | 2.5 | obrigatória |
+| Programmation objet et génie logiciel | 4.5 | obrigatória |
+| Interaction humain-machine | 4.5 | obrigatória |
+| Projet apprentissage automatique | 2.5 | obrigatória |
+| Transverse: PPEI Entreprise 360 (1), PPEI L2 Info (1,5), SPOC transition écologique (3), Anglais FSO L2 (2,5, 1 UE entre 6), 1 UE au choix (2,5: Introduction à l'économie, LV2, Programmation compétitive, UE libre) | 10.5 | obrigatória/optativa |
+| Total do 2º ano | 0 | ECTS |
+
+**3º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Algorithmique 3 | 5 | obrigatória |
+| Logique pour l'informatique | 5 | obrigatória |
+| Fondements de l'apprentissage statistique | 5 | obrigatória |
+| Langages de programmation et compilation | 5 | obrigatória |
+| Programmation fonctionnelle avancée | 5 | obrigatória |
+| Génie logiciel avancé | 5 | obrigatória |
+| Systèmes d'exploitation et programmation concurrente | 5 | obrigatória |
+| Bases de données 2 | 5 | obrigatória |
+| Réseaux 2 | 5 | obrigatória |
+| 2 UE au choix S6 (5 ECTS cada): Analyse informatique de données biologiques, IA symbolique, Fairness en IA, Programmation jeux vidéo 3D, Informatique théorique, Introduction à l'optimisation combinatoire, Interaction centrée sur l'humain, Introduction à la sécurité informatique | 10 | optativa |
+| Projet | 5 | obrigatória |
+| UE libre + Anglais - FSO - L3 S6 (2,5 ECTS, 1 UE entre 6) | 2.5 | transversal |
+| Total do 3º ano | 60 | ECTS |
 
 **Université Paris-Saclay (université publique) (FR): Licence Sciences de la Vie - percurso L1 Portail BCST, L2 Interface Biologie-Chimie, L3 Aspects Moléculaires et Cellulaires du Vivant, 180 ECTS, direitos de inscrição nacionais 2026/27: 178 €/ano (cursus Licence) para estudantes da UE/EEE/Suíça; direitos diferenciados para extracomunitários: 2.902 €/ano no 1.º ciclo (licence); isenções possíveis (bolsas, recursos, acordos)**
 
-| Ano | Disciplinas (nome, créditos e tipo) | Créditos do ano |
+**1º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
 |---|---|---|
-| 1º ano | Biologie 1 : Unité, diversité, évolution du vivant (6.5 ECTS, obrigatória); Chimie 1 : De l'atome à la matière (6.5 ECTS, obrigatória); Système Terre, Climat, Énergies (5 ECTS, obrigatória); Chimie-Biologie : Aux origines de la vie (2 ECTS, obrigatória); Mathématiques (5 ECTS, obrigatória); Biologie 2 : De la molécule à l'organisme (8 ECTS, obrigatória); Chimie 2 : Transformations et propriétés de la matière (8 ECTS, obrigatória); Physique (3 ECTS, obrigatória); Compétences numériques (2.5 ECTS, obrigatória); UE transverses/transversais: 1 UE d'ouverture à choisir (2,5: Découverte des Biotechnologies, La biologie dans notre quotidien, Observation microscopique, BIOCAMPUS, etc.), Anglais FSO L1 S2 (2,5, 1 UE entre 6), Méthodologie scientifique (2,5), PPEI (1,5 e 2), UE libre (0) (13 ECTS, optativa (transversal)) | 59.5 ECTS |
-| 2º ano | Biochimie (4.5 ECTS, obrigatória); Réactivité en chimie organique I (5 ECTS, obrigatória); Orbitales atomiques et moléculaires (3 ECTS, obrigatória); Génétique et Biologie Moléculaire 1 (GBM1) (4.5 ECTS, obrigatória); Introduction aux techniques de séparation et d'analyse moléculaire (2.5 ECTS, obrigatória); Chimie inorganique : introduction aux complexes de métaux de transition (2.5 ECTS, obrigatória); Réactivité en chimie organique II (4.5 ECTS, obrigatória); Génétique et Biologie Moléculaire 2 (GBM2) (5 ECTS, obrigatória); Thermochimie et équilibres (2.5 ECTS, obrigatória); Biologie cellulaire et développement (5 ECTS, obrigatória); Chimie des médicaments (2 ECTS, obrigatória); Mathématiques pour la biologie (2.5 ECTS, obrigatória); Les ondes en biologie (2.5 ECTS, obrigatória); Cinétiques chimique et enzymatique (2.5 ECTS, obrigatória); Equilibres chimiques en solutions aqueuses : application aux systèmes biologiques (3 ECTS, obrigatória); Transverse: 1 UE S3 au choix (Sciences, Savoirs, Sociétés iBC 2,5 / SPOC transition écologique 3), 1 UE PPEI S4 au choix (3,5), Anglais FSO L2 S4 (2,5, 1 UE entre 6), UE libre (8.5 ECTS, transversal/optativa) | 60.0 ECTS |
-| 3º ano | Travaux pratiques de biologie moléculaire et de biochimie (5 ECTS, obrigatória); Biochimie structurale et fonctionnelle (4.5 ECTS, obrigatória); Immunologie-Virologie (5 ECTS, obrigatória); Utilisation et applications de la bioinformatique en sciences du vivant (2 ECTS, obrigatória); Biologie Moléculaire des Génomes : Organisation, Maintien et Expression (4.5 ECTS, obrigatória); Dynamique cellulaire (4.5 ECTS, obrigatória); Développement (5 ECTS, obrigatória); Génétique / Genetics / Training in Genetics (1 UE en francês ou 2 UE en anglais ao choix) (7 ECTS, obrigatória (modalidade escolhida)); 1 UE au choix n°1 (4,5): Physiologie des fonctions cardiorespiratoires, digestives et métabolisme / Métabolisme chez les végétaux / Monde microbien (4.5 ECTS, optativa); 1 UE au choix n°2 (4,5): Réponses des plantes aux contraintes de l'environnement / Pathogénie des microorganismes / Physiologie des régulations endocrines et neurosciences (4.5 ECTS, optativa); 1 UE en français ou 2 UE en anglais au choix (4,5): Comportement animal / Génétique appliquée / Botanique appliquée aux milieux naturels / Immunologie cellulaire / Biologie des cancers / Reproduction humaine (4.5 ECTS, optativa); 1 UE de conduite de projet ao choix (4): Data Sciences / Outils omiques / Phage DNA explorer / Projet GATTACA / Conduite de projet en équipe AMCV (4 ECTS, optativa); 1 UE selon cursus général ou Bio-Concours (2,5): Modèles dynamiques en biologie / Préparation Véto Chimie S5 (2.5 ECTS, optativa); Transverse: Sciences, Techniques, Imaginaires (4,5) ou Ergonomie, Santé, Travail (4,5), Anglais FSO L3 S5 (2,5, 1 UE entre 6) (7 ECTS, transversal/optativa) | 64.5 ECTS |
+| Biologie 1 : Unité, diversité, évolution du vivant | 6.5 | obrigatória |
+| Chimie 1 : De l'atome à la matière | 6.5 | obrigatória |
+| Système Terre, Climat, Énergies | 5 | obrigatória |
+| Chimie-Biologie : Aux origines de la vie | 2 | obrigatória |
+| Mathématiques | 5 | obrigatória |
+| Biologie 2 : De la molécule à l'organisme | 8 | obrigatória |
+| Chimie 2 : Transformations et propriétés de la matière | 8 | obrigatória |
+| Physique | 3 | obrigatória |
+| Compétences numériques | 2.5 | obrigatória |
+| UE transverses/transversais: 1 UE d'ouverture à choisir (2,5: Découverte des Biotechnologies, La biologie dans notre quotidien, Observation microscopique, BIOCAMPUS, etc.), Anglais FSO L1 S2 (2,5, 1 UE entre 6), Méthodologie scientifique (2,5), PPEI (1,5 e 2), UE libre (0) | 13 | optativa (transversal) |
+| Total do 1º ano | 44 | ECTS |
+
+**2º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Biochimie | 4.5 | obrigatória |
+| Réactivité en chimie organique I | 5 | obrigatória |
+| Orbitales atomiques et moléculaires | 3 | obrigatória |
+| Génétique et Biologie Moléculaire 1 (GBM1) | 4.5 | obrigatória |
+| Introduction aux techniques de séparation et d'analyse moléculaire | 2.5 | obrigatória |
+| Chimie inorganique : introduction aux complexes de métaux de transition | 2.5 | obrigatória |
+| Réactivité en chimie organique II | 4.5 | obrigatória |
+| Génétique et Biologie Moléculaire 2 (GBM2) | 5 | obrigatória |
+| Thermochimie et équilibres | 2.5 | obrigatória |
+| Biologie cellulaire et développement | 5 | obrigatória |
+| Chimie des médicaments | 2 | obrigatória |
+| Mathématiques pour la biologie | 2.5 | obrigatória |
+| Les ondes en biologie | 2.5 | obrigatória |
+| Cinétiques chimique et enzymatique | 2.5 | obrigatória |
+| Equilibres chimiques en solutions aqueuses : application aux systèmes biologiques | 3 | obrigatória |
+| Transverse: 1 UE S3 au choix (Sciences, Savoirs, Sociétés iBC 2,5 / SPOC transition écologique 3), 1 UE PPEI S4 au choix (3,5), Anglais FSO L2 S4 (2,5, 1 UE entre 6), UE libre | 8.5 | transversal/optativa |
+| Total do 2º ano | 23 | ECTS |
+
+**3º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Travaux pratiques de biologie moléculaire et de biochimie | 5 | obrigatória |
+| Biochimie structurale et fonctionnelle | 4.5 | obrigatória |
+| Immunologie-Virologie | 5 | obrigatória |
+| Utilisation et applications de la bioinformatique en sciences du vivant | 2 | obrigatória |
+| Biologie Moléculaire des Génomes : Organisation, Maintien et Expression | 4.5 | obrigatória |
+| Dynamique cellulaire | 4.5 | obrigatória |
+| Développement | 5 | obrigatória |
+| Génétique / Genetics / Training in Genetics (1 UE en francês ou 2 UE en anglais ao choix) | 7 | obrigatória (modalidade escolhida) |
+| 1 UE au choix n°1 (4,5): Physiologie des fonctions cardiorespiratoires, digestives et métabolisme / Métabolisme chez les végétaux / Monde microbien | 4.5 | optativa |
+| 1 UE au choix n°2 (4,5): Réponses des plantes aux contraintes de l'environnement / Pathogénie des microorganismes / Physiologie des régulations endocrines et neurosciences | 4.5 | optativa |
+| 1 UE en français ou 2 UE en anglais au choix (4,5): Comportement animal / Génétique appliquée / Botanique appliquée aux milieux naturels / Immunologie cellulaire / Biologie des cancers / Reproduction humaine | 4.5 | optativa |
+| 1 UE de conduite de projet ao choix (4): Data Sciences / Outils omiques / Phage DNA explorer / Projet GATTACA / Conduite de projet en équipe AMCV | 4 | optativa |
+| 1 UE selon cursus général ou Bio-Concours (2,5): Modèles dynamiques en biologie / Préparation Véto Chimie S5 | 2.5 | optativa |
+| Transverse: Sciences, Techniques, Imaginaires (4,5) ou Ergonomie, Santé, Travail (4,5), Anglais FSO L3 S5 (2,5, 1 UE entre 6) | 7 | transversal/optativa |
+| Total do 3º ano | 35 | ECTS |
 
 **Universidad de Granada (universidade pública) (ES): Grado en Ingeniería Informática, 240 ECTS (créditos), não há propina mensal; aplicam-se preços públicos por crédito ECTS definidos por decreto da Junta de Andaluzia para as universidades públicas andaluzas (pagamento por ECTS matriculados)**
 
-| Ano | Disciplinas (nome, créditos e tipo) | Créditos do ano |
+**1º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
 |---|---|---|
-| 1º ano | Cálculo (6 ECTS, obrigatória); Fundamentos físicos y tecnológicos (6 ECTS, obrigatória); Fundamentos de programación (6 ECTS, obrigatória); Fundamentos del software (6 ECTS, obrigatória); Álgebra lineal y estructuras matemáticas (6 ECTS, obrigatória); Estadística (6 ECTS, obrigatória); Ingeniería, empresa y sociedad (6 ECTS, obrigatória); Lógica y métodos discretos (6 ECTS, obrigatória); Metodología de la programación (6 ECTS, obrigatória); Tecnología y organización de computadores (6 ECTS, obrigatória) | 60 ECTS |
-| 2º ano | Estructura de computadores (6 ECTS, obrigatória); Estructura de datos (6 ECTS, obrigatória); Programación y diseño orientado a objetos (6 ECTS, obrigatória); Sistemas concurrentes y distribuidos (6 ECTS, obrigatória); Sistemas operativos (6 ECTS, obrigatória); Algorítmica (6 ECTS, obrigatória); Arquitectura de computadores (6 ECTS, obrigatória); Fundamentos de bases de datos (6 ECTS, obrigatória); Fundamentos de ingeniería del software (6 ECTS, obrigatória); Inteligencia artificial (6 ECTS, obrigatória) | 60 ECTS |
-| 3º ano | Diseño y desarrollo de sistemas de información (6 ECTS, obrigatória); Fundamentos de redes (6 ECTS, obrigatória); Informática gráfica (6 ECTS, obrigatória); Ingeniería de servidores (6 ECTS, obrigatória); Modelos de computación (6 ECTS, obrigatória); Módulos de especialidade do 4.º curso oferecidos como optativos do 3.º/4.º (exemplos, 6 ECTS cada): Aprendizaje automático (Computación y Sistemas Inteligentes), Administración de bases de datos (Sistemas de Información), Arquitectura de sistemas (Ingeniería de Computadores), Desarrollo de software (Ingeniería del Software), Tecnologías web (Tecnologías de la Información), Criptografía y computación, Visión por computador (30 ECTS, optativa) | 60 ECTS |
-| 4º ano | Especialidades/menções à escolha (30 ECTS de disciplinas obrigatórias da menção): Computación y Sistemas Inteligentes; Ingeniería del Software; Ingeniería de Computadores; Sistemas de Información; Tecnologías de la Informação (30 ECTS, obrigatória (especialidade escolhida)); Optativas (exemplos, 6 ECTS cada): Creación de empresas y gestión emprendedora, Criptografía y computación, Derecho informático, Programación lúdica, Robótica industrial, Ética informática y sociedad de la información, Prácticas de empresa (12 ECTS), Programación técnica y científica, Simulación de sistemas, Teoría de la información y la codificación (18 ECTS, optativa); Proyecto Fin de Grado (Trabalho de fim de graduação) (12 ECTS, obrigatória) | 60 ECTS |
+| Cálculo | 6 | obrigatória |
+| Fundamentos físicos y tecnológicos | 6 | obrigatória |
+| Fundamentos de programación | 6 | obrigatória |
+| Fundamentos del software | 6 | obrigatória |
+| Álgebra lineal y estructuras matemáticas | 6 | obrigatória |
+| Estadística | 6 | obrigatória |
+| Ingeniería, empresa y sociedad | 6 | obrigatória |
+| Lógica y métodos discretos | 6 | obrigatória |
+| Metodología de la programación | 6 | obrigatória |
+| Tecnología y organización de computadores | 6 | obrigatória |
+| Total do 1º ano | 60 | ECTS |
+
+**2º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Estructura de computadores | 6 | obrigatória |
+| Estructura de datos | 6 | obrigatória |
+| Programación y diseño orientado a objetos | 6 | obrigatória |
+| Sistemas concurrentes y distribuidos | 6 | obrigatória |
+| Sistemas operativos | 6 | obrigatória |
+| Algorítmica | 6 | obrigatória |
+| Arquitectura de computadores | 6 | obrigatória |
+| Fundamentos de bases de datos | 6 | obrigatória |
+| Fundamentos de ingeniería del software | 6 | obrigatória |
+| Inteligencia artificial | 6 | obrigatória |
+| Total do 2º ano | 60 | ECTS |
+
+**3º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Diseño y desarrollo de sistemas de información | 6 | obrigatória |
+| Fundamentos de redes | 6 | obrigatória |
+| Informática gráfica | 6 | obrigatória |
+| Ingeniería de servidores | 6 | obrigatória |
+| Modelos de computación | 6 | obrigatória |
+| Módulos de especialidade do 4.º curso oferecidos como optativos do 3.º/4.º (exemplos, 6 ECTS cada): Aprendizaje automático (Computación y Sistemas Inteligentes), Administración de bases de datos (Sistemas de Información), Arquitectura de sistemas (Ingeniería de Computadores), Desarrollo de software (Ingeniería del Software), Tecnologías web (Tecnologías de la Información), Criptografía y computación, Visión por computador | 30 | optativa |
+| Total do 3º ano | 60 | ECTS |
+
+**4º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Especialidades/menções à escolha (30 ECTS de disciplinas obrigatórias da menção): Computación y Sistemas Inteligentes; Ingeniería del Software; Ingeniería de Computadores; Sistemas de Información; Tecnologías de la Informação | 30 | obrigatória (especialidade escolhida) |
+| Optativas (exemplos, 6 ECTS cada): Creación de empresas y gestión emprendedora, Criptografía y computación, Derecho informático, Programación lúdica, Robótica industrial, Ética informática y sociedad de la información, Prácticas de empresa (12 ECTS), Programación técnica y científica, Simulación de sistemas, Teoría de la información y la codificación | 18 | optativa |
+| Proyecto Fin de Grado (Trabalho de fim de graduação) | 12 | obrigatória |
+| Total do 4º ano | 60 | ECTS |
 
 **Universidad de Granada (universidade pública) (ES): Grado en Biotecnología, 240 ECTS (créditos), não há propina mensal; aplicam-se preços públicos por crédito ECTS definidos por decreto da Junta de Andaluzia para as universidades públicas andaluzas (pagamento por ECTS matriculados)**
 
-| Ano | Disciplinas (nome, créditos e tipo) | Créditos do ano |
+**1º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
 |---|---|---|
-| 1º ano | Análisis matemático (6 ECTS, obrigatória); Fundamentos de informática y bioinformática (9 ECTS, obrigatória); Física (6 ECTS, obrigatória); Operaciones de laboratorio biotecnológico (3 ECTS, obrigatória); Química (6 ECTS, obrigatória); Biología celular (6 ECTS, obrigatória); Estadística (6 ECTS, obrigatória); Química orgánica (6 ECTS, obrigatória); Termodinámica y cinética química (6 ECTS, obrigatória); Técnicas instrumentales aplicadas a la biotecnología (6 ECTS, obrigatória) | 60 ECTS |
-| 2º ano | Análisis químico de productos biotecnológicos (6 ECTS, obrigatória); Biología tisular (6 ECTS, obrigatória); Bioquímica y biología molecular (6 ECTS, obrigatória); Estructura de biomacromoléculas (6 ECTS, obrigatória); Procesos biotecnológicos industriales (6 ECTS, obrigatória); Fisiología animal (6 ECTS, obrigatória); Fisiología vegetal (6 ECTS, obrigatória); Fundamentos de ingeniería bioquímica (6 ECTS, obrigatória); Genética (6 ECTS, obrigatória); Microbiología (6 ECTS, obrigatória) | 60 ECTS |
-| 3º ano | Biorreactores (6 ECTS, obrigatória); Biotecnología animal (6 ECTS, obrigatória); Biotecnología vegetal (6 ECTS, obrigatória); Ingeniería genética (6 ECTS, obrigatória); Inmunología (6 ECTS, obrigatória); Biotecnología microbiana (6 ECTS, obrigatória); Cultivos de células y organismos (6 ECTS, optativa); Genómica y proteómica (6 ECTS, obrigatória); Modelización y simulación de procesos (6 ECTS, optativa); Operaciones básicas industriales (6 ECTS, optativa); Operaciones de separación y purificación (6 ECTS, obrigatória); Virología (6 ECTS, optativa) | 72 ECTS |
-| 4º ano | Biotecnología parasitaria (6 ECTS, optativa); Control e instrumentación de procesos biotecnológicos (6 ECTS, optativa); Desarrollo y formulación de medicamentos biotecnológicos (6 ECTS, optativa); Fitopatología (6 ECTS, optativa); Implicaciones sociales de la biotecnología (6 ECTS, obrigatória); Ingeniería de proteínas (6 ECTS, optativa); Regulación metabólica (6 ECTS, optativa); Técnicas de bioconjugación (6 ECTS, optativa); Análisis de biomacromoléculas terapéuticas (6 ECTS, optativa); Bionanotecnología (6 ECTS, optativa); Diseño de plantas industriales biotecnológicas (6 ECTS, optativa); Ingeniería tisular (6 ECTS, optativa); Patogénesis molecular bacteriana (6 ECTS, optativa); Productos naturales y sus aplicaciones biotecnológicas (6 ECTS, optativa); Prácticas externas (6 ECTS, optativa); Sensores y biosensores (6 ECTS, optativa); Trabajo Fin de Grado (Trabalho de fim de graduação) (6 ECTS, obrigatória) | 102 ECTS |
+| Análisis matemático | 6 | obrigatória |
+| Fundamentos de informática y bioinformática | 9 | obrigatória |
+| Física | 6 | obrigatória |
+| Operaciones de laboratorio biotecnológico | 3 | obrigatória |
+| Química | 6 | obrigatória |
+| Biología celular | 6 | obrigatória |
+| Estadística | 6 | obrigatória |
+| Química orgánica | 6 | obrigatória |
+| Termodinámica y cinética química | 6 | obrigatória |
+| Técnicas instrumentales aplicadas a la biotecnología | 6 | obrigatória |
+| Total do 1º ano | 60 | ECTS |
+
+**2º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Análisis químico de productos biotecnológicos | 6 | obrigatória |
+| Biología tisular | 6 | obrigatória |
+| Bioquímica y biología molecular | 6 | obrigatória |
+| Estructura de biomacromoléculas | 6 | obrigatória |
+| Procesos biotecnológicos industriales | 6 | obrigatória |
+| Fisiología animal | 6 | obrigatória |
+| Fisiología vegetal | 6 | obrigatória |
+| Fundamentos de ingeniería bioquímica | 6 | obrigatória |
+| Genética | 6 | obrigatória |
+| Microbiología | 6 | obrigatória |
+| Total do 2º ano | 60 | ECTS |
+
+**3º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Biorreactores | 6 | obrigatória |
+| Biotecnología animal | 6 | obrigatória |
+| Biotecnología vegetal | 6 | obrigatória |
+| Ingeniería genética | 6 | obrigatória |
+| Inmunología | 6 | obrigatória |
+| Biotecnología microbiana | 6 | obrigatória |
+| Cultivos de células y organismos | 6 | optativa |
+| Genómica y proteómica | 6 | obrigatória |
+| Modelización y simulación de procesos | 6 | optativa |
+| Operaciones básicas industriales | 6 | optativa |
+| Operaciones de separación y purificación | 6 | obrigatória |
+| Virología | 6 | optativa |
+| Total do 3º ano | 72 | ECTS |
+
+**4º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Biotecnología parasitaria | 6 | optativa |
+| Control e instrumentación de procesos biotecnológicos | 6 | optativa |
+| Desarrollo y formulación de medicamentos biotecnológicos | 6 | optativa |
+| Fitopatología | 6 | optativa |
+| Implicaciones sociales de la biotecnología | 6 | obrigatória |
+| Ingeniería de proteínas | 6 | optativa |
+| Regulación metabólica | 6 | optativa |
+| Técnicas de bioconjugación | 6 | optativa |
+| Análisis de biomacromoléculas terapéuticas | 6 | optativa |
+| Bionanotecnología | 6 | optativa |
+| Diseño de plantas industriales biotecnológicas | 6 | optativa |
+| Ingeniería tisular | 6 | optativa |
+| Patogénesis molecular bacteriana | 6 | optativa |
+| Productos naturales y sus aplicaciones biotecnológicas | 6 | optativa |
+| Prácticas externas | 6 | optativa |
+| Sensores y biosensores | 6 | optativa |
+| Trabajo Fin de Grado (Trabalho de fim de graduação) | 6 | obrigatória |
+| Total do 4º ano | 102 | ECTS |
 
 **Technische Universität Darmstadt (TU Darmstadt) (DE): B.Sc. Informatik (Bachelor of Science em Ciência da Computação) - Studienplan PO 2023 (em vigor desde 01.10.2023), 180 ECTS (CP - Credit Points), sem propina (universidade pública de Hessen); contribuição semestral (Semesterbeitrag) de aprox. 383 € por semestre, que inclui o bilhete semestral da Alemanha (valor aproximado publicado pelo Studierendenwerk Darmstadt)**
 
-| Ano | Disciplinas (nome, créditos e tipo) | Créditos do ano |
+**1º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
 |---|---|---|
-| 1º ano | Erfolgreich ins Informatik-Studium starten (Início bem-sucedido do curso de Informática) (1 ECTS, obrigatória); Funktionale und objektorientierte Programmierkonzepte (Conceitos de programação funcional e orientada a objetos) (10 ECTS, obrigatória); Digitaltechnik (Tecnologia digital) (5 ECTS, obrigatória); Mathematik I (für Informatik und Wirtschaftsinformatik) (Matemática I para Informática e Informática de Gestão) (9 ECTS, obrigatória); Automaten, formale Sprachen und Entscheidbarkeit (Autômatos, linguagens formais e decidibilidade) (5 ECTS, obrigatória) | 30 ECTS |
-| 2º ano | Algorithmen und Datenstrukturen (Algoritmos e estruturas de dados) (10 ECTS, obrigatória); Rechnerorganisation (Organização de computadores) (5 ECTS, obrigatória); Mathematik II (für Informatik und Wirtschaftsinformatik) (Matemática II para Informática e Informática de Gestão) (9 ECTS, obrigatória); Aussagen- und Prädikatenlogik (Lógica proposicional e de predicados) (5 ECTS, obrigatória); Software Engineering (Engenharia de software) (5 ECTS, obrigatória); Computersystemsicherheit (Segurança de sistemas computacionais) (5 ECTS, obrigatória); Einführung in die Künstliche Intelligenz (Introdução à inteligência artificial) (5 ECTS, obrigatória); Probabilistische Methoden der Informatik (Métodos probabilísticos da informática) (5 ECTS, obrigatória); Modellierung, Spezifikation und Semantik (Modelagem, especificação e semântica) (5 ECTS, obrigatória); Informationsmanagement (Gestão da informação) (5 ECTS, obrigatória); Computernetze und verteilte Systeme (Redes de computadores e sistemas distribuídos) (5 ECTS, obrigatória); Einführung in wissenschaftliches Arbeiten (Introdução ao trabalho científico) (3 ECTS, obrigatória) | 67 ECTS |
-| 3º ano | Parallele Programmierung (Programação paralela) (5 ECTS, obrigatória); Teamprojekt Softwareentwicklung (Projeto de equipe em desenvolvimento de software) (9 ECTS, obrigatória); Informatik und Gesellschaft (Informática e sociedade) (3 ECTS, obrigatória); Bachelorarbeit (Tese de bacharelado) (12 ECTS, obrigatória); Wahlpflichtbereich (catálogo aberto de opções) + Informatik-Wahlbereiche + Studium Generale - 54 CP no total, distribuídos pelos semestres 1-6 (exemplos do catálogo aberto: Betriebssysteme, Einführung in den Compilerbau, Scientific Computing, Formale Methoden im Softwareentwurf, Visual Computing) (54 ECTS, optativa (Wahlpflicht)) | 83 ECTS |
+| Erfolgreich ins Informatik-Studium starten (Início bem-sucedido do curso de Informática) | 1 | obrigatória |
+| Funktionale und objektorientierte Programmierkonzepte (Conceitos de programação funcional e orientada a objetos) | 10 | obrigatória |
+| Digitaltechnik (Tecnologia digital) | 5 | obrigatória |
+| Mathematik I (für Informatik und Wirtschaftsinformatik) (Matemática I para Informática e Informática de Gestão) | 9 | obrigatória |
+| Automaten, formale Sprachen und Entscheidbarkeit (Autômatos, linguagens formais e decidibilidade) | 5 | obrigatória |
+| Total do 1º ano | 30 | ECTS |
+
+**2º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Algorithmen und Datenstrukturen (Algoritmos e estruturas de dados) | 10 | obrigatória |
+| Rechnerorganisation (Organização de computadores) | 5 | obrigatória |
+| Mathematik II (für Informatik und Wirtschaftsinformatik) (Matemática II para Informática e Informática de Gestão) | 9 | obrigatória |
+| Aussagen- und Prädikatenlogik (Lógica proposicional e de predicados) | 5 | obrigatória |
+| Software Engineering (Engenharia de software) | 5 | obrigatória |
+| Computersystemsicherheit (Segurança de sistemas computacionais) | 5 | obrigatória |
+| Einführung in die Künstliche Intelligenz (Introdução à inteligência artificial) | 5 | obrigatória |
+| Probabilistische Methoden der Informatik (Métodos probabilísticos da informática) | 5 | obrigatória |
+| Modellierung, Spezifikation und Semantik (Modelagem, especificação e semântica) | 5 | obrigatória |
+| Informationsmanagement (Gestão da informação) | 5 | obrigatória |
+| Computernetze und verteilte Systeme (Redes de computadores e sistemas distribuídos) | 5 | obrigatória |
+| Einführung in wissenschaftliches Arbeiten (Introdução ao trabalho científico) | 3 | obrigatória |
+| Total do 2º ano | 67 | ECTS |
+
+**3º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Parallele Programmierung (Programação paralela) | 5 | obrigatória |
+| Teamprojekt Softwareentwicklung (Projeto de equipe em desenvolvimento de software) | 9 | obrigatória |
+| Informatik und Gesellschaft (Informática e sociedade) | 3 | obrigatória |
+| Bachelorarbeit (Tese de bacharelado) | 12 | obrigatória |
+| Wahlpflichtbereich (catálogo aberto de opções) + Informatik-Wahlbereiche + Studium Generale - 54 CP no total, distribuídos pelos semestres 1-6 (exemplos do catálogo aberto: Betriebssysteme, Einführung in den Compilerbau, Scientific Computing, Formale Methoden im Softwareentwurf, Visual Computing) | 54 | optativa (Wahlpflicht) |
+| Total do 3º ano | 83 | ECTS |
 
 **Technische Universität Darmstadt (TU Darmstadt) (DE): B.Sc. Cognitive Science (Bachelor of Science em Ciência Cognitiva) - Satzungsbeilage 2019_II (plano atualizado em 21.05.2025), 180 ECTS (CP - Credit Points), sem propina (universidade pública de Hessen); contribuição semestral (Semesterbeitrag) de aprox. 383 € por semestre, que inclui o bilhete semestral da Alemanha (valor aproximado publicado pelo Studierendenwerk Darmstadt)**
 
-| Ano | Disciplinas (nome, créditos e tipo) | Créditos do ano |
+**1º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
 |---|---|---|
-| 1º ano | Grundlagen der Cognitive Science (Fundamentos da ciência cognitiva) (6 ECTS, obrigatória); Mathematik I für Informatik und Wirtschaftsinformatik (Matemática I para Informática e Informática de Gestão) (9 ECTS, obrigatória); Funktionale und objektorientierte Programmierkonzepte (Conceitos de programação funcional e orientada a objetos) (10 ECTS, obrigatória); Einführung in die Linguistik (Introdução à linguística) (5 ECTS, obrigatória); Cognitive Science I: Wahrnehmen (Ciência cognitiva I: percepção) (6 ECTS, obrigatória); Mathematik II für Informatik und Wirtschaftsinformatik (Matemática II para Informática e Informática de Gestão) (9 ECTS, obrigatória); Algorithmen und Datenstrukturen (Algoritmos e estruturas de dados) (10 ECTS, obrigatória); Philosophie für Cognitive Science (Filosofia para a ciência cognitiva) (5 ECTS, obrigatória) | 60 ECTS |
-| 2º ano | Cognitive Science II: Denken (Ciência cognitiva II: pensamento) (6 ECTS, obrigatória); Statistik I (für Cognitive Science) (Estatística I para a ciência cognitiva) (6 ECTS, obrigatória); Software Engineering (Engenharia de software) (5 ECTS, obrigatória); Einführung in die Künstliche Intelligenz (Introdução à inteligência artificial) (5 ECTS, obrigatória); Grundlagen der Zellbiologie (Fundamentos de biologia celular) (3 ECTS, obrigatória); 30 Stunden als Versuchsperson (30 horas como sujeito experimental) (1 ECTS, obrigatória); Cognitive Science III: Handeln (Ciência cognitiva III: ação) (6 ECTS, obrigatória); Statistische Modellierung für Cognitive Science (Modelagem estatística para a ciência cognitiva) (6 ECTS, obrigatória); Neurobiologie (Neurobiologia) (3 ECTS, obrigatória); Grundlagen der Bewegungswissenschaften (Fundamentos das ciências do movimento) (6 ECTS, obrigatória); Psychologisches Experimentalpraktikum (Prática experimental em psicologia) (8 ECTS, obrigatória) | 55 ECTS |
-| 3º ano | Bachelorpraktikum und Projektbegleitung (Prática de bacharelado e acompanhamento de projeto) (9 ECTS, obrigatória); Künstliche Intelligenz (Inteligência artificial) (6 ECTS, obrigatória); Psychologie (Psicologia; 6-8 CP, conforme a variante escolhida) (7 ECTS, obrigatória (valor dentro da faixa oficial 6-8 CP)); Interdisziplinäre Vertiefung mit Bezug zur Cognitive Science (Aprofundamento interdisciplinar ligado à ciência cognitiva; 16-18 CP) (17 ECTS, obrigatória (valor dentro da faixa oficial 16-18 CP)); Überfachlicher Wahlbereich - catálogo geral da TU Darmstadt (Área de opção interdisciplinar; 14 CP) (14 ECTS, optativa (überfachlicher Wahlbereich)); Bachelor-Thesis und Disputation (Tese de bacharelado e defesa) (12 ECTS, obrigatória) | 65 ECTS |
+| Grundlagen der Cognitive Science (Fundamentos da ciência cognitiva) | 6 | obrigatória |
+| Mathematik I für Informatik und Wirtschaftsinformatik (Matemática I para Informática e Informática de Gestão) | 9 | obrigatória |
+| Funktionale und objektorientierte Programmierkonzepte (Conceitos de programação funcional e orientada a objetos) | 10 | obrigatória |
+| Einführung in die Linguistik (Introdução à linguística) | 5 | obrigatória |
+| Cognitive Science I: Wahrnehmen (Ciência cognitiva I: percepção) | 6 | obrigatória |
+| Mathematik II für Informatik und Wirtschaftsinformatik (Matemática II para Informática e Informática de Gestão) | 9 | obrigatória |
+| Algorithmen und Datenstrukturen (Algoritmos e estruturas de dados) | 10 | obrigatória |
+| Philosophie für Cognitive Science (Filosofia para a ciência cognitiva) | 5 | obrigatória |
+| Total do 1º ano | 60 | ECTS |
+
+**2º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Cognitive Science II: Denken (Ciência cognitiva II: pensamento) | 6 | obrigatória |
+| Statistik I (für Cognitive Science) (Estatística I para a ciência cognitiva) | 6 | obrigatória |
+| Software Engineering (Engenharia de software) | 5 | obrigatória |
+| Einführung in die Künstliche Intelligenz (Introdução à inteligência artificial) | 5 | obrigatória |
+| Grundlagen der Zellbiologie (Fundamentos de biologia celular) | 3 | obrigatória |
+| 30 Stunden als Versuchsperson (30 horas como sujeito experimental) | 1 | obrigatória |
+| Cognitive Science III: Handeln (Ciência cognitiva III: ação) | 6 | obrigatória |
+| Statistische Modellierung für Cognitive Science (Modelagem estatística para a ciência cognitiva) | 6 | obrigatória |
+| Neurobiologie (Neurobiologia) | 3 | obrigatória |
+| Grundlagen der Bewegungswissenschaften (Fundamentos das ciências do movimento) | 6 | obrigatória |
+| Psychologisches Experimentalpraktikum (Prática experimental em psicologia) | 8 | obrigatória |
+| Total do 2º ano | 55 | ECTS |
+
+**3º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Bachelorpraktikum und Projektbegleitung (Prática de bacharelado e acompanhamento de projeto) | 9 | obrigatória |
+| Künstliche Intelligenz (Inteligência artificial) | 6 | obrigatória |
+| Psychologie (Psicologia; 6-8 CP, conforme a variante escolhida) | 7 | obrigatória (valor dentro da faixa oficial 6-8 CP) |
+| Interdisziplinäre Vertiefung mit Bezug zur Cognitive Science (Aprofundamento interdisciplinar ligado à ciência cognitiva; 16-18 CP) | 17 | obrigatória (valor dentro da faixa oficial 16-18 CP) |
+| Überfachlicher Wahlbereich - catálogo geral da TU Darmstadt (Área de opção interdisciplinar; 14 CP) | 14 | optativa (überfachlicher Wahlbereich) |
+| Bachelor-Thesis und Disputation (Tese de bacharelado e defesa) | 12 | obrigatória |
+| Total do 3º ano | 65 | ECTS |
 
 **Rheinisch-Westfälische Technische Hochschule Aachen (RWTH Aachen University) (DE): B.Sc. Informatik (Bachelor of Science em Ciência da Computação) - regulamento PO 2022, 180 ECTS (CP - Credit Points), sem propina (universidade pública da Renânia do Norte-Vestfália); contribuição semestral obrigatória (Studierendenschafts- und Sozialbeitrag, 'Semesterbeitrag', que inclui o bilhete semestral) - valor exato comunicado apenas no sistema RWTHonline no momento da matrícula (não publicado em página pública)**
 
-| Ano | Disciplinas (nome, créditos e tipo) | Créditos do ano |
+**1º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
 |---|---|---|
-| 1º ano | Programming Concepts (Conceitos de programação; Practical Computer Science) (8 ECTS, obrigatória); Introduction to Technical Computer Science (Introdução à informática técnica) (6 ECTS, obrigatória); Discrete Structures (Estruturas discretas; Mathematics) (6 ECTS, obrigatória); Analysis for Computer Scientists (Análise para cientistas da computação) (8 ECTS, obrigatória); Nicht-technisches Wahlfach (disciplina eletiva não técnica, p. ex. cursos de línguas; sem 1-2) (4 ECTS, optativa (NTW)); Mentoring (Other courses; pode ser cursado como parte do Nicht-technisches Wahlfach) (1 ECTS, optativa) | 33 ECTS |
-| 2º ano | Datenstrukturen und Algorithmen (Estruturas de dados e algoritmos) (7 ECTS, obrigatória); Einführung in die Softwaretechnik (Introdução à tecnologia de software) (6 ECTS, obrigatória); Operating Systems and System Software (Sistemas operacionais e software de sistema) (7 ECTS, obrigatória); Linear Algebra (Álgebra linear) (6 ECTS, obrigatória); Introduction to Applied Stochastics (Introdução à estocástica aplicada) (6 ECTS, obrigatória); Formal Systems, Automata, Processes (Sistemas formais, autômatos, processos; Theoretical Computer Science) (6 ECTS, obrigatória); System Programming Lab (Laboratório de programação de sistemas; 3.º ou 4.º semestre) (8 ECTS, obrigatória); Datenkommunikation (Comunicação de dados; 3.º ou 4.º semestre) (6 ECTS, obrigatória); Datenbanken und Informationssysteme (Bases de dados e sistemas de informação) (6 ECTS, obrigatória); Computability and Complexity (Computabilidade e complexidade) (7 ECTS, obrigatória); Mathematische Logik (Lógica matemática) (7 ECTS, obrigatória) | 72 ECTS |
-| 3º ano | Elements of Machine Learning and Data Science (Elementos de aprendizagem automática e ciência de dados) (6 ECTS, obrigatória); IT-Security (Segurança informática) (4 ECTS, obrigatória); Technical Computer Science (Informática técnica) (6 ECTS, obrigatória); Einführung in das wissenschaftliche Arbeiten (Proseminar Informatik) (Introdução ao trabalho científico; alternativa ao 'Seminar Computer Science', 4 CP) (4 ECTS, obrigatória); Software-Projektpraktikum (Prática de projeto de software; a partir do 3.º semestre) (6 ECTS, obrigatória); Bachelor Thesis and Colloquium (Tese de bacharelado e colóquio; a partir do 6.º semestre) (15 ECTS, obrigatória); Module(s) from the Elective/Application Area (Módulos da área eletiva/de aplicação; 3-4 módulos de 18-24 CP da área eletiva + 12-18 CP da área de aplicação; a partir do 3.º semestre) (36 ECTS, optativa (Wahlpflicht/Anwendungsbereich)) | 77 ECTS |
+| Programming Concepts (Conceitos de programação; Practical Computer Science) | 8 | obrigatória |
+| Introduction to Technical Computer Science (Introdução à informática técnica) | 6 | obrigatória |
+| Discrete Structures (Estruturas discretas; Mathematics) | 6 | obrigatória |
+| Analysis for Computer Scientists (Análise para cientistas da computação) | 8 | obrigatória |
+| Nicht-technisches Wahlfach (disciplina eletiva não técnica, p. ex. cursos de línguas; sem 1-2) | 4 | optativa (NTW) |
+| Mentoring (Other courses; pode ser cursado como parte do Nicht-technisches Wahlfach) | 1 | optativa |
+| Total do 1º ano | 33 | ECTS |
+
+**2º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Datenstrukturen und Algorithmen (Estruturas de dados e algoritmos) | 7 | obrigatória |
+| Einführung in die Softwaretechnik (Introdução à tecnologia de software) | 6 | obrigatória |
+| Operating Systems and System Software (Sistemas operacionais e software de sistema) | 7 | obrigatória |
+| Linear Algebra (Álgebra linear) | 6 | obrigatória |
+| Introduction to Applied Stochastics (Introdução à estocástica aplicada) | 6 | obrigatória |
+| Formal Systems, Automata, Processes (Sistemas formais, autômatos, processos; Theoretical Computer Science) | 6 | obrigatória |
+| System Programming Lab (Laboratório de programação de sistemas; 3.º ou 4.º semestre) | 8 | obrigatória |
+| Datenkommunikation (Comunicação de dados; 3.º ou 4.º semestre) | 6 | obrigatória |
+| Datenbanken und Informationssysteme (Bases de dados e sistemas de informação) | 6 | obrigatória |
+| Computability and Complexity (Computabilidade e complexidade) | 7 | obrigatória |
+| Mathematische Logik (Lógica matemática) | 7 | obrigatória |
+| Total do 2º ano | 72 | ECTS |
+
+**3º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Elements of Machine Learning and Data Science (Elementos de aprendizagem automática e ciência de dados) | 6 | obrigatória |
+| IT-Security (Segurança informática) | 4 | obrigatória |
+| Technical Computer Science (Informática técnica) | 6 | obrigatória |
+| Einführung in das wissenschaftliche Arbeiten (Proseminar Informatik) (Introdução ao trabalho científico; alternativa ao 'Seminar Computer Science', 4 CP) | 4 | obrigatória |
+| Software-Projektpraktikum (Prática de projeto de software; a partir do 3.º semestre) | 6 | obrigatória |
+| Bachelor Thesis and Colloquium (Tese de bacharelado e colóquio; a partir do 6.º semestre) | 15 | obrigatória |
+| Module(s) from the Elective/Application Area (Módulos da área eletiva/de aplicação; 3-4 módulos de 18-24 CP da área eletiva + 12-18 CP da área de aplicação; a partir do 3.º semestre) | 36 | optativa (Wahlpflicht/Anwendungsbereich) |
+| Total do 3º ano | 77 | ECTS |
 
 **Universität Duisburg-Essen (UDE) (DE): B.Sc. (Angewandte) Informatik (Bachelor of Science em Informática) - PO 2019/2025 (Stand 18.03.2026, com 8.ª ordem de alteração), 180 ECTS (LP - Leistungspunkte), sem propina (universidade pública da Renânia do Norte-Vestfália); Sozial- und Studierendenschaftsbeitrag (contribuição semestral) de 367,80 € no WS 2026/27, composto por: 226,80 € de bilhete semestral da Alemanha + 125,00 € de contribuição ao Studierendenwerk + 16,00 € de contribuição da associação estudantil**
 
-| Ano | Disciplinas (nome, créditos e tipo) | Créditos do ano |
+**1º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
 |---|---|---|
-| 1º ano | Grundlegende Programmiertechniken (Técnicas básicas de programação; b-m-gpt) (6 ECTS, obrigatória); Logik (Lógica; b-m-log) (6 ECTS, obrigatória); Modellierung (Modelagem; b-m-mdl) (4 ECTS, obrigatória); Grundlagen der technischen Informatik (Fundamentos de informática técnica; b-m-gti) (4 ECTS, obrigatória); Grundlagen der technischen Informatik - Praktikum (Prática de fundamentos de informática técnica; b-m-gtip) (1 ECTS, obrigatória); Grundlagen der Algebra und linearen Algebra (Fundamentos de álgebra e álgebra linear; b-gal) (7 ECTS, obrigatória); Fortgeschrittene Programmiertechniken (Técnicas avançadas de programação; b-m-fpt) (6 ECTS, obrigatória); Datenstrukturen und Algorithmen (Estruturas de dados e algoritmos; b-m-dsa) (8 ECTS, obrigatória); Automaten und formale Sprachen (Autômatos e linguagens formais; b-m-afs) (6 ECTS, obrigatória); Analysis 1 für Informatik (Análise 1 para informática; b-a1i) (8 ECTS, obrigatória) | 56 ECTS |
-| 2º ano | Rechnernetze und Kommunikationssysteme (Redes de computadores e sistemas de comunicação; b-m-rnk) (4 ECTS, obrigatória); Berechenbarkeit und Komplexität (Computabilidade e complexidade; b-m-buk) (6 ECTS, obrigatória); Rechnerarchitektur (Arquitetura de computadores; b-m-rar) (6 ECTS, obrigatória); Wahrscheinlichkeitstheorie und Statistik (Teoria das probabilidades e estatística; b-m-wst) (4 ECTS, obrigatória); Sicherheit in Kommunikationsnetzen (Segurança em redes de comunicação; b-m-sik) (4 ECTS, obrigatória); Programmierparadigmen (Paradigmas de programação; b-m-ppg) (6 ECTS, obrigatória) | 30 ECTS |
-| 3º ano | Betriebssysteme (Sistemas operacionais; b-m-bts) (6 ECTS, obrigatória); Datenbanken (Bases de dados; b-m-dbn) (6 ECTS, obrigatória); Software-zentriertes Praxisprojekt (Projeto prático centrado em software; b-m-prp) (8 ECTS, obrigatória); Bachelor-Arbeit (Tese de bacharelado; b-m-bab) (12 ECTS, obrigatória); Kolloquium zur Bachelor-Arbeit (Colóquio de defesa; b-m-kzb) (2 ECTS, obrigatória); Vertiefung Mathematik/Informatik (Wahlpflicht) + Ergänzungsbereiche B-E1/B-E2/B-E3 - 60 LP no total (exemplos de módulos do catálogo: Application Management, Business Intelligence, Computer Graphics, Requirements Engineering, Software-Architekturen, Systems Programming, Analysis 2 für Informatik, Physik für Informatiker, Technische Mechanik 1) (60 ECTS, optativa (Wahlpflicht/Ergänzungsbereich)) | 94 ECTS |
+| Grundlegende Programmiertechniken (Técnicas básicas de programação; b-m-gpt) | 6 | obrigatória |
+| Logik (Lógica; b-m-log) | 6 | obrigatória |
+| Modellierung (Modelagem; b-m-mdl) | 4 | obrigatória |
+| Grundlagen der technischen Informatik (Fundamentos de informática técnica; b-m-gti) | 4 | obrigatória |
+| Grundlagen der technischen Informatik - Praktikum (Prática de fundamentos de informática técnica; b-m-gtip) | 1 | obrigatória |
+| Grundlagen der Algebra und linearen Algebra (Fundamentos de álgebra e álgebra linear; b-gal) | 7 | obrigatória |
+| Fortgeschrittene Programmiertechniken (Técnicas avançadas de programação; b-m-fpt) | 6 | obrigatória |
+| Datenstrukturen und Algorithmen (Estruturas de dados e algoritmos; b-m-dsa) | 8 | obrigatória |
+| Automaten und formale Sprachen (Autômatos e linguagens formais; b-m-afs) | 6 | obrigatória |
+| Analysis 1 für Informatik (Análise 1 para informática; b-a1i) | 8 | obrigatória |
+| Total do 1º ano | 56 | ECTS |
+
+**2º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Rechnernetze und Kommunikationssysteme (Redes de computadores e sistemas de comunicação; b-m-rnk) | 4 | obrigatória |
+| Berechenbarkeit und Komplexität (Computabilidade e complexidade; b-m-buk) | 6 | obrigatória |
+| Rechnerarchitektur (Arquitetura de computadores; b-m-rar) | 6 | obrigatória |
+| Wahrscheinlichkeitstheorie und Statistik (Teoria das probabilidades e estatística; b-m-wst) | 4 | obrigatória |
+| Sicherheit in Kommunikationsnetzen (Segurança em redes de comunicação; b-m-sik) | 4 | obrigatória |
+| Programmierparadigmen (Paradigmas de programação; b-m-ppg) | 6 | obrigatória |
+| Total do 2º ano | 30 | ECTS |
+
+**3º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Betriebssysteme (Sistemas operacionais; b-m-bts) | 6 | obrigatória |
+| Datenbanken (Bases de dados; b-m-dbn) | 6 | obrigatória |
+| Software-zentriertes Praxisprojekt (Projeto prático centrado em software; b-m-prp) | 8 | obrigatória |
+| Bachelor-Arbeit (Tese de bacharelado; b-m-bab) | 12 | obrigatória |
+| Kolloquium zur Bachelor-Arbeit (Colóquio de defesa; b-m-kzb) | 2 | obrigatória |
+| Vertiefung Mathematik/Informatik (Wahlpflicht) + Ergänzungsbereiche B-E1/B-E2/B-E3 - 60 LP no total (exemplos de módulos do catálogo: Application Management, Business Intelligence, Computer Graphics, Requirements Engineering, Software-Architekturen, Systems Programming, Analysis 2 für Informatik, Physik für Informatiker, Technische Mechanik 1) | 60 | optativa (Wahlpflicht/Ergänzungsbereich) |
+| Total do 3º ano | 94 | ECTS |
 
 **Christian-Albrechts-Universität zu Kiel (CAU Kiel) (DE): B.Sc. Informatik (Ein-Fach-Bachelorstudiengang; Bachelor of Science em Ciência da Computação) - FPO 2025 (Stand 17.04.2025), 180 ECTS (LP - Leistungspunkte), sem propina (universidade pública de Schleswig-Holstein); Semesterbeitrag de 403,00 € no Sommersemester 2027 (pago ao Studentenwerk Schleswig-Holstein; inclui bilhete semestral; valor reajustado a cada semestre)**
 
-| Ano | Disciplinas (nome, créditos e tipo) | Créditos do ano |
+**1º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
 |---|---|---|
-| 1º ano | Einführung in die Informatik (Introdução à informática; infEInf-02a) (10 ECTS, obrigatória); Computersysteme (Sistemas computacionais; Inf-CompSys) (8 ECTS, obrigatória); Mathematik für die Informatik A (Matemática para informática A; Inf-Math-A) (8 ECTS, obrigatória); Einführung in die Algorithmik (Introdução à algorítmica; infEAlg-01a) (7 ECTS, obrigatória); Computer Networks (Redes de computadores; infCN-01a) (7 ECTS, obrigatória); Objektorientierte Programmierung (Programação orientada a objetos; infProgOO-01a) (6 ECTS, obrigatória); Mathematik für die Informatik B (Matemática para informática B; Inf-Math-B) (8 ECTS, obrigatória) | 54 ECTS |
-| 2º ano | Deklarative Programmierung (Programação declarativa; infDP-01a) (7 ECTS, obrigatória); Operating Systems (Sistemas operacionais; infOS-01a) (7 ECTS, obrigatória); Berechnungen und Logik (Computação e lógica; infBL-01a) (8 ECTS, obrigatória); Mathematik für die Informatik C (Matemática para informática C; Inf-Math-C) (8 ECTS, obrigatória); Softwaretechnik (Tecnologia de software; infST-01a) (7 ECTS, obrigatória); Database Systems (Sistemas de bases de dados; infDB-01a) (5 ECTS, obrigatória); Analyse von Algorithmen und Komplexität (Análise de algoritmos e complexidade; infAAK-01a) (8 ECTS, obrigatória); Bachelorseminar, Teil: wissenschaftliches Arbeiten (Seminário de bacharelado, parte: trabalho científico) (2 ECTS, obrigatória); Ethik in der Informatik (Ética na informática; infEthik-01a) (2 ECTS, obrigatória); Softwareprojekt (Projeto de software; alternativa a um Wahlpflichtmodul do 4.º semestre) (6 ECTS, optativa (Wahlpflicht)) | 60 ECTS |
-| 3º ano | Data Science (Ciência de dados; infDaSci-01a) (5 ECTS, obrigatória); Data Science Projekt (Projeto de ciência de dados; alternativa a um WP-Modul Informatik do 5.º semestre) (6 ECTS, optativa (Wahlpflicht)); Bachelorseminar, 2. Teil (Seminário de bacharelado, 2.ª parte) (5 ECTS, obrigatória); Bachelorarbeit, individuell oder Projekt (Tese de bacharelado, individual ou em projeto) (12 ECTS, obrigatória); Nebenfachmodule (sem 1-6) + Weitere Wahlpflichtmodule Informatik (sem 5-6) - 44 LP no total, conforme nota oficial da FPO ('im Nebenfach und im Wahlpflichtbereich zusammen 44 LP') (44 ECTS, optativa (Nebenfach/Wahlpflicht)) | 72 ECTS |
+| Einführung in die Informatik (Introdução à informática; infEInf-02a) | 10 | obrigatória |
+| Computersysteme (Sistemas computacionais; Inf-CompSys) | 8 | obrigatória |
+| Mathematik für die Informatik A (Matemática para informática A; Inf-Math-A) | 8 | obrigatória |
+| Einführung in die Algorithmik (Introdução à algorítmica; infEAlg-01a) | 7 | obrigatória |
+| Computer Networks (Redes de computadores; infCN-01a) | 7 | obrigatória |
+| Objektorientierte Programmierung (Programação orientada a objetos; infProgOO-01a) | 6 | obrigatória |
+| Mathematik für die Informatik B (Matemática para informática B; Inf-Math-B) | 8 | obrigatória |
+| Total do 1º ano | 54 | ECTS |
+
+**2º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Deklarative Programmierung (Programação declarativa; infDP-01a) | 7 | obrigatória |
+| Operating Systems (Sistemas operacionais; infOS-01a) | 7 | obrigatória |
+| Berechnungen und Logik (Computação e lógica; infBL-01a) | 8 | obrigatória |
+| Mathematik für die Informatik C (Matemática para informática C; Inf-Math-C) | 8 | obrigatória |
+| Softwaretechnik (Tecnologia de software; infST-01a) | 7 | obrigatória |
+| Database Systems (Sistemas de bases de dados; infDB-01a) | 5 | obrigatória |
+| Analyse von Algorithmen und Komplexität (Análise de algoritmos e complexidade; infAAK-01a) | 8 | obrigatória |
+| Bachelorseminar, Teil: wissenschaftliches Arbeiten (Seminário de bacharelado, parte: trabalho científico) | 2 | obrigatória |
+| Ethik in der Informatik (Ética na informática; infEthik-01a) | 2 | obrigatória |
+| Softwareprojekt (Projeto de software; alternativa a um Wahlpflichtmodul do 4.º semestre) | 6 | optativa (Wahlpflicht) |
+| Total do 2º ano | 60 | ECTS |
+
+**3º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Data Science (Ciência de dados; infDaSci-01a) | 5 | obrigatória |
+| Data Science Projekt (Projeto de ciência de dados; alternativa a um WP-Modul Informatik do 5.º semestre) | 6 | optativa (Wahlpflicht) |
+| Bachelorseminar, 2. Teil (Seminário de bacharelado, 2.ª parte) | 5 | obrigatória |
+| Bachelorarbeit, individuell oder Projekt (Tese de bacharelado, individual ou em projeto) | 12 | obrigatória |
+| Nebenfachmodule (sem 1-6) + Weitere Wahlpflichtmodule Informatik (sem 5-6) - 44 LP no total, conforme nota oficial da FPO ('im Nebenfach und im Wahlpflichtbereich zusammen 44 LP') | 44 | optativa (Nebenfach/Wahlpflicht) |
+| Total do 3º ano | 72 | ECTS |
 
 **Christian-Albrechts-Universität zu Kiel (CAU Kiel) (DE): B.Sc. Data Science (Zwei-Fächer-Bachelorstudiengang, Profil Applied Data Science; Bacharelado em Ciência de Dados) - FPO 2026 (Stand 17.04.2026), 180 ECTS (LP - Leistungspunkte), sem propina (universidade pública de Schleswig-Holstein); Semesterbeitrag de 403,00 € no Sommersemester 2027 (pago ao Studentenwerk Schleswig-Holstein; inclui bilhete semestral; valor reajustado a cada semestre)**
 
-| Ano | Disciplinas (nome, créditos e tipo) | Créditos do ano |
+**1º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
 |---|---|---|
-| 1º ano | Einführung in die Informatik mit Projekt (Introdução à informática com projeto; DScEInf-01a) (10 ECTS, obrigatória); Einführung in Grundbegriffe der Mathematik für Data Science (Introdução aos conceitos básicos de matemática para ciência de dados; DScGMathDS-01a) (8 ECTS, obrigatória); Einführung in die Algorithmik für Data Science (Introdução à algorítmica para ciência de dados; DScAlgo-01a) (7 ECTS, obrigatória); Methodenlehre der Statistik I (Metodologia da estatística I; VWLstat1DS-01a) (8 ECTS, obrigatória); Einführung in Mathematische Grundlagen für Data Science (Introdução aos fundamentos matemáticos para ciência de dados; DScEMathG-01a) (8 ECTS, obrigatória) | 41 ECTS |
-| 2º ano | Introduction to Data Science Methods (Introdução aos métodos de ciência de dados; DScDaSci-01a) (5 ECTS, obrigatória); Praktische Mathematische Grundlagen für Data Science mit Projekt (Fundamentos matemáticos práticos para ciência de dados com projeto; DScMathG-01a) (10 ECTS, obrigatória); Ethik in der Informatik (Ética na informática; infEthik-01a) (2 ECTS, obrigatória); Database Systems (Sistemas de bases de dados; DScDB-01a) (5 ECTS, obrigatória); Wissenschaftliches Arbeiten (Teil des Data Science Seminar) (Trabalho científico, parte do seminário) (2 ECTS, obrigatória) | 24 ECTS |
-| 3º ano | Data Science Seminar (Seminário de ciência de dados; DScSeminar-01a) (5 ECTS, obrigatória); Bachelorarbeit (falls gewählt) (Tese de bacharelado, caso escolhida) (10 ECTS, obrigatória); Segundo campo do Zwei-Fächer-Bachelor + Schlüsselkompetenzen (completam os 180 LP do B.Sc.; módulos não fazem parte desta FPO, que regula apenas o campo Data Science de 70 LP) (110 ECTS, obrigatória (segundo campo/Schlüsselkompetenzen)) | 125 ECTS |
+| Einführung in die Informatik mit Projekt (Introdução à informática com projeto; DScEInf-01a) | 10 | obrigatória |
+| Einführung in Grundbegriffe der Mathematik für Data Science (Introdução aos conceitos básicos de matemática para ciência de dados; DScGMathDS-01a) | 8 | obrigatória |
+| Einführung in die Algorithmik für Data Science (Introdução à algorítmica para ciência de dados; DScAlgo-01a) | 7 | obrigatória |
+| Methodenlehre der Statistik I (Metodologia da estatística I; VWLstat1DS-01a) | 8 | obrigatória |
+| Einführung in Mathematische Grundlagen für Data Science (Introdução aos fundamentos matemáticos para ciência de dados; DScEMathG-01a) | 8 | obrigatória |
+| Total do 1º ano | 41 | ECTS |
+
+**2º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Introduction to Data Science Methods (Introdução aos métodos de ciência de dados; DScDaSci-01a) | 5 | obrigatória |
+| Praktische Mathematische Grundlagen für Data Science mit Projekt (Fundamentos matemáticos práticos para ciência de dados com projeto; DScMathG-01a) | 10 | obrigatória |
+| Ethik in der Informatik (Ética na informática; infEthik-01a) | 2 | obrigatória |
+| Database Systems (Sistemas de bases de dados; DScDB-01a) | 5 | obrigatória |
+| Wissenschaftliches Arbeiten (Teil des Data Science Seminar) (Trabalho científico, parte do seminário) | 2 | obrigatória |
+| Total do 2º ano | 24 | ECTS |
+
+**3º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Data Science Seminar (Seminário de ciência de dados; DScSeminar-01a) | 5 | obrigatória |
+| Bachelorarbeit (falls gewählt) (Tese de bacharelado, caso escolhida) | 10 | obrigatória |
+| Segundo campo do Zwei-Fächer-Bachelor + Schlüsselkompetenzen (completam os 180 LP do B.Sc.; módulos não fazem parte desta FPO, que regula apenas o campo Data Science de 70 LP) | 110 | obrigatória (segundo campo/Schlüsselkompetenzen) |
+| Total do 3º ano | 125 | ECTS |
 
 **Christian-Albrechts-Universität zu Kiel (CAU Kiel) (DE): B.Sc. Ökotrophologie, direção Ernährungs- und Lebensmittelwissenschaften (Bachelor of Science em Nutrição - Ciência e Tecnologia de Alimentos) - FPO 2021 (planos Stand 21.06.2024), 180 ECTS (LP - Leistungspunkte), sem propina (universidade pública de Schleswig-Holstein); Semesterbeitrag de 403,00 € no Sommersemester 2027 (pago ao Studentenwerk Schleswig-Holstein; inclui bilhete semestral; valor reajustado a cada semestre)**
 
-| Ano | Disciplinas (nome, créditos e tipo) | Créditos do ano |
+**1º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
 |---|---|---|
-| 1º ano | Chemie für Studierende der Agrarwissenschaften und Ökotrophologie (Química para estudantes de ciências agrárias e nutrição; chem0001-02a) (6 ECTS, obrigatória); Biologie der Pflanzen (Biologia das plantas; biol502) (5 ECTS, obrigatória); Anatomie und Physiologie des Menschen (Anatomia e fisiologia do ser humano; biol506) (5 ECTS, obrigatória); Einführung in die Volkswirtschaftslehre (Introdução à economia; VWL-EVWL) (10 ECTS, obrigatória); Einführung in Statistik und Informationsverarbeitung (Introdução à estatística e processamento de informação; ökAEF001-01a) (5 ECTS, obrigatória); Physik (Física; MNF-phys-Agrar) (5 ECTS, obrigatória); Grundlagen der Stoffwechselphysiologie (Fundamentos da fisiologia do metabolismo; AEF-ök002) (6 ECTS, obrigatória); Grundlagen der Lebensmitteltechnologie (Fundamentos da tecnologia de alimentos; ökAEF003-01a) (6 ECTS, obrigatória); Grundlagen der Erzeugung von Nahrungsmitteln (Fundamentos da produção de alimentos; ökAEF004-01a) (6 ECTS, obrigatória); Grundlagen der Konsumökonomie, Investitions- & Kostenrechnung (Fundamentos da economia do consumo, investimento e cálculo de custos; ökAEF005-01a) (6 ECTS, obrigatória) | 60 ECTS |
-| 2º ano | Grundlagen der Mikrobiologie und Hygiene (Fundamentos de microbiologia e higiene; ökAEF006-01a) (6 ECTS, obrigatória); Grundlagen der Regulation des Stoffwechsels (Fundamentos da regulação do metabolismo; AEF-ök007) (6 ECTS, obrigatória); Grundlagen der Lebensmittellehre (Fundamentos da ciência dos alimentos; ökAEF008-01a) (6 ECTS, obrigatória); Grundlagen der BWL & Preistheorie (Fundamentos de administração e teoria de preços; ökAEF009-01a) (6 ECTS, obrigatória); Grundlagen der Mikro- und Makronährstoffe in der Ernährung (Fundamentos de micro e macronutrientes na alimentação; ökAEF010-01a) (6 ECTS, obrigatória); Warenkunde Lebensmittel pflanzlicher und tierischer Herkunft (Conhecimento de mercadorias: alimentos de origem vegetal e animal; AEF-ök011) (6 ECTS, obrigatória); Einführung in die Ernährungsmedizin (Introdução à medicina nutricional; ökAEF012-01a) (6 ECTS, obrigatória); Einführung in die Molekulare Ernährung (Introdução à nutrição molecular; AEF-ök013) (6 ECTS, obrigatória); Wahlpflichtmodul aus der Fachrichtung Ernährungs- und Gesundheitsökonomie (Módulo de opção obrigatória da direção de economia da nutrição e da saúde) (6 ECTS, optativa (Wahlpflicht)); Fachrichtungsübergreifendes Wahlpflichtmodul (Módulo de opção obrigatória interdisciplinar) (6 ECTS, optativa (Wahlpflicht)) | 60 ECTS |
-| 3º ano | Grundlagen der experimentellen Methoden der Ernährungs- und Lebensmittelwissenschaften (Fundamentos dos métodos experimentais em nutrição e ciência de alimentos; ökAEF023-01a) (6 ECTS, obrigatória); Lebensmittelhygiene und -sicherheit (Higiene e segurança alimentar; ökAEF015-01a) (6 ECTS, obrigatória); Biotechnologie (Biotecnologia; ökAEF016-01a) (6 ECTS, obrigatória); Wahlpflichtmodul aus der Fachrichtung Ernährungs- und Gesundheitsökonomie (Módulo de opção obrigatória da direção de economia da nutrição e da saúde) (6 ECTS, optativa (Wahlpflicht)); Fachrichtungsübergreifende Wahlpflichtmodule (Módulos de opção obrigatória interdisciplinares; 5.º e 6.º semestres) (12 ECTS, optativa (Wahlpflicht)); Fachpraktikum (Estágio prático; 12 semanas; AEF-ök400) (12 ECTS, obrigatória); Bachelorarbeit (Tese de bacharelado; ökAEF399-01a) (12 ECTS, obrigatória) | 60 ECTS |
+| Chemie für Studierende der Agrarwissenschaften und Ökotrophologie (Química para estudantes de ciências agrárias e nutrição; chem0001-02a) | 6 | obrigatória |
+| Biologie der Pflanzen (Biologia das plantas; biol502) | 5 | obrigatória |
+| Anatomie und Physiologie des Menschen (Anatomia e fisiologia do ser humano; biol506) | 5 | obrigatória |
+| Einführung in die Volkswirtschaftslehre (Introdução à economia; VWL-EVWL) | 10 | obrigatória |
+| Einführung in Statistik und Informationsverarbeitung (Introdução à estatística e processamento de informação; ökAEF001-01a) | 5 | obrigatória |
+| Physik (Física; MNF-phys-Agrar) | 5 | obrigatória |
+| Grundlagen der Stoffwechselphysiologie (Fundamentos da fisiologia do metabolismo; AEF-ök002) | 6 | obrigatória |
+| Grundlagen der Lebensmitteltechnologie (Fundamentos da tecnologia de alimentos; ökAEF003-01a) | 6 | obrigatória |
+| Grundlagen der Erzeugung von Nahrungsmitteln (Fundamentos da produção de alimentos; ökAEF004-01a) | 6 | obrigatória |
+| Grundlagen der Konsumökonomie, Investitions- & Kostenrechnung (Fundamentos da economia do consumo, investimento e cálculo de custos; ökAEF005-01a) | 6 | obrigatória |
+| Total do 1º ano | 60 | ECTS |
+
+**2º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Grundlagen der Mikrobiologie und Hygiene (Fundamentos de microbiologia e higiene; ökAEF006-01a) | 6 | obrigatória |
+| Grundlagen der Regulation des Stoffwechsels (Fundamentos da regulação do metabolismo; AEF-ök007) | 6 | obrigatória |
+| Grundlagen der Lebensmittellehre (Fundamentos da ciência dos alimentos; ökAEF008-01a) | 6 | obrigatória |
+| Grundlagen der BWL & Preistheorie (Fundamentos de administração e teoria de preços; ökAEF009-01a) | 6 | obrigatória |
+| Grundlagen der Mikro- und Makronährstoffe in der Ernährung (Fundamentos de micro e macronutrientes na alimentação; ökAEF010-01a) | 6 | obrigatória |
+| Warenkunde Lebensmittel pflanzlicher und tierischer Herkunft (Conhecimento de mercadorias: alimentos de origem vegetal e animal; AEF-ök011) | 6 | obrigatória |
+| Einführung in die Ernährungsmedizin (Introdução à medicina nutricional; ökAEF012-01a) | 6 | obrigatória |
+| Einführung in die Molekulare Ernährung (Introdução à nutrição molecular; AEF-ök013) | 6 | obrigatória |
+| Wahlpflichtmodul aus der Fachrichtung Ernährungs- und Gesundheitsökonomie (Módulo de opção obrigatória da direção de economia da nutrição e da saúde) | 6 | optativa (Wahlpflicht) |
+| Fachrichtungsübergreifendes Wahlpflichtmodul (Módulo de opção obrigatória interdisciplinar) | 6 | optativa (Wahlpflicht) |
+| Total do 2º ano | 60 | ECTS |
+
+**3º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Grundlagen der experimentellen Methoden der Ernährungs- und Lebensmittelwissenschaften (Fundamentos dos métodos experimentais em nutrição e ciência de alimentos; ökAEF023-01a) | 6 | obrigatória |
+| Lebensmittelhygiene und -sicherheit (Higiene e segurança alimentar; ökAEF015-01a) | 6 | obrigatória |
+| Biotechnologie (Biotecnologia; ökAEF016-01a) | 6 | obrigatória |
+| Wahlpflichtmodul aus der Fachrichtung Ernährungs- und Gesundheitsökonomie (Módulo de opção obrigatória da direção de economia da nutrição e da saúde) | 6 | optativa (Wahlpflicht) |
+| Fachrichtungsübergreifende Wahlpflichtmodule (Módulos de opção obrigatória interdisciplinares; 5.º e 6.º semestres) | 12 | optativa (Wahlpflicht) |
+| Fachpraktikum (Estágio prático; 12 semanas; AEF-ök400) | 12 | obrigatória |
+| Bachelorarbeit (Tese de bacharelado; ökAEF399-01a) | 12 | obrigatória |
+| Total do 3º ano | 60 | ECTS |
 
 **Martin-Luther-Universität Halle-Wittenberg (MLU Halle) (DE): B.Sc. Bioinformatik (Bachelor of Science em Bioinformática) - Regelstudienplan PO 2023 (WS 2023/24), 180 ECTS (LP - Leistungspunkte), sem propina (universidade pública da Saxônia-Anhalt); Semesterbeitrag de 315,30 € por semestre, composto por: 90,00 € de contribuição ao Studentenwerk + 208,80 € de bilhete semestral da Alemanha + 16,50 € de contribuição da associação estudantil (valores das Beitragsordnungen oficiais de 2025; a contribuição estudantil de 16,50 € aplica-se a partir do semestre de verão de 2026)**
 
-| Ano | Disciplinas (nome, créditos e tipo) | Créditos do ano |
+**1º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
 |---|---|---|
-| 1º ano | Objektorientierte Programmierung (Programação orientada a objetos) (5 ECTS, obrigatória); Grundlagen der Bioinformatik (Fundamentos de bioinformática; sem 1-2) (15 ECTS, obrigatória); Mathematik B (Matemática B; sem 1-2) (15 ECTS, obrigatória); Zellbiologie (Biologia celular) (5 ECTS, obrigatória); Ökologie/Geobotanik (Ecologia/geobotânica) (5 ECTS, obrigatória); Wahlobligatorisch: Zoologie für Bioinformatiker oder Botanik für Bioinformatiker (Obrigatório a escolher: zoologia ou botânica para bioinformáticos) (5 ECTS, obrigatória); Organische Chemie im Nebenfach (OC-N) (Química orgica como disciplina secundária) (5 ECTS, obrigatória); Physikalische Chemie für die Bioinformatik (PC-N VI) (Química física para a bioinformática) (5 ECTS, obrigatória) | 60 ECTS |
-| 2º ano | Datenstrukturen und Effiziente Algorithmen (Estruturas de dados e algoritmos eficientes) (5 ECTS, obrigatória); Bioinformatikpraktikum (Prática de bioinformática) (5 ECTS, obrigatória); Einführung in Data Science (Introdução à ciência de dados) (5 ECTS, obrigatória); Genetik für Bioinformatiker (Genética para bioinformáticos) (5 ECTS, obrigatória); Allgemeine Biochemie für Bioinformatiker (Bioquímica geral para bioinformáticos) (10 ECTS, obrigatória); Algorithmen auf Sequenzen I (Algoritmos sobre sequências I) (5 ECTS, obrigatória); Angewandte Bioinformatik (Bioinformática aplicada) (5 ECTS, obrigatória); Mikrobiologie für Bioinformatiker (Microbiologia para bioinformáticos) (5 ECTS, obrigatória); ASQ und Wahlpflichtmodule (15 LP no 4.º semestre) (15 ECTS, optativa (ASQ/Wahlpflicht)) | 60 ECTS |
-| 3º ano | Gestaltung und Durchführung von Fachvorträgen in der Bioinformatik (Preparação e apresentação de palestras técnicas em bioinformática) (5 ECTS, obrigatória); Einführung in Datenbanken (Introdução a bases de dados) (5 ECTS, obrigatória); Softwaretechnik (Tecnologia de software) (5 ECTS, obrigatória); ASQ und Wahlpflichtmodule (15 LP no 5.º e 15 LP no 6.º semestre) (30 ECTS, optativa (ASQ/Wahlpflicht)); Abschlussmodul (Módulo de conclusão; 6.º semestre) (15 ECTS, obrigatória) | 60 ECTS |
+| Objektorientierte Programmierung (Programação orientada a objetos) | 5 | obrigatória |
+| Grundlagen der Bioinformatik (Fundamentos de bioinformática; sem 1-2) | 15 | obrigatória |
+| Mathematik B (Matemática B; sem 1-2) | 15 | obrigatória |
+| Zellbiologie (Biologia celular) | 5 | obrigatória |
+| Ökologie/Geobotanik (Ecologia/geobotânica) | 5 | obrigatória |
+| Wahlobligatorisch: Zoologie für Bioinformatiker oder Botanik für Bioinformatiker (Obrigatório a escolher: zoologia ou botânica para bioinformáticos) | 5 | obrigatória |
+| Organische Chemie im Nebenfach (OC-N) (Química orgica como disciplina secundária) | 5 | obrigatória |
+| Physikalische Chemie für die Bioinformatik (PC-N VI) (Química física para a bioinformática) | 5 | obrigatória |
+| Total do 1º ano | 60 | ECTS |
+
+**2º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Datenstrukturen und Effiziente Algorithmen (Estruturas de dados e algoritmos eficientes) | 5 | obrigatória |
+| Bioinformatikpraktikum (Prática de bioinformática) | 5 | obrigatória |
+| Einführung in Data Science (Introdução à ciência de dados) | 5 | obrigatória |
+| Genetik für Bioinformatiker (Genética para bioinformáticos) | 5 | obrigatória |
+| Allgemeine Biochemie für Bioinformatiker (Bioquímica geral para bioinformáticos) | 10 | obrigatória |
+| Algorithmen auf Sequenzen I (Algoritmos sobre sequências I) | 5 | obrigatória |
+| Angewandte Bioinformatik (Bioinformática aplicada) | 5 | obrigatória |
+| Mikrobiologie für Bioinformatiker (Microbiologia para bioinformáticos) | 5 | obrigatória |
+| ASQ und Wahlpflichtmodule (15 LP no 4.º semestre) | 15 | optativa (ASQ/Wahlpflicht) |
+| Total do 2º ano | 60 | ECTS |
+
+**3º ano**
+
+| Disciplina | Créditos ECTS | Tipo |
+|---|---|---|
+| Gestaltung und Durchführung von Fachvorträgen in der Bioinformatik (Preparação e apresentação de palestras técnicas em bioinformática) | 5 | obrigatória |
+| Einführung in Datenbanken (Introdução a bases de dados) | 5 | obrigatória |
+| Softwaretechnik (Tecnologia de software) | 5 | obrigatória |
+| ASQ und Wahlpflichtmodule (15 LP no 5.º e 15 LP no 6.º semestre) | 30 | optativa (ASQ/Wahlpflicht) |
+| Abschlussmodul (Módulo de conclusão; 6.º semestre) | 15 | obrigatória |
+| Total do 3º ano | 60 | ECTS |
 
 
 ## 13. TRIBUTAÇÃO COMPARADA
@@ -1855,9 +3188,9 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | País / região | Vagas coletadas online |
 |---|---|
 | Alemanha | 676 |
-| Portugal | 253 |
-| Remoto (global) | 110 |
-| Suécia | 90 |
+| Portugal | 251 |
+| Suécia | 199 |
+| Remoto (global) | 111 |
 | Bélgica | 75 |
 | Espanha | 74 |
 
@@ -1865,15 +3198,81 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 
 | País | Cidade | Cargo (original) | Cargo em português | Empresa | Perfil | Faixa salarial | Publicação | Fonte | Link |
 |---|---|---|---|---|---|---|---|---|---|
+| Suécia | Linköping | Utvecklare inom elektromagnetiska beräkningar | Desenvolvedor inom elektromagnetiska beräkningar | SAAB Aktiebolag | Ciência da Computação | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Lund | Utvecklare inom arkiv- och informationshantering | Desenvolvedor inom arkiv- e informationshantering | REGION SKÅNE | Interseção | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Solna | Senior Pega utvecklare till Arbetsförmedlingen | Sênior Pega Desenvolvedor para Arbetsförmedlingen | Arbetsförmedlingen | Ciência da Computação | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Suécia | Luleå | Mjukvaruutvecklare | Desenvolvedor de software | NDP IT AB | Ciência da Computação | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31857130) |
+| Suécia | Upsália | Systemutvecklare | Desenvolvedor de sistemas | Hirely AB | Ciência da Computação | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Solna | Systemutvecklare .Net | Desenvolvedor de sistemas .Net | Deploja AB | Ciência da Computação | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Kalmar | Sommarvikariat laboratorieassistent Reningsverket | Sommarvaga temporária laboratorieassistent Reningsverket | Kalmar Vatten AB | Biotecnologia | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Estocolmo | Biomedicinsk analytiker till klinisk patologi och cancerdiagnostik | Biomedicinsk analytiker para klinisk patologi e cancerdiagnostik | REGION STOCKHOLM | Biotecnologia | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Norrköping | Biomedicinsk analytiker med inriktning klinisk fysiologi | Biomedicinsk analytiker med inriktning klinisk fysiologi | REGION ÖSTERGÖTLAND | Biotecnologia | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Upsália | BMA till högspecialiserad molekylär diagnostik och klinisk genetik | BMA para högspecialiserad molekylär diagnostik e klinisk genetik | REGION UPPSALA | Outros | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Sollefteå | Biomedicinsk analytiker Sollefteå, Sommar 2027 | Biomedicinsk analytiker Sollefteå, Sommar 2027 | REGION VÄSTERNORRLAND | Biotecnologia | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Solna | Legitimerad Biomedicinsk analytiker till Klinisk fysiologi | Legitimerad Biomedicinsk analytiker para Klinisk fysiologi | REGION STOCKHOLM | Biotecnologia | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Upsália | QC Mikrobiolog | QC Mikrobiolog | Randstad AB | Biotecnologia | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Estocolmo | Postdoktor i mikrobiell evolution | Postdoktor i mikrobiell evolution | Stockholms Universitet | Biotecnologia | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Estocolmo | Masterdataadministratör sökes till Stockholm | Masterdataadministratör sökes para Stockholm | Academic Work Sweden AB | Ciência da Computação | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Örebro | Ekonomiadministratör till fartfyllt bolag! | Ekonomiadministratör para fartfyllt bolag! | OIO Väst AB | Outros | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Upsália | Sjukhusgenetiker till molekylär diagnostik och klinisk genetik | Sjukhusgenetiker para molekylär diagnostik e klinisk genetik | REGION UPPSALA | Outros | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Estocolmo | HR-specialist/HR-controller till Rättsmedicinalverket i Stockholm | HR-especialista/HR-controller para Rättsmedicinalverket i Stockholm | Rättsmedicinalverket | Outros | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Örnsköldsvik | Bli vår nya administratör i Örnsköldsvik! | Bli vår nya administratör i Örnsköldsvik! | Academic Work Sweden AB | Outros | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Lund | Teknikinformatör med inriktning mot språk och lokalisering | Teknikinformatör med inriktning mot språk e lokalisering | Combitech Aktiebolag | Outros | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | STOCKHOLM | Senior verksamhetsarkitekt till konsultuppdrag | Sênior verksamhetsarkitekt para konsultuppdrag | Clockwork Bemanning & Rekrytering AB | Outros | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Finspång | Mo Gård söker Ekonomiassistent | Mo Gård söker Ekonomiassistent | Mo LSS Aktiebolag | Ciência da Computação | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Växjö | Montör till kund i Växjö | Montör para kund i Växjö | Eterni Sweden AB | Outros | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Enköping | Bygglovschef | Bygglovschef | Enköpings kommun | Outros | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Gotemburgo | Reliningstekniker - Flexibelt foder / Göteborg | Reliningstekniker - Flexibelt foder / Göteborg | Jobway AB | Outros | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Kungsbacka | Lösningsarkitekt till Digitalt center i Kungsbacka kommun | Lösningsarkitekt para Digitalt center i Kungsbacka kommun | Kungsbacka kommun | Ciência da Computação | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Gotemburgo | Sjuksköterska med specialuppdrag inom palliativ vård | Enfermeiro med specialuppdrag inom palliativ vård | GÖTEBORGS KOMMUN | Biotecnologia | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Gotemburgo | IT-projektledare inom AI och automation | IT-projektledare inom AI e automation | Castra Group AB | Ciência da Computação | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Nykvarn | Socialsekreterare barn och unga | Socialsekreterare barn e unga | Nykvarns kommun | Outros | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Upsália | Release officer till QA- Finished Products & Complaints | Release officer para QA- Finished Products & Complaints | Fresenius Kabi AB | Biotecnologia | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Karlskoga | Head of Quality Management | Líder de Quality Management | SAAB Aktiebolag | Biotecnologia | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Gotemburgo | Embedded Software Integration Engineer | Embedded Software Integration engenheiro | Agile Resources AB | Interseção | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Estocolmo | Montör till teknikbolag | Montör para teknikbolag | Professionals Nord Stockholm AB | Outros | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Malmö | Key Account Manager till Mind Energy! | Key Gerente de contas para Mind Energy! | Academic Work Sweden AB | Outros | não divulgado | 2026-12-16 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Espanha | Bulgaria, Hungary, Ireland, Italy, Poland, Spain, Switzerland, UK, USA | Site Reliability Engineer | Engenheiro de confiabilidade de sistemas | Elevenlabs | Interseção | não divulgado | 2026-12-16 | Jobicy | [Abrir portal](https://jobicy.com) |
+| Alemanha | Bulgaria, Czechia, Denmark, Germany, Hungary, Ireland, Sweden, Switzerland, UAE, UK | Full-Stack Engineer (Frontend Leaning) - ElevenAI | Engenheiro full stack (Frontend Leaning) - ElevenAI | Elevenlabs | Interseção | não divulgado | 2026-12-16 | Jobicy | [Abrir portal](https://jobicy.com) |
+| Alemanha | France, Germany, Spain, UK, USA | Platform Engineering Lead [gn] - Data Intelligence Platform | Engenheiro de plataformaing líder [gn] - Data Intelligence Platform | Actian | Interseção | não divulgado | 2026-12-16 | Jobicy | [Abrir portal](https://jobicy.com) |
 | Portugal | Lisboa | QA Engineer - Manual Testing | QA engenheiro - Manual Testing | GRiT Solutions | Ciência da Computação | não divulgado | 15/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/520228/qa-engineer-manual-testing) |
 | Portugal | Lisboa | Tester Funcional | Tester Funcional | HOT | Ciência da Computação | não divulgado | 15/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/520210/tester-funcional) |
 | Portugal | Aveiro | Android Developer | Desenvolvedor Android | Olisipo | Ciência da Computação | não divulgado | 15/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519648/android-developer) |
 | Suécia | Estocolmo | Teamlead och utvecklare | Teamlead e Desenvolvedor | MultiMind Holding AB | Ciência da Computação | não divulgado | 2026-12-15 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31854923) |
 | Suécia | Estocolmo | Fullstack utvecklare Nivå 4 | Fullstack Desenvolvedor Nivå 4 | Agil arbetskraft Sverige GF AB | Ciência da Computação | não divulgado | 2026-12-15 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31855763) |
 | Suécia | Gotemburgo | Senior Data Engineer | Sênior Engenheiro de dados | Castra Group AB | Ciência da Computação | não divulgado | 2026-12-15 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31852497) |
+| Suécia | Upsália | Systemutvecklare | Desenvolvedor de sistemas | Sveriges Lantbruksuniversitet | Ciência da Computação | não divulgado | 2026-12-15 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Örebro | Systemutvecklare | Desenvolvedor de sistemas | Transportstyrelsen | Ciência da Computação | não divulgado | 2026-12-15 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Suécia | Umeå | Doktorand i Molekylärbiologi, Umeå universitet | Doutorando i Molekylärbiologi, Umeå universitet | Umeå Universitet | Biotecnologia | não divulgado | 2026-12-15 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31856158) |
 | Suécia | Upsália | Laboratorieingenjör med inriktning mot foder, nutrition och forskning | Engenheiro de laboratório med inriktning mot foder, nutrition e forskning | Sveriges Lantbruksuniversitet | Biotecnologia | não divulgado | 2026-12-15 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31853732) |
+| Suécia | Gotemburgo | Biolog till AFRY i Göteborg med omnejd | Biolog para AFRY i Göteborg med omnejd | AFRY AB | Biotecnologia | não divulgado | 2026-12-15 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Upsália | Laboratorieingenjör till Provmottagningen | Engenheiro de laboratório para Provmottagningen | Livsmedelsverket | Biotecnologia | não divulgado | 2026-12-15 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Bromma | Laboratorieingenjör till Henriksdals reningsverk | Engenheiro de laboratório para Henriksdals reningsverk | Stockholm Vatten AB | Biotecnologia | não divulgado | 2026-12-15 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Bankeryd | Försäljnings- och laboratorieingenjör till Cotec Labs | Försäljnings- e Engenheiro de laboratório para Cotec Labs | Framtiden i Sverige AB | Biotecnologia | não divulgado | 2026-12-15 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Ystad | Specialist biomedicinsk analytiker till Klinisk fysiologi i Ystad | Especialista biomedicinsk analytiker para Klinisk fysiologi i Ystad | REGION SKÅNE | Biotecnologia | não divulgado | 2026-12-15 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Torsby | Biomedicinska analytiker till laboratoriemedicin Torsbyområdet | Biomedicinska analytiker para laboratoriemedicin Torsbyområdet | REGION VÄRMLAND | Biotecnologia | não divulgado | 2026-12-15 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Piteå | Sommarvikariat Laboratorietekniker | Sommarvaga temporária Técnico de laboratório | VAROPreem SunPine AB | Biotecnologia | não divulgado | 2026-12-15 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Gotemburgo | Flow battery expert - Research Scientist | Flow battery expert - Cientista pesquisador | Rivus AB | Biotecnologia | não divulgado | 2026-12-15 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Remoto | U.S. | Staff Engineer AI Native Commerce | Staff engenheiro AI Native Commerce | Reign | Ciência da Computação | não divulgado | 2026-12-15 | Remote OK | [Abrir portal](https://remoteok.com) |
+| Remoto | UK Only | Panel Content Manager | Panel Content gerente | M3USA | Outros | não divulgado | 2026-12-15 | Remote OK | [Abrir portal](https://remoteok.com) |
+| Remoto | Europe | Lead Customer Value Consultant - Germany | Líder Customer Value Consultor - Germany | Tricentis | Outros | não divulgado | 2026-12-15 | Remote OK | [Abrir portal](https://remoteok.com) |
+| Remoto | US Only | Talent Development Internship (Master's or PHD) | Talent Development Internship (Master's or PHD) | J.S. Held LLC | Outros | não divulgado | 2026-12-15 | Remote OK | [Abrir portal](https://remoteok.com) |
+| Remoto | Asia | Sales & Solutions Specialist | Sales & Solutions especialista | Adobe | Outros | não divulgado | 2026-12-15 | Remote OK | [Abrir portal](https://remoteok.com) |
+| Remoto | US Only | System Technologist | System Technologist | Motorola Solutions | Outros | não divulgado | 2026-12-15 | Remote OK | [Abrir portal](https://remoteok.com) |
+| Remoto | US Only | Financial Translator (English-Spanish) | Financial Translator (English-Spanish) | TransPerfect | Outros | não divulgado | 2026-12-15 | Remote OK | [Abrir portal](https://remoteok.com) |
+| Remoto | Asia | Senior SDE - Customer Engineering / Automation Testing - Selenium / Pre-sales & Post-sales / | Sênior SDE - Customer Engineering / Automation Testing - Selenium / Pre-sales & Post-sales / | BrowserStack | Ciência da Computação | não divulgado | 2026-12-15 | Remote OK | [Abrir portal](https://remoteok.com) |
+| Remoto | Asia | Talent Acquisition Consultant | Talent Acquisition Consultor | BrowserStack | Outros | não divulgado | 2026-12-15 | Remote OK | [Abrir portal](https://remoteok.com) |
+| Remoto | US Only | Senior Applied Research Scientist - Computational Geometry and Meshing | Sênior Applied Cientista pesquisador - Computational Geometry and Meshing | NVIDIA | Biotecnologia | não divulgado | 2026-12-15 | Remote OK | [Abrir portal](https://remoteok.com) |
+| Remoto | US Only | Senior Reliability Engineer, DGX Cloud | Sênior Engenheiro de confiabilidade, DGX Cloud | NVIDIA | Ciência da Computação | não divulgado | 2026-12-15 | Remote OK | [Abrir portal](https://remoteok.com) |
+| Remoto | UK Only | Senior Forward Deployed Engineer, Post-Training | Sênior Forward Deployed engenheiro, Post-Training | NVIDIA | Ciência da Computação | não divulgado | 2026-12-15 | Remote OK | [Abrir portal](https://remoteok.com) |
+| Remoto | Asia | Lead Engineer - Customer Engineering / Automation Testing - Selenium / Pre-sales & Post-sales | Líder engenheiro - Customer Engineering / Automation Testing - Selenium / Pre-sales & Post-sales | BrowserStack | Ciência da Computação | não divulgado | 2026-12-15 | Remote OK | [Abrir portal](https://remoteok.com) |
+| Remoto | US Only | Enterprise Account Executive - Major Accounts, Minnesota | Enterprise Executivo de contas - Major Accounts, Minnesota | Darktrace | Outros | não divulgado | 2026-12-15 | Remote OK | [Abrir portal](https://remoteok.com) |
+| Remoto | US Only | Product Marketing Operations Director | Product Marketing Operations diretor | Workiva | Outros | não divulgado | 2026-12-15 | Remote OK | [Abrir portal](https://remoteok.com) |
+| Remoto | US Only | Leadership Development & Culture Lead | Leadership Development & Culture líder | NielsenIQ | Outros | não divulgado | 2026-12-15 | Remote OK | [Abrir portal](https://remoteok.com) |
+| Remoto | Oceania | Hefty (WoW Forever) - Artist / Graphic Designer | Hefty (WoW Forever) - Artist / Graphic designer | GAMURS Group | Outros | não divulgado | 2026-12-15 | Remote OK | [Abrir portal](https://remoteok.com) |
+| Remoto | Oceania | Hefty (WoW Forever) - Content Creator | Hefty (WoW Forever) - Content Creator | GAMURS Group | Outros | não divulgado | 2026-12-15 | Remote OK | [Abrir portal](https://remoteok.com) |
+| Remoto | UK Only | Account Manager | Gerente de contas | Valsoft Corporation | Outros | não divulgado | 2026-12-15 | Remote OK | [Abrir portal](https://remoteok.com) |
+| Remoto | UK Only | Implementation Consultant | Implementation Consultor | Valsoft Corporation | Outros | não divulgado | 2026-12-15 | Remote OK | [Abrir portal](https://remoteok.com) |
 | Remoto | US Only | SaaS Account Executive, North America | SaaS Executivo de contas, North America | Machinio | Outros | não divulgado | 2026-12-15 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-saas-account-executive-north-america-machinio-1138977) |
 | Remoto | Latin America | Staff Product Designer, AI Agents | Staff Product designer, AI Agents | Oscilar | Ciência da Computação | US$ 505.900-570.500 | 2026-12-15 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-staff-product-designer-ai-agents-oscilar-1138976) |
 | Remoto | US Only | Public Sector Partnerships - US | Public Sector Partnerships - US | ElevenLabs | Outros | não divulgado | 2026-12-15 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-public-sector-partnerships-us-elevenlabs-1138975) |
@@ -1884,11 +3283,6 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Remoto | Philippines | Accounting Specialist Philippines | Accounting especialista Philippines | Cloudbeds | Outros | não divulgado | 2026-12-15 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-accounting-specialist-philippines-cloudbeds-1138964) |
 | Remoto | US Only | Product Owner, Integrations | Product Owner, Integrations | agiloft | Outros | não divulgado | 2026-12-15 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-product-owner-integrations-agiloft-1138963) |
 | Remoto | Indonesia | SMB Onboarding Coach | SMB Onboarding Coach | Cloudbeds | Outros | não divulgado | 2026-12-15 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-smb-onboarding-coach-cloudbeds-1138962) |
-| Espanha | Spain | Senior Engineering Manager - Payments (100% Remote within Spain) | Sênior Gerente de engenharia - Payments (100% Remote within Spain) | Docplanner | Ciência da Computação | não divulgado | 2026-12-15 | Jobicy | [Abrir vaga](https://jobicy.com/jobs/169232-senior-engineering-manager-payments-100-remote-within-spain) |
-| Alemanha | Austria, Croatia, Germany, Hungary, Italy, Poland, UK | Site Reliability Engineer (f/m/d) | Engenheiro de confiabilidade de sistemas | ecosio | Ciência da Computação | não divulgado | 2026-12-15 | Jobicy | [Abrir vaga](https://jobicy.com/jobs/169231-site-reliability-engineer-f-m-d-2) |
-| Alemanha | Germany, UK | Lead Energy Market Analyst | Líder Energy Market analista | Energy Exemplar | Ciência da Computação | não divulgado | 2026-12-15 | Jobicy | [Abrir vaga](https://jobicy.com/jobs/169206-lead-energy-market-analyst) |
-| Portugal | Denmark, Portugal, Spain, UK | Senior Fullstack Data Analyst (Commercial Analytics) | Sênior Fullstack Analista de dados (Commercial Analytics) | Pleo | Ciência da Computação | não divulgado | 2026-12-15 | Jobicy | [Abrir vaga](https://jobicy.com/jobs/169202-senior-fullstack-data-analyst-commercial-analytics-2) |
-| Portugal | Bulgaria, Hungary, Poland, Portugal, Romania | Sr Clinical Operations Lead ( EU) | Sr Clinical Operations líder ( EU) | Alimentiv | Interseção | não divulgado | 2026-12-15 | Jobicy | [Abrir vaga](https://jobicy.com/jobs/169125-sr-clinical-operations-lead-eu) |
 | Portugal | Lisboa | Java Developer | Desenvolvedor Java | Olisipo | Ciência da Computação | não divulgado | 14/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518971/java-developer) |
 | Portugal | Lisboa | Expert Power BI Data Scientist | Expert Power BI Cientista de dados | ITDS Portugal | Ciência da Computação | não divulgado | 14/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518264/expert-power-bi-data-scientist) |
 | Portugal | Lisboa | Business Analyst (QA) | Analista de negócios | Dellent | Outros | não divulgado | 14/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518376/business-analyst-qa) |
@@ -1898,19 +3292,25 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Portugal | Lisboa | Power BI Developer | Power BI desenvolvedor | Dellent | Ciência da Computação | não divulgado | 14/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519507/power-bi-developer) |
 | Portugal | Lisboa | QA Tester | QA Tester | ITDS Portugal | Outros | não divulgado | 14/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519300/qa-tester) |
 | Portugal | Lisboa | QA Automation | QA Automation | ITDS Portugal | Outros | não divulgado | 14/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518962/qa-automation) |
+| Suécia | Frösön | ServiceNow utvecklare till Statens servicecenter | ServiceNow Desenvolvedor para Statens servicecenter | Statens Servicecenter | Ciência da Computação | não divulgado | 2026-12-14 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31849676) |
 | Suécia | Örebro | Mjukvaruutvecklare inbyggda system | Desenvolvedor de software inbyggda system | AFRY AB | Ciência da Computação | não divulgado | 2026-12-14 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31847745) |
 | Suécia | Solna | Mjukvaruutvecklare inom AI | Desenvolvedor de software inom AI | AFRY AB | Ciência da Computação | não divulgado | 2026-12-14 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31847701) |
 | Suécia | Mjölby | Mjukvaruutvecklare Inbyggda System | Desenvolvedor de software Inbyggda System | Toyota Material Handling Europe AB | Ciência da Computação | não divulgado | 2026-12-14 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31847674) |
 | Suécia | Gotemburgo | DevOps Engineer | Engenheiro de DevOps | GlobalLogic Sweden AB | Ciência da Computação | não divulgado | 2026-12-14 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31850183) |
 | Suécia | Varberg | DevOps to Scala | DevOps to Scala | Dise International AB | Ciência da Computação | não divulgado | 2026-12-14 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31846292) |
+| Suécia | Visby | Systemutvecklare | Desenvolvedor de sistemas | Skatteverket | Ciência da Computação | não divulgado | 2026-12-14 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Kalmar | Systemutvecklare IT-integration | Desenvolvedor de sistemas IT-integration | REGION KALMAR LÄN | Ciência da Computação | não divulgado | 2026-12-14 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Sundbyberg | Trainee Systemutvecklare | Trainee Desenvolvedor de sistemas | Skatteverket | Ciência da Computação | não divulgado | 2026-12-14 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Suécia | Mora | Fältpersonal sökes för skoglig fältforskning under säsongen 2027 | Fältpersonal sökes för skoglig fältforskning under säsongen 2027 | Sveriges Lantbruksuniversitet | Biotecnologia | não divulgado | 2026-12-14 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31851075) |
 | Suécia | Umeå | Studentmedarbetare som naturvårdsbiolog/ekolog på Trafikverket | Studentmedarbetare som naturvårdsbiolog/ekolog på Trafikverket | Trafikverket | Biotecnologia | não divulgado | 2026-12-14 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31850246) |
 | Suécia | Mora | Field staff wanted for field-based forest research during season 2027 | Field staff wanted for field-based forest research during season 2027 | Sveriges Lantbruksuniversitet | Biotecnologia | não divulgado | 2026-12-14 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31851108) |
 | Suécia | Malmö | Laboratorieingenjör till VA SYD, vikariat 6 månader | Engenheiro de laboratório para VA SYD, vaga temporária 6 månader | VA SYD | Biotecnologia | não divulgado | 2026-12-14 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31847462) |
+| Suécia | Estocolmo | Biomedicinsk analytiker Mikro 24Sju - nattjänstgöring | Biomedicinsk analytiker Mikro 24Sju - nattjänstgöring | REGION STOCKHOLM | Biotecnologia | não divulgado | 2026-12-14 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Linköping | Laborant till mikrobiologisk avdelning, SGS Linköping | Técnico de laboratório para mikrobiologisk avdelning, SGS Linköping | SGS Sweden AB | Biotecnologia | não divulgado | 2026-12-14 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Linköping | Vikariat Laborant natt till mikrobiologisk avdelning, SGS Linköping | Vaga temporária Técnico de laboratório natt para mikrobiologisk avdelning, SGS Linköping | SGS Sweden AB | Biotecnologia | não divulgado | 2026-12-14 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Remoto | US Only | Director of Marketing - Clinical Data | Diretor of Marketing - Clinical Data | Veeva Systems | Interseção | não divulgado | 2026-12-14 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-director-of-marketing-clinical-data-veeva-systems-1138961) |
 | Remoto | US Only | Technical Support Manager - Clinical Research Sites | Suporte técnico gerente - Clinical Research Sites | Veeva Systems | Biotecnologia | não divulgado | 2026-12-14 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-technical-support-manager-clinical-research-sites-veeva-systems-1138960) |
 | Remoto | Asia | Inside Sales Representative 2 - Own Quota | Inside Sales representante 2 - Own Quota | Adobe | Outros | não divulgado | 2026-12-14 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-inside-sales-representative-2-own-quota-adobe-1138959) |
-| Remoto | UK Only | Full-Stack Engineer (Frontend Leaning) - ElevenAI | Engenheiro full stack (Frontend Leaning) - ElevenAI | ElevenLabs | Ciência da Computação | não divulgado | 2026-12-14 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-full-stack-engineer-frontend-leaning-elevenai-elevenlabs-1138958) |
 | Remoto | US Only | Principal Sales Compensation Consultant | Principal Sales Compensation Consultor | Guidewire | Outros | não divulgado | 2026-12-14 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-principal-sales-compensation-consultant-guidewire-1138957) |
 | Remoto | US Only | Account Executive - Midmarket VAST | Executivo de contas - Midmarket VAST | Zoom | Outros | não divulgado | 2026-12-14 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-account-executive-midmarket-vast-zoom-1138956) |
 | Remoto | US Only | Senior IT Program Manager | Sênior IT Gerente de programa | Murmuration | Outros | não divulgado | 2026-12-14 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-it-program-manager-murmuration-1138955) |
@@ -1935,6 +3335,7 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Remoto | US Only | Senior/Staff Engineer - Agent Shield | Sênior/Staff engenheiro - Agent Shield | Twilio | Ciência da Computação | não divulgado | 2026-12-14 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-agent-shield-twilio-1138915) |
 | Remoto | Europe | AI Software Engineer | AI Engenheiro de software | Ensono | Ciência da Computação | não divulgado | 2026-12-14 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911) |
 | Remoto | UK Only | Staff Backend Engineer, SF Extensibility and Ecosystem | Staff Engenheiro backend, SF Extensibility and Ecosystem | GitLab | Ciência da Computação | não divulgado | 2026-12-14 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909) |
+| Remoto | USA, Canada, USA timezones | Tech Lead Full-Stack Rails Engineer | Tech líder Full-Stack Rails engenheiro | Mitre Media | Ciência da Computação | não divulgado | 2026-12-14 | Remotive | [Abrir vaga](https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746) |
 | Remoto | US Only | Regional Sales Director - Commercial, New York | Regional Sales diretor - Commercial, New York | ClickHouse | Outros | US$ 290.000-330.000 | 2026-12-13 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-regional-sales-director-commercial-new-york-clickhouse-1138908) |
 | Remoto | US Only | Staff Backend Engineer, Unified Search and Query API | Staff Engenheiro backend, Unified Search and Query API | GitLab | Ciência da Computação | não divulgado | 2026-12-13 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907) |
 | Remoto | UK Only | Senior Backend Engineer, GitLab Orbit | Sênior Engenheiro backend, GitLab Orbit | GitLab | Interseção | não divulgado | 2026-12-13 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-gitlab-orbit-gitlab-1138905) |
@@ -1949,9 +3350,16 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Suécia | Malmö | Data Engineer | Engenheiro de dados | Agile Resources AB | Interseção | não divulgado | 2026-12-11 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31841570) |
 | Suécia | Solna | Fullstack Data Engineer | Fullstack Engenheiro de dados | Deploja AB | Ciência da Computação | não divulgado | 2026-12-11 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31844217) |
 | Suécia | Linköping | DevOps Engineer Linköping | DevOps engenheiro Linköping | Soros Consulting AB | Ciência da Computação | não divulgado | 2026-12-11 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31844540) |
+| Suécia | ÖREBRO | Systemutvecklare | Desenvolvedor de sistemas | KUBO International AB | Ciência da Computação | não divulgado | 2026-12-11 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Suécia | Upsália | Forskare proteinbiokemi | Forskare proteinbiokemi | Sveriges Lantbruksuniversitet | Biotecnologia | não divulgado | 2026-12-11 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31843073) |
-| Suécia | Lund | Laboratorieingenjör inom analytisk kemi | Engenheiro de laboratório inom analytisk kemi | Agile Resources AB | Interseção | não divulgado | 2026-12-11 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31844240) |
 | Suécia | Borås | Laboratorieingenjör eller BMA inom in vitro-diagnostik | Engenheiro de laboratório eller BMA inom in vitro-diagnostik | RISE Research Institutes of Sweden AB | Biotecnologia | não divulgado | 2026-12-11 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31844498) |
+| Suécia | Lund | Laboratorieingenjör inom analytisk kemi | Engenheiro de laboratório inom analytisk kemi | Agile Resources AB | Interseção | não divulgado | 2026-12-11 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31844240) |
+| Suécia | Täby | Biomedicinsk analytiker eller Laboratorieingenjör Klinisk Kemi | Biomedicinsk analytiker eller Engenheiro de laboratório Klinisk Kemi | SYNLAB Sverige AB | Biotecnologia | não divulgado | 2026-12-11 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | SUNDBYBERG | Biomedicinsk analytiker till AniMed Djursjukhus i Sundbyberg | Biomedicinsk analytiker para AniMed Djursjukhus i Sundbyberg | AniMed Djursjukvård AB | Biotecnologia | não divulgado | 2026-12-11 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Upsália | Biomedicinsk analytiker - sommar 2027 | Biomedicinsk analytiker - sommar 2027 | REGION UPPSALA | Biotecnologia | não divulgado | 2026-12-11 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Estocolmo | Biomedicinsk analytiker till uppdrag på vårdcentral i Norge | Biomedicinsk analytiker para uppdrag på vårdcentral i Norge | Dedicare AB (publ) | Biotecnologia | não divulgado | 2026-12-11 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Estocolmo | Biomedicinsk analytiker och redo för uppdrag i Norge? | Biomedicinsk analytiker e redo för uppdrag i Norge? | Dedicare AB (publ) | Biotecnologia | não divulgado | 2026-12-11 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Upsália | Biomedicinsk analytiker till bakteriologiavdelningen | Biomedicinsk analytiker para bakteriologiavdelningen | REGION UPPSALA | Biotecnologia | não divulgado | 2026-12-11 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Remoto | Canada Only | PV Project Director | PV Project diretor | Ergomed | Outros | não divulgado | 2026-12-11 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-pv-project-director-ergomed-1138884) |
 | Remoto | US Only | Advertising Content Intern | Advertising Content Intern | Benzinga | Outros | não divulgado | 2026-12-11 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-advertising-content-intern-benzinga-1138882) |
 | Remoto | US Only | Staff Engineer - Contact Center Call Routing Engineer | Staff engenheiro - Contact Center Call Routing engenheiro | BETSOL | Ciência da Computação | US$ 120.000-140.000 | 2026-12-11 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-staff-engineer-contact-center-call-routing-engineer-betsol-1138881) |
@@ -1974,7 +3382,14 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Remoto | Worldwide | Remote Office Assistant | Remote Assistente administrativo | Coalition Technologies | Ciência da Computação | não divulgado | 2026-12-11 | Remotive | [Abrir vaga](https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495) |
 | Remoto | USA | Customer Service Representative | Customer Service representante | ShyftOff | Outros | não divulgado | 2026-12-11 | Remotive | [Abrir vaga](https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171) |
 | Suécia | Gotemburgo | Senior Java utvecklare | Sênior Java Desenvolvedor | Deverything AB | Ciência da Computação | não divulgado | 2026-12-10 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31835284) |
+| Suécia | Örebro | Systemutvecklare | Desenvolvedor de sistemas | Selecta Recruitment AB | Ciência da Computação | não divulgado | 2026-12-10 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Estocolmo | Systemutvecklare | Desenvolvedor de sistemas | Riksdagsförvaltningen | Ciência da Computação | não divulgado | 2026-12-10 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Estocolmo | Systemutvecklare, vikariat | Desenvolvedor de sistemas, vaga temporária | Riksdagsförvaltningen | Ciência da Computação | não divulgado | 2026-12-10 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Växjö | Djurkontrollant EU-stöd | Djurkontrollant EU-stöd | Länsstyrelsen i Kronobergs län | Outros | não divulgado | 2026-12-10 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31834721) |
 | Suécia | Upsália | Laboratorieingenjör | Engenheiro de laboratório | Fresenius Kabi AB | Biotecnologia | não divulgado | 2026-12-10 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31837228) |
+| Suécia | Karlskoga | Biomedicinsk analytiker Fysiologmottagningen Karlskoga lasarett | Biomedicinsk analytiker Fysiologmottagningen Karlskoga lasarett | REGION ÖREBRO LÄN | Biotecnologia | não divulgado | 2026-12-10 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Karlshamn | Laboratoriemedarbetare inom analys och dokumentation i Karlshamn | Laboratoriemedarbetare inom analys e dokumentation i Karlshamn | Friday Väst AB | Biotecnologia | não divulgado | 2026-12-10 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | UPPLANDS VÄSBY | Kemiingenjör / Produktutvecklare till Directa Dental | Kemi Engenheiro / ProduktDesenvolvedor para Directa Dental | Compass Rekrytering & Utveckling AB | Ciência da Computação | não divulgado | 2026-12-10 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Remoto | US Only | Copywriter | Copywriter | Gravity Global | Outros | não divulgado | 2026-12-10 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-copywriter-gravity-global-1138856) |
 | Remoto | UK Only | Study Start Up and Regulatory Affairs Specialist/Senior SSU & RA Specialist role- Europe | Study Start Up and Regulatory Affairs especialista/sênior SSU & RA especialista role- Europe | Ergomed | Outros | não divulgado | 2026-12-10 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-study-start-up-and-regulatory-affairs-specialist-senior-ssu-ra-specialist-role-europe-ergomed-1138855) |
 | Remoto | US Only | Senior Product Marketing Manager | Sênior Gerente de produto e marketing | Coder Technologies Inc. | Outros | US$ 146.000-219.000 | 2026-12-10 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-coder-technologies-inc-1138853) |
@@ -1988,38 +3403,36 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Remoto | US Only | Senior Security AI Solutions Engineer | Sênior Security AI Solutions engenheiro | The Nielsen Company | Ciência da Computação | US$ 95.150-158.510 | 2026-12-10 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844) |
 | Remoto | US Only | Sr. Financial Analyst | Sr. Financial analista | EVERSANA | Outros | US$ 86.000-100.000 | 2026-12-10 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-sr-financial-analyst-eversana-1138843) |
 | Remoto | US Only | Staff Software Engineer - Data Platform & Entity Resolution | Staff Engenheiro de software - Data Platform & Entity Resolution | 6sense | Ciência da Computação | não divulgado | 2026-12-10 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839) |
-| Remoto | UK Only | Enterprise Sales Engineer | Enterprise Sales engenheiro | Rubrik Job Board | Ciência da Computação | não divulgado | 2026-12-10 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-rubrik-job-board-1138838) |
-| Remoto | US Only | Enterprise Architect - Cloud Solutions | Enterprise arquiteto - Cloud Solutions | Coalfire | Ciência da Computação | US$ 145.000-242.000 | 2026-12-10 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-enterprise-architect-cloud-solutions-coalfire-1138834) |
-| Remoto | US Only | Virtual Care Advocate, Tier 1 (February Cohort) | Virtual Care Advocate, Tier 1 (February Cohort) | Included Health | Outros | não divulgado | 2026-12-10 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-virtual-care-advocate-tier-1-february-cohort-included-health-1138830) |
-| Remoto | Bengaluru | Technical Support Engineer Contract | Suporte técnico engenheiro Contract | CertifyOS | Ciência da Computação | não divulgado | 2026-12-10 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829) |
-| Remoto | US Only | Marketing Lead - US | Marketing líder - US | Airalo | Outros | não divulgado | 2026-12-10 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-marketing-lead-us-airalo-1138827) |
-| Remoto | Remoto | Amazon Marketplace Manager | Amazon Marketplace gerente | Hadley Designs | Outros | não divulgado | 2026-12-10 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-amazon-marketplace-manager-hadley-designs-1138828) |
-| Remoto | Remoto | Forward Deployed Product Manager New Verticals | Forward Deployed Gerente de produto New Verticals | Midstream Health | Ciência da Computação | não divulgado | 2026-12-10 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826) |
 | Portugal | Lisboa | Application Security Engineer | Application Engenheiro de segurança | Dellent | Ciência da Computação | não divulgado | 09/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519423/application-security-engineer) |
 | Espanha | Madri | Microsoft Security Analyst junior _ Madrid - Híbrido | Microsoft Analista de segurança júnior _ Madrid - Híbrido | Grupo Digital | Ciência da Computação | não divulgado | 2026-12-09 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/microsoft-security-analyst-junior-madrid-hibrido/70855) |
 | Espanha | Madri | Analista de Seguridad Microsoft / Madrid / Híbrido | Analista de Seguridad Microsoft / Madrid / Híbrido | Grupo Digital | Outros | não divulgado | 2026-12-09 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/analista-seguridad-microsoft-madrid-hibrido/70854) |
+| Suécia | Kungsbacka | Utvecklare inom personuppgiftshantering & informationssäkerhet | Desenvolvedor inom personuppgiftshantering & informationssäkerhet | Kungsbacka kommun | Ciência da Computação | não divulgado | 2026-12-09 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Suécia | Sollentuna | Erfaren mjukvaruutvecklare till Polyamp | Erfaren Desenvolvedor de software para Polyamp | Professionals Nord Linköping AB | Ciência da Computação | não divulgado | 2026-12-09 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31832183) |
 | Suécia | Estocolmo | DevOps Engineer | Engenheiro de DevOps | ELKAB Studios AB | Interseção | não divulgado | 2026-12-09 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31830395) |
 | Suécia | Enköping | Laboratorieingengör - metod | Laboratorieingengör - metod | Linde Gas AB | Biotecnologia | não divulgado | 2026-12-09 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31833852) |
-| Remoto | Latin America | Product Solutions Engineer | Product Solutions engenheiro | Oscilar | Ciência da Computação | US$ 481.300-574.300 | 2026-12-09 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-product-solutions-engineer-oscilar-1138825) |
-| Remoto | US Only | Business Development Representative (Remote, United States EST/CST) | Desenvolvimento de negócios representante (Remote, United States EST/CST) | M-Files | Outros | não divulgado | 2026-12-09 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-business-development-representative-remote-united-states-est-cst-m-files-1138824) |
-| Remoto | US Only | Senior Platform Engineer, Postgres Branching | Sênior Engenheiro de plataforma, Postgres Branching | ClickHouse | Ciência da Computação | US$ 170.000-250.000 | 2026-12-09 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-platform-engineer-postgres-branching-clickhouse-1138822) |
-| Remoto | US Only | Senior Detection Engineer | Sênior Detection engenheiro | Graylog | Ciência da Computação | não divulgado | 2026-12-09 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-detection-engineer-graylog-1138820) |
-| Remoto | US Only | Senior Product Engineer | Sênior Product engenheiro | Shortcut | Ciência da Computação | US$ 150.000-195.000 | 2026-12-09 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-senior-product-engineer-shortcut-1138819) |
-| Remoto | US Only | SEO Content Manager (Contract) | SEO Content gerente (Contract) | Healthy Gamer | Outros | não divulgado | 2026-12-09 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-seo-content-manager-contract-healthy-gamer-1138818) |
-| Remoto | Remoto | Field Marketing Associate | Field Marketing Associate | Skydio | Outros | não divulgado | 2026-12-09 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-field-marketing-associate-skydio-1138817) |
-| Remoto | Remoto | Burmese speaking Interpreter | Burmese speaking Interpreter | Expansion International | Outros | não divulgado | 2026-12-09 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-burmese-speaking-interpreter-expansion-international-1138816) |
-| Remoto | US Only | Program Specialist II | Program especialista II | EVERSANA | Outros | não divulgado | 2026-12-09 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-program-specialist-ii-eversana-1138814) |
-| Remoto | UK Only | Mid Lever User Researcher - 12 week contract | Mid Lever User pesquisador - 12 week contract | NECSWS | Biotecnologia | não divulgado | 2026-12-09 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-mid-lever-user-researcher-12-week-contract-necsws-1138813) |
-| Remoto | US Only | QA Analyst - Sportsbook | QA analista - Sportsbook | Hard Rock Digital | Outros | não divulgado | 2026-12-09 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-qa-analyst-sportsbook-hard-rock-digital-1138811) |
-| Remoto | UK Only | AI Research Engineer (Multi-Modal Agents) | AI Research engenheiro (Multi-Modal Agents) | Tether Operations Limited | Interseção | não divulgado | 2026-12-09 | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-ai-research-engineer-multi-modal-agents-tether-operations-limited-1138810) |
+| Suécia | Helsingborg | Laboratorieingenjör till WiJo Pouches i Helsingborg | Engenheiro de laboratório para WiJo Pouches i Helsingborg | Prospiro AB | Biotecnologia | não divulgado | 2026-12-09 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Upsália | Biomedicinsk analytiker - klinisk neurofysiologi | Biomedicinsk analytiker - klinisk neurofysiologi | REGION UPPSALA | Biotecnologia | não divulgado | 2026-12-09 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Örebro | Biomedicinsk analytiker VO Laboratoriemedicin semestervikariat | Biomedicinsk analytiker VO Laboratoriemedicin vaga temporária de verão | REGION ÖREBRO LÄN | Biotecnologia | não divulgado | 2026-12-09 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Estocolmo | Biomedicinsk analytiker till Capio S:t Görans Sjukhus | Biomedicinsk analytiker para Capio S:t Görans Sjukhus | Capio Sverige AB | Biotecnologia | não divulgado | 2026-12-09 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | EKEBY | Industritekniker till Poppies Bakeries Ekeby AB | Industritekniker para Poppies Bakeries Ekeby AB | Poppies Bakeries Ekeby AB | Biotecnologia | não divulgado | 2026-12-09 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Linköping | Saab Naval söker seniora mjukvaruutvecklare | Saab Naval söker seniora Desenvolvedor de software | SAAB Aktiebolag | Ciência da Computação | não divulgado | 2026-12-08 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Estocolmo | Senior Data Engineer | Sênior Engenheiro de dados | Baronit AB | Ciência da Computação | não divulgado | 2026-12-08 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Suécia | Luleå | DevOps Ingengör | DevOps Ingengör | Rosenthal, Emanuel | Ciência da Computação | não divulgado | 2026-12-08 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31829802) |
 | Suécia | Solna | DevOps Engineer | Engenheiro de DevOps | Lynqa AB | Ciência da Computação | não divulgado | 2026-12-08 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31828567) |
 | Suécia | DEGERHAMN | Säsongspersonal till naturum Ottenby | Säsongspersonal para naturum Ottenby | Sveriges Ornitologiska Fören Birdlife Sverige | Biotecnologia | não divulgado | 2026-12-08 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31826780) |
 | Suécia | Öregrund | Miljöanalysassistent med fokus på kustfiskövervakning | Miljöanalysassistent med fokus på kustfiskövervakning | Sveriges Lantbruksuniversitet | Biotecnologia | não divulgado | 2026-12-08 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31825511) |
+| Suécia | Linköping | Biolog/biomedicinsk analytiker till neuromuskulära enheten | Biolog/biomedicinsk analytiker para neuromuskulära enheten | REGION ÖSTERGÖTLAND | Interseção | não divulgado | 2026-12-08 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Suécia | Upsália | Bioinformatiker, tidsbegränsad | Bioinformata, tidsbegränsad | Uppsala Universitet | Outros | não divulgado | 2026-12-08 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31828449) |
+| Suécia | Estocolmo | Laboratorietekniker | Técnico de laboratório | Stockholms Universitet | Biotecnologia | não divulgado | 2026-12-08 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Lidköping | Laboratorietekniker inom PFAS för nattarbete | Técnico de laboratório inom PFAS för nattarbete | Eurofins National Service Center Sweden AB | Biotecnologia | não divulgado | 2026-12-08 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Kumla | Servicetekniker med fokus på fältarbete och teknik | Servicetekniker med fokus på fältarbete e teknik | H2O Teknik Mellansverige AB | Biotecnologia | não divulgado | 2026-12-08 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Remoto | Worldwide | Inside Sales Contractor | Inside Sales Contractor | Credit Wellness, LLC | Outros | não divulgado | 2026-12-08 | Remotive | [Abrir vaga](https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540) |
+| Suécia | Västerås | Mjukvaruutvecklare C++/Python (ROS 2) Västerås | Desenvolvedor de software C++/Python (ROS 2) Västerås | Soros Consulting AB | Ciência da Computação | não divulgado | 2026-12-07 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | ÖREBRO | Systemutvecklare | Desenvolvedor de sistemas | NDP IT AB | Ciência da Computação | não divulgado | 2026-12-07 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Suécia | Malmö | Företagsläkare till Feelgood i Malmö och Lund | Företagsläkare para Feelgood i Malmö e Lund | Feelgood Företagshälsovård AB | Outros | não divulgado | 2026-12-07 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31820842) |
+| Suécia | Karlskrona | Laboratorietekniker till semestervikariat | Técnico de laboratório para vaga temporária de verão | Karlskrona kommun | Biotecnologia | não divulgado | 2026-12-07 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Lerum | Laboratorietekniker | Técnico de laboratório | Roi Rekrytering Sverige AB | Biotecnologia | não divulgado | 2026-12-07 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Kumla | Water Treatment Specialist till NG Nordic | Water Treatment especialista para NG Nordic | AxÖ Consulting AB | Outros | não divulgado | 2026-12-07 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Remoto | Worldwide | Tier III Service Desk Engineer | Tier III Service Desk engenheiro | Unio Digital | Ciência da Computação | não divulgado | 2026-12-07 | Remotive | [Abrir vaga](https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045) |
 | Remoto | USA | US Remote Patient Care Advocate (Customer Service) | US Remote Patient Care Advocate (Customer Service) | VXI Global Solutions | Outros | não divulgado | 2026-12-05 | Remotive | [Abrir vaga](https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168) |
 | Portugal | Lisboa | Integration Platform Engineer Expert | Integration Engenheiro de plataforma Expert | Olisipo | Ciência da Computação | não divulgado | 04/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519088/integration-platform-engineer-expert) |
@@ -2027,7 +3440,9 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Espanha | Madri | SAP IS-U Billing Specialist - 100% Remoto | SAP IS-U Billing especialista - 100% Remoto | Grupo Digital | Outros | não divulgado | 2026-12-04 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/sap-is-u-billing-specialist-100-remoto/70849) |
 | Suécia | Tystberga | Utvecklare Digitala Lösningar- Studsvik | Desenvolvedor Digitala Lösningar- Studsvik | Studsvik Nuclear Aktiebolag | Ciência da Computação | não divulgado | 2026-12-04 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31815626) |
 | Suécia | Malmö | Data Engineer | Engenheiro de dados | Sigma Industry Evolution AB | Ciência da Computação | não divulgado | 2026-12-04 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31815055) |
-| Suécia | Upsália | QC Laboratorieingenjör | QC Engenheiro de laboratório | Randstad AB | Biotecnologia | não divulgado | 2026-12-04 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31817853) |
+| Suécia | Linköping | Systemutvecklare Linköping | Desenvolvedor de sistemas Linköping | Quattro Bemanning & Rekrytering AB | Ciência da Computação | não divulgado | 2026-12-04 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | UPPSALA | Adeccos kund Thermo Fisher Scientific söker en operatör med labvana | Adeccos kund Thermo Fisher Scientific söker en operatör med labvana | Adecco Sweden Aktiebolag | Biotecnologia | não divulgado | 2026-12-04 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Rönnäng | Linjeledare till Klädesholmen Seafood på Tjörn | Linjeledare para Klädesholmen Seafood på Tjörn | Sjötun Rekrytering AB | Biotecnologia | não divulgado | 2026-12-04 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Remoto | Worldwide | Freelance Writer | Freelance Writer | IAPWE | Outros | não divulgado | 2026-12-04 | Remotive | [Abrir vaga](https://remotive.com/remote-jobs/writing/freelance-writer-1185979) |
 | Portugal | Aveiro | QA Engineer - Manual Testing | QA engenheiro - Manual Testing | Dellent | Ciência da Computação | não divulgado | 03/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518824/qa-engineer-manual-testing) |
 | Portugal | Aveiro | QA Engineer - Test Automation | QA engenheiro - Test Automation | Withus | Ciência da Computação | não divulgado | 03/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519908/qa-engineer-test-automation) |
@@ -2047,8 +3462,13 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Remoto | Worldwide | Freelance Copywriter | Freelance Copywriter | Coalition Technologies | Interseção | não divulgado | 2026-12-02 | Remotive | [Abrir vaga](https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306) |
 | Suécia | Gotemburgo | Fullstack utvecklare | Fullstack Desenvolvedor | Zcelero AB | Ciência da Computação | não divulgado | 2026-12-01 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31802099) |
 | Suécia | Södertälje | Integration Specialist / utvecklare | Integration especialista / Desenvolvedor | NDP IT AB | Ciência da Computação | não divulgado | 2026-12-01 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31802866) |
+| Suécia | Estocolmo | Senior Data Engineer | Sênior Engenheiro de dados | Oneflow AB | Ciência da Computação | não divulgado | 2026-12-01 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Sundbyberg | IT-specialist DevOps inom IT-övervakning | IT-especialista DevOps inom IT-övervakning | Svenska Kraftnät | Ciência da Computação | não divulgado | 2026-12-01 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Suécia | Estocolmo | Postdoktor i omställning av livsmedelssystemet | Postdoktor i omställning av livsmedelssystemet | Stockholms Universitet | Biotecnologia | não divulgado | 2026-12-01 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31801484) |
+| Suécia | Sala | Sommarvikarier till Laboratoriemedicins verksamheter, sommaren 2027 | Sommarvikarier para Laboratoriemedicins verksamheter, sommaren 2027 | REGION VÄSTMANLAND | Biotecnologia | não divulgado | 2026-12-01 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Suécia | Kalmar | Företagsläkare - uppdrag i Kalmar län | Företagsläkare - uppdrag i Kalmar län | Valora bemanning AB | Biotecnologia | não divulgado | 2026-12-01 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31799417) |
+| Suécia | Piteå | Sommarvikariat Laboratorietekniker | Sommarvaga temporária Técnico de laboratório | Smurfit Westrock Piteå Aktiebolag | Biotecnologia | não divulgado | 2026-12-01 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Upsália | Laboratorietekniker inom GMP till Eurofins BioPharma | Técnico de laboratório inom GMP para Eurofins BioPharma | Eurofins National Service Center Sweden AB | Biotecnologia | não divulgado | 2026-12-01 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Portugal | Lisboa | Data Engineer w/Databricks & PySpark | Engenheiro de dados w/Databricks & PySpark | Aubay | Ciência da Computação | não divulgado | 30/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519719/data-engineer-w-databricks-pyspark) |
 | Portugal | Lisboa | Senior Python Developer | Sênior Python desenvolvedor | Neotalent Conclusion | Ciência da Computação | não divulgado | 30/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519416/senior-python-developer) |
 | Portugal | Lisboa | Engenheiro de AI/ML | Engenheiro de AI/ML | Visual Thinking | Outros | não divulgado | 30/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518883/engenheiro-de-ai-ml) |
@@ -2059,6 +3479,8 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Portugal | Lisboa | Engenheiro de AI/ML | Engenheiro de AI/ML | HOT | Outros | não divulgado | 30/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/520163/engenheiro-de-ai-ml) |
 | Suécia | Västerås | Mjukvaruutvecklare C++/Python (ROS 2) | Desenvolvedor de software C++/Python (ROS 2) | Soros Consulting AB | Ciência da Computação | não divulgado | 2026-11-30 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31792167) |
 | Suécia | Estocolmo | Devops Engineer | Engenheiro de DevOps | Techrytera AB | Ciência da Computação | não divulgado | 2026-11-30 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31796515) |
+| Suécia | Linköping | Systemutvecklare | Desenvolvedor de sistemas | AFRY AB | Ciência da Computação | não divulgado | 2026-11-30 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Halmstad | Erfaren Systemutvecklare | Erfaren Desenvolvedor de sistemas | Nordic Travel Clearing AB | Ciência da Computação | não divulgado | 2026-11-30 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Suécia | Kungsängen | 1:a Laboratorieingenjör till QC Support i Brunna | 1:a Engenheiro de laboratório para QC Support i Brunna | Fresenius Kabi AB | Biotecnologia | não divulgado | 2026-11-30 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31793219) |
 | Suécia | Kungsängen | Laboratorieingenjörer till Brunna | Engenheiros de laboratório para Brunna | Fresenius Kabi AB | Biotecnologia | não divulgado | 2026-11-30 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31793221) |
 | Suécia | Linköping | Bioinformatiker | Bioinformata | REGION ÖSTERGÖTLAND | Outros | não divulgado | 2026-11-30 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31794450) |
@@ -2085,6 +3507,7 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Suécia | Arboga | Mjukvaruutvecklare Aircraft Simulation | Desenvolvedor de software Aircraft Simulation | SAAB Aktiebolag | Ciência da Computação | não divulgado | 2026-11-27 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31785522) |
 | Suécia | Gotemburgo | DevOps Engineer | Engenheiro de DevOps | Alten Sverige Aktiebolag | Ciência da Computação | não divulgado | 2026-11-27 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31788858) |
 | Suécia | Upsália | Forskningsspecialist | Forskningsspecialist | Sveriges Lantbruksuniversitet | Interseção | não divulgado | 2026-11-27 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31788019) |
+| Suécia | Falun | Laboratorietekniker/ Undersköterska/ Sjuksköterska, Mikrobiologen | Técnico de laboratório/ Auxiliar de enfermagem/ Enfermeiro, Mikrobiologen | REGION DALARNA | Biotecnologia | não divulgado | 2026-11-27 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Portugal | Lisboa | DevOps/Platform Engineer | DevOps/Engenheiro de plataforma | Neotalent Conclusion | Ciência da Computação | não divulgado | 26/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519410/devops-platform-engineer) |
 | Suécia | Linköping | Mjukvaruutvecklare inom inbyggda system | Desenvolvedor de software inom inbyggda system | Sigma Technology Embedded Solutions AB | Interseção | não divulgado | 2026-11-26 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31780025) |
 | Suécia | Estocolmo | Junior Data Engineer | Júnior Engenheiro de dados | Avanade Sweden AB | Ciência da Computação | não divulgado | 2026-11-26 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31784256) |
@@ -2103,30 +3526,41 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Portugal | Lisboa | Tecnico de Deskside | Tecnico de Deskside | Olisipo | Outros | não divulgado | 25/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519169/tecnico-de-deskside) |
 | Portugal | Lisboa | Frontend Developer (Angular) | Desenvolvedor frontend | HOT | Ciência da Computação | não divulgado | 25/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/520234/frontend-developer-angular) |
 | Portugal | Lisboa | React Developer | React desenvolvedor | Neotalent Conclusion | Ciência da Computação | não divulgado | 25/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519855/react-developer) |
+| Suécia | Gotemburgo | Senior Embedded Mjukvaruutvecklare C/C++ | Sênior Embedded Desenvolvedor de software C/C++ | Capgemini Engineering Sverige AB | Ciência da Computação | não divulgado | 2026-11-25 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31776141) |
 | Suécia | Upsália | Laboratorieingenjör | Engenheiro de laboratório | Sveriges Lantbruksuniversitet | Biotecnologia | não divulgado | 2026-11-25 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31776976) |
 | Suécia | Upsália | Laboratory Engineer | Engenheiro de laboratório | Sveriges Lantbruksuniversitet | Interseção | não divulgado | 2026-11-25 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31776987) |
 | Alemanha | Europe, EMEA, Germany, European timezones | Produktspezialist:in (German-speaking) | Produktspezialist:in (German-speaking) | Creative Force | Outros | não divulgado | 2026-11-25 | Remotive | [Abrir vaga](https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212) |
 | Espanha | Madri | Senior IBM FileNet Technical Consultant / SME | Sênior IBM FileNet Technical Consultor / SME | Grupo Digital | Outros | não divulgado | 2026-11-24 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/senior-ibm-filenet-technical-consultant-sme/70824) |
+| Suécia | Linköping | Mjukvaruutvecklare till autonoma farkoster | Desenvolvedor de software para autonoma farkoster | SAAB Aktiebolag | Ciência da Computação | não divulgado | 2026-11-24 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Suécia | Lysekil | Två miljöanalysassistenter med mycket fälttjänstgöring, SLU Aqua Lysekil | Två miljöanalysassistenter med mycket fälttjänstgöring, SLU Aqua Lysekil | Sveriges Lantbruksuniversitet | Interseção | não divulgado | 2026-11-24 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31770789) |
 | Suécia | Härnösand | Företagsläkare till Regionhälsan, Sundsvall | Företagsläkare para Regionhälsan, Sundsvall | REGION VÄSTERNORRLAND | Biotecnologia | não divulgado | 2026-11-24 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31773960) |
+| Suécia | Linköping | Senior Matrialingenjör/Kompositspecialist - Polymera Kompositer | Sênior Matrial Engenheiro/Kompositspecialist - Polymera Kompositer | Element Materials Technology AB | Outros | não divulgado | 2026-11-24 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Estocolmo | Provtagare, drogtester på arbetsplatser, Luleå | Provtagare, drogtester på arbetsplatser, Luleå | Ljung & Sjöberg Aktiebolag | Outros | não divulgado | 2026-11-24 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Remoto | Americas, LATAM, Canada, USA timezones | WordPress Theme & Plugin Developer | WordPress Theme & Plugin desenvolvedor | Steward Web Development | Ciência da Computação | não divulgado | 2026-11-24 | Remotive | [Abrir vaga](https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179) |
 | Portugal | Lisboa | Mid-Level Java/GCP Technical Lead | Mid-Level Java/GCP Technical líder | ITDS Portugal | Outros | não divulgado | 23/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518610/tech-lead-business-system-owner) |
 | Portugal | não informada | Tech Lead Frontend | Tech líder Frontend | Neotalent Conclusion | Ciência da Computação | não divulgado | 23/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519371/tech-lead-frontend) |
 | Suécia | Halmstad | Fullstack utvecklare | Fullstack Desenvolvedor | Våning 18 AB | Ciência da Computação | não divulgado | 2026-11-23 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31765637) |
 | Suécia | Gotemburgo | Embedded utvecklare inom VHDL/FGPA | Embedded Desenvolvedor inom VHDL/FGPA | Friday Väst AB | Ciência da Computação | não divulgado | 2026-11-23 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31767387) |
 | Suécia | Jönköping | Mjukvaruutvecklare C# | Desenvolvedor de software C# | Procruitment AB | Ciência da Computação | não divulgado | 2026-11-23 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31766492) |
+| Suécia | Gotemburgo | Senior DevOps ingenjör till Syntronic | Sênior DevOps Engenheiro para Syntronic | Syntronic Aktiebolag | Ciência da Computação | não divulgado | 2026-11-23 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | MALMÖ | Laboratorietekniker - Kvalitetskontroll (QC) Kimrök Kemiindustrin | Técnico de laboratório - Kvalitetskontroll (QC) Kimrök Kemiindustrin | Norcarb Engineered Carbons AB | Biotecnologia | não divulgado | 2026-11-23 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Portugal | Lisboa | Software Engineer (Java) | Engenheiro de software | Devoteam | Ciência da Computação | não divulgado | 22/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518875/software-engineer-java) |
 | Portugal | não informada | AWS Cloud Engineer | AWS Engenheiro de nuvem | Neotalent Conclusion | Ciência da Computação | não divulgado | 22/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519282/aws-cloud-engineer) |
 | Suécia | Arboga | Senior mjukvaruutvecklare | Sênior Desenvolvedor de software | SAAB Aktiebolag | Ciência da Computação | não divulgado | 2026-11-20 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31756053) |
 | Suécia | Estocolmo | Data Engineer | Engenheiro de dados | Cognizant Technology Solutions Sweden AB | Ciência da Computação | não divulgado | 2026-11-20 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31736619) |
+| Suécia | Upsália | Laboratorietekniker Uppsala | Técnico de laboratório Uppsala | Jurek Recruitment & Consulting AB | Biotecnologia | não divulgado | 2026-11-20 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Linköping | Material- och laboratorietekniker | Material- e Técnico de laboratório | Academic Work Sweden AB | Biotecnologia | não divulgado | 2026-11-20 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Portugal | Lisboa | Platform Engineer | Engenheiro de plataformas | Sonae MC | Ciência da Computação | não divulgado | 19/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518779/platform-engineer) |
 | Portugal | Lisboa | Senior Platform Engineer | Sênior Engenheiro de plataforma | Fyld | Ciência da Computação | não divulgado | 19/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519436/senior-platform-engineer) |
 | Portugal | Porto | Android Developer | Desenvolvedor Android | Ebankit - Omnichannel Innovation | Ciência da Computação | não divulgado | 19/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519250/android-developer) |
 | Espanha | Madri | Solution Architect - Security & IAM / Remoto | Solution arquiteto - Security & IAM / Remoto | Grupo Digital | Ciência da Computação | não divulgado | 2026-11-19 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/solution-architect-security-iam-remoto/70820) |
+| Suécia | Estocolmo | Senior Data Engineer | Sênior Engenheiro de dados | Soros Consulting AB | Ciência da Computação | não divulgado | 2026-11-19 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Suécia | FINSPÅNG | Metallograf till Gränges | Metallograf para Gränges | DC Talents AB | Biotecnologia | não divulgado | 2026-11-19 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31754426) |
 | Remoto | USA | Content Reviewer - United States | Content Reviewer - United States | TELUS Digital | Biotecnologia | não divulgado | 2026-11-19 | Remotive | [Abrir vaga](https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177) |
 | Espanha | Madri | DevOps Automation Engineer (Ansible) / remoto España | DevOps Engenheiro de automação (Ansible) / remoto España | Grupo Digital | Ciência da Computação | não divulgado | 2026-11-18 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/devops-automation-engineer-ansible-remoto-espana/70819) |
 | Espanha | Madri | Consultor/a SAP SuccessFactors Learning (LMS) / Remoto | Consultor/a SAP SuccessFactors Learning (LMS) / Remoto | Grupo Digital | Outros | não divulgado | 2026-11-18 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/consultor-sap-successfactors-learning-lms-remoto/70818) |
+| Suécia | Sundbyberg | Senior DevOps Platform Engineer | Sênior DevOps Engenheiro de plataforma | Castra Group AB | Ciência da Computação | não divulgado | 2026-11-18 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Malmö | DevOps Engineer hos Sandberg Development | DevOps engenheiro hos Sandberg Development | Cabeza rekrytering och konsulting AB | Ciência da Computação | não divulgado | 2026-11-18 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Suécia | LUND | Bioinformatician with experience in eDNA and AI | Bioinformatician with experience in eDNA and AI | Microdentify Sweden AB | Outros | não divulgado | 2026-11-18 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31747436) |
 | Portugal | Lisboa | SAP SD Consultant - Master Data & EDI | SAP SD Consultor - Master Data & EDI | YellowIpe | Ciência da Computação | não divulgado | 17/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519385/sap-sd-consultant-master-data-edi) |
 | Portugal | Lisboa | Backend Developer - .NET / Azure | Backend desenvolvedor - .NET / Azure | YellowIpe | Ciência da Computação | não divulgado | 17/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519342/backend-developer-net-azure) |
@@ -2144,6 +3578,7 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Suécia | Linköping | Utvecklare inom Embedded C/C++ | Desenvolvedor inom Embedded C/C++ | AFRY AB | Ciência da Computação | não divulgado | 2026-11-16 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31733418) |
 | Portugal | Lisboa | Senior Fullstack Java & React Developer | Sênior Fullstack Java & React desenvolvedor | Dellent | Ciência da Computação | não divulgado | 13/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518348/senior-fullstack-java-react-developer) |
 | Espanha | Madri | Gestor Observabilidad " Eventos" Remoto España | Gestor observabilidadeee " Eventos" Remoto España | Grupo Digital | Outros | não divulgado | 2026-11-13 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/gestor-observabilidad-eventos-remoto-espana/70808) |
+| Suécia | UPPSALA | Laboratory Engineer | Engenheiro de laboratório | Q-Med Aktiebolag | Interseção | não divulgado | 2026-11-13 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Portugal | Lisboa | Senior Mobile Developer - React Native | Sênior Desenvolvedor mobile - React Native | YellowIpe | Ciência da Computação | não divulgado | 12/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518604/senior-mobile-developer-react-native) |
 | Suécia | Sundsvall | DevOps Engineer | Engenheiro de DevOps | Knightec Group Software and Cloud AB | Ciência da Computação | não divulgado | 2026-11-12 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31722801) |
 | Portugal | Lisboa | Senior Data Engineer | Sênior Engenheiro de dados | FYRE | Ciência da Computação | não divulgado | 11/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518233/senior-data-engineer) |
@@ -2157,6 +3592,7 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Suécia | Bromma | Backend Utvecklare PL/SQL | Backend Desenvolvedor PL/SQL | Aktiebolaget Trav och Galopp | Ciência da Computação | não divulgado | 2026-11-09 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31706050) |
 | Suécia | Estocolmo | Data Engineer | Engenheiro de dados | Gears of Leo AB | Ciência da Computação | não divulgado | 2026-11-09 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31706295) |
 | Suécia | Örebro | Mjukvaruutvecklare C/C++ | Desenvolvedor de software C/C++ | Krets Consulting Group AB | Ciência da Computação | não divulgado | 2026-11-06 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31698548) |
+| Suécia | Södertälje | Mikrobiolog inom QC (Framtida uppdrag via KellyOCG) | Mikrobiolog inom QC (Framtida uppdrag via KellyOCG) | KellyOCG Sweden AB | Biotecnologia | não divulgado | 2026-11-06 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Portugal | Lisboa | Security Expert | Security Expert | YellowIpe | Ciência da Computação | não divulgado | 05/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518593/security-expert) |
 | Portugal | Lisboa | AWS Security Architect | AWS Security arquiteto | Integer Consulting | Ciência da Computação | não divulgado | 05/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518669/aws-security-architect) |
 | Portugal | Lisboa | Security Engineer | Engenheiro de segurança | Wamos Portugal | Ciência da Computação | não divulgado | 05/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519132/security-engineer) |
@@ -2174,6 +3610,7 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Suécia | Linköping | Senior utvecklare med AI-fokus | Sênior Desenvolvedor med AI-fokus | Knowit Aktiebolag (publ) | Ciência da Computação | não divulgado | 2026-11-02 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31671833) |
 | Suécia | Linköping | Embedded Utvecklare - Försvarsindustri | Embedded Desenvolvedor - Försvarsindustri | Knowit Aktiebolag (publ) | Ciência da Computação | não divulgado | 2026-11-02 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31671806) |
 | Suécia | Estocolmo | Mjukvaruutvecklare inom försvarsindustri | Desenvolvedor de software inom försvarsindustri | Knowit Aktiebolag (publ) | Ciência da Computação | não divulgado | 2026-11-02 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31671756) |
+| Suécia | Linkoping | Systemutvecklare | Desenvolvedor de sistemas | Xamera AB | Ciência da Computação | não divulgado | 2026-11-02 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Portugal | Lisboa | QA Engineer | Engenheiro de qualidade | YellowIpe | Ciência da Computação | não divulgado | 29/10/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518633/qa-engineer) |
 | Espanha | Madri | Desarrollador/a de Aplicaciones Python y JavaScript / Torrejón de Ardoz / Híbrido | Desenvolvedor/a de Aplicaciones Python y JavaScript / Torrejón de Ardoz / Híbrido | Grupo Digital | Outros | não divulgado | 2026-10-28 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/desarrollador-aplicaciones-python-javascript-torrejon-ardoz-hibrido/70783) |
 | Espanha | Madri | Consultor/a SAP Logística (MM/SD) Temporal | Consultor/a SAP Logística (MM/SD) Temporal | Grupo Digital | Outros | não divulgado | 2026-10-28 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/consultor-sap-logistica-mm-sd-temporal/70781) |
@@ -2181,6 +3618,7 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Espanha | Madri | Técnico/a DevSecOps Junior 7:30-15:30h (Remoto 100 %) | Técnico/a DevSecOps Junior 7:30-15:30h (Remoto 100 %) | Grupo Digital | Outros | não divulgado | 2026-10-26 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/tecnico-devsecops-junior-730-1530h-remoto-100/70777) |
 | Espanha | Madri | Consultor/a SAP S/4Hana IIS & MM (Remoto) | Consultor/a SAP S/4Hana IIS & MM (Remoto) | Grupo Digital | Outros | não divulgado | 2026-10-26 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/consultor-sap-s-4hana-iis-mm-remoto/70776) |
 | Espanha | Madri | Data & AI / Full-Stack Software Engineer - ASPERA | Data & AI / Full-Stack Engenheiro de software - ASPERA | Grupo Digital | Ciência da Computação | não divulgado | 2026-10-23 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/data-ai-full-stack-software-engineer-aspera/70769) |
+| Suécia | Estocolmo | Mjukvaruutvecklare inom Embedded Systems | Desenvolvedor de software inom Embedded Systems | Avalon Innovation Technology AB | Ciência da Computação | não divulgado | 2026-10-22 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Espanha | Madri | Analista Programador/a Senior SAP HCM (Temporal) | Analista Programador/a Senior SAP HCM (Temporal) | Grupo Digital | Outros | não divulgado | 2026-10-13 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/analista-programador-senior-sap-hcm-temporal/70745) |
 | Espanha | Madri | Consultor/a SAP SuccessFactors (SFSF) Remoto | Consultor/a SAP SuccessFactors (SFSF) Remoto | Grupo Digital | Outros | não divulgado | 2026-10-13 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/consultor-sap-successfactors-sfsf-remoto/70746) |
 | Suécia | Estocolmo | DevOps Engineer | Engenheiro de DevOps | AFRY AB | Ciência da Computação | não divulgado | 2026-10-13 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31588236) |
@@ -2200,9 +3638,12 @@ A estrutura tributária determina o salário líquido efetivo do profissional. A
 | Espanha | Madri | Full Stack Developer Java (AI-Native) Inglés Alto | Full Stack desenvolvedor Java (AI-Native) Inglés Alto | Grupo Digital | Ciência da Computação | não divulgado | 2026-09-15 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/full-stack-developer-java-ai-native-ingles-alto/70691) |
 | Espanha | Madri | Desarrollador/a Senior Drupal : España · Remoto | Desenvolvedor/a sênior Drupal : España · Remoto | Grupo Digital | Outros | não divulgado | 2026-09-14 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/desarrollador-senior-drupal-espana-remoto/70685) |
 | Espanha | Castilla y León | Técnico/a Comunicaciones En Servicio Emergencias Sector Público | Técnico/a Comunicaciones En Servicio Emergencias Sector Público | Telefónica Soluciones de Outsourcing | Outros | não divulgado | 2026-09-11 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/tecnico-comunicaciones-servicio-emergencias-sector-publico/60306) |
+| Suécia | Estocolmo | Systemutvecklare | Desenvolvedor de sistemas | BRS Networks AB | Ciência da Computação | não divulgado | 2026-09-02 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Suécia | Estocolmo | Azure DevOps Specialist | Azure DevOps especialista | A Hub AB | Ciência da Computação | não divulgado | 2026-08-14 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31355669) |
 | Espanha | Galicia | Operador/a de Sistemas Distribuidos (Unix / Entornos Mixtos) 24x7 | Operador/a de Sistemas Distribuidos (Unix / Entornos Mixtos) 24x7 | ISS Profesionalia | Outros | não divulgado | 2026-08-10 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/operador-sistemas-distribuidos-unix-entornos-mixtos-24x7/70647) |
 | Espanha | Galicia | Operador/a de Sistemas Mainframe (z/OS) 24x7 | Operador/a de Sistemas Mainframe (z/OS) 24x7 | ISS Profesionalia | Outros | não divulgado | 2026-08-10 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/operador-sistemas-mainframe-z-24x7/70646) |
+| Suécia | Estocolmo | Cloud / DevOps Engineer | Cloud / DevOps engenheiro | EdZa AB | Ciência da Computação | não divulgado | 2026-08-04 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Estocolmo | Senior Data Engineer | Sênior Engenheiro de dados | Edge of Talent AB | Ciência da Computação | não divulgado | 2026-07-24 | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
 | Suécia | Gotemburgo | Embedded Mjukvaruutvecklare | Embedded Desenvolvedor de software | Consat Digital Solutions AB | Ciência da Computação | não divulgado | 2026-07-08 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31259397) |
 | Suécia | Estocolmo | Data Engineer | Engenheiro de dados | Viaplay Group Sweden AB | Ciência da Computação | não divulgado | 2026-06-23 | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31207318) |
 | Alemanha | Kassel | Software-Entwickler (m/w/d) | Software-Desenvolvedor (m/w/d) | KNDS | Ciência da Computação | não divulgado |  | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
@@ -3273,6 +4714,930 @@ Complemento para países sem API pública acessível nesta edição.
 | Luxemburgo | Roeser | Microbiologista de Alimentos | Microbiologista de Alimentos | Luxlait | Microbiologia | Presencial |
 | Luxemburgo | Bascharage | Analista de Qualidade (Laticínios) | Analista de Qualidade (Laticínios) | Groupe Cactus | Qualidade (controle de qualidade) | Presencial |
 | Luxemburgo | Luxemburgo | Financial Analyst | Analista financeiro | POST Luxembourg | Geral (qualquer formação) | Híbrido |
+
+### 14.4 Vagas coletadas em portais de emprego (cargo original e em português)
+
+Coleção desta edição nos portais de emprego da Alemanha, Portugal, Bélgica e Espanha, com o cargo no idioma original e a tradução para português, o perfil do cargo (técnico e vocacional, nível superior ou intermediário) e a exigência de formação declarada no anúncio. As duas áreas de interesse aparecem primeiro, ordenadas por fonte e país; o link leva ao anúncio no portal de origem.
+
+| País | Cidade | Cargo (original) | Cargo em português | Empresa | Área | Perfil do cargo | Exigência de formação | Publicação | Fonte | Link |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Portugal | Porto | Site Reliability Engineer (SRE) | Confiabilidade de Sites Engenheiro(a) (SRE) | KWAN | Ciencia da Computacao | Nível superior | Não informado | 02/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519417/site-reliability-engineer-sre) |
+| Portugal | Porto | Senior Site Reliability Engineer | Sênior Confiabilidade de Sites Engenheiro(a) | Capgemini Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519777/senior-site-reliability-engineer) |
+| Portugal | Lisboa | Site Reliability Engineer - PSRE | Confiabilidade de Sites Engenheiro(a) - PSRE | Randstad Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519591/site-reliability-engineer-psre) |
+| Portugal | Porto | Site Reliability Engineer | Confiabilidade de Sites Engenheiro(a) | KWAN | Ciencia da Computacao | Nível superior | Não informado | 02/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518546/site-reliability-engineer) |
+| Portugal | Porto | Database Platform Engineer | Database Plataforma Engenheiro(a) | YellowIpe | Ciencia da Computacao | Nível superior | Não informado | 02/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519186/database-platform-engineer) |
+| Portugal | Porto | Data Platform Engineer | Dados Plataforma Engenheiro(a) | YellowIpe | Ciencia da Computacao | Nível superior | Não informado | 02/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518916/data-platform-engineer) |
+| Portugal | Lisboa | DevOps/Platform Engineer | DevOps/Plataforma Engenheiro(a) | Neotalent Conclusion | Ciencia da Computacao | Nível superior | Não informado | 26/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519410/devops-platform-engineer) |
+| Portugal | Lisboa | Platform Engineer | Plataforma Engenheiro(a) | Sonae MC | Ciencia da Computacao | Nível superior | Não informado | 19/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518779/platform-engineer) |
+| Portugal | Lisboa | Senior Platform Engineer | Sênior Plataforma Engenheiro(a) | Fyld | Ciencia da Computacao | Nível superior | Não informado | 19/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519436/senior-platform-engineer) |
+| Portugal | Lisboa | Cloud & Data Platform Engineer | Nuvem & Dados Plataforma Engenheiro(a) | IT House - Global Business Solutions | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518919/cloud-data-platform-engineer) |
+| Portugal | Porto | Cloud e Data Platform Engineer | Nuvem e Dados Plataforma Engenheiro(a) | YellowIpe | Ciencia da Computacao | Nível superior | Não informado | 02/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519734/cloud-e-data-platform-engineer) |
+| Portugal | Lisboa | Integration Platform Engineer Expert | Integração Plataforma Engenheiro(a) Expert | Olisipo | Ciencia da Computacao | Nível superior | Não informado | 28/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518987/integration-platform-engineer-expert) |
+| Portugal | não informada | Senior Platform Engineer (Azure / UiPath) | Sênior Plataforma Engenheiro(a) (Azure / UiPath) | Integer Consulting | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519271/senior-platform-engineer-azure-uipath) |
+| Portugal | não informada | Senior Platform Engineer (Azure / AI Development) | Sênior Plataforma Engenheiro(a) (Azure / AI Development) | Integer Consulting | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519272/senior-platform-engineer-azure-ai-development) |
+| Portugal | Lisboa | Senior DevOps Engineer - Automation and Platform Engineering | Sênior DevOps Engenheiro(a) - Automação Plataforma Engineering | ITDS Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/517889/senior-devops-engineer-automation-and-platform-engineering) |
+| Portugal | Porto | Junior Backend developer (Estágio + Talento) | Júnior Backend Desenvolvedor(a) (Estágio + Talento) | HOT | Ciencia da Computacao | Intermediário ou não especificado | Estágio | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519426/junior-backend-developer-estagio-talento) |
+| Portugal | não informada | Outsystems Developer | Outsystems Desenvolvedor(a) | HCCM Consulting | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518621/outsystems-developer) |
+| Portugal | não informada | Senior Java Spring Boot Developer - Payments Microservices | Sênior Java Spring Boot Desenvolvedor(a) - Payments Microservices | ITDS Portugal | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518572/senior-java-spring-boot-developer-payments-microservices) |
+| Portugal | Lisboa | Senior Java Full Stack Developer | Sênior Java Full Stack Desenvolvedor(a) | Neotalent Conclusion | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518872/senior-java-full-stack-developer) |
+| Portugal | não informada | Senior Fullstack Developer - Java (French Speaker) | Sênior Fullstack Desenvolvedor(a) - Java (French Speaker) | Neotalent Conclusion | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/517713/senior-fullstack-developer-java-french-speaker) |
+| Portugal | Lisboa | Senior Fullstack Java & React Developer | Sênior Fullstack Java & React Desenvolvedor(a) | Dellent | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 13/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518348/senior-fullstack-java-react-developer) |
+| Portugal | Lisboa | Java Developer | Desenvolvedor(a) Java | Olisipo | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 14/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518971/java-developer) |
+| Portugal | Porto | Software Developer (Java) | Desenvolvedor(a) de Software (Java) | Devoteam | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519375/software-developer-java) |
+| Portugal | Porto | Senior Java Backend | Sênior Java Backend | Dellent | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518529/senior-java-backend) |
+| Portugal | não informada | Mid-Level Java & Angular Fullstack Developer - IT Risks Project | Pleno Java & Angular Fullstack Desenvolvedor(a) - IT Risks Projeto | não informado | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518266/mid-level-java-angular-fullstack-developer-it-risks-project) |
+| Portugal | Lisboa | Software Engineer (Java) | Engenheiro(a) de Software (Java) | Devoteam | Ciencia da Computacao | Nível superior | Não informado | 22/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518875/software-engineer-java) |
+| Portugal | não informada | Tech Lead Fullstack Java/Angular Developer (with GCP) | Tech Líder Fullstack Java/Angular Desenvolvedor(a) (with GCP) | Dellent | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519281/tech-lead-fullstack-java-angular-developer-with-gcp) |
+| Portugal | não informada | Senior Java Full Stack Developer - KYC Referential and Onboarding | Sênior Java Full Stack Desenvolvedor(a) - KYC Referential Onboarding | não informado | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518366/senior-full-stack-developer-kyc-referential) |
+| Portugal | não informada | Senior Java Full Stack Developer - KYC Referential & Onboarding | Sênior Java Full Stack Desenvolvedor(a) - KYC Referential & Onboarding | não informado | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518367/senior-full-stack-developer-kyc-referential) |
+| Portugal | Porto | Java Back-End Developer | Java Back-End Desenvolvedor(a) | IT House - Global Business Solutions | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518743/java-back-end-developer) |
+| Portugal | Porto | Full Stack Developer Java w/Angular - French Speaker | Full Stack Desenvolvedor(a) Java w/Angular - French Speaker | KCS IT | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519630/full-stack-developer-java-w-angular-french-speaker) |
+| Portugal | não informada | FullStack Developer (Java + React) | FullStack Desenvolvedor(a) (Java + React) | Integer Consulting | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519480/fullstack-developer-java-react) |
+| Portugal | Lisboa | Senior Data Engineer / Solutions Architect | Sênior Engenheiro(a) de Dados / Soluções Architect | FYRE | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518924/senior-data-engineer-solutions-architect) |
+| Portugal | não informada | Solutions Architect for Data & Analytics | Soluções Architect Dados & Análise de Dados | Neotalent Conclusion | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519534/solutions-architect-for-data-analytics) |
+| Portugal | Lisboa | Data Analyst | Dados Analista | Neotalent Conclusion | Ciencia da Computacao | Nível superior | Não informado | 28/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519311/data-analyst) |
+| Portugal | Lisboa | SAP SD Consultant - Master Data & EDI | SAP SD Consultor(a) - Master Dados & EDI | YellowIpe | Ciencia da Computacao | Intermediário ou não especificado | Diploma superior declarado | 17/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519385/sap-sd-consultant-master-data-edi) |
+| Portugal | Lisboa | Data Engineer | Engenheiro(a) de Dados | YellowIpe | Ciencia da Computacao | Nível superior | Não informado | 28/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519190/data-engineer) |
+| Portugal | Lisboa | Azure Data Engineer | Azure Engenheiro(a) de Dados | YellowIpe | Ciencia da Computacao | Nível superior | Não informado | 28/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519598/azure-data-engineer) |
+| Portugal | não informada | AI Data Scientist | AI Cientista de Dados | YellowIpe | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518564/ai-data-scientist) |
+| Portugal | Lisboa | Senior Data Engineer | Sênior Engenheiro(a) de Dados | FYRE | Ciencia da Computacao | Nível superior | Não informado | 11/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518233/senior-data-engineer) |
+| Portugal | não informada | Data Quality Engineer | Dados Quality Engenheiro(a) | YellowIpe | Interseccao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518849/data-quality-engineer) |
+| Portugal | Porto | Data Engineer - SQL Server & Azure | Engenheiro(a) de Dados - SQL Server & Azure | HOT | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519842/data-engineer-sql-server-azure) |
+| Portugal | Lisboa | Senior Data Business Analyst - SQL & Architecture | Sênior Dados Analista de Negócios - SQL & Architecture | ITDS Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518744/senior-business-analyst) |
+| Portugal | Lisboa | Data Architect | Dados Architect | Integer Consulting | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519749/data-architect) |
+| Portugal | Lisboa | Data Engineer - Senior Databricks Engineer | Engenheiro(a) de Dados - Sênior Databricks Engenheiro(a) | GRiT Solutions | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519504/data-engineer-senior-databricks-engineer) |
+| Portugal | Lisboa | Data Engineer w/Databricks & PySpark | Engenheiro(a) de Dados w/Databricks & PySpark | Aubay | Ciencia da Computacao | Nível superior | Não informado | 30/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519719/data-engineer-w-databricks-pyspark) |
+| Portugal | Lisboa | Big Data Hadoop Developer | Big Dados Hadoop Desenvolvedor(a) | Dellent | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 11/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518792/big-data-hadoop-developer) |
+| Portugal | Lisboa | Engenheiro Segurança Cloud | Engenheiro Segurança Nuvem | YellowIpe | Ciencia da Computacao | Nível superior | Não informado | 29/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519701/engenheiro-seguranca-cloud) |
+| Portugal | Lisboa | Engenheiro Dados Cloud | Engenheiro Dados Nuvem | YellowIpe | Ciencia da Computacao | Nível superior | Não informado | 29/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519702/engenheiro-dados-cloud) |
+| Portugal | Lisboa | Engenheiro IA Cloud | Engenheiro IA Nuvem | YellowIpe | Ciencia da Computacao | Nível superior | Não informado | 29/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519699/engenheiro-ia-cloud) |
+| Portugal | Lisboa | Cloud Specialist | Nuvem Especialista | YellowIpe | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 29/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518822/cloud-specialist) |
+| Portugal | Lisboa | Robotics Platform - Cloud & Cybersecurity Consultant | Robotics Plataforma - Nuvem & Cybersecurity Consultor(a) | YellowIpe | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518846/robotics-platform-cloud-cybersecurity-consultant) |
+| Portugal | Lisboa | Senior Cloud Automation Developer | Sênior Nuvem Automação Desenvolvedor(a) | YellowIpe | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518400/senior-cloud-automation-developer) |
+| Portugal | Lisboa | Expert Cloud Automation Developer | Expert Nuvem Automação Desenvolvedor(a) | YellowIpe | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518451/expert-cloud-automation-developer) |
+| Portugal | Lisboa | Cloud & Identity Engineer | Nuvem & Identity Engenheiro(a) | Integer Consulting | Ciencia da Computacao | Nível superior | Não informado | 29/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518781/cloud-identity-engineer) |
+| Portugal | Porto | Senior Cloud Architect - Azure Security | Sênior Nuvem Architect - Azure Segurança | GRiT Solutions | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519843/senior-cloud-architect-azure-security) |
+| Portugal | Lisboa | AWS Senior Cloud Engineer | AWS Sênior Nuvem Engenheiro(a) | Integer Consulting | Ciencia da Computacao | Nível superior | Não informado | 29/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519539/aws-senior-cloud-engineer) |
+| Portugal | Lisboa | Cloud Support Analyst | Nuvem Suporte Analista | HOT | Ciencia da Computacao | Técnico/vocacional | Não informado | 29/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519764/cloud-support-analyst) |
+| Portugal | Lisboa | Application Support Engineer - Cloud & Kubernetes | Aplicação Suporte Engenheiro(a) - Nuvem & Kubernetes | ITDS Portugal | Ciencia da Computacao | Técnico/vocacional | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518644/application-support-engineer) |
+| Portugal | Porto | Senior Cloud & DevOps Engineer - AWS | Sênior Nuvem & DevOps Engenheiro(a) - AWS | GRiT Solutions | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519509/senior-cloud-devops-engineer-aws) |
+| Portugal | Lisboa | Operations Integration Engineer - Cloud & Infrastructure | Operations Integração Engenheiro(a) - Nuvem & Infraestrutura | ITDS Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518642/ops-integration-engineer) |
+| Portugal | não informada | Infrastructure Lead - Datacenter & Private Cloud | Infraestrutura Líder - Datacenter & Private Nuvem | Dellent | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518804/infrastructure-lead-datacenter-private-cloud) |
+| Portugal | não informada | AWS Cloud Engineer | AWS Nuvem Engenheiro(a) | Neotalent Conclusion | Ciencia da Computacao | Nível superior | Não informado | 22/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519282/aws-cloud-engineer) |
+| Portugal | Lisboa | Mid-Level Microsoft BI Developer | Pleno Microsoft BI Desenvolvedor(a) | ITDS Portugal | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 27/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519729/mid-level-microsoft-bi-developer) |
+| Portugal | Porto | Senior Power BI Data Analyst - Enterprise Analytics | Sênior Power BI Dados Analista - Enterprise Análise de Dados | ITDS Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518197/senior-power-bi-data-analyst-enterprise-analytics) |
+| Portugal | Lisboa | Expert Power BI Data Scientist | Expert Power BI Cientista de Dados | ITDS Portugal | Ciencia da Computacao | Nível superior | Não informado | 14/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518264/expert-power-bi-data-scientist) |
+| Portugal | Lisboa | Senior Power BI / Data & Reporting Specialist (FMCG) | Sênior Power BI / Dados & Reporting Especialista (FMCG) | Smollan Portugal | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518922/senior-power-bi-data-reporting-specialist-fmcg) |
+| Portugal | não informada | Ingénieur/ Ingénieure BI / Data | Ingénieur/ Ingénieure BI / Dados | Dellent | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 03/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/517843/ingenieur-ingenieure-bi-data) |
+| Portugal | Lisboa | Data Analyst - Procurement Analytics | Dados Analista - Procurement Análise de Dados | HOT | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519422/data-analyst-procurement-analytics) |
+| Portugal | Porto | Senior Data Engineer | Sênior Engenheiro(a) de Dados | Yonderland | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519584/senior-data-engineer) |
+| Portugal | Porto | Automation Developer (Power Platform) | Automação Desenvolvedora) (Power Plataforma | Dellent | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518796/automation-developer-power-platform) |
+| Portugal | Porto | Senior Tech Lead - Power Platform | Sênior Tech Líder - Power Plataforma | GRiT Solutions | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519258/senior-tech-lead-power-platform) |
+| Portugal | Lisboa | Senior Python/GCP Data Engineer - Banking | Sênior Python/GCP Engenheiro(a) de Dados - Bancário | ITDS Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518613/senior-data-engineer-gcp-python) |
+| Portugal | Lisboa | Senior SQL Server DBA & Architect | Sênior SQL Server DBA & Architect | ITDS Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518580/senior-sql-server-dba-architect) |
+| Portugal | Lisboa | Data Engineer | Engenheiro(a) de Dados | Winprovit - Soluções Inteligentes | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519493/data-engineer-trofa) |
+| Portugal | Lisboa | QA Engineer | QA Engenheiro(a) | YellowIpe | Ciencia da Computacao | Nível superior | Não informado | 29/10/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518633/qa-engineer) |
+| Portugal | Porto | Mid-Level QA Automation Engineer - Insurance | Pleno QA Automação Engenheiro(a) - Seguros | ITDS Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518812/mid-level-qa-automation-engineer-non-life-insurance-iard) |
+| Portugal | Lisboa | QA Engineer | QA Engenheiro(a) | KWAN | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519576/qa-engineer) |
+| Portugal | Aveiro | QA Engineer - Manual Testing | QA Engenheiro(a) - Manual Testing | Dellent | Ciencia da Computacao | Nível superior | Não informado | 03/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518824/qa-engineer-manual-testing) |
+| Portugal | Lisboa | Senior QA Automation Engineer - DevOps & Test Automation | Sênior QA Automação Engenheiro(a) - DevOps & Test Automação | ITDS Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/517898/senior-qa-automation-engineer-devops-test-automation) |
+| Portugal | Porto | Senior QA Engineer | Sênior QA Engenheiro(a) | IT House - Global Business Solutions | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518740/senior-qa-engineer) |
+| Portugal | não informada | QA Engineer - Mobile Testing & Appium | QA Engenheiro(a) - Mobile Testing & Appium | Dellent | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518859/qa-engineer-mobile-testing-appium) |
+| Portugal | Lisboa | Security Expert | Segurança Expert | YellowIpe | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 05/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518593/security-expert) |
+| Portugal | Lisboa | Network/Security Engineer | Redes/Segurança Engenheiro(a) | Wamos Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519125/network-security-engineer) |
+| Portugal | Porto | Senior Expert Information Security | Sênior Expert Information Segurança | Capgemini Portugal | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519780/senior-expert-information-security) |
+| Portugal | Lisboa | Network Security Engineer | Redes Segurança Engenheiro(a) | Neotalent Conclusion | Ciencia da Computacao | Nível superior | Não informado | 27/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519479/network-security-engineer) |
+| Portugal | Lisboa | AI Security Architect | AI Segurança Architect | ITSector - Sistemas de Informação, SA | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519510/ai-security-architect) |
+| Portugal | Lisboa | OT Security Senior Consultant | OT Segurança Sênior Consultor(a) | Dellent | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518671/ot-security-senior-consultant) |
+| Portugal | Lisboa | Security Consultant | Segurança Consultor(a) | IT House - Global Business Solutions | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519357/security-consultant) |
+| Portugal | Porto | Senior Cloud Security Engineer - Banking Project | Sênior Nuvem Segurança Engenheiro(a) - Bancário Projeto | ITDS Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518534/senior-cloud-security-engineer-banking-project) |
+| Portugal | não informada | Senior SIEM Security Architect - Splunk & SOAR | Sênior SIEM Segurança Architect - Splunk & SOAR | ITDS Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518535/senior-siem-security-architect-splunk-soar) |
+| Portugal | Porto | Information Security Technician | Information Segurança Técnico(a) | Randstad Portugal | Ciencia da Computacao | Técnico/vocacional | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519278/information-security-technician-x) |
+| Portugal | Porto | Network Security Automation Engineer | Redes Segurança Automação Engenheiro(a) | Neotalent Conclusion | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518774/network-security-automation-engineer) |
+| Portugal | Lisboa | Information Security & Risk Consultant | Information Segurança & Riscos Consultor(a) | Neotalent Conclusion | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518719/information-security-risk-consultant) |
+| Portugal | Lisboa | AWS Security Architect | AWS Segurança Architect | Integer Consulting | Ciencia da Computacao | Nível superior | Não informado | 05/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518669/aws-security-architect) |
+| Portugal | Lisboa | Security Engineer | Segurança Engenheiro(a) | Wamos Portugal | Ciencia da Computacao | Nível superior | Não informado | 05/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519132/security-engineer) |
+| Portugal | Lisboa | Frontend Developer - React | Frontend Desenvolvedor(a) - React | YellowIpe | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 25/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519384/frontend-developer-react) |
+| Portugal | Lisboa | Frontend Developer | Frontend Desenvolvedor(a) | YellowIpe | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 25/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519277/senior-frontend-developer) |
+| Portugal | Porto | Front-End Developer (Angular) | Front-End Desenvolvedor(a) (Angular) | HOT | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519663/front-end-developer-angular) |
+| Portugal | não informada | Tech Lead Frontend | Tech Líder Frontend | Neotalent Conclusion | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 23/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519371/tech-lead-frontend) |
+| Portugal | Lisboa | Frontend Developer | Frontend Desenvolvedor(a) | Devoteam | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519374/frontend-developer) |
+| Portugal | Lisboa | Senior Angular Front-End Developer - Banking and Finance | Sênior Angular Front-End Desenvolvedor(a) - Bancário Finanças | ITDS Portugal | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518357/senior-angular-front-end-developer-banking-and-finance) |
+| Portugal | não informada | Mid-Level React/Next.js Front-End Developer - Digital Portal Optimization | Pleno React/Next.js Front-End Desenvolvedor(a) - Digital Portal Optimization | não informado | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518405/mid-level-react-next-js-front-end-developer-digital-portal-optimization) |
+| Portugal | não informada | Frontend Developer - Angular | Frontend Desenvolvedor(a) - Angular | Growin - Know to grow | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519286/frontend-developer-angular) |
+| Portugal | Lisboa | Senior Angular Frontend Developer - Digital Modernization | Sênior Angular Frontend Desenvolvedor(a) - Digital Modernization | ITDS Portugal | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518382/senior-frontend-developer-angular) |
+| Portugal | Lisboa | Frontend Developer (Angular) | Frontend Desenvolvedor(a) (Angular) | HOT | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 25/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518928/frontend-developer-angular) |
+| Portugal | Lisboa | FullStack Developer | FullStack Desenvolvedor(a) | HOT | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 04/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518811/fullstack-developer) |
+| Portugal | Lisboa | SRE Engineer | SRE Engenheiro(a) | Neotalent Conclusion | Ciencia da Computacao | Nível superior | Não informado | 25/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519535/sre-engineer) |
+| Portugal | Lisboa | Angular Developer (mid/senior) | Angular Desenvolvedora) (mid/Sênior | Integer Consulting | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519412/angular-developer-mid-senior) |
+| Portugal | Porto | Full-Stack Developer | Full-Stack Desenvolvedor(a) | HOT | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519445/full-stack-developer) |
+| Portugal | Lisboa | Backend Developer - .NET / Azure | Backend Desenvolvedor(a) - .NET / Azure | YellowIpe | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 17/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519342/backend-developer-net-azure) |
+| Portugal | Lisboa | Senior Software Engineer Backend/Infrastructure | Sênior Engenheiro(a) de Software Backend/Infraestrutura | HOT | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518708/senior-software-engineer-backend-infrastructure) |
+| Portugal | não informada | Junior Backend Developer | Júnior Backend Desenvolvedor(a) | HOT | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519217/junior-backend-developer) |
+| Portugal | Lisboa | Mid-Level Java AEM Backend Developer | Pleno Java AEM Backend Desenvolvedor(a) | Aubay | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 17/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518665/mid-level-java-aem-backend-developer-relocation-to-portugal) |
+| Portugal | Lisboa | Kotlin Backend Engineer | Kotlin Backend Engenheiro(a) | Adentis | Ciencia da Computacao | Nível superior | Não informado | 17/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519248/kotlin-backend-engineer) |
+| Portugal | Lisboa | Senior Java Backend Developer | Sênior Java Backend Desenvolvedor(a) | IT House - Global Business Solutions | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 17/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518879/senior-java-backend-developer) |
+| Portugal | Lisboa | Python Backend Engineer | Python Backend Engenheiro(a) | Neotalent Conclusion | Ciencia da Computacao | Nível superior | Não informado | 17/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518231/python-backend-engineer) |
+| Portugal | Lisboa | Senior Backend Software Engineer | Sênior Backend Engenheiro(a) de Software | HOT | Ciencia da Computacao | Nível superior | Não informado | 17/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/517881/senior-backend-software-engineer) |
+| Portugal | não informada | Engenheiro de Dados & Backend Júnior (SQL / AI Scraping) : Estágio +Talento | Engenheiro de Dados & Backend Júnior (SQL / AI Scraping) : Estágio +Talento | HOT | Ciencia da Computacao | Nível superior | Estágio | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519484/engenheiro-a-de-dados-backend-junior-sql-ai-scraping-estagio-talento) |
+| Portugal | não informada | Backend Developer - Java | Backend Desenvolvedor(a) - Java | Growin - Know to grow | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518884/backend-developer-java) |
+| Portugal | Lisboa | Python Developer | Desenvolvedor(a) Python | Neotalent Conclusion | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519599/python-developer) |
+| Portugal | Lisboa | Senior Python/PySpark Developer - Credit Risk | Sênior Python/PySpark Desenvolvedor(a) - Credit Riscos | KCS IT | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519845/senior-python-pyspark-developer-credit-risk) |
+| Portugal | Lisboa | Senior Python Developer | Sênior Desenvolvedor(a) Python | Neotalent Conclusion | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 30/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519416/senior-python-developer) |
+| Portugal | Porto | Senior Python Developer - Lead Infrastructure Projects | Sênior Desenvolvedor(a) Python - Líder Infraestrutura Projects | ITDS Portugal | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518013/senior-python-developer-lead-infrastructure-projects) |
+| Portugal | Lisboa | Developer Scripting (Python) | Desenvolvedor(a) Scripting (Python) | Mind Source | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519582/developer-scripting-python) |
+| Portugal | Lisboa | Senior Test Automation Tech Lead - Cypress & Python | Sênior Test Automação Tech Líder - Cypress & Python | ITDS Portugal | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518750/senior-test-automation-tech-lead-cypress-python) |
+| Portugal | Faro | Generative AI Engineer | Generative AI Engenheiro(a) | HOT | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518729/generative-ai-engineer) |
+| Portugal | não informada | Machine Learning Engineer | Aprendizado de Máquina Engenheiro(a) | Neotalent Conclusion | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/517684/machine-learning-engineer) |
+| Portugal | não informada | Applied AI Expert | Applied AI Expert | YellowIpe | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518565/applied-ai-expert) |
+| Portugal | Lisboa | Senior Data Scientist | Sênior Cientista de Dados | agap2IT | Ciencia da Computacao | Nível superior | Não informado | 30/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519495/senior-data-scientist) |
+| Portugal | Lisboa | Data Analyst | Dados Analista | HOT | Ciencia da Computacao | Nível superior | Não informado | 30/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519340/data-analyst) |
+| Portugal | Porto | Senior Android Developer | Sênior Android Desenvolvedor(a) | Ebankit - Omnichannel Innovation | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519396/senior-android-developer) |
+| Portugal | Porto | Android Developer | Android Desenvolvedor(a) | Ebankit - Omnichannel Innovation | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 19/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519250/android-developer) |
+| Portugal | Lisboa | Software Engineer - iOS Mobile Developer | Engenheiro(a) de Software - iOS Mobile Desenvolvedor(a) | GRiT Solutions | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518661/software-engineer-ios-mobile-developer) |
+| Portugal | Lisboa | Mobile Solutions Architect | Mobile Soluções Architect | YellowIpe | Ciencia da Computacao | Nível superior | Não informado | 04/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518697/mobile-solutions-architect) |
+| Portugal | Lisboa | Senior Mobile Developer - Agile Environment | Sênior Mobile Desenvolvedor(a) - Agile Environment | ITDS Portugal | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/517885/senior-mobile-developer-agile-environment) |
+| Portugal | Lisboa | Junior Application Support Engineer | Júnior Aplicação Suporte Engenheiro(a) | ITDS Portugal | Ciencia da Computacao | Técnico/vocacional | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/517876/junior-application-support-engineer) |
+| Portugal | Lisboa | Senior Mobile Developer - React Native | Sênior Mobile Desenvolvedor(a) - React Native | YellowIpe | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 12/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518604/senior-mobile-developer-react-native) |
+| Portugal | Lisboa | Flutter Developer | Flutter Desenvolvedor(a) | YellowIpe | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 04/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518412/flutter-developer) |
+| Portugal | Lisboa | Senior .NET Developer | Sênior .Desenvolvedor(a) .NET | Dellent | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 04/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/517835/senior-net-developer) |
+| Portugal | Porto | Senior Platform Engineer | Sênior Plataforma Engenheiro(a) | ITDS Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518896/senior-azure-kubernetes-platform-engineer) |
+| Portugal | Porto | Platform Engineer | Plataforma Engenheiro(a) | ITDS Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518848/platform-engineer) |
+| Portugal | Lisboa | Integration Platform Engineer Expert | Integração Plataforma Engenheiro(a) Expert | Olisipo | Ciencia da Computacao | Nível superior | Não informado | 04/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519088/integration-platform-engineer-expert) |
+| Portugal | não informada | Junior software developer | Júnior software Desenvolvedor(a) | DGE Trading | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519963/junior-software-developer) |
+| Portugal | Lisboa | Java Backend Engineer | Java Backend Engenheiro(a) | Neotalent Conclusion | Ciencia da Computacao | Nível superior | Não informado | 14/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519600/java-backend-engineer) |
+| Portugal | Lisboa | Senior Data Engineer | Sênior Engenheiro(a) de Dados | Winprovit - Soluções Inteligentes | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519952/senior-data-engineer) |
+| Portugal | Lisboa | Data Engineer | Engenheiro(a) de Dados | Winprovit - Soluções Inteligentes | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519195/data-engineer) |
+| Portugal | Lisboa | Data Engineer w/ DataStage - French Speaker | Engenheiro(a) de Dados w/ DataStage - French Speaker | Aubay | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519914/data-engineer-w-datastage-french-speaker) |
+| Portugal | Porto | Data Engineer - Tech Lead | Engenheiro(a) de Dados - Tech Líder | GRiT Solutions | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519844/data-engineer-tech-lead) |
+| Portugal | Lisboa | Data Architect & Team Manager | Dados Architect & Equipe Gestor(a) | GRiT Solutions | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519833/data-architect-team-manager) |
+| Portugal | Lisboa | Data Engineer Core Operations | Engenheiro(a) de Dados Core Operations | Capgemini Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519781/data-engineer-core-operations) |
+| Portugal | Porto | Senior Cloud Infrastructure DevOps Engineer | Sênior Nuvem Infraestrutura DevOps Engenheiro(a) | ITDS Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519238/senior-cloud-infrastructure-engineer-iac-kubernetes) |
+| Portugal | Lisboa | DevOps / Cloud Engineer (Azure) | DevOps / Nuvem Engenheiro(a) (Azure) | Integer Consulting | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519688/devops-cloud-engineer-azure) |
+| Portugal | não informada | IT Cloud Infrastructure Administrator | IT Nuvem Infraestrutura Administrator | Neotalent Conclusion | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519639/it-cloud-infrastructure-administrator) |
+| Portugal | Lisboa | Cloud FinOps Engineer | Nuvem FinOps Engenheiro(a) | Integer Consulting | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519763/cloud-finops-engineer) |
+| Portugal | Lisboa | Senior Application Support Engineer - Control-M & Cloud | Sênior Aplicação Suporte Engenheiro(a) - Control-M & Nuvem | ITDS Portugal | Ciencia da Computacao | Técnico/vocacional | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518809/senior-application-support-engineer-control-m-cloud) |
+| Portugal | Porto | Senior Power Platform Automation Developer | Sênior Power Plataforma Automação Desenvolvedor(a) | Dellent | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519395/senior-power-platform-automation-developer) |
+| Portugal | Aveiro | QA Engineer - Test Automation | QA Engenheiro(a) - Test Automação | Withus | Ciencia da Computacao | Nível superior | Não informado | 03/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519908/qa-engineer-test-automation) |
+| Portugal | Braga | QA Automation Engineer | QA Automação Engenheiro(a) | HOT | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519945/qa-automation-engineer) |
+| Portugal | Braga | QA Engineer | QA Engenheiro(a) | Dellent | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519220/qa-engineer) |
+| Portugal | Braga | Manual QA Engineer | Manual QA Engenheiro(a) | Dellent | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519946/manual-qa-engineer) |
+| Portugal | Aveiro | QA Engineer | QA Engenheiro(a) | Withus | Ciencia da Computacao | Nível superior | Não informado | 03/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518816/qa-engineer) |
+| Portugal | Lisboa | Product Security Expert | Product Segurança Expert | YellowIpe | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 05/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518869/product-security-expert) |
+| Portugal | Lisboa | Mid-Level Network Security Monitoring Engineer | Pleno Redes Segurança Monitoramento Engenheiro(a) | Olisipo | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/517756/mid-level-network-security-monitoring-engineer) |
+| Portugal | não informada | Senior Full-Stack Software Engineer | Sênior Full-Stack Engenheiro(a) de Software | HOT | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519907/senior-full-stack-software-engineer-eu-based) |
+| Portugal | Lisboa | Engenheiro Software Sénior | Engenheiro Software Sénior | Opensoft - Soluções Informáticas, SA | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519961/engenheiro-software-senior) |
+| Portugal | Lisboa | Fullstack Angular/Java Developer | Fullstack Angular/Desenvolvedor(a) Java | Dellent | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 25/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518851/fullstack-angular-java-developer) |
+| Portugal | Braga | Full Stack Software Engineer (Go / TypeScript / Next.js) | Full Stack Engenheiro(a) de Software (Go / TypeScript / Next.js) | HOT | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519944/full-stack-software-engineer-go-typescript-next-js) |
+| Portugal | não informada | Software Engineer - C++/Python | Engenheiro(a) de Software - C++/Python | Neotalent Conclusion | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519690/software-engineer-c-python) |
+| Portugal | Lisboa | Machine Learning Engineer | Aprendizado de Máquina Engenheiro(a) | Neotalent Conclusion | Ciencia da Computacao | Nível superior | Não informado | 30/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518921/machine-learning-engineer) |
+| Portugal | não informada | Senior Fullstack Developer (i.e. React.js, Angular.js, Node.js) | Sênior Fullstack Desenvolvedor(a) (i.e. React.js, Angular.js, Node.js) | HOT | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519884/senior-fullstack-developer-i-e-react-js-angular-js-node-js) |
+| Portugal | Lisboa | Data Integration Platform Engineer Expert | Dados Integração Plataforma Engenheiro(a) Expert | Olisipo | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519085/data-integration-platform-engineer-expert) |
+| Portugal | Porto | Senior DevOps Engineer - CI/CD & Kubernetes | Sênior DevOps Engenheiro(a) - CI/CD & Kubernetes | ITDS Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/520050/senior-devops-engineer-ci-cd-kubernetes) |
+| Portugal | Porto | DevOps Engineer | DevOps Engenheiro(a) | ITDS Portugal | Ciencia da Computacao | Nível superior | Não informado | 02/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519339/devops-engineer) |
+| Portugal | não informada | Engenheiro de Software | Engenheiro de Software | YnnovBooking | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/520053/engenheiro-de-software) |
+| Portugal | não informada | Mid Java Spring Backend Developer | Mid Java Spring Backend Desenvolvedor(a) | Dellent | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 14/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519477/mid-java-spring-backend-developer) |
+| Portugal | Lisboa | Senior Java Full-Stack Developer - Copilot Agents | Sênior Java Full-Stack Desenvolvedor(a) - Copilot Agents | ITDS Portugal | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519234/senior-java-full-stack-developer-copilot-agents) |
+| Portugal | não informada | Senior Fullstack Developer - Java (French Speaker) | Sênior Fullstack Desenvolvedor(a) - Java (French Speaker) | Neotalent Conclusion | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519862/senior-fullstack-developer-java-french-speaker) |
+| Portugal | Lisboa | Java Backend Developer | Java Backend Desenvolvedor(a) | Neotalent Conclusion | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 14/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519685/java-backend-developer) |
+| Portugal | Lisboa | Software Engineer (Java) | Engenheiro(a) de Software (Java) | Devoteam | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/520158/software-engineer-java) |
+| Portugal | Lisboa | Junior Java/Angular Full Stack Developer | Júnior Java/Angular Full Stack Desenvolvedor(a) | ITDS Portugal | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519408/junior-java-angular-full-stack-developer) |
+| Portugal | Lisboa | Senior Data Analyst - Credit Operations | Sênior Dados Analista - Credit Operations | Quanteam Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/520133/senior-data-analyst-credit-operations) |
+| Portugal | não informada | Data Analyst / BI Analyst | Dados Analista / BI Analista | Quanteam Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/520097/data-analyst-bi-analyst) |
+| Portugal | Lisboa | Senior Data Analyst | Sênior Dados Analista | Quanteam Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/520134/senior-data-analyst) |
+| Portugal | Lisboa | Data Engineer (AWS) | Engenheiro(a) de Dados (AWS) | Fyld | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/520209/data-engineer-aws) |
+| Portugal | não informada | Data Scientist | Cientista de Dados | Growin - Know to grow | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/520159/data-scientist) |
+| Portugal | Lisboa | Data Engineer - DataStage & Linux | Engenheiro(a) de Dados - DataStage & Linux | ITDS Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519424/data-engineer-datastage-linux) |
+| Portugal | Lisboa | Data Analyst - Business Analysis | Dados Analista - Negócios Analysis | GRiT Solutions | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/520142/data-analyst-business-analysis) |
+| Portugal | Lisboa | Senior DataStage ETL Developer - Data Warehousing | Sênior DataStage ETL Desenvolvedor(a) - Dados Warehousing | ITDS Portugal | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/520028/senior-datastage-etl-developer-data-warehousing) |
+| Portugal | Lisboa | Sysadmin Linux (Webhosting / Cloud) | Sysadmin Linux Webhosting / Nuvem | HOT | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/520160/sysadmin-linux-webhosting-cloud) |
+| Portugal | Lisboa | Datacenter & Private Cloud Lead | Datacenter & Private Nuvem Líder | Dellent | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519446/datacenter-private-cloud-lead) |
+| Portugal | Lisboa | Senior Azure Cloud Security Engineer | Sênior Azure Nuvem Segurança Engenheiro(a) | ITDS Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519389/senior-azure-cloud-security-engineer) |
+| Portugal | Lisboa | Power BI Developer | Power BI Desenvolvedor(a) | Dellent | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 14/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519507/power-bi-developer) |
+| Portugal | Porto | Senior French-Speaking QA Automation Engineer - Payments | Sênior French-Speaking QA Automação Engenheiro(a) - Payments | ITDS Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519240/senior-french-speaking-qa-automation-engineer-payments) |
+| Portugal | não informada | Information Security Officer (ISO) | Information Segurança Officer (ISO) | Outstanding People International | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/520023/information-security-officer-iso) |
+| Portugal | Lisboa | Network Security Engineer | Redes Segurança Engenheiro(a) | IT House - Global Business Solutions | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/520216/network-security-engineer) |
+| Portugal | Lisboa | Business Intelligence Specialist - IT & Security | Negócios Intelligence Especialista - IT & Segurança | ITDS Portugal | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519425/business-intelligence-specialist-it-security) |
+| Portugal | Lisboa | Application Security Engineer | Aplicação Segurança Engenheiro(a) | Dellent | Ciencia da Computacao | Nível superior | Não informado | 09/12/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519423/application-security-engineer) |
+| Portugal | Lisboa | Senior Application Security Engineer - DevSecOps | Sênior Aplicação Segurança Engenheiro(a) - DevSecOps | ITDS Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519239/senior-application-security-engineer-devsecops) |
+| Portugal | Braga | AI Engineer & Web Developer | AI Engenheiro(a) & Web Desenvolvedor(a) | HOT | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/520165/ai-engineer-web-developer) |
+| Portugal | Braga | Senior AI Engineer | Sênior AI Engenheiro(a) | GRiT Solutions | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/520183/senior-ai-engineer) |
+| Portugal | Lisboa | Fullstack Developer (Java/Angular) | Fullstack Desenvolvedor(a) (Java/Angular) | Devoteam | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 25/11/2026 | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519982/fullstack-developer-java-angular) |
+| Portugal | Lisboa | Senior Software Engineer Backend/Infrastructure | Sênior Engenheiro(a) de Software Backend/Infraestrutura | HOT | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/520026/senior-software-engineer-backend-infrastructure) |
+| Portugal | não informada | Senior Java Backend Developer | Sênior Java Backend Desenvolvedor(a) | HOT | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/520161/senior-java-backend-developer) |
+| Portugal | não informada | Backend Developer - Java | Backend Desenvolvedor(a) - Java | Growin - Know to grow | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/520164/backend-developer-java) |
+| Portugal | não informada | Mid-Level Full Stack Developer (.NET & Angular) | Pleno Full Stack Desenvolvedor(a) (.NET & Angular) | Quanteam Portugal | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/520098/mid-level-full-stack-developer-net-angular) |
+| Portugal | Lisboa | Golang Developer | Golang Desenvolvedor(a) | Mind Source | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/520009/golang-developer) |
+| Portugal | não informada | Senior .NET Developer | Sênior .Desenvolvedor(a) .NET | Integer Consulting | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519980/senior-net-developer) |
+| Portugal | Faro | Generative AI Engineer | Generative AI Engenheiro(a) | HOT | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519979/generative-ai-engineer) |
+| Portugal | Porto | Senior PySpark Data Engineer - Banking Data | Sênior PySpark Engenheiro(a) de Dados - Bancário Dados | ITDS Portugal | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518614/senior-pyspark-data-engineer) |
+| Portugal | não informada | Data Engineer - Machine Learning on Azure | Engenheiro(a) de Dados - Aprendizado de Máquina on Azure | HOT | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518857/data-engineer-machine-learning-on-azure) |
+| Portugal | Setúbal | Cybersecurity IT - OT Manager | Cybersecurity IT - OT Gestor(a) | Randstad Portugal | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/520140/cybersecurity-it-ot-manager) |
+| Portugal | Lisboa | TechOps Connectivity Operations Engineer | TechOps Connectivity Operations Engenheiro(a) | Olisipo | Ciencia da Computacao | Nível superior | Não informado | não informada | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519645/techops-connectivity-operations-engineer) |
+| Bélgica | Bruxelas | Application Owner - Ops Engineer | Aplicação Owner - Ops Engenheiro(a) | Smals | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Bruxelas | Senior .Net Developer | Sênior .Net Desenvolvedor(a) | Smals | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Heverlee | Application & Project Engineer | Aplicação & Projeto Engenheiro(a) | FlexLink Systems nv | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Bruxelas | .Net & Blazor Software Developer | .Net & Blazor Desenvolvedor(a) de Software | Smals | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Bruxelas | Test Automation Engineer | Test Automação Engenheiro(a) | Smals | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Bruxelas | Fullstack Developer React/Java - Adobe AEM | Fullstack Desenvolvedor(a) React/Java - Adobe AEM | Nationale Loterij | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Bruxelas | DevOps Engineer | DevOps Engenheiro(a) | Smals | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Bruxelas | .NET Integration Developer | .NET Integração Desenvolvedor(a) | Smals | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Bruxelas | System Engineer DevOps | System Engenheiro(a) DevOps | Smals | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Wielsbeke | AI Solutions Engineer | AI Soluções Engenheiro(a) | Agristo Nv | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Antuérpia | Software Developer (.NET / Blazor / Low-Code) | Desenvolvedor(a) de Software (.NET / Blazor / Low-Code) | Experis | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Bruxelas | Windows System Engineer | Windows System Engenheiro(a) | Smals | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Bruxelas | .Net Developer | .Net Desenvolvedor(a) | Smals | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Bruxelas | Azure Architect | Azure Architect | Smals | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Bruxelas | Senior Java Developer | Sênior Desenvolvedor(a) Java | Smals | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Bruxelas | Fullstack .Net & Blazor Developer | Fullstack .Net & Blazor Desenvolvedor(a) | Smals | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Bruxelas | Azure Engineer | Azure Engenheiro(a) | Smals | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Bruxelas | Backend .Net Developer | Backend .Net Desenvolvedor(a) | Smals | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Herentals | Senior automation engineer - Herentals | Sênior Automação Engenheiro(a) - Herentals | Actemium | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Temse | Continuous Improvement Engineer - Quality Assurance | Continuous Improvement Engenheiro(a) - Garantia da Qualidade | Monitor HR Consulting | Interseccao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Neder-Over-Heembeek | PRODUCT APPLICATION ENGINEER | PRODUCT Aplicação Engenheiro(a) | A&S Careers | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Sambreville | Business developer junior trilingue FR/NL/AN H/F/X | Negócios Desenvolvedor(a) Júnior trilingue FR/NL/AN H/F/X | DaJobs | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | WIJNEGEM | Software developer & IT medewerker I Wijnegem I M/V/X | Software Desenvolvedor(a) & IT medewerker Wijnegem M/V/X | B-Morehr bv | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Berlim | Data Engineer (m/f/d) | Engenheiro(a) de Dados | Flink BVBA | Interseccao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | HASSELT | Data Engineer - Data & AI | Engenheiro(a) de Dados - Dados & AI | CEGEKA | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Antuérpia | Data engineer - Python | Dados Engenheiro(a) - Python | Homini nv | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | HASSELT | Snowflake Data Engineer | Snowflake Engenheiro(a) de Dados | CEGEKA | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Machelen | Senior Data Scientist - ML Engineer | Sênior Cientista de Dados - ML Engenheiro(a) | Devoteam | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Machelen | Cloud Data Engineer (Azure or AWS or GCP) - Databricks Upskilling Track | Nuvem Engenheiro(a) de Dados (Azure or AWS or GCP) - Databricks Upskilling Track | Devoteam | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Machelen | Google Senior Data Engineer | Google Sênior Engenheiro(a) de Dados | Devoteam | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Machelen | Data Scientist Engineer | Cientista de Dados Engenheiro(a) | Devoteam | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Machelen | Lead Data Engineer | Líder Engenheiro(a) de Dados | Devoteam | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Bruxelles | Data Architect | Dados Architect | Smals | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | HASSELT | System Engineer Data Centre Infrastructure | System Engenheiro(a) Dados Centre Infraestrutura | CEGEKA | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Machelen | AWS Medior Engineer | AWS Medior Engenheiro(a) | Devoteam | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Ixelles | Head of Operations | Chefe Operations | Inoopa | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Ixelles | Head of Customer Success and Data Quality Management | Chefe Cliente Success Dados Quality Gestão | Inoopa | Interseccao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Roeselare | IT System Engineer | IT System Engenheiro(a) | ZOUTMAN N.V. Hoofdzetel | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Bruxelas | Senior Network Engineer | Sênior Redes Engenheiro(a) | Smals | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | regio Geel | operational excellence / process improvement engineer (filling & assembly) | Operational excellence / process improvement Engenheiro(a) (filling & assembly) | Randstad | Interseccao | Nível superior | Técnica ou experiência | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Vilvoorde | Lead Contract Engineer - Homologation Operations (M/F/X) | Líder Contract Engenheiro(a) - Homologation Operations | Vinçotte | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Belgium | Business Process Engineer | Negócios Process Engenheiro(a) | Makita | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Antuérpia | Process Engineer - Antwerpen - Manufacturing | Process Engenheiro(a) - Antwerpen - Manufacturing | Michael Page | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Overpelt | Process Engineer | Process Engenheiro(a) | Enginity | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Ninove | Service Engineer - Supply Chain | Serviço Engenheiro(a) - Supply Chain | La Lorraine Bakery Group | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Schuilenburg NV | Software Engineer / Node.js, React, Typescript, Devops | Engenheiro(a) de Software / Node.js, React, Typescript, Devops | Node.js, React, Typescript, Devops | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Diepenbeek | DevOps & Cloud Engineering Internship | DevOps & Nuvem Engineering Estágio | SQLI | Ciencia da Computacao | Nível superior | Estágio | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Machelen | Java Tech Lead - Application Modernization | Java Tech Líder - Aplicação Modernization | Devoteam | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Machelen | Azure Cloud Engineer | Azure Nuvem Engenheiro(a) | Devoteam | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | MORTSEL | DevSecOps Engineer | DevSecOps Engenheiro(a) | Agfa Healthcare NV | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Bruxelas | Consultant Data & Analytics SAP - Datasphere / BDC l Belgium | Consultor(a) Dados & Análise de Dados SAP - Datasphere / BDC l Belgium | Talan Belgium | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Bruxelas | Solution Architect Java | Solução Architect Java | Smals | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Bruxelas | IT Architect .Net | IT Architect .Net | Smals | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Bruxelas | Functional Analyst Security | Functional Analista Segurança | Smals | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Bruxelas | Développeur Microsoft Dynamics 365 Business Central (Cloud) | Développeur Microsoft Dynamics 365 Negócios Central Nuvem | Dodi Nv | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Anderlecht | IT System Engineer - Infrastructuur, Applicaties & Support | IT System Engenheiro(a) - Infrastructuur, Applicaties & Suporte | Profile Group | Ciencia da Computacao | Técnico/vocacional | Técnica ou experiência | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Bruxelas | Cybersecurity Engineer | Cybersecurity Engenheiro(a) | Smals | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Lovaina | Presales Engineer Infra & Cloud | Presales Engenheiro(a) Infra & Nuvem | Easi SA | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Lovaina | IT Project Manager - Infrastructure & Cloud | IT Gestor(a) de Projetos - Infraestrutura & Nuvem | Easi SA | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Machelen | Google Cloud Lead Data Architect | Google Nuvem Líder Dados Architect | Devoteam | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Machelen | Google Cloud Sales Executive | Google Nuvem Vendas Executive | Devoteam | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Oostkamp | Sales Hunter | Vendas Hunter | Introduce | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | SINT-DENIJS-WESTREM | C++ System & Software Engineer | C++ System & Engenheiro(a) de Software | EnergyVision Bvba | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Bélgica | MERELBEKE-MELLE | IT Application Engineer MES/WMC/WCS | IT Aplicação Engenheiro(a) MES/WMC/WCS | Actemium | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Kassel | Software-Entwickler (m/w/d) | Desenvolvedor(a) de Software | KNDS | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Munique | Software-Entwickler (m/w/d) System Management & Monitoring | Desenvolvedor(a) de Software | KNDS | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bad Laer bei Osnabrück | Software-Entwickler (m/w/d) | Desenvolvedor(a) de Software | B. Strautmann & Söhne GmbH u. Co. KG | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Duisburg | Software Entwickler - Mainframe (w/m/d) | Software Desenvolvedor(a) - Mainframe | TARGOBANK | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Brunnthal | Software-Entwickler C# / DevOps (m/w/d) | Desenvolvedor(a) de Software C# / DevOps | Multi Leiterplatten GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Frankfurt am Main | Software Entwickler*in für digitale Geldanlage | Software Entwickler*in digitale Geldanlage | Union Investment | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Besigheim | Senior Software Entwickler (m/w/d) | Sênior Software Desenvolvedor(a) | LQ Mechatronik-Systeme GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Heilbronn | Senior Software Entwickler (m/w/d) | Sênior Software Desenvolvedor(a) | Critalog GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Renningen | Software Entwickler (m/w/d) | Software Desenvolvedor(a) | Exentec Germany GmbH | Interseccao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Kassel | Software-Entwickler C++ (m/w/d) | Desenvolvedor(a) de Software C++ | KNDS | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin, Dresden | Software-Entwickler - Microservices und systemnahe Programmierung (m/w/d) | Desenvolvedor(a) de Software - Microservices systemnahe Programmierung | secunet Security Networks AG | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | Software-Entwickler*in Geo- und Netzinformationssystem | Desenvolvedor(a) de Software*in Geo- Netzinformationssystem | Stromnetz Berlin GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Augsburg | (Junior) Fullstack Software Entwickler (m/w/d) Camper | Júnior Fullstack Software Desenvolvedor(a) | CHECK24 | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Vechta | Embedded-Software-Entwickler (m/w/d) | Embedded-Desenvolvedor(a) de Software | FERCHAU - Connecting People and Technologies | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Solingen | Software-Entwickler Schwerpunkt Schnittstellenentwicklung (m/w/d) | Desenvolvedor(a) de Software Schwerpunkt Schnittstellenentwicklung | item Industrietechnik GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Losheim am See | Software-Entwickler (Delphi) (m/w/d) | Desenvolvedor(a) de Software (Delphi) | KÜS-Bundesgeschäftsstelle | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ravensburg | Senior Software Entwickler Delphi (m/w/d) | Sênior Software Desenvolvedor(a) Delphi | Wolters Kluwer Tax & Accounting Deutschland GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Estugarda | Full Stack Software Entwickler (m/w/d) - Software Security & Vulnerability Management | Full Stack Software Desenvolvedor(a) | Optica Abrechnungszentrum Dr. Güldener GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Schramberg | Full Stack Software Entwickler (w/m/d) Lasersteuerungssysteme | Full Stack Software Desenvolvedor(a) | TRUMPF Laser SE | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Heilbronn | (Junior) Embedded Software Entwickler (m/w/d) | Júnior Embedded Software Desenvolvedor(a) | FERCHAU - Connecting People and Technologies | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Kißlegg | Software-Entwickler (m/w/d) - Embedded & Windows-Applikationen | Desenvolvedor(a) de Software | GLW GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Duisburg | Software Entwickler - Mainframe (w/m/d) | Software Desenvolvedor(a) - Mainframe | TARGOBANK | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hannover, Münster, Frankfurt am Main | Fullstack Software-Entwickler für die Internet-Filiale (m/w/d) | Fullstack Desenvolvedor(a) de Software Internet-Filiale | Finanz Informatik GmbH & Co. KG | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Estugarda | Full Stack Software Entwickler (m/w/d) | Full Stack Software Desenvolvedor(a) | Optica Abrechnungszentrum Dr. Güldener GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Augsburg | (Junior) Software-Entwickler/in C++ (m/w/d) | Júnior Desenvolvedor(a) de Software/in C++ | CADENAS GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Eitorf | Software-Entwickler/in (m/w/d) Schwerpunkt Microsoft Dynamics NAV / Data Engineer | Desenvolvedor(a) de Software/in | Johannes Gerstäcker Verlag GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bremen | Embedded Software Entwickler (m/w/d) | Embedded Software Desenvolvedor(a) | Randstad Deutschland GmbH & Co. KG | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | Java Fullstack Software-Entwickler*in | Java Fullstack Desenvolvedor(a) de Software*in | Stromnetz Berlin GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Wiernsheim | Software-Entwickler C++/MFC und .NET Core/C#/Angular für Windows (m/w/d) | Desenvolvedor(a) de Software C++/MFC .NET Core/C#/Angular Windows | Kuhnle Computer-Software GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | Fullstack Software-Entwickler*in Web-Plattform | Fullstack Desenvolvedor(a) de Software*in Web-Plataforma | Stromnetz Berlin GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Puchheim | SPS-Software-Entwickler Automatisierungstechnik (m/d/w) | SPS-Desenvolvedor(a) de Software Automatisierungstechnik (m/d/w) | SINGULUS TECHNOLOGIES AG | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Köln, Ratingen bei Düsseldorf | Java Software Entwickler (m/w/d) | Java Software Desenvolvedor(a) | SEVEN PRINCIPLES GROUP | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Wangen | Software-Entwickler/in Tech-Lead /(m/w/d) | Desenvolvedor(a) de Software/in Tech-Líder / | Stender GmbH - Technische Kommunikation | Ciencia da Computacao | Intermediário ou não especificado | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Würzburg | Software-Entwickler / Low-Code Developer (m/w/d) - Digital Banking & Atruvia | Desenvolvedor(a) de Software / Low-Code Desenvolvedor(a) | Fürstlich Castell'sche Bank, Credit-Casse AG | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | Software Entwickler Android / iOS / Flutter (m/w/d) - Mid-Level & Senior - Sehr gutes Deutsch (C1+) - Berlin - Programmierer - Mobile App Developer - Engineer | Software Desenvolvedor(a) Android / iOS / Flutter | CHEQSITE GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bochum, Berlin | SAP Entwickler / IT Software Engineer SAP PM/EAM (m/w/d) | SAP Desenvolvedor(a) / IT Engenheiro(a) de Software SAP PM/EAM | Vonovia | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Maulburg bei Freiburg | Softwareentwickler (w/m/d) | Desenvolvedor(a) de Software | Endress+Hauser SE+Co. KG | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Regensburg, Deggendorf | Softwareentwickler (m/w/d) | Desenvolvedor(a) de Software | FERCHAU - Connecting People and Technologies | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ravensburg, Hamburg | Softwareentwickler (m/w/d) | Desenvolvedor(a) de Software | SCHULER KONSTRUKTIONEN GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Munique | Data Engineer (m/w/d) | Engenheiro(a) de Dados | Randstad Deutschland GmbH & Co. KG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Colônia | Data Engineer Analytics (m/w/d) | Engenheiro(a) de Dados Análise de Dados | REWE GROUP | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Düsseldorf | (Senior) Data Engineer (gn) | Sênior Engenheiro(a) de Dados | iq digital media marketing gmbh | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Colônia | Senior Data Engineer (w/m/d) Cloud/Big Data | Sênior Engenheiro(a) de Dados | Cologne Intelligence | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | Berichtentwickler / Data Engineer (m/w/d) | Berichtentwickler / Engenheiro(a) de Dados | ABK Allgemeine Beamten Bank AG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Waldems | Data Engineer BI (m/w/d) | Engenheiro(a) de Dados BI | CompuGroup Medical SE & Co. KGaA | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Mauerstetten | BI- und Data-Analytics-Engineer (m/w/d) | BI- Dados-Análise de Dados-Engenheiro(a) | Chr. Mayr GmbH + Co. KG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin, Dortmund, Graz | Data Engineer (f/m/x) | Engenheiro(a) de Dados (f/m/x) | NETCONOMY GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Mannheim | Big Data Engineer (m/w/d) | Big Engenheiro(a) de Dados | Solve42 GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Köln, Düsseldorf, Münster, Dortmund, Home-Office | Data Engineer (m/w/d) - Dateningenieur | Engenheiro(a) de Dados | Ratbacher GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bonn | Data Engineer (m/w/d) | Engenheiro(a) de Dados | General-Anzeiger Bonn | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin, Hamburg, Frankfurt am Main, Düsseldorf, München, Stuttgart | Data Engineer (all genders) | Engenheiro(a) de Dados | PRODYNA SE | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Essen | Team Lead Data Engineering (m/w/d) | Equipe Líder Dados Engineering | Deichmann SE | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Münster | Data Engineer (m/w/d) | Engenheiro(a) de Dados | sanotact GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hirschau, München | Data Engineer (m/w/d) - Big Data Platform | Engenheiro(a) de Dados | Conrad Electronic SE | Ciencia da Computacao | Nível superior | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Essen | Data Engineer - Marketing & Loyalty Analytics (m/w/d) | Engenheiro(a) de Dados - Marketing & Loyalty Análise de Dados | ALDI Einkauf SE & Co. oHG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin, Hamburg | (Senior) Data Engineer | Sênior Engenheiro(a) de Dados | Vattenfall | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Duisburg | Senior Data Engineer Risiko Regulatorik (w/m/d) | Sênior Engenheiro(a) de Dados Risiko Regulatorik | TARGOBANK | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Munique | Senior Data Engineer (w/m/d) | Sênior Engenheiro(a) de Dados | TÜV SÜD AG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | Data Engineer (m/w/d) - Datenmanagement | Engenheiro(a) de Dados | S Rating und Risikosysteme GmbH | Ciencia da Computacao | Nível superior | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Frankfurt am Main | (Senior) Data Engineer (w/m/d) | Sênior Engenheiro(a) de Dados | Cofinpro AG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Düsseldorf | Data Engineer Solution Architect (m/w/d) - Google BigQuery & Looker | Engenheiro(a) de Dados Solução Architect | RHEINISCHE POST Medien GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Kleve | Data Engineer (m/w/d) (Mid-Senior) | Engenheiro(a) de Dados | scheufler.it GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Massing | Senior Data Engineering Specialist (m/w/d) | Sênior Dados Engineering Especialista | MjAMjAM Petfood GmbH | Interseccao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | bundesweit, Berlin, Frankfurt, Hamburg, Köln, Leipzig, München | Senior Data Engineer (m/w/d) | Sênior Engenheiro(a) de Dados | Sopra Steria | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hannover | Senior Cloud Data Engineer (m/w/d) | Sênior Nuvem Engenheiro(a) de Dados | Swiss Life Deutschland Vertriebsservice GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ochsenhausen | Data Engineer - Data & Analytics (m/w/d) | Engenheiro(a) de Dados - Dados & Análise de Dados | Liebherr-Hausgeräte Ochsenhausen GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bielefeld | Data Engineer - Production Data und Analytics (m/w/d) | Engenheiro(a) de Dados - Production Dados Análise de Dados | GOLDBECK Produktions GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Schkeuditz | Data & Analytics Engineer (w/m/d) | Dados & Análise de Dados Engenheiro(a) | European Air Transport Leipzig GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hamburgo | Data Engineer (m/w/d) - Datenintegration & BI | Engenheiro(a) de Dados | SUND GmbH + Co. KG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Frankfurt am Main | DATA ENGINEER (M/W/D) | Dados Engenheiro(a) | Schmitt Engineering | Ciencia da Computacao | Nível superior | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hamburgo | Data Engineer (m/w/d) | Engenheiro(a) de Dados | IntReal Solutions GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Munique | Senior Data Engineer and Platform Architect (m/w/d) Application Integration | Sênior Engenheiro(a) de Dados Plataforma Architect | WWK Lebensversicherung a. G. | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bielefeld | Data & AI Engineer (m/w/d) | Dados & AI Engenheiro(a) | Dr. August Oetker Nahrungsmittel KG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Düsseldorf | Data Engineer (d/w/m) Microsoft Data Warehouse & BI | Engenheiro(a) de Dados | LEG Technologie und Digitalisierung GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Düsseldorf, Köln, Essen, Münster, Hamburg | Cloud Data Consultant (m/w/d) - Cloud Data Engineer | Nuvem Dados Consultor(a) | Ratbacher GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Finsterwalde | Data Center Engineering Operations Technician (m/f/d), Data Center Engineering Operations | Dados Center Engineering Operations Técnico(a) | Amazon Workforce Staffing | Ciencia da Computacao | Técnico/vocacional | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bochum | Data Analytics Engineer (m/w/d) | Dados Análise de Dados Engenheiro(a) | BV Bestseller Verlag GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Sindelfingen | Werkstudent*in E-Systemintegration für Data Engineering und Analytics | Werkstudent*in E-Systemintegration Dados Engineering Análise de Dados | Mercedes-Benz AG | Ciencia da Computacao | Técnico/vocacional | Estágio | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Neuss | KI & Data Engineer (w/m/d) | KI & Engenheiro(a) de Dados | Creditreform | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Stuttgart, Frankfurt/M | Data Engineer / Scientist (m/w/d) Payment | Engenheiro(a) de Dados / Scientist | S-Payment GmbH - Ein Unternehmen der DSV-Gruppe | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Stuttgart, Berlin, Düsseldorf | Junior Data Engineer (m/w/d) | Júnior Engenheiro(a) de Dados | S-Communication Services GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Frankfurt | Chief Engineer - Data Center Engineering Operations (m/f), DC Engineering and Facility Operations | Chief Engenheiro(a) - Dados Center Engineering Operations (m/f), DC Engineering Facility Operations | Amazon Workforce Staffing | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | bundesweit, Berlin, Frankfurt, Hamburg, Köln, Leipzig, München | Senior Big Data Engineer (m/w/d) | Sênior Big Engenheiro(a) de Dados | Sopra Steria | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | Data Scientist / Data Engineer (m/w/d) - Rating | Cientista de Dados / Engenheiro(a) de Dados | S Rating und Risikosysteme GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Munique | AWS AI & Data Engineer (m/w/d) | AWS AI & Engenheiro(a) de Dados | Reply | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Duisburg | Senior Data Engineer / Data Architect Risk Regulation (w/m/d) | Sênior Engenheiro(a) de Dados / Dados Architect Riscos Regulation | TARGOBANK | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin, Dresden, Düsseldorf, Frankfurt, Hamburg, Karlsruhe, Kassel, Köln, Mannheim, München, u.a. | Data Engineer (m/w/d) Data Platforms & AI | Engenheiro(a) de Dados | PTA GmbH | Ciencia da Computacao | Nível superior | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Colônia | DevOps Engineer (m/w/d) | DevOps Engenheiro(a) | Randstad Deutschland GmbH & Co. KG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | DevOps Engineer (m/w/d) | DevOps Engenheiro(a) | Medical AI Analytics and Information GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Boppard bei Koblenz, Hamburg, Köln, Dortmund, Alzenau | DevOps Engineer (m/w/d) | DevOps Engenheiro(a) | Ehrhardt + Partner Group | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Estugarda | DevOps Engineer (m/w/d) | DevOps Engenheiro(a) | S-Management Services GmbH - Ein Unternehmen der DSV-Gruppe | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Heidelberg, Berlin, Ulm | (Senior) DevOps Engineer - Cloud & Platform (mwd) | Sênior DevOps Engenheiro(a) - Nuvem & Plataforma (mwd) | HMS Analytical Software GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Weiden in der Oberpfalz | DevOps Engineer (m/w/d) - AWS & Kubernetes (Remote / Weiden i.d.OPf.) | DevOps Engenheiro(a) | Randstad Deutschland GmbH & Co. KG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | bundesweit | DevOps Engineer - Container und Cloud (m/w/d) | DevOps Engenheiro(a) - Container Nuvem | SVA System Vertrieb Alexander GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Wiesbaden | Senior DevOps Engineer (m/w/d) | Sênior DevOps Engenheiro(a) | SVA System Vertrieb Alexander GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Aachen, Aschaffenburg, Berlin, Oldenburg, Karlsruhe | DevOps Engineer (m/w/d) | DevOps Engenheiro(a) | PSI Software SE Grid & Energy Management | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Mühldorf am Inn | DevOps Engineer (m/w/d) | DevOps Engenheiro(a) | Kufer Software GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin, Hamburg, Frankfurt am Main, Düsseldorf, München, Stuttgart | DevOps Engineer (all genders) | DevOps Engenheiro(a) | PRODYNA SE | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Schwaig bei Nürnberg | DevOps Engineer (m/w/d) | DevOps Engenheiro(a) | devops excellence AG | Interseccao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hamburgo | Senior DevOps Engineer (m/w/d) | Sênior DevOps Engenheiro(a) | EOS Deutscher Inkasso-Dienst | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Gräfelfing | DevOps Engineer / Platform Engineer (m/w/d) | DevOps Engenheiro(a) / Plataforma Engenheiro(a) | Allguth GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin, München, Stuttgart, Frankfurt, Hamburg | DevOps Engineer (m/w/d) - Cloud DevOps Engineer | DevOps Engenheiro(a) | Ratbacher GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Düsseldorf, Köln, Frankfurt, Münster | DevOps Engineer (m/w/d) - Full Stack DevOps Entwickler | DevOps Engenheiro(a) | Ratbacher GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Oldenburg | DevOps Engineer (w/d/m) | DevOps Engenheiro(a) | EWE NETZ GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | DevOps Engineer Containerbetrieb | DevOps Engenheiro(a) Containerbetrieb | Deutsche Rentenversicherung Bund | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ingolstadt | Cloud Engineer / DevOps (m/w/d) | Nuvem Engenheiro(a) / DevOps | FERCHAU - Connecting People and Technologies | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bonn | DevOps Engineer - On Premises Cloud (m/w/d) | DevOps Engenheiro(a) - On Premises Nuvem | Bundesdruckerei-Gruppe | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Taufkirchen, Kreis München | DevOps Engineer (m/w/d) | DevOps Engenheiro(a) | expertum GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Düsseldorf | DevOps Engineer Managed Services (m/w/d) | DevOps Engenheiro(a) Managed Services | DACHS IT GMBH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Nürnberg | DevOps-Engineers (m/w/d) in den Bereichen Public Cloud / Plattform­dienste | DevOps-Engineers | Bundesamt für Migration und Flüchtlinge | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hamburg, Kiel | DevOps-Engineer * (m/w/d) | DevOps-Engenheiro(a) * | TECCON Consulting & Engineering GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Starnberg | Senior DevOps-Engineer / Backend-Developer (m/w/d) | Sênior DevOps-Engenheiro(a) / Backend-Desenvolvedor(a) | Deutsche Kautionskasse AG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Rostock | Senior DevOps Engineer (m/w/d) | Sênior DevOps Engenheiro(a) | Paychex Europe Germany GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | bundesweit, Home-Office | Cloud Platform / DevOps Engineer (m/w/d) | Nuvem Plataforma / DevOps Engenheiro(a) | epostbox epb GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Colônia | DevOps Engineer (m/w/d) - Cloud & Kubernetes - hoher Remoteanteil | DevOps Engenheiro(a) | expertplace professionals GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Lemwerder, Rendsburg, Bremen, Hamburg | DevOps Engineer / Platform Engineer (m/w/d) | DevOps Engenheiro(a) / Plataforma Engenheiro(a) | Lürssen Werft Bremen GmbH & Co. KG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Colônia | (Senior) DevOps Engineer (m/w/d) Mobilfunk | Sênior DevOps Engenheiro(a) | CHECK24 | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hamburgo | (Senior) DevOps Engineer (m/w/d) | Sênior DevOps Engenheiro(a) | EDEKABANK AG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Erlangen | Senior Azure Cloud DevOps Engineer (m/w/d) | Sênior Azure Nuvem DevOps Engenheiro(a) | Bertrandt AG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ravensburg | OT DevOps Engineer - Equipment Integration (m/w/d) | OT DevOps Engenheiro(a) - Equipment Integração | Vetter Pharma-Fertigung GmbH & Co. KG | Interseccao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin, Bonn, Dresden, Hamburg, Jena, Leipzig, Mannheim, München, Rostock oder Stuttgart | Senior Cloud & DevOps Engineer (m/w/d) | Sênior Nuvem & DevOps Engenheiro(a) | Deutsche Telekom MMS GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Essen | Senior DevOps Engineer (m/w/d) | Sênior DevOps Engenheiro(a) | Deichmann SE | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ingolstadt, Donau | DevOps Engineer (m/w/d) - Airbus | DevOps Engenheiro(a) | DEKRA Arbeit GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hamburgo | DevOps Engineer Schwerpunkt E-Commerce (m/w/d) | DevOps Engenheiro(a) Schwerpunkt E-Commerce | Bijou Brigitte | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | DevOps Engineer - OS und Cloud-Management (m/w/d) | DevOps Engenheiro(a) - OS Nuvem-Gestão | Bundesdruckerei-Gruppe | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | München, Bonn, Munster | Senior DevOps Engineer Schwerpunkt KI im CERT (m/w/d) | Sênior DevOps Engenheiro(a) Schwerpunkt KI CERT | BWI GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Leipzig | DevOps Engineer (gn) | DevOps Engenheiro(a) | Energy2market GmbH | Ciencia da Computacao | Nível superior | Diploma superior declarado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Diepenau | Senior DevOps Engineer (m/w/d) | Sênior DevOps Engenheiro(a) | POLIPOL Holding GmbH&Co. KG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Munique | DevOps Engineer - Cloud, AI & Java (m/w/d) | DevOps Engenheiro(a) - Nuvem, AI & Java | SBK Siemens-Betriebskrankenkasse | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Balingen | DevOps Engineer - Kubernetes & Application Operations (w/m/d) (Remote) | DevOps Engenheiro(a) - Kubernetes & Aplicação Operations | KubeOps GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Mönchengladbach bei Düsseldorf | Toolchain Engineer / DevOps (m/w/d) Fokus C++ & Tool Administration | Toolchain Engenheiro(a) / DevOps | Scheidt & Bachmann Signalling Systems GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | DevOps Engineer - Platform Services (m/w/d) | DevOps Engenheiro(a) - Plataforma Services | Bundesdruckerei-Gruppe | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Münster | Junior DevOps Engineer Infrastruktur Monitoring Automatisierung (m/w/d) | Júnior DevOps Engenheiro(a) Infraestrutura Monitoramento Automatisierung | Instaffo GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | DevOps Engineer- ID Management (m/w/d) | DevOps Engenheiro(a)- ID Gestão | Bundesdruckerei-Gruppe | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Karlsruhe, Köln, München, Hamburg, Stuttgart, Erlangen oder Berlin | DevOps Engineer* Linux | DevOps Engineer* Linux | inovex GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Lübeck | Fullstack Software Developer (m/w/d) | Fullstack Desenvolvedor(a) de Software | FERCHAU - Connecting People and Technologies | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Köln, Konstanz, Berlin | Fullstack Developer (m/w/d) - Konstanz, Berlin oder remote | Fullstack Desenvolvedor(a) | SEITENBAU GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Munique | Senior Fullstack Developer (m/w/d) | Sênior Fullstack Desenvolvedor(a) | Techpilot - DynamicMarkets GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | Senior Fullstack-Developer (m/w/d) | Sênior Fullstack-Desenvolvedor(a) | Autohaus Royal GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Frankfurt | Senior Fullstack Developer (m/w/d) KI-Fokus | Sênior Fullstack Desenvolvedor(a) | CHECK24 | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Frankfurt am Main | Junior Fullstack Developer (m/w/d) KI-Fokus | Júnior Fullstack Desenvolvedor(a) | CHECK24 | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Estugarda | Java Fullstack Developer (m/w/d) | Java Fullstack Desenvolvedor(a) | scireum GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hamburg, Hannover, Stuttgart, Köln, Berlin, Düsseldorf, München, Frankfurt | Senior Java Fullstack Developer (m/w/d) | Sênior Java Fullstack Desenvolvedor(a) | Computer Futures | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bochum | Manager Tax Technology - Fullstack Developer (m/w/d) | Gestor(a) Tax Technology - Fullstack Desenvolvedor(a) | Vonovia | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Düsseldorf | (Senior) Software Developer Fullstack (gn) | Sênior Desenvolvedor(a) de Software Fullstack | Handelsblatt GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hamburgo | Senior .NET Fullstack Developer (m/w/d) Digitalisierung & DevOps | Sênior .NET Fullstack Desenvolvedor(a) | Computer Futures | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Home-Office, München, Berlin, Hamburg, Stuttgart, Köln, Frankfurt, Düsseldorf, Leipzig | Softwareentwickler/Fullstack-Developer (m/w/d) - Lohn & HR-Lösungen | Desenvolvedor(a) de Software/Fullstack-Desenvolvedor(a) | a.b.s. Rechenzentrum GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Köln, Berlin, Hamburg, München, Frankfurt | Praktikant (m/w/d) Fullstack Developer - React / TypeScript / Next.js / Node.js | Praktikant | DuoByte | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ilmenau | Werkstudent Fullstack Software Developer (m/w/d) | Estudante meio período Fullstack Desenvolvedor(a) de Software | REWE digital | Ciencia da Computacao | Técnico/vocacional | Estágio | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Düsseldorf | (Junior) Full Stack Entwickler (m/w/d) Ferienwohnungen | Júnior Full Stack Desenvolvedor(a) | CHECK24 | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Munique | Full Stack Developer (m/w/d) | Full Stack Desenvolvedor(a) | Randstad Deutschland GmbH & Co. KG | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Aachen | (Senior) Fullstack Entwickler:in Azure (m/w/d) | Sênior Fullstack Entwickler:in Azure | Trianel GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hannover | Fullstack Entwickler (m/w/d) industrielle Anwendungen | Fullstack Desenvolvedor(a) | FERCHAU - Connecting People and Technologies | Ciencia da Computacao | Intermediário ou não especificado | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Düsseldorf | (Senior) Fullstack Entwickler Schwerpunkt Skalierung & KI (m/w/d) | Sênior Fullstack Desenvolvedor(a) Schwerpunkt Skalierung & KI | ARAG IT GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Friburgo | Full Stack Engineer (m/w/d) | Full Stack Engenheiro(a) | ESONO AG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hannover, München, Berlin, Leipzig, Passau, Home Office | Software Engineer Fullstack (.NET / Vue.js) mit Perspektive Software Architect (m/w/d) - Hybrid oder remote | Engenheiro(a) de Software Fullstack (.NET / Vue.js) Perspektive Arquiteto(a) de Software | Meierhofer AG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Augsburg | Fullstack Entwickler (m/w/d) | Fullstack Desenvolvedor(a) | euregon AG | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | Full Stack Engineer - Frontend & APIs (m/w/d) | Full Stack Engenheiro(a) - Frontend & APIs | FORSA Gesellschaft für Sozialforschung und statistische Analysen mbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Essen | Fullstack-Entwickler:in SAP (ABAP und SAPUI5) | Fullstack-Entwickler:in SAP (ABAP SAPUI5) | TÜV NORD SERVICE GmbH & Co. KG | Ciencia da Computacao | Intermediário ou não especificado | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | (Senior) Machine Learning Engineer (m/w/d) | Sênior Aprendizado de Máquina Engenheiro(a) | Medical AI Analytics and Information GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Essen | Applied AI Engineer / Machine Learning Engineer (m/w/d) | Applied AI Engenheiro(a) / Aprendizado de Máquina Engenheiro(a) | HOCHTIEF PPP Solutions GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Heidelberg | Senior Machine Learning Engineer (m/f/d) - GeoAI for Humanitarian Applications | Sênior Aprendizado de Máquina Engenheiro(a) | HeiGIT gGmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hannover | Data Scientist/Machine Learning Engineer (m/w/d) | Cientista de Dados/Aprendizado de Máquina Engenheiro(a) | VGH Versicherungen | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Karlsruhe, Köln, München, Hamburg, Stuttgart, Berlin, Erlangen | Data Engineer* / Machine Learning Engineer* | Engenheiro(a) de Dados* / Aprendizado de Máquina Engineer* | inovex GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin, Dortmund, Düsseldorf, Essen, Hamburg, Kiel, weitere Standorte in DE | Senior Machine Learning Engineer / Data Scientist | Sênior Aprendizado de Máquina Engenheiro(a) / Cientista de Dados | adesso health solutions GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Düsseldorf | Machine Learning Engineer m/f/d | Aprendizado de Máquina Engenheiro(a) | JSP International | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Frankfurt am Main | Analytics Engineer - Machine Learning / Data Science / SQL (m/w/d) | Análise de Dados Engenheiro(a) - Aprendizado de Máquina / Ciência de Dados / SQL | DENIC eG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Frankfurt am Main | Senior AI / ML Engineer (w/m/d) | Sênior AI / ML Engenheiro(a) | Cofinpro AG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Kiel, Hamburg, Hannover | AI-/ML-Engineer (m/w/d) | AI-/ML-Engenheiro(a) | crossnative GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Heidelberg, bundesweit, Berlin, Düsseldorf, Ulm | AI Engineer / Data Scientist (mwd) - Machine Learning & Generative AI | AI Engenheiro(a) / Cientista de Dados (mwd) - Aprendizado de Máquina & Generative AI | HMS Analytical Software GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Münster, Köln, Berlin | (Senior) Data Scientist - Machine Learning & Optimization | Sênior Cientista de Dados - Aprendizado de Máquina & Optimization | flaschenpost SE | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Renningen | Expert Robotics AI (f/m/div.) | Expert Robotics AI | Bosch Gruppe | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Essen | (Senior) ML Engineer / Data Scientist Customer Data (m/w/d) | Sênior ML Engenheiro(a) / Cientista de Dados Cliente Dados | Deichmann SE | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | Senior Data-Scientist (m/w/d) Künstliche Intelligenz | Sênior Dados-Scientist | S Rating und Risikosysteme GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Colônia | AI Engineer (m/w/d) | AI Engenheiro(a) | abcfinance GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Starnberg | AI Engineer (w/m/d) | AI Engenheiro(a) | Aenova Group | Interseccao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Schongau | Junior Inhouse Consultant / Projektingenieur AI (m/w/d) | Júnior Interno Consultor(a) / Engenheiro(a) de Projetos AI | HOERBIGER Antriebstechnik Holding GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Gütersloh, Köln | Senior Data Scientist (m/w/d) | Sênior Cientista de Dados | Arvato Systems GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Langenfeld (Rheinland) | Senior Data Scientist (gn) Focus on AI Engineering | Sênior Cientista de Dados | Control Expert GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Arvato Systems GmbH | AI Architect (m/w/d) / Machine Learning & Agentic AI | AI Architect | Machine Learning & Agentic AI | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Frankfurt am Main | AI Engineer (w/m/d) für den Bereich Künstliche Intelligenz, Datenbanken und -analyse | AI Engenheiro(a) | Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin) | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Münster | Data Scientist (m/w/d) | Cientista de Dados | andsafe AG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hürth, Aachen | AI Engineer (m/w/d) | AI Engenheiro(a) | SKOPOS | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Wiesloch bei Heidelberg | AI Engineer (m/w/d) | AI Engenheiro(a) | MLP Finanzberatung SE | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin, Düsseldorf, Frankfurt, Hamburg, München, Stuttgart | Consultant / Team Lead (w/m/d) Data & AI (all levels) | Consultor(a) / Equipe Líder | Horváth | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hamburgo | AI Engineer - KI-Enablement & Solutions (m/w/d) | AI Engenheiro(a) - KI-Enablement & Soluções | Löwenstein Medical Technology GmbH + Co. KG | Interseccao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Lübeck | AI Engineer (m/w/d) | AI Engenheiro(a) | Drägerwerk AG & Co. KGaA | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Mannheim | Data Scientist (m/w/d) | Cientista de Dados | Randstad Deutschland GmbH & Co. KG | Interseccao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Munique | KI Engineer (w/m/d) | KI Engenheiro(a) | IHK - Industrie- und Handelskammer für München und Oberbayern | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | Machine Learning Engineer | Aprendizado de Máquina Engenheiro(a) | Autodesk GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Darmstadt | (Senior) Data Science Specialist - Virtual Sensor (m/f/d) | Sênior Ciência de Dados Especialista - Virtual Sensor | COMPREDICT GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Aachen, Berlin, Bonn, Bremen, Dortmund, Dresden | Senior ML Engineer (all genders) | Sênior ML Engenheiro(a) | adesso SE | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ettlingen bei Karlsruhe | AI Engineer (m/w/d) | AI Engenheiro(a) | SoftProject GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Frankfurt am Main | Junior Software & AI Engineer (m/f/d) | Júnior Software & AI Engenheiro(a) | NTT Global Data Centers EMEA GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Kirchentellinsfurt bei Tübingen | (Senior) Data Scientist - Pricing (m/w/d) | Sênior Cientista de Dados - Pricing | Bergfreunde GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Colônia | KI-Entwicklung (m/w/d) | KI-Desenvolvimento | innovas GmbH | Ciencia da Computacao | Intermediário ou não especificado | Diploma superior declarado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hamburgo | Senior KI Engineer (m/w/d) | Sênior KI Engenheiro(a) | DZ HYP | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | Machine Learning Engineer | Aprendizado de Máquina Engenheiro(a) | sensmore GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Düsseldorf, Hannover, Neu-Isenburg | Expert Artificial Intelligence (m/w/d) | Expert Artificial Intelligence | Genoverband e.V. | Ciencia da Computacao | Intermediário ou não especificado | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | deutschlandweit | Big Data- & KI-Plattform-Architekt (m/w/d) | Big Dados- & KI-Plataforma-Architekt | SVA System Vertrieb Alexander GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Munique | Data Scientist | Cientista de Dados | MEAG MUNICH ERGO AssetManagement GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Unterföhring bei München | Azure Cloud Engineer/ SRE (m/f/d) | Azure Nuvem Engenheiro(a)/ SRE | SimonsVoss Technologies GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | d) - Dein Stack: Beratung, Plattformdenken, Automatisierung | Cloud Engineer (w/m/d) - Dein Stack: Beratung, Plattformdenken, Automatisierung | Nuvem Engenheiro(a) (w/m/d) - Dein Stack: Beratung, Plattformdenken, Automatisierung | m | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | bundesweit, Hamburg, Frankfurt, München, Nürnberg, Ulm, Berlin, Bonn, Leipzig | Cloud Engineer Anwendungsbetrieb (m/w/d) | Nuvem Engenheiro(a) Anwendungsbetrieb | BWI GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hamburgo | Cloud Engineer (d/w/m) | Nuvem Engenheiro(a) | ZEIT Verlagsgruppe | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Koblenz | Cloud Platform Engineer (m/w/d) | Nuvem Plataforma Engenheiro(a) | CompuGroup Medical SE & Co. KGaA | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bad Ems | Cloud Infrastruktur Engineer (m/w/d) | Nuvem Infraestrutura Engenheiro(a) | Löwenstein Medical Technology GmbH + Co. KG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Essen | Senior Cloud Engineer (m/w/d) | Sênior Nuvem Engenheiro(a) | Deichmann SE | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Koblenz | Cloud Database Engineer (m/w/d) | Nuvem Database Engenheiro(a) | CompuGroup Medical SE & Co. KGaA | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin, Hamburg, Frankfurt am Main, Düsseldorf, München, Stuttgart | Cloud Engineer (all genders) | Nuvem Engenheiro(a) | PRODYNA SE | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Köln, Düsseldorf, Dortmund, Münster, Home-Office | Cloud Engineer (m/w/d) - Cloud Architekt | Nuvem Engenheiro(a) | Ratbacher GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Aachen | Cloud Engineer Azure (m/w/d) | Nuvem Engenheiro(a) Azure | Trianel GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Essen, Hamburg, Köln, Frankfurt, München | Cloud Engineer Azure (m/w/d) - Cloud System Administrator | Nuvem Engenheiro(a) Azure | Ratbacher GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Jena | Azure Cloud Engineer (m/w/d) | Azure Nuvem Engenheiro(a) | Elevion GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Karlsruhe, München | Private Cloud Engineer (f/m/d) | Private Nuvem Engenheiro(a) | GMX, WEB.DE & mail.com | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Mainz, Mannheim, Frankfurt, Würzburg, München | Azure Cloud Engineer (m/w/d) - Cloud Specialist | Azure Nuvem Engenheiro(a) | Ratbacher GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Karlsruhe, Mannheim, Frankfurt, Nürnberg, München | Cloud Engineer (m/w/d) - Cloud Spezialist | Nuvem Engenheiro(a) | Ratbacher GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Stuttgart, München, Frankfurt am Main | AI & Cloud Platform Engineer (all genders) | AI & Nuvem Plataforma Engenheiro(a) | Porsche Consulting GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Frankfurt am Main | Azure Cloud Engineer (w/m/d) | Azure Nuvem Engenheiro(a) | Claranet GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Föhren, Willich bei Krefeld | Cloud Platform Engineer (m/w/d) - Infrastructure & Automation | Nuvem Plataforma Engenheiro(a) | LivEye GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ulm | Cloud Software Engineer (m/f/d) | Nuvem Engenheiro(a) de Software | Liebherr-Digital Development Center GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin, Hamburg, Frankfurt am Main, Düsseldorf, München, Stuttgart | Cloud Operations Engineer (all genders) | Nuvem Operations Engenheiro(a) | PRODYNA SE | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hamburgo | Staff Platform Engineer - Cloud Platform (all genders) | Equipe Plataforma Engenheiro(a) - Nuvem Plataforma | ABOUT YOU SE & Co. KG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | Cloud & Application Engineer (m/w/d) | Nuvem & Aplicação Engenheiro(a) | CMS Hasche Sigle Partnerschaft mbB | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Neu-Isenburg | Cloud & Systems Engineer* | Nuvem & Systems Engineer* | Viridium Gruppe | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | (Senior) Cloud Engineer / Linux-Spezialist (m/w/d) | Sênior Nuvem Engenheiro(a) / Linux-Especialista | Bundesdruckerei-Gruppe | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bad Friedrichshall | Cloud Network Engineer - STACKIT Access (m/w/d) | Nuvem Redes Engenheiro(a) - STACKIT Access | Schwarz Digits | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Wiesbaden | Senior Cloud Platform Engineer (m/w/d) CI/CD & Kubernetes | Sênior Nuvem Plataforma Engenheiro(a) | R+V Allgemeine Versicherung AG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Augustdorf | Microsoft Cloud & Infrastructure Engineer (m/w/d) | Microsoft Nuvem & Infraestrutura Engenheiro(a) | alphacaps GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bonn | (Senior) Cloud Engineer / Linux-Spezialist im Bereich kritischer Infrastruktur (m/w/d) | Sênior Nuvem Engenheiro(a) / Linux-Especialista Área kritischer Infraestrutura | Bundesdruckerei-Gruppe | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hamburg, Dortmund | Public Cloud Engineer (m/w/d) Schwerpunkt Generative AI | Público Nuvem Engenheiro(a) | SIGNAL IDUNA Gruppe | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Estugarda | Cloud Engineer Azure - Schwerpunkt Governance (w/m/d) | Nuvem Engenheiro(a) Azure - Schwerpunkt Governance | Ernst Klett Verlag GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Steadman & Chase | Lead Cloud Engineer / Cloud Architect / Engineering Lead (German Speaking) / bis 130.000 € Gesamtpaket | Líder Nuvem Engenheiro(a) / Nuvem Architect / Engineering Líder (German Speaking) / bis 130.000 € Gesamtpaket | bis 130.000 € Gesamtpaket | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Überlingen am Bodensee | Cloud Platform Engineer (m/w/d) - Red Hat OpenShift | Nuvem Plataforma Engenheiro(a) | Diehl Defence GmbH & Co. KG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Lilienthal | Senior AWS Cloud Engineer / IT Administrator (m/w/d) | Sênior AWS Nuvem Engenheiro(a) / IT Administrator | CWA GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Karlsruhe, Köln, München, Hamburg, Stuttgart, Erlangen oder Berlin | Cloud Platform / Kubernetes Engineer* | Nuvem Plataforma / Kubernetes Engineer* | inovex GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | bundesweit | Senior Cloud Native Software Engineer - Go & Kubernetes (m/w/d) | Sênior Nuvem Native Engenheiro(a) de Software - Go & Kubernetes | SVA System Vertrieb Alexander GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hamburgo | Team Lead Cloud Platform & Network Engineering (m/f/d) | Equipe Líder Nuvem Plataforma & Redes Engineering | EOS Technology Solutions GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bad Friedrichshall | Cloud Operation Engineer - Sovereign Workspace - STACKIT (m/w/d) | Nuvem Operation Engenheiro(a) - Sovereign Workspace - STACKIT | Schwarz Digits | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Frankfurt am Main | Cloud Infrastructure Engineer (w/m/d) | Nuvem Infraestrutura Engenheiro(a) | SCHIFFL group Holding GmbH & Co. KG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Nürnberg | Senior Specialist (m/w/d) System & Cloud Engineering | Sênior Especialista | CAL Consult GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | St. Georgen im Schwarzwald | (Senior) Cloud Engineer - Azure (m/w/d) | Sênior Nuvem Engenheiro(a) - Azure | M&M Software GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Rostock, Cottbus, Meißen, Dresden, Bielefeld, Hannover | (Senior) Infrastructure & Cloud Systems Engineer (m/w/d) | Sênior Infraestrutura & Nuvem Systems Engenheiro(a) | UKA Umweltgerechte Kraftanlagen GmbH & Co. KG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | bundesweit | Azure Cloud Engineer (gn) | Azure Nuvem Engenheiro(a) | SoftwareOne Deutschland GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Stuttgart, Karlsruhe, Mainz, Hagen, Hannover | Microsoft Cloud Engineer (m/w/d) - Microsoft 365/ Azure | Microsoft Nuvem Engenheiro(a) | Ratbacher GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hamburgo | Senior Cloud Engineer (m/w/d) AWS | Sênior Nuvem Engenheiro(a) | Academic Work Germany GmbH Hamburg | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hagen, Dortmund, Herten, Bochum, Lünen, Castrop-Rauxel | Senior Azure Cloud Engineer / Azure Platform Engineer (m/w/d) // 35 Stunden & 50 % Homeoffice | Sênior Azure Nuvem Engenheiro(a) / Azure Plataforma Engenheiro(a) | Majori GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Munique | Senior Software Engineer - Cloud & AI Integration (m/w/d) | Sênior Engenheiro(a) de Software - Nuvem & AI Integração | TekkMinds AG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Darmstadt bei Frankfurt am Main | Cybersecurity Spezialist (w/m/d) | Cybersecurity Especialista | COUNT+CARE GmbH & Co. KG | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Amberg, Oberpfalz | CYBERSECURITY-EXPERTE (M/W/D) SCHWACHSTELLENMANAGEMENT | CYBERSECURITY-EXPERTE | Schmitt Engineering | Ciencia da Computacao | Intermediário ou não especificado | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Düsseldorf | Global Cybersecurity Awareness Trainer (d/m/w) | Global Cybersecurity Awareness Trainer | Henkel AG & Co. KGaA | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | d) | Senior Consultant / Manager Cybersecurity & GRC (w/m/d) | Sênior Consultor(a) / Gestor(a) Cybersecurity & GRC (w/m/d) | m | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Kreuzwertheim, Würzburg | Cybersecurity Consultant (m/w/d) | Cybersecurity Consultor(a) | KURTZ Holding GmbH & Co. Beteiligungs KG | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Rheine | Cybersecurity Spezialist (m/w/d) (Informatiker, Elektrotechniker o. ä.) | Cybersecurity Especialista | Prognost Systems GmbH | Ciencia da Computacao | Técnico/vocacional | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Verl | Softwareentwickler (m/w/d) mit Schwerpunkt Cybersecurity | Desenvolvedor(a) de Software | Beckhoff Automation GmbH & Co. KG | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Erlangen | INDUSTRIAL CYBERSECURITY ENGINEER (M/W/D) | INDUSTRIAL CYBERSECURITY Engenheiro(a) | Schmitt Engineering | Ciencia da Computacao | Nível superior | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Klaus | Cybersecurity Sales Engineering Lead, 80-100% (f/m/x) | Cybersecurity Vendas Engineering Líder, 80-100% (f/m/x) | OMICRON electronics GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Verl | Fachinformatiker (m/w/d) für Anwendungsentwicklung - Cybersecurity | Fachinformatiker | Beckhoff Automation GmbH & Co. KG | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Nürnberg | OT-Cybersecurity-Spezialist (m/w/d) in Nürnberg | OT-Cybersecurity-Especialista | grinnberg GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Nürnberg | IT-Sicherheitsexperte / Cybersecurity (m/w/d) | IT-Sicherheitsexperte / Cybersecurity | Brunel GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Röthenbach a. d. Pegnitz / Metropolregion Nürnberg, Überlingen am Bodensee | Service Engineer (m/w/d) Cybersecurity | Serviço Engenheiro(a) | Diehl Defence GmbH & Co. KG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Klaus | Sales Manager Cybersecurity (Europe), 80-100% (f/m/x) | Vendas Gestor(a) Cybersecurity (Europe), 80-100% (f/m/x) | OMICRON electronics GmbH | Interseccao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Verl | Produktmanager (m/w/d) für Cybersecurity in Softwareprodukten | Produktmanager | Beckhoff Automation GmbH & Co. KG | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bremen, Berlin, Osnabrück | Cybersecurity Engineer, all genders | Cybersecurity Engenheiro(a) | SALT AND PEPPER Technology GmbH & Co. KG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Düsseldorf | Transaction Lawyer (m/w/d) mit Berufserfahrung im Bereich Cybersecurity | Transaction Lawyer | McDermott Will & Schulte Rechtsanwälte Steuerberater LLP | Ciencia da Computacao | Intermediário ou não especificado | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Pfedelbach bei Heilbronn | Werkstudent oder Praktikant im Bereich Produkt-Cybersecurity für Maschinen und Fahrzeuge (m/w/d) | Estudante meio período oder Praktikant Área Produkt-Cybersecurity Maschinen Fahrzeuge | SCHEUERLE Fahrzeugfabrik GmbH | Ciencia da Computacao | Técnico/vocacional | Estágio | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Langenau | Head of Cybersecurity / Managed Security Service Provider (m/w/d) | Chefe Cybersecurity / Managed Segurança Serviço Provider | SOFT-CONSULT Häge GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Frankfurt am Main | Cybersecurity Product and Offerings Manager (m/f/d) | Cybersecurity Product Offerings Gestor(a) | EPAM Systems GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Karlsruhe, Potsdam, Appenweier | Cybersecurity Consultant - IT-Sicherheit / Cloud Security (m/w/d) | Cybersecurity Consultor(a) - IT-Sicherheit / Nuvem Segurança | Q-FOX® Gruppe | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hannover | Ausbildung zum Fachinformatiker für Daten- & Prozessanalyse (w/m/d) mit Schwerpunkt Cybersecurity | Formação Profissionalizante Fachinformatiker Dados- & Prozessanalyse | GETEC Energie GmbH | Ciencia da Computacao | Intermediário ou não especificado | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Munique | Java Developer (w/m/d) - Cybersecurity | Desenvolvedor(a) Java | Data-Warehouse GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | bundesweit | Sales Executive / Business Development Manager (m/f/d) Defence (Cybersecurity & Uncrewed Systems) | Vendas Executive / Negócios Development Gestor(a) | SGS Germany GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Frankfurt am Main | Business Development Manager - Cybersecurity (m/w/d) | Negócios Development Gestor(a) - Cybersecurity | Amadeus Fire AG | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Verl | Product Security Engineer (m/w/d) | Product Segurança Engenheiro(a) | Beckhoff Automation GmbH & Co. KG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Kassel | System Security Ingenieur (m/w/d) | System Segurança Engenheiro(a) | KNDS | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Waldkirch | Medical Devices Product Security Engineer | Médico Devices Product Segurança Engenheiro(a) | Brainlab | Interseccao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Mönchengladbach bei Düsseldorf | Informatikerin / Informatiker (m/w/d) IT-Sicherheit | Informatikerin / Profissional de Informática | Scheidt & Bachmann Signalling Systems GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Reutte (AT), Kempten | Information Security Architect (f/m/d) | Information Segurança Architect | Plansee Group Functions Austria GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Wolfsburg | Senior Content Engineer IT-Security (m/w/d) | Sênior Content Engenheiro(a) IT-Segurança | operational services GmbH & Co. KG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Regensburg | IT Security Analyst (m/w/d) | IT Segurança Analista | ASMPT AMICRA GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | bundesweit, Berlin, Frankfurt, Hamburg, Köln, Leipzig, München | Cyber Security Expert - Aerospace (m/w/d) | Cyber Segurança Expert - Aerospace | Sopra Steria | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Aachen, Düsseldorf, Stockholm | IT Security Specialist | IT Segurança Especialista | Utimaco GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Wolfsburg | Senior Penetration Tester IT-Security (m/w/d) | Sênior Penetration Tester IT-Segurança | operational services GmbH & Co. KG | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin, Düsseldorf, Frankfurt/Main, Hamburg, Hannover, Freiburg, Stuttgart, Dortmund, Nürnberg | Berater Product - Cyber Security (w/m/d) | Consultor(a) Product - Cyber Segurança | EY Deutschland | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Stuttgart, Garching | (Inhouse) IT Security Specialist (m/w/d) | Interno IT Segurança Especialista | Leadec Automation & Engineering GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | bundesweit | (Senior) Cyber Security Expert (m/w/d) DFIR, Adversary Operations & Assessments | Sênior Cyber Segurança Expert | TÜV Informationstechnik GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ettlingen | Senior Cyber Security Consultant (m/w/d) | Sênior Cyber Segurança Consultor(a) | Conscia Deutschland GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Espelkamp | Industrial Cyber Security Engineer EMEA (m/w/d) | Industrial Cyber Segurança Engenheiro(a) EMEA | HARTING Electric Stiftung GmbH & Co. KG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Mannheim | IT Security Engineer (m/w/d) | IT Segurança Engenheiro(a) | BAUHAUS | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Kirchheim bei München, Berlin, Köln, Stuttgart | IT-Security Consultant (d/m/w) - Implementierung & Integration | IT-Segurança Consultor(a) | genua GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hamburgo | IT Security Experte (m/w/d) | IT Segurança Experte | Computer Futures | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hannover | Analystin / Analyst (m/w/d) im Security Operations Center (SOC) | Analystin / Analista | Landesbetrieb IT.Niedersachsen | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Paderborn | Senior Security Engineer (m/w/d) | Sênior Segurança Engenheiro(a) | achelos GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | IT Security Operations Engineer (m/w/d) | IT Segurança Operations Engenheiro(a) | Bundesdruckerei-Gruppe | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Colônia | System Engineer (m/w/d) Infrastruktur & Sicherheit | System Engenheiro(a) | FERCHAU - Connecting People and Technologies | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | bundesweit | Senior oder Principal Consultant / Engineer für OT Security (m/w/d) | Sênior oder Principal Consultor(a) / Engenheiro(a) OT Segurança | SVA System Vertrieb Alexander GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Lünen | IT Demand & Solutions Consultant (m/w/d) | IT Demand & Soluções Consultor(a) | REMONDIS IT Services GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin, Erfurt, München, Frankfurt am Main | IT Consultant - Public Sector (w/m/d) | IT Consultor(a) - Público Sector | Fabasoft International Services GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Garching bei München, Augsburg | IT-Business Consultant in der Versicherungsbranche Senior (m/w/d) | IT-Negócios Consultor(a) Versicherungsbranche Sênior | conet Deutschland GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Essen | Technology Consultant (m/w/d) - Risk & Compliance im IT-Umfeld | Technology Consultor(a) | ALDI Einkauf SE & Co. oHG | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | d) | IT-Consultant (w/m/d) | IT-Consultor(a) (w/m/d) | m | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Darmstadt | IT Security Consultant | IT Segurança Consultor(a) | Alnatura Produktions- und Handels GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bonn, Berlin, Dresden, Frankfurt, Hamburg, Köln, München | Consultant Digitalisierung und IT-Infrastruktur der Luftwaffe (m/w/d) | Consultor(a) Digitalização IT-Infraestrutura Luftwaffe | BWI GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Kaiserslautern, Stuttgart, Bremen | Professional IT-Consultant (m/w/d) | Professional IT-Consultor(a) | DCON GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Estugarda | IT-Consultant (m/w/d) | IT-Consultor(a) | S-Management Services GmbH - Ein Unternehmen der DSV-Gruppe | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin, Düsseldorf, Frankfurt (Main), Hamburg, München, Stuttgart | Consultant IT-Audit / Financial Services (m/w/d) | Consultor(a) IT-Audit / Financeiro Services | Deloitte | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hamburgo | IT Consultant Healthcare (m/w/d) | IT Consultor(a) Saúde | Randstad Deutschland GmbH & Co. KG | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | bundesweit | Cloud Consultant (m/w/d) | Nuvem Consultor(a) | SVA System Vertrieb Alexander GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hannover | IT Consultant / IT-Berater (gn) | IT Consultor(a) / IT-Consultor(a) | OPTIMAL SYSTEMS Vertriebsgesellschaft mbH Hannover | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Straubing | Service Consultant (m/w/d) | Serviço Consultor(a) | HENRICHSEN AG | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Straubing | Consultant Rechnungswesen IT (m/w/d) | Consultor(a) Rechnungswesen IT | HENRICHSEN AG | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Saarbrücken | IT-Support / IT-Consultant (m/w/d) | IT-Suporte / IT-Consultor(a) | FERCHAU - Connecting People and Technologies | Ciencia da Computacao | Técnico/vocacional | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Essen | Inhouse Consultant (w/m/d) IT-Strategie | Interno Consultor(a) | Ruhrbahn GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Fulda | IT-Security Consultant (m/w/d) | IT-Segurança Consultor(a) | RhönEnergie Fulda GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Senacor Technologies AG | Business IT Consultant / Technical Consultant (m/w/d) | Negócios IT Consultor(a) / Technical Consultor(a) | Technical Consultant (m/w/d) | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bonn | Solution Consultant Microsoft 365 Modern Work (m/w/d) | Solução Consultor(a) Microsoft 365 Modern Work | ORBIT Gesellschaft für Applikations- und Informationssysteme mbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Eberhardzell | IT-Consultant (m/w/d) im Bereich Netzwerk und Security | IT-Consultor(a) | CompuGroup Medical SE & Co. KGaA | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Kaiserslautern, Stuttgart, Bremen | Senior IT-Consultant ITSM (m/w/d) | Sênior IT-Consultor(a) ITSM | DCON GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Saarlouis | IT-Administrator & Consultant (m/w/d) | IT-Administrator & Consultor(a) | aproo consulting GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin, Bonn, Frankfurt, Hamburg, München, Nürnberg, Wien | IT Management Consultant - Insurance (m/w/d) | IT Gestão Consultor(a) - Seguros | Senacor Technologies AG | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin, Bonn, Frankfurt, Hamburg, München, Nürnberg, Wien | Senior Consultant IT Strategy & Digital Transformation | Sênior Consultor(a) IT Strategy & Digital Transformation | Senacor Technologies AG | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Straubing | ECM-Consultant (m/w/d) | ECM-Consultor(a) | HENRICHSEN AG | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bundesweit (Frankfurt, Mannheim, Essen, Hannover, München, Köln, Stuttgart, Bielefeld) | IT Consultant, SAP & Digitalisierung - Quereinstieg mit Qualifizierung und Festanstellung (m/w/d) | IT Consultor(a), SAP & Digitalização - Quereinstieg Qualifizierung Festanstellung | gotoitcareer GmbH | Ciencia da Computacao | Intermediário ou não especificado | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hamburgo | IT Consultant für Patientenadministration - und abrechnung (m/w/d) | IT Consultor(a) Patientenadministration - abrechnung | CompuGroup Medical SE & Co. KGaA | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bonn | Senior Digital Consultant (m/w/d) | Sênior Digital Consultor(a) | ORBIT Gesellschaft für Applikations- und Informationssysteme mbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Kaiserslautern | Professional IT-Consultant & zukünftiger Trainer (m/w/d) | Professional IT-Consultor(a) & zukünftiger Trainer | DCON GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hannover | IT-Consultant (m/w/d) Schwerpunkt: HR-Digitalisierung Personalprozesse & FI-Personalsystem | IT-Consultor(a) | ventuno GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Senacor Technologies AG | IT Management Consultant / IT-Projektmanager (m/w/d) | IT Gestão Consultor(a) / IT-Projektmanager | IT-Projektmanager (m/w/d) | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Duisburg, Frankfurt am Main, Berlin, Kassel, Hannover, Münster, Weida, Koblenz, Karlsruhe, Velburg | Senior Consultant (m/w/d) Microsoft 365 | Sênior Consultor(a) | Ratiodata SE | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Mainz, Berlin, Stuttgart, Hannover | IT Consultant (m/w/d) - IT Berater | IT Consultor(a) | Ratbacher GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ludwigsburg | IT Business Consultant (m/w/d) | IT Negócios Consultor(a) | dasilium GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Essen | Technology Consultant Netzwerk- und Cloud-Security (m/w/d) | Technology Consultor(a) Redes- Nuvem-Segurança | ALDI Einkauf SE & Co. oHG | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bonn, Berlin, Köln, München, Nürnberg | Consultant Cloud & Infrastructure (m/w/d) | Consultor(a) Nuvem & Infraestrutura | BWI GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Kaiserslautern, Stuttgart, Bremen | Junior IT-Consultant (m/w/d) | Júnior IT-Consultor(a) | DCON GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bonn, Berlin, Dortmund, Düsseldorf, Frankfurt am Main, Koblenz, Köln | Microsoft Consultant (Senior) (m/w/d) | Microsoft Consultor(a) Sênior | conet Deutschland GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bremen, Osnabrück, Heidelberg | Implementation Consultant | Implementation Consultor(a) | ORTEC GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ettlingen | Contract Consulting (m/w/d) | Contract Consulting | Conscia Deutschland GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin, Leipzig, Bielefeld, Düsseldorf, Stuttgart | SAP Berater Berechtigungen (m/w/d) - SAP Security & Authorizations Consultant | SAP Consultor(a) Permissões | Ratbacher GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | München, Stuttgart, Düsseldorf, Hamburg, Leipzig | SAP CS Berater (m/w/d) - SAP Service Consultant | SAP CS Consultor(a) | Ratbacher GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Stuttgart, München, Düsseldorf, Hamburg, Berlin | Berater SAP Berechtigungen / Security (m/w/d) - SAP Berechtigungsexperte | Consultor(a) SAP Permissões / Segurança | Ratbacher GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Karlsruhe, Leipzig, Düsseldorf, Wiesbaden, Dortmund | SAP BW Berater (m/w/d) - SAP BW Consultant | SAP BW Consultor(a) | Ratbacher GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Dortmund, Köln, München, Leipzig, Walldorf | SAP Berater/Entwickler Datenmigration (m/w/d) - SAP Solution Architect Data Migration | SAP Consultor(a)/Desenvolvedor(a) Datenmigration | Ratbacher GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Mannheim, Erfurt, Würzburg, Stuttgart, Dortmund | SAP FI CO Berater (m/w/d) - SAP FI CO Consultant | SAP FI CO Consultor(a) | Ratbacher GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin, Dresden, Düsseldorf, Frankfurt, Hamburg, Karlsruhe, Kassel, Köln, Mannheim, München | SAP Consultant ERP / SAP Berater ERP (m/w/d) | SAP Consultor(a) ERP / SAP Consultor(a) ERP | PTA GmbH | Ciencia da Computacao | Intermediário ou não especificado | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | bundesweit | (Projekt-Manager) energiewirtschaftlicher SAP-Berater [m/w/d] | Projekt-Gestor(a) energiewirtschaftlicher SAP-Consultor(a) [ | Mindmonopol GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin, Hamburg, Frankfurt, Heilbronn, Stuttgart | SAP SD Berater (m/w/d) - SAP SD Consultant | SAP SD Consultor(a) | Ratbacher GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Mannheim, Mannheim | SAP Berater - S/4HANA / ISU / Energie (m/w/d) | SAP Consultor(a) - S/4HANA / ISU / Energie | UTILIGENCE GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Stuttgart, Köln, Berlin | Senior IT-Spezialist / SAP HCM Berater (m/w/d) | Sênior IT-Especialista / SAP HCM Consultor(a) | Deutsche Post AG | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin, Düsseldorf, Frankfurt/Main, Hamburg, Köln, Mannheim, München, Stuttgart | SAP Technology Berater (w/m/d) | SAP Technology Consultor(a) | EY Deutschland | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Köln, Karlsruhe, Berlin, Hamburg, München, Leipzig, Dresden, Hannover, Bremen, Stuttgart, Frankfurt | SAP Security Berater - Berechtigungen / SAP Basis (m/w/d) | SAP Segurança Consultor(a) - Permissões / SAP Basis | Go Next Consulting GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Espelkamp | SAP CX Inhouse Berater (m/w/d) | SAP CX Interno Consultor(a) | BEIT GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin, Hannover, Bremen, Leipzig, Stuttgart | SAP S/4HANA Utilities Berater/Entwickler (m/w/d) - SAP IS-U/FI-CA Consultant | SAP S/4HANA Utilities Consultor(a)/Desenvolvedor(a) | Ratbacher GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Aachen | Chemiker/Biochemiker/Biotechnologe (w/m/d) für IP & Technology Transfer | Químico(a)/Bioquímico(a)/Biotecnólogo(a) | RWTH Aachen Campus Innovation GmbH | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Biberach an der Riß | Biologe / Biotechnologe / Chemiker (m/w/d) | Biologista / Biotecnólogo(a) / Químico(a) | FERCHAU - Connecting People and Technologies | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Biberach an der Riß | Projektleiter Analytik Biotechnologie (m/w/d) | Gestor(a) de Projetos Analítica Biotecnologia | Randstad Deutschland GmbH & Co. KG | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Biberach an der Riß | Downstream Process Engineer Biotechnologie (m/w/d) | Downstream Process Engenheiro(a) Biotecnologia | Randstad Deutschland GmbH & Co. KG | Interseccao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Schwentinental | Elektrotechniker (m/w/d) für Biotechnologie Prozesse und Produktion | Elektrotechniker | E-NEMA Gesellschaft für Biotechnologie und biologischen Pflanzenschutz mbH | Biotecnologia | Técnico/vocacional | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bad Homburg | Biotechnologe (m/w/d) | Biotecnólogo(a) | PPE GmbH | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Stade | Ingenieur (m/w/d), Abfalltechnik (Umweltingenieurwesen, Biotechnologie, Chemieingenieurwesen, Bauingenieurwesen) | Engenheiro(a) | Landkreis Stade | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Selters (Taunus) | Vertriebsmitarbeitende Telesales Healthcare (m/w/d) | Vertriebsmitarbeitende Telesales Saúde | Sirowa Biotechnologies GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Penzberg | Biologe für Proteinaufreinigung (m/w/d) | Biologista Proteinaufreinigung | Randstad Deutschland GmbH & Co. KG | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Saarbrücken | Mitarbeiter/in Operations Biotech (m/w/d) | Colaborador(a)/in Operations Biotech | BioKryo GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Stuttgart, Munich, Hamburg, Berlin, Frankfurt am Main, München | (Senior) Consultant (all genders) Quality Control Efficiency Pharma - Life Science | Sênior Consultor(a) | Porsche Consulting GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Jülich | Bioprocess Sales Specialist (w/m/d) | Bioprocess Vendas Especialista | DASGIP GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Munique | GMP Spezialist (m/w/d) | BPF (Boas Práticas de Fabricação) Especialista | Randstad Deutschland GmbH & Co. KG | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Mannheim | Labormitarbeiter (m/w/d) Pharmaindustrie | Labormitarbeiter | FERCHAU - Connecting People and Technologies | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Biberach an der Riß | Senior Process Specialist (m/w/d) | Sênior Process Especialista | Randstad Deutschland GmbH & Co. KG | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Gräfelfing bei München | Regulatory Affairs Specialist (m/w/d) - In-vitro-Diagnostik und internationale Zulassungen | Assuntos Regulatórios Especialista | Chromsystems Instruments + Chemicals GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hohen Neuendorf | Technische Assistenz (m/w/d) für Molekularbiologie, Proteinbiochemie und Virusdiagnostik | Técnica Assistência | meinestadt.de | Biotecnologia | Intermediário ou não especificado | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Biberach an der Riß | Senior Scientist  Bioanalytik & Mikrobiologie (m/w/d) Forschung & Entwicklung Pharma | Sênior Scientist  Bioanalytik & Microbiologia | expertum GmbH | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Pfaffenhofen an der Ilm | Teamlead (m/w/d) GMP Production Bioconjugation BioDS | Teamlead | Daiichi Sankyo Europe GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Mannheim | Ingenieur (m/w/d) Anlagenqualifizierung Pharma | Engenheiro(a) | FERCHAU - Connecting People and Technologies | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Mannheim | Ingenieur (m/w/d) Qualifizierung und Validierung | Engenheiro(a) | FERCHAU - Connecting People and Technologies | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Biberach an der Riß | Quality Officer for Equipment ( m/w/d) Teilzeit 60 % / Qualifizierung und Validierung | Quality Officer Equipment | expertum GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ludwigshafen am Rhein | Lab Automation Specialist (m/w/d) | Lab Automação Especialista | Randstad Deutschland GmbH & Co. KG | Biotecnologia | Intermediário ou não especificado | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Münster, Dortmund, Essen, Bochum, Gelsenkirchen, Recklinghausen und Osnabrück | Projektmanager Pharma / GMP (m/w/d) | Projektmanager Farmacêutica / BPF (Boas Práticas de Fabricação) | Hays - Working for your tomorrow | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Gräfelfing, München | Regulatory Affairs & Product Compliance Specialist (m/w/d) | Assuntos Regulatórios & Product Conformidade Especialista | ibidi GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Dresden, Meinsberg | PhD Position (m/w/d) Bioanalytical Instrumentation for Self-Driving Labs | PhD Position | Kurt-Schwabe-Institut für Meß- und Sensortechnik Meinsberg e.V. | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bergheim | Master of Science (Natur- oder Ingenieurwissenschaften) im Bereich der pharmazeutischen Analytik (m/w/d) | Master Science (Natur- oder Ingenieurwissenschaften) Área pharmazeutischen Analítica | A&M STABTEST Labor für Analytik und Stabilitätsprüfung GmbH | Biotecnologia | Nível superior | Diploma superior declarado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Eschenburg | Leitung Quality und Regulatory Affairs (m/w/d) (QMB, PRRC) | Direção Quality Assuntos Regulatórios | QUESTALPHA GmbH & Co. KG | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Penzberg | Chemieingenieur Pharma (m/w/d) | Chemieingenieur Farmacêutica | FERCHAU - Connecting People and Technologies | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Saarbrücken | Werkstudent/in (m/w/d) Biotech | Estudante meio período/in | BioKryo GmbH | Biotecnologia | Técnico/vocacional | Estágio | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Heidelberg | Produktionsmitarbeiter / Laborant / CTA / BTA (w/m/d) - Reinraumproduktion in Filtration und Chromatographie (Downstream Processing, DSP) | Produktionsmitarbeiter / Laboratorista / CTA / BTA | Celonic Deutschland GmbH & Co. KG | Biotecnologia | Técnico/vocacional | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Frankfurt am Main | Senior Quality Assurance Manager (m/w/d) Pharma | Sênior Garantia da Qualidade Gestor(a) | FERCHAU - Connecting People and Technologies | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Pforzheim | FDA Quality & Validation Expert (f/m/d) | FDA Quality & Validação Expert | ACANDIS GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Halle (Westf.) | Spezialist/in (m/w/d) Bioconjugation Manufacturing | Especialista/in | Simtra Deutschland GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Colônia | Leiter/in der Qualitätskontrolle (m/w/d) - Pharmazeutische Herstellung | Leiter/in Controle de Qualidade | Universitätsklinikum Köln (AöR) | Biotecnologia | Nível superior | Diploma superior declarado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Freiburg im Breisgau, Dresden | Projektleiter - Bauvorhaben / Life Science / MS Project (m/w/d) | Gestor(a) de Projetos - Bauvorhaben / Life Science / MS Projeto | CRC Clean Room Consulting GmbH | Biotecnologia | Intermediário ou não especificado | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Heidelberg | Equipment & Training Lead (w/m/d) | Equipment & Training Líder | Celonic Deutschland GmbH & Co. KG | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Estugarda | Senior Projektmanager (m/w/d) - BioPharma & Life Science | Sênior Projektmanager | Exyte Germany GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Dresden | Wissenschaftliche Mitarbeiterin/Wissenschaftlicher Mitarbeiter (m/w/d) / PhD Schneider Lab | Colaboradora de Pesquisa/Colaborador(a) de Pesquisa | Universitätsklinikum Carl Gustav Carus Dresden | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ingelheim | Quality Control Systems Specialist (m/w/d) LabVantage LIMS & Laboratory Applications | Quality Control Systems Especialista | Midas Pharma GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | d) | Chemisch-technischer Assistent (CTA) / Biologisch-technischer Assistent (BTA) / Chemielaborant / Biologielaborant (m/w/d) | Assistente Técnico de Química (CTA) (CTA) / Assistente Técnico de Biologia (BTA) (BTA) / Laboratorista de Química / Laboratorista de Biologia (m/w/d) | w | Biotecnologia | Técnico/vocacional | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Reinfeld | Produktspezialist in-vitro Diagnostik - Darmgesundheit / FIT (m/w/d) | Produktspezialist in-vitro Diagnóstico - Darmgesundheit / FIT | Mast Diagnostica GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Dinslaken | Trainee Präparative Chromatographie (m/w/d) | Trainee Präparative Chromatographie | YMC Europe GmbH | Biotecnologia | Técnico/vocacional | Estágio | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hamburgo | (Senior) Sales Manager (m/w/d) - Pharma | Sênior Vendas Gestor(a) | Biesterfeld Group | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Biberach an der Riß | Technische Assistenz (m/w/d) in Vollzeit / Endotoxinanalytik | Técnica Assistência | expertum GmbH | Biotecnologia | Intermediário ou não especificado | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Dresden | Research Associate / Predoc (m/f/d) Schneider Lab | Research Associate / Predoc | Universitätsklinikum Carl Gustav Carus Dresden | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ludwigshafen am Rhein | Scientist Bioanalytics (m/w/d) | Scientist Bioanalytics | Randstad Deutschland GmbH & Co. KG | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Duisburg | Biologe, Chemiker, PTA, MTA, BTA, CTA als Pharmareferent Innendienst - 80% Homeoffice | Biologista, Químico(a), PTA, MTA, BTA, CTA Representante Farmacêutico Innendienst - 80% Homeoffice | Sanvartis GmbH | Biotecnologia | Técnico/vocacional | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | bundesweit | Neueinsteiger / Absolventen Naturwissenschaften (Biologie / Chemie / Bio-Chemie / Medizin-Ökonomie / PTA / MT / CTA / BTA) als Pharmaberater / Pharmareferent (m/w/d) | Neueinsteiger / Absolventen Naturwissenschaften (Biologie / Chemie / Bio-Chemie / Medicina-Ökonomie / PTA / MT / CTA / BTA) Pharmaberater / Representante Farmacêutico | Careforce GmbH | Biotecnologia | Técnico/vocacional | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Munique | Analytical Scientist (m/w/d) | Analytical Scientist | Randstad Deutschland GmbH & Co. KG | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | bundesweit | Chief Scientific Officer / CSO Drug Discovery & Preclinical (m/f/d) | Chief Scientific Officer / CSO Drug Discovery & Preclinical | PRCSS GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ravensburg | QA Specialist Sterility Assurance Contamination Control (m/w/d) | QA Especialista Esterilidade Assurance Contamination Control | Vetter Pharma-Fertigung GmbH & Co. KG | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ravensburg | QA Specialist Sterility Assurance Mediafill (m/w/d) | QA Especialista Esterilidade Assurance Mediafill | Vetter Pharma-Fertigung GmbH & Co. KG | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Regensburg | Pharmareferent (m/w/d) | Representante Farmacêutico | Randstad Deutschland GmbH & Co. KG | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Potsdam | Mediziner*in, Biolog*in, Chemiker*in, Pharmazeut*in | Mediziner*in, Biolog*in, Chemiker*in, Pharmazeut*in | +49 med GmbH | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Wiesentheid | Laborfachkraft / MTL / BTA / PTA / Biologe (m/w/d) im PCR-Labor | Laborfachkraft / MTL / BTA / PTA / Biologista | Blutspendedienst des Bayerischen Roten Kreuzes gemeinnützige GmbH | Biotecnologia | Técnico/vocacional | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Flensburg | Naturwissenschaftler (m/w/d) für das Medical Marketing International | Cientista de Ciências Naturais | Queisser Pharma GmbH & Co. KG | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hamburgo | Regulatory-Affairs-Manager (m/w/d) - Arzneimittel (Pharmazeut, Chemiker, Biologe o. ä.) | Regulatory-Affairs-Gestor(a) | WR Group GmbH | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Biberach an der Riß | Produktionsmitarbeiter Pharma - Quereinstieg (m/w/d) | Produktionsmitarbeiter Farmacêutica - Quereinstieg | FERCHAU - Connecting People and Technologies | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Colônia | Biologisch-Technische/r Assistent/in (w/m/d) für massenspektrometrie-basierte Proteomanalysen | Biologisch-Técnica/r Assistente/in | Max-Planck-Institut für Biologie des Alterns | Biotecnologia | Técnico/vocacional | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | bundesweit | Erfahrene Pharmaberater/Pharmareferenten (m/w/d) für den Bereich Rare Disease: bundesweit offene Gebiete | Erfahrene Pharmaberater/Pharmareferenten | IQVIA CSMS GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Marburg | Operator Pharmaproduktion (m/w/d) | Operator Pharmaproduktion | FERCHAU - Connecting People and Technologies | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin und Brandenburg | Pharmaberater/Pharmareferenten (m/w/d) für den Fach- und Klinikaußendienst Dermatologie für Berlin/Brandenburg | Pharmaberater/Pharmareferenten | IQVIA CSMS GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Gießen | Wissenschaftliche/r Mitarbeiter/in (m/w/d) Molekulare Mechanismen Inkretin-vermittelter Immunmodulation bei Psoriasis | Científica/r Colaborador(a)/in | Justus-Liebig-Universität Gießen | Ciencia da Computacao | Intermediário ou não especificado | Diploma superior declarado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Munique | Chief Scientist - Synthetic Biology (f/m/d) | Chief Scientist - Synthetic Biology | MatriX Innovation GmbH | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Munique | Quality Assurance Specialist (m/w/d) | Garantia da Qualidade Especialista | Randstad Deutschland GmbH & Co. KG | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Frankfurt am Main, München, Stuttgart, Bad Homburg vor der Höhe | Pharmareferent (m/w/d) | Representante Farmacêutico | Berlin-Chemie AG | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Erfurt, Barnim, Uckermark, Riesa, Wittenberg, Erfurt, Weimar, Mühlheim, Leverkusen, Peine, Wolfsburg | Pharmaberater / Pharmareferent (m/w/d) | Pharmaberater / Representante Farmacêutico | Marvecs GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Pfaffenhofen an der Ilm | Biologics Project Expert (m/f/d) Quality Control | Biologics Projeto Expert | Daiichi Sankyo Europe GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bremen | Laborant (m/w/d) | Laboratorista | Bruker Daltonics GmbH & Co. KG | Biotecnologia | Técnico/vocacional | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ingelheim am Rhein | Operativer QC Labor Manager (m/w/d) | Operativer QC Gestor(a) de Laboratório | Midas Pharma GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Biberach an der Riß | Laborant / CTA / BTA (m/w/d) | Laboratorista / CTA / BTA | FERCHAU - Connecting People and Technologies | Biotecnologia | Técnico/vocacional | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Pinneberg | Mitarbeiter:in Probeneingang im Labor (m/w/d) #0627 | Mitarbeiter:in Probeneingang Labor | GBA Gesellschaft für Bioanalytik mbH - Pinneberg | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Wittlich | Sachbearbeiter (m/w/d) für das Mikrobiologische Labor (Teilzeit 103,25h / Zweckbefristet)​ | Assistente Administrativo | Dr. Oetker Tiefkühlprodukte KG Wittlich | Biotecnologia | Técnico/vocacional | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Oldenburg | Medizinische Fachangestellte (m/w/d) Labor-Kundenservice | Médica Fachangestellte | MVZ Medizinisches Labor Oldenburg GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Werder (Havel) | Teamleitung Labor & Quality Control (m/w/d) | Teamleitung Labor & Quality Control | CONDIO GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ismaning | Laborant (m/w/d) in der Qualitätskontrolle | Laboratorista | Protina Pharmazeutische GmbH | Biotecnologia | Técnico/vocacional | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Lörrach, bei Basel | Laborant für instrumentelle Analytik - LC-MS/MS (m/w/d) | Laboratorista instrumentelle Analítica - LC-MS/MS | Normec Heppeler Institute | Biotecnologia | Técnico/vocacional | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ravensburg | Senior Laborant Chemische Analytik (m/w/d) | Sênior Laboratorista Chemische Analítica | Vetter Pharma-Fertigung GmbH & Co. KG | Biotecnologia | Técnico/vocacional | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Potsdam | Technischer Assistent oder Laborant (m/w/d) | Technischer Assistente oder Laboratorista | Hygiena Diagnostics GmbH | Biotecnologia | Técnico/vocacional | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Oberhausen | Leiter Labor und Entwicklung (m/w/d) | Leiter Labor Desenvolvimento | Purmetall GmbH & Co. KG | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Beeskow | Laborant/in / Lab Operator (m/w/d) | Laboratorista/in / Lab Operator | Sonae Arauco Beeskow GmbH | Biotecnologia | Técnico/vocacional | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | BTA / CBTA / LTA / Milchwirtschaftlicher Laborant - Mikrobiologie Lebensmittel (m/w/d) | BTA / CBTA / LTA / Milchwirtschaftlicher Laboratorista - Microbiologia Lebensmittel | ifp Privates Institut für Produktqualität GmbH | Biotecnologia | Técnico/vocacional | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Neukirchen-Vluyn | (Milchwirtschaftlicher) Laborant / Laboratory Analyst (m/w/d) | (Milchwirtschaftlicher) Laboratorista / Laboratório Analista | ORNUA Deutschland GmbH | Biotecnologia | Técnico/vocacional | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Steinheim-Sandebeck | Mitarbeiter Qualitätssicherung / Labor (m/w/d) Laboratory assistant | Colaborador(a) Garantia da Qualidade / Labor | KRONOSPAN GmbH | Biotecnologia | Técnico/vocacional | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | 93053 Regensburg | Naturwissenschaftler/Bioingenieur (m/w/d) Produkt- und Projektmanagement POCT-Geräte | Cientista de Ciências Naturais/Bioingenieur | nal von minden GmbH | Biotecnologia | Nível superior | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Regensburg | Naturwissenschaftler/Bioingenieur (m/w/d) für Projektmanagement und technische Produktbetreuung | Cientista de Ciências Naturais/Bioingenieur | nal von minden GmbH | Biotecnologia | Nível superior | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Teltow | Molekularbiologe, Stellvertretende Leitung (m/w/d) der Qualitätskontrolle | Molekularbiologe, Stellvertretende Direção | co.don® AG | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Munique | Senior Research Scientist Biochemistry/Biophysics with focus SPR (gn) | Sênior Research Scientist Biochemistry/Biophysics with focus SPR | Proteros Biostructures GmbH | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | 60528 Frankfurt am Main | Sales Specialist Biopharma(m/w/d) | Vendas Especialista Biopharma | Grifols Deutschland GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Friburgo | Application Scientist (m/f/d) Live Cell Imaging Product Development | Aplicação Scientist | cytena GmbH | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Langenselbold | Wir suchen eine Stadtbiologin / einen Stadtbiologe / oder eine Fachkraft für Natur- und Umweltschutz (d/m/w) | Wir suchen Stadtbiologin / einen Stadtbiologe / oder Fachkraft Natur- Umweltschutz | Stadt Langenselbold | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Erlenbach | Biology Teacher | Biology Teacher | Phorms Education SE | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Dresden | Account Manager Life Science Research (f/m/d) Germany East | Account Gestor(a) Life Science Research | Leica Microsystems GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | 80469 München | Softwareentwickler (m/w/d) mit Schwerpunkt Full-Stack-Web-Development in München | Desenvolvedor(a) de Software | Bitcare GmbH | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Booni UG (haftungsbeschränkt) | Data Scientist / Machine Learning Engineer (m/w/d) / Healthcare & Life Science | Cientista de Dados / Aprendizado de Máquina Engenheiro(a) | Healthcare & Life Science | Interseccao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | 61476 Kronberg im Taunus | Abschlussarbeit (Bachelor, Master) (m/w/d) im Bereich Molekularbiologie | Abschlussarbeit (Bachelor, Master) | INNO-TRAIN Diagnostik GmbH | Biotecnologia | Intermediário ou não especificado | Diploma superior declarado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Darmstadt | Infrastructure & Platform Engineer | Infraestrutura & Plataforma Engenheiro(a) | Alnatura Produktions- und Handels GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Mannheim | Pharmazeut (m/w/d) | Farmacêutico | FERCHAU - Connecting People and Technologies | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Pfaffenhofen an der Ilm | Pharmazeut (m/w/d) als Senior Manager Production Coordination & Projects (m/w/d) | Farmacêutico | Daiichi Sankyo Europe GmbH | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Starnberg | Pharmazeut im Praktikum (PhiP) (m/w/d) | Farmacêutico Estágio (PhiP) | Starnberger Kliniken GmbH | Biotecnologia | Técnico/vocacional | Estágio | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Friburgo | Pharmazeut (m/w/d) im Praktikum | Farmacêutico | Pfizer Pharma GmbH | Biotecnologia | Técnico/vocacional | Estágio | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Boppard | Pharmazeut im Praktikum (m/w/d) in der Forschung & Entwicklung | Farmacêutico Estágio | sebamed | Biotecnologia | Técnico/vocacional | Estágio | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Paderborn | Pharmazeut im Praktikum (PhiP) (m/w/d) | Farmacêutico Estágio (PhiP) | Four 20 Pharma GmbH | Biotecnologia | Técnico/vocacional | Estágio | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Biberach an der Riß | Regulatory Affairs Manager (m/w/d) | Assuntos Regulatórios Gestor(a) | Randstad Deutschland GmbH & Co. KG | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Biberach an der Riß | GMP Specialist (m/w/d) | BPF (Boas Práticas de Fabricação) Especialista | Randstad Deutschland GmbH & Co. KG | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Mannheim | Pharmaingenieur Formulierungsentwicklung (m/w/d) | Pharmaingenieur Formulierungsentwicklung | Randstad Deutschland GmbH & Co. KG | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Eisenach | Apotheker | Apotheker | Vitalent | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hamburg, Berlin, Rhein-Main, Baden-Württemberg | Mitarbeiter im Apothekenaußendienst OTC (m/w/d) | Colaborador(a) Apothekenaußendienst OTC | AVIA Pharma Germany GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | Pharmakant (m/w/d) | Operador(a) Farmacêutico | Berlin-Chemie AG | Biotecnologia | Técnico/vocacional | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Leipzig | Pharmakant (m/w/d) | Operador(a) Farmacêutico | Randstad Deutschland GmbH & Co. KG | Biotecnologia | Técnico/vocacional | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Villingen-Schwenningen | Pharmazeutisch-technische/r Assistent/in (m/w/d) | Pharmazeutisch-Técnica/r Assistente/in | Heldmann's-Apotheke im City-Rondell Igor Kanevskiy e.K. | Biotecnologia | Técnico/vocacional | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Mannheim | Fachkraft (m/w/d) Clinical Drug Supply | Fachkraft | FERCHAU - Connecting People and Technologies | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Mosbach (Baden), Baden-Württemberg | Produktmanager Pharma (m/w/d) | Produktmanager Farmacêutica | MPDV Mikrolab GmbH | Interseccao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Parkstetten | Pharmazeutisch-technische/r Assistent/in (m/w/d) | Pharmazeutisch-Técnica/r Assistente/in | Apotheke Sankt Georg Parkstetten Inh. Sonja Rothammer | Biotecnologia | Técnico/vocacional | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hamburg, Flensburg | Medical Sales Representative (w/m/d) Dermatology / Prescription & Biologic - Hamburg - Flensburg | Médico Vendas Representative | GALDERMA Laboratorium GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Barleben | Pharmakant (gn) ab sofort! | Operador(a) Farmacêutico | Gi Group Deutschland GmbH | Biotecnologia | Técnico/vocacional | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Biberach an der Riß | Validation Manager (m/w/d) | Validação Gestor(a) | Randstad Deutschland GmbH & Co. KG | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Biberach an der Riß | Pharmawerker - Formulierung Herstellung (m/w/d) in Vollzeit | Pharmawerker - Formulierung Herstellung | expertum GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | MEGGLE GmbH & Co. KG | Application Manager* / Pharmaceutical Excipients | Aplicação Manager* / Farmacêutico Excipients | Pharmaceutical Excipients | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Tübingen, Ulm, Augsburg, Kempten | Therapy Area Specialist / Pharmareferent (m/w/d) Onkologie (Breast Cancer) - Gebiet: Tübingen, Ulm, Augsburg, Kempten | Therapy Area Especialista / Representante Farmacêutico | AstraZeneca | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | München, Ulm, Stuttgart, Nürnberg, Bad Homburg | Team Lead Laboratory Engineering and Design - Biotech (m/f/d) | Equipe Líder Laboratório Engineering Design - Biotech | Exyte Germany GmbH | Interseccao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin, Potsdam | Ingenieurin/Ingenieur (w/m/d) für Prüfungen im Bereich „Straßenverkehrsinfrastruktur“ | Ingenieurin/Engenheiro(a) | Bundesrechnungshof | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Großraum Freiburg/ Offenburg/ Lörrach | Projektingenieur (m/w/d) Verfahrenstechnik | Engenheiro(a) de Projetos | FERCHAU - Connecting People and Technologies | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Aachen | Ingenieur / Berater (m/w/d) Nachhaltige Produktion | Engenheiro(a) / Consultor(a) | FERCHAU - Connecting People and Technologies | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Munique | Testingenieur - Software / Hardware (m/w/d) | Testingenieur - Software / Hardware | FERCHAU - Connecting People and Technologies | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Erlangen | Scientific Employee (m/f/d) in the field of Engineering Physics or Materials Science (or a related qualification) for research and process development of the drawing of specialty optical fibres | Scientific Employee | Max-Planck-Institut für die Physik des Lichts | Interseccao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Köln, Berlin-Schöneberg, Wiesbaden | Ingenieur*in als Begutachter Funktionale Sicherheit und Cyber Security Bereich Rail (w/m/d) | Ingenieur*in Begutachter Funktionale Sicherheit Cyber Segurança Área Rail | TÜV Rheinland Group | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Cuxhaven | Process Engineering Utilities & Facilities (m/w/d)- Pharma | Process Engineering Utilities & Facilities | Lohmann Animal Health/Elanco | Interseccao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Kassel | Entwicklungsingenieur für Prüftechnik & Testsysteme im Bereich Defense (m/w/d) | Entwicklungsingenieur Prüftechnik & Testsysteme Área Defense | Unique engineering | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Marburg | Qualifizierungsingenieur Pharma (m/w/d) | Qualifizierungsingenieur Farmacêutica | FERCHAU - Connecting People and Technologies | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Gelsenkirchen | Lead Engineer EMSR (m/w/d) mit Perspektive Fachgruppenleitung | Líder Engenheiro(a) EMSR | plantIng GmbH | Ciencia da Computacao | Nível superior | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Aachen | Quality Control Analyst (m/w/d) | Quality Control Analista | Randstad Deutschland GmbH & Co. KG | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Appenweier bei Straßburg | Mitarbeiter für das Qualitätsmanagement (m/w/d) in Vollzeit | Colaborador(a) Gestão da Qualidade | Klocke Pharma-Service GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Neu-Isenburg (bei Frankfurt a. M.) | Qualitätsfachkraft / Qualitätsmitarbeiter im Bereich Customer Quality Assurance (CQA) | Qualitätsfachkraft / Qualitätsmitarbeiter Área Cliente Garantia da Qualidade (CQA) | JOST-Werke Deutschland GmbH | Interseccao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Marburg | QA Specialist (m/w/d) | QA Especialista | FERCHAU - Connecting People and Technologies | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Munique | Quality Assurance Engineer | Garantia da Qualidade Engenheiro(a) | Brainlab | Interseccao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Penzberg | Quality Assurance Manager (m/w/d) | Garantia da Qualidade Gestor(a) | Randstad Deutschland GmbH & Co. KG | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Essen, Dresden | Team Lead Quality Assurance (m/w/d) | Equipe Líder Garantia da Qualidade | secunet Security Networks AG | Interseccao | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Essen | Specialist Quality Assurance International - Fresh Food (m/w/d) - in Teilzeit | Especialista Garantia da Qualidade International - Fresh Food | ALDI Einkauf SE & Co. oHG | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ludwigshafen | Quality Assurance Specialist | Garantia da Qualidade Especialista | SPI Pharma GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Saarlouis | Mitarbeiter Qualitätsmanagement/ Supplier Quality Auditor (m/w/d) | Colaborador(a) Gestão da Qualidade/ Supplier Quality Auditor | Amphenol-Air LB GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Kongsberg | Quality Assurance Manager (m/w/d) | Garantia da Qualidade Gestor(a) | kta naval systems AS | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Gräfelfing bei München | Mitarbeiter Qualitätskontrolle Wareneingang / QC Assistant (m/w/d) - klinische Diagnostik für die Quality Control | Colaborador(a) Controle de Qualidade Wareneingang / QC Assistente | Chromsystems Instruments + Chemicals GmbH | Biotecnologia | Técnico/vocacional | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Eberbach | Quality Assurance Expert Germany & Netherlands (alle Geschlechter) | Garantia da Qualidade Expert Germany & Netherlands (alle Geschlechter) | GELITA AG | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Eschau-Hobbach | Leiter/in Qualitätssicherung QC (m/w/d) | Leiter/in Garantia da Qualidade QC | Exentec Germany GmbH | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Neuss | Quality Assurance Specialist - Product Quality (m/f/d) | Garantia da Qualidade Especialista - Product Quality | Rheinmetall | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Essen | Quality Assurance Engineer (m/w/d) | Garantia da Qualidade Engenheiro(a) | HOCHTIEF PPP Solutions GmbH | Interseccao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Überlingen am Bodensee | Naturwissenschaftler (m/w/d) technische Koordination von komplexen Software-Projekten | Cientista de Ciências Naturais | Diehl Defence GmbH & Co. KG | Ciencia da Computacao | Nível superior | Técnica ou experiência | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | München, Düsseldorf | Physiker, Mathematiker, Informatiker, Naturwissenschaftler - Consultant, Unternehmensberater (m/w/d) | Physiker, Mathematiker, Profissional de Informática, Cientista de Ciências Naturais - Consultor(a), Unternehmensberater | Basycon Unternehmensberatung GmbH | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin, Bonn, Frankfurt, Hamburg, München, Nürnberg, Wien | Physiker/Mathematiker/Naturwissenschaftler als Berater (m/w/d) | Physiker/Mathematiker/Cientista de Ciências Naturais Consultor(a) | Senacor Technologies AG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlin, Bonn, Frankfurt, Hamburg, München, Nürnberg, Wien | Physiker/ Mathematiker/ Naturwissenschaftler als Berater im Bereich Datenintegration (m/w/d) | Physiker/ Mathematiker/ Cientista de Ciências Naturais Consultor(a) Área Datenintegration | Senacor Technologies AG | Ciencia da Computacao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hannover | Wissenschaftlicher Mitarbeiter (m/w/d) | Colaborador(a) de Pesquisa | Randstad Deutschland GmbH & Co. KG | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hohenlockstedt (Großraum Hamburg) | Naturwissenschaftlicher Trainee (m/w/d) | Naturwissenschaftlicher Trainee | G. Pohl-Boskamp GmbH & Co. KG | Biotecnologia | Técnico/vocacional | Estágio | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | Senior Scientist (m/w/d) | Sênior Scientist | Bausch + Lomb | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hohenlockstedt (Großraum Hamburg) | Fachreferent Klinische Forschung (m/w/d) | Fachreferent Klinische Pesquisa | G. Pohl-Boskamp GmbH & Co. KG | Biotecnologia | Intermediário ou não especificado | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Einbeck | Research Scientist (m/f/d) - Digital Phenotyping & Environmental Data | Research Scientist | KWS Group | Interseccao | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Dresden | Postdoc / Wissenschaftliche Mitarbeiterin/Wissenschaftlicher Mitarbeiter (m/w/d) Schneider Lab | Postdoc / Colaboradora de Pesquisa/Colaborador(a) de Pesquisa | Universitätsklinikum Carl Gustav Carus Dresden | Biotecnologia | Nível superior | Não informado | não informada | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Espanha | Madri | Especialista Senior en GitLab Enterprise Madrid | Especialista Sênior GitLab Enterprise Madrid | Grupo Digital | Biotecnologia | Intermediário ou não especificado | Não informado | 2026-11-27 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/especialista-senior-gitlab-enterprise-madrid/70838) |
+| Espanha | Madri | DevOps Automation Engineer (Ansible) / remoto España | DevOps Automação Engenheiro(a) (Ansible) / remoto España | Grupo Digital | Ciencia da Computacao | Nível superior | Não informado | 2026-11-18 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/devops-automation-engineer-ansible-remoto-espana/70819) |
+| Espanha | Madri | Ingeniero/a (SRE) / Observabilidad / Remoto España | Engenheiro(a) (SRE) / Observabilidade / Remoto España | Grupo Digital | Ciencia da Computacao | Nível superior | Não informado | 2026-11-11 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/ingeniero-sre-observabilidad-remoto-espana/70801) |
+| Espanha | não informada | Ingeniero/a DevOps AWS & Kubernetes | Engenheiro(a) DevOps AWS & Kubernetes | não informado | Ciencia da Computacao | Nível superior | Não informado | não informada | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/ingeniero-devops-aws-kubernetes/70795) |
+| Espanha | não informada | Fullstack IA & Microservicios - Watson | Fullstack IA & Microservicios - Watson | não informado | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/fullstack-ia-microservicios-watson/70778) |
+| Espanha | não informada | DevOps & Unix/Linux SysAdmin - Remoto | DevOps & Unix/Linux SysAdmin - Remoto | não informado | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/devops-unix-linux-sysadmin-remoto/70740) |
+| Espanha | não informada | Java Developer Inglés Alto (Remoto) | Desenvolvedor(a) Java Inglés Alto (Remoto) | não informado | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/java-developer-ingles-alto-remoto/70735) |
+| Espanha | não informada | C++ Software Engineer (Híbrido) | C++ Engenheiro(a) de Software Híbrido | não informado | Ciencia da Computacao | Nível superior | Não informado | não informada | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/c-software-engineer-hibrido/70830) |
+| Espanha | Andalucía | Security & Trust Architect - Málaga / Híbrido | Segurança & Trust Architect - Málaga / Híbrido | Grupo Digital | Ciencia da Computacao | Nível superior | Não informado | 2026-11-25 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/security-trust-architect-malaga-hibrido/70827) |
+| Espanha | Madri | Solution Architect - Security & IAM / Remoto | Solução Architect - Segurança & IAM / Remoto | Grupo Digital | Ciencia da Computacao | Nível superior | Não informado | 2026-11-19 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/solution-architect-security-iam-remoto/70820) |
+| Espanha | Madri | Consultor/a SAP Analytics, BW y Datasphere | Consultor(a) SAP Análise de Dados, BW Datasphere | Grupo Digital | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 2026-11-10 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/consultor-sap-analytics-bw-datasphere/70797) |
+| Espanha | não informada | Arquitecto/a Software (Temporal) | Arquiteto(a) Software (Temporal) | não informado | Ciencia da Computacao | Nível superior | Não informado | não informada | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/arquitecto-software-temporal/70787) |
+| Espanha | não informada | Senior Data & Frontend Developer | Sênior Dados & Frontend Desenvolvedor(a) | não informado | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/senior-data-frontend-developer/70786) |
+| Espanha | Madri | Full Stack Developer Java (AI-Native) Inglés Alto | Full Stack Desenvolvedor(a) Java (AI-Native) Inglés Alto | Grupo Digital | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 2026-09-15 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/full-stack-developer-java-ai-native-ingles-alto/70691) |
+| Espanha | não informada | Data Engineer & BI Developer | Engenheiro(a) de Dados & BI Desenvolvedor(a) | não informado | Ciencia da Computacao | Nível superior | Não informado | não informada | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/data-engineer-bi-developer/70825) |
+| Espanha | Madri | Data & AI / Full-Stack Software Engineer - ASPERA | Dados & AI / Full-Stack Engenheiro(a) de Software - ASPERA | Grupo Digital | Ciencia da Computacao | Nível superior | Não informado | 2026-10-23 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/data-ai-full-stack-software-engineer-aspera/70769) |
+| Espanha | Cataluña | Salesforce Developer - Apex & LWC / Remoto | Salesforce Desenvolvedor(a) - Apex & LWC / Remoto | Grupo Digital | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 2026-11-27 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/salesforce-developer-apex-lwc-remoto/70836) |
+| Espanha | Cataluña | Salesforce Developer - Apex & LWC (Híbrido) | Salesforce Desenvolvedor(a) - Apex & LWC Híbrido | Grupo Digital | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 2026-11-27 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/salesforce-developer-apex-lwc-hibrido/70839) |
+| Espanha | não informada | Desarrollador Fullstack Senior | Desenvolvedor(a) Fullstack Sênior | não informado | Ciencia da Computacao | Intermediário ou não especificado | Não informado | não informada | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/desarrollador-fullstack-senior/70612) |
+| Espanha | Andalucía | Senior SEO & GEO Strategist - E-E-A-T & AI Search / 100 % Remoto | Sênior SEO & GEO Strategist - E-E-A-T & AI Search / 100 % Remoto | Grupo Digital | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 2026-09-25 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/senior-seo-geo-strategist-t-ai-search-100-remoto/70713) |
+| Espanha | Cataluña | Arquitecto/a de Redes e Infraestructura Cloud Azure (Remoto) | Arquiteto(a) de Redes e Infraestructura Nuvem Azure (Remoto) | Grupo Digital | Ciencia da Computacao | Nível superior | Não informado | 2026-12-02 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/arquitecto-redes-infraestructura-cloud-azure-remoto/70845) |
+| Espanha | Andalucía | Data Architect (AWS & Databricks) - Málaga / Híbrido | Dados Architect (AWS & Databricks) - Málaga / Híbrido | Grupo Digital | Ciencia da Computacao | Nível superior | Não informado | 2026-11-27 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/data-architect-aws-databricks-malaga-hibrido/70837) |
+| Espanha | Madri | Desarrollador/a jr Murex Datamart (Remoto) | Desenvolvedor(a) jr Murex Datamart (Remoto) | Grupo Digital | Ciencia da Computacao | Intermediário ou não especificado | Não informado | 2026-12-04 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/desarrollador-jr-murex-datamart-remoto/70851) |
+| Espanha | Madri | Microsoft Security Analyst junior _ Madrid - Híbrido | Microsoft Segurança Analista Júnior _ Madrid - Híbrido | Grupo Digital | Ciencia da Computacao | Nível superior | Não informado | 2026-12-09 | Ticjob.es | [Abrir vaga](https://ticjob.es/esp/trabajo/microsoft-security-analyst-junior-madrid-hibrido/70855) |
+
+### 14.5 Vagas de perfil técnico e vocacional nas duas áreas
+
+Seleção das vagas das duas áreas cujo perfil do cargo é técnico ou vocacional (técnico de laboratório, assistente, operador, suporte, trainees e equivalentes) e das vagas que declaram não exigir diploma superior. Estes cargos costumam aceitar formação profissionalizante (Ausbildung na Alemanha, assistentes CTA, BTA, MTA e PTA, ciclos formativos em Portugal e Espanha) em lugar do diploma universitário, o que abre a rota de trabalho sem graduação.
+
+| País | Cidade | Cargo (original) | Cargo em português | Empresa | Área | Exigência de formação | Fonte | Link |
+|---|---|---|---|---|---|---|---|---|
+| Alemanha | Finsterwalde | Data Center Engineering Operations Technician (m/f/d), Data Center Engineering Operations | Dados Center Engineering Operations Técnico(a) | Amazon Workforce Staffing | Ciencia da Computacao | Não informado | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Sindelfingen | Werkstudent*in E-Systemintegration für Data Engineering und Analytics | Werkstudent*in E-Systemintegration Dados Engineering Análise de Dados | Mercedes-Benz AG | Ciencia da Computacao | Estágio | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ilmenau | Werkstudent Fullstack Software Developer (m/w/d) | Estudante meio período Fullstack Desenvolvedor(a) de Software | REWE digital | Ciencia da Computacao | Estágio | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Rheine | Cybersecurity Spezialist (m/w/d) (Informatiker, Elektrotechniker o. ä.) | Cybersecurity Especialista | Prognost Systems GmbH | Ciencia da Computacao | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Pfedelbach bei Heilbronn | Werkstudent oder Praktikant im Bereich Produkt-Cybersecurity für Maschinen und Fahrzeuge (m/w/d) | Estudante meio período oder Praktikant Área Produkt-Cybersecurity Maschinen Fahrzeuge | SCHEUERLE Fahrzeugfabrik GmbH | Ciencia da Computacao | Estágio | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Saarbrücken | IT-Support / IT-Consultant (m/w/d) | IT-Suporte / IT-Consultor(a) | FERCHAU - Connecting People and Technologies | Ciencia da Computacao | Não informado | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Schwentinental | Elektrotechniker (m/w/d) für Biotechnologie Prozesse und Produktion | Elektrotechniker | E-NEMA Gesellschaft für Biotechnologie und biologischen Pflanzenschutz mbH | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Saarbrücken | Werkstudent/in (m/w/d) Biotech | Estudante meio período/in | BioKryo GmbH | Biotecnologia | Estágio | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Heidelberg | Produktionsmitarbeiter / Laborant / CTA / BTA (w/m/d) - Reinraumproduktion in Filtration und Chromatographie (Downstream Processing, DSP) | Produktionsmitarbeiter / Laboratorista / CTA / BTA | Celonic Deutschland GmbH & Co. KG | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | d) | Chemisch-technischer Assistent (CTA) / Biologisch-technischer Assistent (BTA) / Chemielaborant / Biologielaborant (m/w/d) | Assistente Técnico de Química (CTA) (CTA) / Assistente Técnico de Biologia (BTA) (BTA) / Laboratorista de Química / Laboratorista de Biologia (m/w/d) | w | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Dinslaken | Trainee Präparative Chromatographie (m/w/d) | Trainee Präparative Chromatographie | YMC Europe GmbH | Biotecnologia | Estágio | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Duisburg | Biologe, Chemiker, PTA, MTA, BTA, CTA als Pharmareferent Innendienst - 80% Homeoffice | Biologista, Químico(a), PTA, MTA, BTA, CTA Representante Farmacêutico Innendienst - 80% Homeoffice | Sanvartis GmbH | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | bundesweit | Neueinsteiger / Absolventen Naturwissenschaften (Biologie / Chemie / Bio-Chemie / Medizin-Ökonomie / PTA / MT / CTA / BTA) als Pharmaberater / Pharmareferent (m/w/d) | Neueinsteiger / Absolventen Naturwissenschaften (Biologie / Chemie / Bio-Chemie / Medicina-Ökonomie / PTA / MT / CTA / BTA) Pharmaberater / Representante Farmacêutico | Careforce GmbH | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Wiesentheid | Laborfachkraft / MTL / BTA / PTA / Biologe (m/w/d) im PCR-Labor | Laborfachkraft / MTL / BTA / PTA / Biologista | Blutspendedienst des Bayerischen Roten Kreuzes gemeinnützige GmbH | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Colônia | Biologisch-Technische/r Assistent/in (w/m/d) für massenspektrometrie-basierte Proteomanalysen | Biologisch-Técnica/r Assistente/in | Max-Planck-Institut für Biologie des Alterns | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bremen | Laborant (m/w/d) | Laboratorista | Bruker Daltonics GmbH & Co. KG | Biotecnologia | Não informado | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Biberach an der Riß | Laborant / CTA / BTA (m/w/d) | Laboratorista / CTA / BTA | FERCHAU - Connecting People and Technologies | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Wittlich | Sachbearbeiter (m/w/d) für das Mikrobiologische Labor (Teilzeit 103,25h / Zweckbefristet)​ | Assistente Administrativo | Dr. Oetker Tiefkühlprodukte KG Wittlich | Biotecnologia | Não informado | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ismaning | Laborant (m/w/d) in der Qualitätskontrolle | Laboratorista | Protina Pharmazeutische GmbH | Biotecnologia | Não informado | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Lörrach, bei Basel | Laborant für instrumentelle Analytik - LC-MS/MS (m/w/d) | Laboratorista instrumentelle Analítica - LC-MS/MS | Normec Heppeler Institute | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ravensburg | Senior Laborant Chemische Analytik (m/w/d) | Sênior Laboratorista Chemische Analítica | Vetter Pharma-Fertigung GmbH & Co. KG | Biotecnologia | Não informado | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Potsdam | Technischer Assistent oder Laborant (m/w/d) | Technischer Assistente oder Laboratorista | Hygiena Diagnostics GmbH | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Beeskow | Laborant/in / Lab Operator (m/w/d) | Laboratorista/in / Lab Operator | Sonae Arauco Beeskow GmbH | Biotecnologia | Não informado | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | BTA / CBTA / LTA / Milchwirtschaftlicher Laborant - Mikrobiologie Lebensmittel (m/w/d) | BTA / CBTA / LTA / Milchwirtschaftlicher Laboratorista - Microbiologia Lebensmittel | ifp Privates Institut für Produktqualität GmbH | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Neukirchen-Vluyn | (Milchwirtschaftlicher) Laborant / Laboratory Analyst (m/w/d) | (Milchwirtschaftlicher) Laboratorista / Laboratório Analista | ORNUA Deutschland GmbH | Biotecnologia | Não informado | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Steinheim-Sandebeck | Mitarbeiter Qualitätssicherung / Labor (m/w/d) Laboratory assistant | Colaborador(a) Garantia da Qualidade / Labor | KRONOSPAN GmbH | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Starnberg | Pharmazeut im Praktikum (PhiP) (m/w/d) | Farmacêutico Estágio (PhiP) | Starnberger Kliniken GmbH | Biotecnologia | Estágio | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Friburgo | Pharmazeut (m/w/d) im Praktikum | Farmacêutico | Pfizer Pharma GmbH | Biotecnologia | Estágio | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Boppard | Pharmazeut im Praktikum (m/w/d) in der Forschung & Entwicklung | Farmacêutico Estágio | sebamed | Biotecnologia | Estágio | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Paderborn | Pharmazeut im Praktikum (PhiP) (m/w/d) | Farmacêutico Estágio (PhiP) | Four 20 Pharma GmbH | Biotecnologia | Estágio | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | Pharmakant (m/w/d) | Operador(a) Farmacêutico | Berlin-Chemie AG | Biotecnologia | Não informado | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Leipzig | Pharmakant (m/w/d) | Operador(a) Farmacêutico | Randstad Deutschland GmbH & Co. KG | Biotecnologia | Não informado | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Villingen-Schwenningen | Pharmazeutisch-technische/r Assistent/in (m/w/d) | Pharmazeutisch-Técnica/r Assistente/in | Heldmann's-Apotheke im City-Rondell Igor Kanevskiy e.K. | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Parkstetten | Pharmazeutisch-technische/r Assistent/in (m/w/d) | Pharmazeutisch-Técnica/r Assistente/in | Apotheke Sankt Georg Parkstetten Inh. Sonja Rothammer | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Barleben | Pharmakant (gn) ab sofort! | Operador(a) Farmacêutico | Gi Group Deutschland GmbH | Biotecnologia | Não informado | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Gräfelfing bei München | Mitarbeiter Qualitätskontrolle Wareneingang / QC Assistant (m/w/d) - klinische Diagnostik für die Quality Control | Colaborador(a) Controle de Qualidade Wareneingang / QC Assistente | Chromsystems Instruments + Chemicals GmbH | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hohenlockstedt (Großraum Hamburg) | Naturwissenschaftlicher Trainee (m/w/d) | Naturwissenschaftlicher Trainee | G. Pohl-Boskamp GmbH & Co. KG | Biotecnologia | Estágio | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Anderlecht | IT System Engineer - Infrastructuur, Applicaties & Support | IT System Engenheiro(a) - Infrastructuur, Applicaties & Suporte | Profile Group | Ciencia da Computacao | Técnica ou experiência | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Portugal | Lisboa | Cloud Support Analyst | Nuvem Suporte Analista | HOT | Ciencia da Computacao | Não informado | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519764/cloud-support-analyst) |
+| Portugal | Lisboa | Application Support Engineer - Cloud & Kubernetes | Aplicação Suporte Engenheiro(a) - Nuvem & Kubernetes | ITDS Portugal | Ciencia da Computacao | Não informado | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518644/application-support-engineer) |
+| Portugal | Porto | Information Security Technician | Information Segurança Técnico(a) | Randstad Portugal | Ciencia da Computacao | Não informado | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519278/information-security-technician-x) |
+| Portugal | Lisboa | Junior Application Support Engineer | Júnior Aplicação Suporte Engenheiro(a) | ITDS Portugal | Ciencia da Computacao | Não informado | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/517876/junior-application-support-engineer) |
+| Portugal | Lisboa | Senior Application Support Engineer - Control-M & Cloud | Sênior Aplicação Suporte Engenheiro(a) - Control-M & Nuvem | ITDS Portugal | Ciencia da Computacao | Não informado | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518809/senior-application-support-engineer-control-m-cloud) |
+| Suécia | Sundbyberg | Trainee Systemutvecklare | Trainee Desenvolvedor(a) de Sistemas | Skatteverket | Ciencia da Computacao | Estágio | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Öregrund | Miljöanalysassistent med fokus på kustfiskövervakning | Miljöanalysassistent monitoramento de peixes costeiros | Sveriges Lantbruksuniversitet | Biotecnologia | Técnica ou experiência | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31825511) |
+| Suécia | Lysekil | Två miljöanalysassistenter med mycket fälttjänstgöring, SLU Aqua Lysekil | Miljöanalysassistenter trabalho de campo, SLU Aqua Lysekil | Sveriges Lantbruksuniversitet | Interseccao | Técnica ou experiência | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31770789) |
+| Suécia | Kungsängen | 1:a Laboratorieingenjör till QC Support i Brunna | Engenheiro(a) de Laboratório QC Suporte Brunna | Fresenius Kabi AB | Biotecnologia | Não informado | Arbetsförmedlingen (JobSearch API) | [Abrir vaga](https://arbetsformedlingen.se/platsbanken/annonser/31793219) |
+| Suécia | Kalmar | Sommarvikariat laboratorieassistent Reningsverket | Sommarvikariat Assistente de Laboratório Reningsverket | Kalmar Vatten AB | Biotecnologia | Técnica ou experiência | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Linköping | Laborant till mikrobiologisk avdelning, SGS Linköping | Laboratorista microbiológico(a) seção, SGS Linköping | SGS Sweden AB | Biotecnologia | Não informado | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Linköping | Vikariat Laborant natt till mikrobiologisk avdelning, SGS Linköping | Vikariat Laboratorista microbiológico(a) seção, SGS Linköping | SGS Sweden AB | Biotecnologia | Não informado | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Linköping | Material- och laboratorietekniker | Material de Técnico(a) de Laboratório | Academic Work Sweden AB | Biotecnologia | Não informado | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | Finspång | Mo Gård söker Ekonomiassistent | Mo Gård Ekonomiassistent | Mo LSS Aktiebolag | Ciencia da Computacao | Técnica ou experiência | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Suécia | UPPLANDS VÄSBY | Kemiingenjör / Produktutvecklare till Directa Dental | Kemiingenjör / Produktutvecklare Directa Dental | Compass Rekrytering & Utveckling AB | Ciencia da Computacao | Técnica ou experiência | Arbetsförmedlingen (JobSearch API) | [Abrir portal](https://arbetsformedlingen.se) |
+| Remoto | US Only | Technical Support Manager - Clinical Research Sites | Technical Suporte Gestor(a) - Clínico Research Sites | Veeva Systems | Biotecnologia | Não informado | Remote OK | [Abrir vaga](https://remoteOK.com/remote-jobs/remote-technical-support-manager-clinical-research-sites-veeva-systems-1138960) |
+| Remoto | Worldwide | Remote Office Assistant | Remoto Office Assistente | Coalition Technologies | Ciencia da Computacao | Técnica ou experiência | Remotive | [Abrir vaga](https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495) |
+| Remoto | Worldwide | Tier III Service Desk Engineer | Tier III Serviço Desk Engenheiro(a) | Unio Digital | Ciencia da Computacao | Não informado | Remotive | [Abrir vaga](https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045) |
+| Alemanha | Finsterwalde | Data Center Engineering Operations Technician (m/f/d), Data Center Engineering Operations | Dados Center Engineering Operations Técnico(a) | Amazon Workforce Staffing | Ciencia da Computacao | Não informado | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Sindelfingen | Werkstudent*in E-Systemintegration für Data Engineering und Analytics | Werkstudent*in E-Systemintegration Dados Engineering Análise de Dados | Mercedes-Benz AG | Ciencia da Computacao | Estágio | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ilmenau | Werkstudent Fullstack Software Developer (m/w/d) | Estudante meio período Fullstack Desenvolvedor(a) de Software | REWE digital | Ciencia da Computacao | Estágio | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Rheine | Cybersecurity Spezialist (m/w/d) (Informatiker, Elektrotechniker o. ä.) | Cybersecurity Especialista | Prognost Systems GmbH | Ciencia da Computacao | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Pfedelbach bei Heilbronn | Werkstudent oder Praktikant im Bereich Produkt-Cybersecurity für Maschinen und Fahrzeuge (m/w/d) | Estudante meio período oder Praktikant Área Produkt-Cybersecurity Maschinen Fahrzeuge | SCHEUERLE Fahrzeugfabrik GmbH | Ciencia da Computacao | Estágio | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Saarbrücken | IT-Support / IT-Consultant (m/w/d) | IT-Suporte / IT-Consultor(a) | FERCHAU - Connecting People and Technologies | Ciencia da Computacao | Não informado | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Schwentinental | Elektrotechniker (m/w/d) für Biotechnologie Prozesse und Produktion | Elektrotechniker | E-NEMA Gesellschaft für Biotechnologie und biologischen Pflanzenschutz mbH | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Saarbrücken | Werkstudent/in (m/w/d) Biotech | Estudante meio período/in | BioKryo GmbH | Biotecnologia | Estágio | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Heidelberg | Produktionsmitarbeiter / Laborant / CTA / BTA (w/m/d) - Reinraumproduktion in Filtration und Chromatographie (Downstream Processing, DSP) | Produktionsmitarbeiter / Laboratorista / CTA / BTA | Celonic Deutschland GmbH & Co. KG | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | d) | Chemisch-technischer Assistent (CTA) / Biologisch-technischer Assistent (BTA) / Chemielaborant / Biologielaborant (m/w/d) | Assistente Técnico de Química (CTA) (CTA) / Assistente Técnico de Biologia (BTA) (BTA) / Laboratorista de Química / Laboratorista de Biologia (m/w/d) | w | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Dinslaken | Trainee Präparative Chromatographie (m/w/d) | Trainee Präparative Chromatographie | YMC Europe GmbH | Biotecnologia | Estágio | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Duisburg | Biologe, Chemiker, PTA, MTA, BTA, CTA als Pharmareferent Innendienst - 80% Homeoffice | Biologista, Químico(a), PTA, MTA, BTA, CTA Representante Farmacêutico Innendienst - 80% Homeoffice | Sanvartis GmbH | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | bundesweit | Neueinsteiger / Absolventen Naturwissenschaften (Biologie / Chemie / Bio-Chemie / Medizin-Ökonomie / PTA / MT / CTA / BTA) als Pharmaberater / Pharmareferent (m/w/d) | Neueinsteiger / Absolventen Naturwissenschaften (Biologie / Chemie / Bio-Chemie / Medicina-Ökonomie / PTA / MT / CTA / BTA) Pharmaberater / Representante Farmacêutico | Careforce GmbH | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Wiesentheid | Laborfachkraft / MTL / BTA / PTA / Biologe (m/w/d) im PCR-Labor | Laborfachkraft / MTL / BTA / PTA / Biologista | Blutspendedienst des Bayerischen Roten Kreuzes gemeinnützige GmbH | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Colônia | Biologisch-Technische/r Assistent/in (w/m/d) für massenspektrometrie-basierte Proteomanalysen | Biologisch-Técnica/r Assistente/in | Max-Planck-Institut für Biologie des Alterns | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Bremen | Laborant (m/w/d) | Laboratorista | Bruker Daltonics GmbH & Co. KG | Biotecnologia | Não informado | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Biberach an der Riß | Laborant / CTA / BTA (m/w/d) | Laboratorista / CTA / BTA | FERCHAU - Connecting People and Technologies | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Wittlich | Sachbearbeiter (m/w/d) für das Mikrobiologische Labor (Teilzeit 103,25h / Zweckbefristet)​ | Assistente Administrativo | Dr. Oetker Tiefkühlprodukte KG Wittlich | Biotecnologia | Não informado | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ismaning | Laborant (m/w/d) in der Qualitätskontrolle | Laboratorista | Protina Pharmazeutische GmbH | Biotecnologia | Não informado | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Lörrach, bei Basel | Laborant für instrumentelle Analytik - LC-MS/MS (m/w/d) | Laboratorista instrumentelle Analítica - LC-MS/MS | Normec Heppeler Institute | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Ravensburg | Senior Laborant Chemische Analytik (m/w/d) | Sênior Laboratorista Chemische Analítica | Vetter Pharma-Fertigung GmbH & Co. KG | Biotecnologia | Não informado | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Potsdam | Technischer Assistent oder Laborant (m/w/d) | Technischer Assistente oder Laboratorista | Hygiena Diagnostics GmbH | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Beeskow | Laborant/in / Lab Operator (m/w/d) | Laboratorista/in / Lab Operator | Sonae Arauco Beeskow GmbH | Biotecnologia | Não informado | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | BTA / CBTA / LTA / Milchwirtschaftlicher Laborant - Mikrobiologie Lebensmittel (m/w/d) | BTA / CBTA / LTA / Milchwirtschaftlicher Laboratorista - Microbiologia Lebensmittel | ifp Privates Institut für Produktqualität GmbH | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Neukirchen-Vluyn | (Milchwirtschaftlicher) Laborant / Laboratory Analyst (m/w/d) | (Milchwirtschaftlicher) Laboratorista / Laboratório Analista | ORNUA Deutschland GmbH | Biotecnologia | Não informado | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Steinheim-Sandebeck | Mitarbeiter Qualitätssicherung / Labor (m/w/d) Laboratory assistant | Colaborador(a) Garantia da Qualidade / Labor | KRONOSPAN GmbH | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Starnberg | Pharmazeut im Praktikum (PhiP) (m/w/d) | Farmacêutico Estágio (PhiP) | Starnberger Kliniken GmbH | Biotecnologia | Estágio | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Friburgo | Pharmazeut (m/w/d) im Praktikum | Farmacêutico | Pfizer Pharma GmbH | Biotecnologia | Estágio | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Boppard | Pharmazeut im Praktikum (m/w/d) in der Forschung & Entwicklung | Farmacêutico Estágio | sebamed | Biotecnologia | Estágio | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Paderborn | Pharmazeut im Praktikum (PhiP) (m/w/d) | Farmacêutico Estágio (PhiP) | Four 20 Pharma GmbH | Biotecnologia | Estágio | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Berlim | Pharmakant (m/w/d) | Operador(a) Farmacêutico | Berlin-Chemie AG | Biotecnologia | Não informado | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Leipzig | Pharmakant (m/w/d) | Operador(a) Farmacêutico | Randstad Deutschland GmbH & Co. KG | Biotecnologia | Não informado | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Villingen-Schwenningen | Pharmazeutisch-technische/r Assistent/in (m/w/d) | Pharmazeutisch-Técnica/r Assistente/in | Heldmann's-Apotheke im City-Rondell Igor Kanevskiy e.K. | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Parkstetten | Pharmazeutisch-technische/r Assistent/in (m/w/d) | Pharmazeutisch-Técnica/r Assistente/in | Apotheke Sankt Georg Parkstetten Inh. Sonja Rothammer | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Barleben | Pharmakant (gn) ab sofort! | Operador(a) Farmacêutico | Gi Group Deutschland GmbH | Biotecnologia | Não informado | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Gräfelfing bei München | Mitarbeiter Qualitätskontrolle Wareneingang / QC Assistant (m/w/d) - klinische Diagnostik für die Quality Control | Colaborador(a) Controle de Qualidade Wareneingang / QC Assistente | Chromsystems Instruments + Chemicals GmbH | Biotecnologia | Técnica ou experiência | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Alemanha | Hohenlockstedt (Großraum Hamburg) | Naturwissenschaftlicher Trainee (m/w/d) | Naturwissenschaftlicher Trainee | G. Pohl-Boskamp GmbH & Co. KG | Biotecnologia | Estágio | StepStone (stepstone.de) | [Abrir portal](https://stepstone.com) |
+| Bélgica | Anderlecht | IT System Engineer - Infrastructuur, Applicaties & Support | IT System Engenheiro(a) - Infrastructuur, Applicaties & Suporte | Profile Group | Ciencia da Computacao | Técnica ou experiência | StepStone (stepstone.be) | [Abrir portal](https://stepstone.com) |
+| Portugal | Lisboa | Cloud Support Analyst | Nuvem Suporte Analista | HOT | Ciencia da Computacao | Não informado | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519764/cloud-support-analyst) |
+| Portugal | Lisboa | Application Support Engineer - Cloud & Kubernetes | Aplicação Suporte Engenheiro(a) - Nuvem & Kubernetes | ITDS Portugal | Ciencia da Computacao | Não informado | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518644/application-support-engineer) |
+| Portugal | Porto | Information Security Technician | Information Segurança Técnico(a) | Randstad Portugal | Ciencia da Computacao | Não informado | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/519278/information-security-technician-x) |
+| Portugal | Lisboa | Junior Application Support Engineer | Júnior Aplicação Suporte Engenheiro(a) | ITDS Portugal | Ciencia da Computacao | Não informado | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/517876/junior-application-support-engineer) |
+| Portugal | Lisboa | Senior Application Support Engineer - Control-M & Cloud | Sênior Aplicação Suporte Engenheiro(a) - Control-M & Nuvem | ITDS Portugal | Ciencia da Computacao | Não informado | ITJobs.pt | [Abrir vaga](https://www.itjobs.pt/oferta/518809/senior-application-support-engineer-control-m-cloud) |
 
 
 ## 15. SALÁRIOS E REFERÊNCIAS DE MERCADO

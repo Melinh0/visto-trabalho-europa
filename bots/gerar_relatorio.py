@@ -67,6 +67,8 @@ TITULOS_SUBSECOES = {
     "14.1": "14.1 Distribuição por país",
     "14.2": "14.2 Vagas coletadas online (com fonte, data de publicação e link)",
     "14.3": "14.3 Base de referência: vagas de referência por país",
+    "14.4": "14.4 Vagas coletadas em portais de emprego (cargo original e em português)",
+    "14.5": "14.5 Vagas de perfil técnico e vocacional nas duas áreas",
 }
 
 
@@ -1174,10 +1176,10 @@ def _secao_academico(academico: dict, bolsas_pos: dict, num_capitulo: int = 8) -
 
     linhas_u = [
         [nome_pais(u.get("pais", "")) if u.get("pais") in NOMES_PAISES else u.get("pais", ""),
-         u.get("universidade", ""), u.get("programa", ""), u.get("mensalidade_anual_eur", ""), _rotulo_taxa(u.get("mensalidade_anual_eur", "")), u.get("idioma", ""), _link_fonte(u.get("fonte", ""))]
+         u.get("universidade", ""), u.get("programa", ""), u.get("programa_pt", ""), u.get("mensalidade_anual_eur", ""), _rotulo_taxa(u.get("mensalidade_anual_eur", "")), u.get("idioma", ""), _link_fonte(u.get("fonte", ""))]
         for u in univ
     ]
-    bloco_u = _tabela(["País", "Universidade", "Programa", "Mensalidade/ano", "Classificação da taxa", "Idioma", "Fonte"], linhas_u) if linhas_u else "_Sem universidades._"
+    bloco_u = _tabela(["País", "Universidade", "Programa (original)", "Programa em português", "Mensalidade/ano", "Classificação da taxa", "Idioma", "Fonte"], linhas_u) if linhas_u else "_Sem universidades._"
 
     linhas_b = [
         [b.get("pais", ""), b.get("bolsa", ""), b.get("valor", ""), b.get("duracao", ""), _link_fonte(b.get("fonte", ""))]
@@ -1232,6 +1234,7 @@ def _secao_bolsas_pos(bolsas_pos: dict, univ: dict, num_capitulo: int = 8) -> st
             p.get("cidade", ""),
             p.get("universidade", ""),
             f"{p.get('programa', '')} ({p.get('nivel', '')})",
+            p.get("programa_pt", ""),
             _rotulo_taxa(p.get("mensalidade", "")),
             p.get("aceita_estrangeiros", "Sim"),
             p.get("visto_academico", ""),
@@ -1243,7 +1246,7 @@ def _secao_bolsas_pos(bolsas_pos: dict, univ: dict, num_capitulo: int = 8) -> st
         for p in programas
     ]
     bloco_p = _tabela(
-        ["País", "Cidade", "Universidade", "Programa (nível)", "Classificação da taxa", "Aceita estrangeiros", "Visto acadêmico", "Bolsa", "Valor 2026 e duração", "Modalidade da bolsa", "Fonte"],
+        ["País", "Cidade", "Universidade", "Programa (nível)", "Programa em português", "Classificação da taxa", "Aceita estrangeiros", "Visto acadêmico", "Bolsa", "Valor 2026 e duração", "Modalidade da bolsa", "Fonte"],
         linhas_p,
     ) if linhas_p else "_Sem programas mapeados._"
 
@@ -1591,6 +1594,7 @@ def _secao_ingresso_graduados(ingresso: dict, univ: dict, num_capitulo: int = 10
             nome_pais(u.get("pais", "")) if u.get("pais") in NOMES_PAISES else u.get("pais", ""),
             u.get("universidade", ""),
             u.get("programa", ""),
+            u.get("programa_pt", ""),
             u.get("nivel", ""),
             u.get("area_origem_aceita", ""),
             u.get("condicao_ingresso", ""),
@@ -1605,7 +1609,7 @@ def _secao_ingresso_graduados(ingresso: dict, univ: dict, num_capitulo: int = 10
     ]
     bloco_univ = _tabela(
         [
-            "País", "Universidade", "Programa", "Nível", "Área de origem aceita",
+            "País", "Universidade", "Programa (original)", "Programa em português", "Nível", "Área de origem aceita",
             "Condição de ingresso", "Prazo", "Idioma", "Mensalidade", "Classificação da taxa", "Visto de estudante", "Fonte",
         ],
         linhas_univ,
@@ -1785,6 +1789,7 @@ def _secao_cursos_stem(cursos: dict, num_capitulo: int = 12) -> str:
         return [
             c.get("sigla", ""),
             c.get("curso", ""),
+            c.get("curso_pt", ""),
             c.get("area", ""),
             c.get("centro", ""),
             c.get("ects", ""),
@@ -1797,7 +1802,7 @@ def _secao_cursos_stem(cursos: dict, num_capitulo: int = 12) -> str:
         ]
 
     cabecalho = [
-        "Sigla", "Curso", "Área", "Centro", "Carga horária", "Duração",
+        "Sigla", "Curso (original)", "Curso em português", "Área", "Centro", "Carga horária", "Duração",
         "Vagas", "Nota de corte", "Preço por crédito", "Idioma de instrução", "Fonte",
     ]
     bloco_graus = _tabela(cabecalho, [_linha(c) for c in graus]) if graus else "_Sem graus mapeados._"
@@ -1864,25 +1869,32 @@ Rotas de conversão para quem já tem diploma em outra área e quer ingressar em
 {bloco_portais}"""
 
 
-def _resumo_disciplinas(ano: dict) -> tuple:
-    disciplinas = ano.get("disciplinas", [])
-    total = sum(d.get("ects", 0) or 0 for d in disciplinas if isinstance(d, dict))
-    if not disciplinas:
-        return ("_sem disciplinas publicadas_", 0)
-    partes = [
-        f"{d.get('nome', '')} ({d.get('ects', '')} ECTS, {d.get('tipo', '')})"
-        for d in disciplinas
+def _tabela_ano_grade(ano: dict) -> str:
+    disciplinas = [
+        d
+        for d in (ano.get("disciplinas") or [])
         if isinstance(d, dict)
     ]
-    return ("; ".join(partes), total)
+    if not disciplinas:
+        return "_Ano sem disciplinas publicadas._"
+    linhas = [
+        [d.get("nome", ""), str(d.get("ects", "")), str(d.get("tipo", ""))]
+        for d in disciplinas
+    ]
+    total = sum(d.get("ects", 0) or 0 for d in disciplinas if isinstance(d.get("ects"), int))
+    linhas.append([f"Total do {ano.get('ano', '')}º ano", str(total), "ECTS"])
+    return _tabela(["Disciplina", "Créditos ECTS", "Tipo"], linhas)
 
 
-def _bloco_grade_por_curso(anos: list) -> str:
-    linhas = []
+def _bloco_grade_por_curso(anos: list, titulo_curso: str = "") -> str:
+    partes = []
     for ano in anos or []:
-        resumo, total = _resumo_disciplinas(ano)
-        linhas.append([f"{ano.get('ano', '')}º ano", resumo, f"{total} ECTS"])
-    return _tabela(["Ano", "Disciplinas (nome, créditos e tipo)", "Créditos do ano"], linhas) if linhas else "_Grade não publicada._"
+        partes.append(
+            f"**{ano.get('ano', '')}º ano**\n\n" + _tabela_ano_grade(ano)
+        )
+    if not partes:
+        return "_Grade não publicada._"
+    return "\n\n".join(partes)
 
 
 def _secao_grade_upv(curriculos: dict, num_capitulo: int = 12) -> str:
@@ -1895,6 +1907,7 @@ def _secao_grade_upv(curriculos: dict, num_capitulo: int = 12) -> str:
         [
             c.get("sigla", ""),
             c.get("curso", ""),
+            c.get("curso_pt", ""),
             c.get("area", ""),
             c.get("centro", ""),
             f"{c.get('carga_total_ects', '')} ECTS",
@@ -1906,7 +1919,7 @@ def _secao_grade_upv(curriculos: dict, num_capitulo: int = 12) -> str:
         for c in cursos
     ]
     bloco_resumo = _tabela(
-        ["Sigla", "Curso", "Área", "Centro", "Carga total", "Duração", "Disciplinas", "Idioma", "Fonte"],
+        ["Sigla", "Curso (original)", "Curso em português", "Área", "Centro", "Carga total", "Duração", "Disciplinas", "Idioma", "Fonte"],
         linhas,
     )
 
@@ -1936,6 +1949,7 @@ def _secao_grade_outras(curriculos: dict, num_capitulo: int = 12) -> str:
             nome_pais(c.get("pais", "")) if c.get("pais", "") in NOMES_PAISES else c.get("pais", ""),
             c.get("universidade", ""),
             c.get("curso", ""),
+            c.get("curso_pt", ""),
             c.get("area", ""),
             c.get("duracao", ""),
             c.get("carga_total", ""),
@@ -1946,7 +1960,7 @@ def _secao_grade_outras(curriculos: dict, num_capitulo: int = 12) -> str:
         for c in cursos
     ]
     bloco_resumo = _tabela(
-        ["País", "Universidade", "Curso", "Área", "Duração", "Carga", "Propina", "Idioma", "Fonte"],
+        ["País", "Universidade", "Curso (original)", "Curso em português", "Área", "Duração", "Carga", "Propina", "Idioma", "Fonte"],
         linhas,
     )
 
@@ -2315,6 +2329,18 @@ Complemento para países sem API pública acessível nesta edição.
 
 {_secao_vagas_curadas(vagas_curadas)}
 
+### {I['14.4']}
+
+Coleção desta edição nos portais de emprego da Alemanha, Portugal, Bélgica e Espanha, com o cargo no idioma original e a tradução para português, o perfil do cargo (técnico e vocacional, nível superior ou intermediário) e a exigência de formação declarada no anúncio. As duas áreas de interesse aparecem primeiro, ordenadas por fonte e país; o link leva ao anúncio no portal de origem.
+
+{_secao_vagas_portais(vagas_html)}
+
+### {I['14.5']}
+
+Seleção das vagas das duas áreas cujo perfil do cargo é técnico ou vocacional (técnico de laboratório, assistente, operador, suporte, trainees e equivalentes) e das vagas que declaram não exigir diploma superior. Estes cargos costumam aceitar formação profissionalizante (Ausbildung na Alemanha, assistentes CTA, BTA, MTA e PTA, ciclos formativos em Portugal e Espanha) em lugar do diploma universitário, o que abre a rota de trabalho sem graduação.
+
+{_secao_vagas_vocacionais([_ for _ in vagas_reais] + vagas_html)}
+
 ---
 
 ## {H[15]}
@@ -2451,6 +2477,82 @@ def _secao_impostos(impostos) -> str:
     ]
     return _tabela(
         ["País", "Imposto de renda", "Contribuição social", "Regime especial", "Observação"],
+        linhas,
+    )
+
+
+def _secao_vagas_portais(vagas_html) -> str:
+    ordenadas = sorted(
+        vagas_html,
+        key=lambda v: (
+            0 if v.get("area") in ("Ciencia da Computacao", "Biotecnologia", "Interseccao") else 1,
+            v.get("fonte", ""),
+        ),
+    )
+    linhas = []
+    for v in ordenadas:
+        if v.get("area") not in ("Ciencia da Computacao", "Biotecnologia", "Interseccao"):
+            continue
+        cargo = v.get("cargo", "")
+        linhas.append(
+            [
+                nome_pais(v.get("pais", "")) if v.get("pais", "") in NOMES_PAISES else (v.get("pais") or ""),
+                _exibir_cidade(v.get("cidade", "")),
+                cargo,
+                v.get("cargo_pt") or _traduzir_cargo(cargo),
+                v.get("empresa", ""),
+                _exibir(v.get("area", ""), AREAS_EXIBICAO),
+                _exibir(v.get("perfil_cargo", ""), {"técnico ou vocacional": "Técnico/vocacional", "nível superior": "Nível superior", "intermediário ou não especificado": "Intermediário ou não especificado"}),
+                _exibir(v.get("exigencia_formacao", ""), {"superior declarado": "Diploma superior declarado", "sem diploma superior declarado": "Sem diploma declarado", "requisitos não citam diploma": "Requisitos sem citar diploma", "técnica ou experiência profissional": "Técnica ou experiência", "estágio": "Estágio", "indisponível na leitura": "Não analisado", "não informado no anúncio": "Não informado"}),
+                v.get("publicacao", "") or "não informada",
+                v.get("fonte", ""),
+                _link_vaga(v),
+            ]
+        )
+    if not linhas:
+        return "_Nenhuma vaga coletada nos portais de emprego nesta edição._"
+    return _tabela(
+        [
+            "País", "Cidade", "Cargo (original)", "Cargo em português", "Empresa",
+            "Área", "Perfil do cargo", "Exigência de formação", "Publicação", "Fonte", "Link",
+        ],
+        linhas,
+    )
+
+
+def _secao_vagas_vocacionais(vagas_todas) -> str:
+    alvo = [
+        v
+        for v in vagas_todas
+        if v.get("area") in ("Ciencia da Computacao", "Biotecnologia", "Interseccao")
+        and (
+            v.get("perfil_cargo") == "técnico ou vocacional"
+            or v.get("exigencia_formacao") == "sem diploma superior declarado"
+        )
+    ]
+    if not alvo:
+        return "_Nenhuma vaga de perfil técnico localizada nesta edição._"
+    linhas = []
+    for v in alvo:
+        cargo = v.get("cargo", "")
+        linhas.append(
+            [
+                nome_pais(v.get("pais", "")) if v.get("pais", "") in NOMES_PAISES else (v.get("pais") or "Remoto"),
+                _exibir_cidade(v.get("cidade", "")),
+                cargo,
+                v.get("cargo_pt") or _traduzir_cargo(cargo),
+                v.get("empresa", ""),
+                _exibir(v.get("area", ""), AREAS_EXIBICAO),
+                _exibir(v.get("exigencia_formacao", ""), {"superior declarado": "Diploma superior declarado", "sem diploma superior declarado": "Sem diploma declarado", "requisitos não citam diploma": "Requisitos sem citar diploma", "técnica ou experiência profissional": "Técnica ou experiência", "estágio": "Estágio", "indisponível na leitura": "Não analisado", "não informado no anúncio": "Não informado"}),
+                v.get("fonte", ""),
+                _link_vaga(v),
+            ]
+        )
+    return _tabela(
+        [
+            "País", "Cidade", "Cargo (original)", "Cargo em português", "Empresa",
+            "Área", "Exigência de formação", "Fonte", "Link",
+        ],
         linhas,
     )
 

@@ -29,6 +29,8 @@ visto-trabalho-europa/
 │   ├── cursos_stem_bot.py         # Graus e mestrados de Computação e Biotecnologia na UPV
 │   ├── universidades_publicas_bot.py # Universidades públicas da Europa e calendários de editais
 │   ├── verificar_links_bot.py     # Testa todos os links do relatório: apenas HTTP 200 permanece
+│   ├── detalhes_vagas_bot.py       # Lê os anúncios e classifica a exigência de formação (diploma, técnica, estágio)
+│   ├── traduzir_bot.py             # Traduz nomes de cursos, programas e cargos para português
 │   ├── golpes_bot.py              # Red flags e verificação de URLs
 │   ├── docx_builder.py            # Conversor Markdown -> DOCX (paginação, tabelas, links, preto)
 │   ├── gerar_relatorio.py         # Sintetiza os dados em Markdown e DOCX
@@ -62,7 +64,7 @@ O `pyproject.toml` fica na raiz e o projeto é marcado como não instalável
 (`[tool.uv] package = false`), então `uv sync` apenas cria o ambiente virtual
 com as dependências do pipeline.
 
-O pipeline executa 21 etapas e ao final escreve:
+O pipeline executa 23 etapas e ao final escreve:
 
 - `reports/relatorio.md`
 - `reports/relatorio.docx`
@@ -90,7 +92,7 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 - **EURES** — API retorna HTTP 404 (sem endpoint alternativo acessível)
 - **Indeed, Adzuna, Jooble, NationaleVacaturebank, Monsterboard** — bloqueiam requisições automatizadas (HTTP 401/403)
 
-## 🤖 Os 22 Bots
+## 🤖 Os 24 Bots
 
 | Bot | Arquivo | O que coleta |
 |---|---|---|
@@ -115,6 +117,8 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 | Carga horária | `carga_horaria_bot.py` | Sistema de créditos (ECTS) em 20 países, regras de limite de trabalho por país, tipos de vaga para estudantes e salários de estudante, incluindo renda com 15 horas por semana |
 | Cursos STEM | `cursos_stem_bot.py` | 7 graus e 10 mestrados de Computação e Biotecnologia na UPV com nota de corte, vagas, crédito, preço por ECTS, idioma de instrução, rotas de conversão e portais oficiais testados |
 | Verificador de links | `verificar_links_bot.py` | Testa um a um todos os links usados no relatório (portais, universidades, formulários e vagas) e grava o resultado em `status_links.json`: somente URLs com resposta HTTP 200 entram no documento |
+| Leitura de anúncios | `detalhes_vagas_bot.py` | Abre os anúncios de vagas das duas áreas e classifica a exigência de formação: diploma superior declarado, sem diploma declarado, requisitos sem citar diploma, técnica ou estágio |
+| Tradução | `traduzir_bot.py` | Dicionário único do projeto (`bots/traducao.py`) que traduz cursos, programas e cargos de qualquer idioma para português e marca o perfil do cargo (técnico/vocacional, nível superior ou intermediário) |
 | Golpes | `golpes_bot.py` | Sinais de fraude e verificações recomendadas |
 | Gerador | `gerar_relatorio.py` | Consolida tudo nos dois formatos de relatório |
 
@@ -131,9 +135,9 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 9. **Transferência de curso e mudança de universidade** — processo oficial na UPV (9.1), transferência em outros países (9.2), etapas com checklist de documentos (9.3), calendário de editais por país (9.4) e processo oficial detalhado em outras universidades, com etapas, documentos, prazos, reconhecimento de créditos e link do formulário (9.5)
 10. **Ingresso de graduados de outros cursos e visto de estudante** — rotas de conversão (10.1), universidades que aceitam graduados de outras áreas (10.2), visto de estudante após a mudança de curso (10.3), calendário de editais por país (10.4) e visão mês a mês do que abre durante o ano (10.5)
 11. **Carga horária, trabalho de estudante e salários** — sistemas de créditos e ECTS (11.1), limite de trabalho por país (11.2), vagas e tipos de trabalho (11.3) e salários de estudante com 15 horas por semana (11.4)
-12. **Cursos de Ciência da Computação e Biotecnologia** — graus na UPV (12.1), mestrados oficiais (12.2), rotas de conversão de graduação (12.3), requisitos, prazos e custos de admissão (12.4), grades curriculares completas dos graus da UPV com todas as disciplinas e créditos ECTS (12.5) e grades curriculares dos cursos correlatos em outras universidades sem propina (12.6)
+12. **Cursos de Ciência da Computação e Biotecnologia** (todos com o nome do curso em português) — graus na UPV (12.1), mestrados oficiais (12.2), rotas de conversão de graduação (12.3), requisitos, prazos e custos de admissão (12.4), grades curriculares completas dos graus da UPV com todas as disciplinas e créditos ECTS (12.5) e grades curriculares dos cursos correlatos em outras universidades sem propina (12.6)
 13. Tributação comparada
-14. Mercado de trabalho: vagas coletadas (**com link clicável para cada vaga e cargo traduzido para português**)
+14. Mercado de trabalho: vagas coletadas (**com link clicável para cada vaga e cargo traduzido para português**), com distribuição por país (14.1), vagas de APIs (14.2), base de referência (14.3), **vagas dos portais de emprego da Alemanha, Portugal, Bélgica e Espanha com o nome do cargo em português, o perfil do cargo e a exigência de formação declarada no anúncio (14.4)** e **a seleção de vagas de perfil técnico e vocacional nas duas áreas, que costumam aceitar formação profissionalizante em lugar do diploma superior (14.5)**
 15. Salários e referências de mercado
 16. Empresas e instituições-alvo **por setor, para os dois perfis** (alimentos, ingredientes, farmacêutica, diagnóstico, big tech, software, semicondutores, fintechs e pesquisa)
 17. Plataformas de busca e palavras-chave **(12 portais com link verificado, termos de busca por perfil)**

@@ -7,7 +7,10 @@
     "cidade": "Porto",
     "area": "Backend",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Sênior Engenheiro(a) de Software",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -17,7 +20,10 @@
     "cidade": "Lisboa",
     "area": "Dados",
     "modalidade": "presencial",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Cientista de Dados",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -27,7 +33,10 @@
     "cidade": "Lisboa",
     "area": "Infraestrutura",
     "modalidade": "remoto",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "DevOps Engenheiro(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -37,7 +46,10 @@
     "cidade": "Coimbra",
     "area": "IA",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Aprendizado de Máquina Engenheiro(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -47,7 +59,10 @@
     "cidade": "Porto",
     "area": "Microbiologia",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Microbiologista de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -57,7 +72,10 @@
     "cidade": "Lisboa",
     "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Interseccao"
+    "perfil": "Interseccao",
+    "cargo_pt": "Analista de Qualidade (Microbiologia)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -67,7 +85,10 @@
     "cidade": "Alcochete",
     "area": "Alimentos",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Engenheiro de Processos de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -77,7 +98,10 @@
     "cidade": "Matosinhos",
     "area": "Alimentos",
     "modalidade": "hibrido",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Especialista Segurança Alimentar (HACCP)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -87,7 +111,10 @@
     "cidade": "Maia",
     "area": "Microbiologia",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Técnico de Laboratório de Microbiologia",
+    "exigencia_formacao": "técnica ou experiência profissional",
+    "perfil_cargo": "técnico ou vocacional"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -97,7 +124,10 @@
     "cidade": "Lisboa",
     "area": "Geral",
     "modalidade": "hibrido",
-    "perfil": "Geral"
+    "perfil": "Geral",
+    "cargo_pt": "Cliente Success Gestor(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -107,7 +137,10 @@
     "cidade": "Madri",
     "area": "Backend",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Full Stack Desenvolvedor(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -117,7 +150,10 @@
     "cidade": "Barcelona",
     "area": "Qualidade",
     "modalidade": "remoto",
-    "perfil": "Interseccao"
+    "perfil": "Interseccao",
+    "cargo_pt": "QA Automação Engenheiro(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -127,7 +163,10 @@
     "cidade": "Barcelona",
     "area": "Infraestrutura",
     "modalidade": "remoto",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Plataforma Engenheiro(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -137,7 +176,10 @@
     "cidade": "Venta de Baños",
     "area": "Alimentos",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Engenheiro de Processos de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -147,7 +189,10 @@
     "cidade": "Aranda de Duero",
     "area": "Microbiologia",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Microbiologista de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -157,7 +202,10 @@
     "cidade": "Granollers",
     "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Interseccao"
+    "perfil": "Interseccao",
+    "cargo_pt": "Analista de Controle de Qualidade",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -167,7 +215,10 @@
     "cidade": "Sant Joan les Fonts",
     "area": "Alimentos",
     "modalidade": "hibrido",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Especialista Segurança Alimentar",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -177,7 +228,10 @@
     "cidade": "Barcelona",
     "area": "Geral",
     "modalidade": "remoto",
-    "perfil": "Geral"
+    "perfil": "Geral",
+    "cargo_pt": "Technical Writer",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -187,7 +241,10 @@
     "cidade": "Berlim",
     "area": "Backend",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Backend Engenheiro(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -197,7 +254,10 @@
     "cidade": "Erlangen",
     "area": "Dados",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Engenheiro(a) de Dados",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -207,7 +267,10 @@
     "cidade": "Walldorf",
     "area": "Infraestrutura",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Confiabilidade de Sites Engenheiro(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -217,7 +280,10 @@
     "cidade": "Thalfang",
     "area": "Bioprocessos",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Engenheiro de Bioprocessos (Fermentação)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -227,7 +293,10 @@
     "cidade": "Bielefeld",
     "area": "Microbiologia",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Microbiologista de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -237,7 +306,10 @@
     "cidade": "Aretsried",
     "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Interseccao"
+    "perfil": "Interseccao",
+    "cargo_pt": "Analista de Qualidade (Laboratório)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -247,7 +319,10 @@
     "cidade": "Mannheim",
     "area": "Alimentos",
     "modalidade": "hibrido",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Engenheiro de Processos de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -257,7 +332,10 @@
     "cidade": "Erlangen",
     "area": "Geral",
     "modalidade": "hibrido",
-    "perfil": "Geral"
+    "perfil": "Geral",
+    "cargo_pt": "HR Negócios Partner",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -267,7 +345,10 @@
     "cidade": "Amesterdão",
     "area": "Backend",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Sênior Desenvolvedor(a) Java",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -277,7 +358,10 @@
     "cidade": "Amesterdão",
     "area": "Gestao",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Engineering Gestor(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -287,7 +371,10 @@
     "cidade": "Eindhoven",
     "area": "HealthTech",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "MedTech Engenheiro(a) de Software",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -297,7 +384,10 @@
     "cidade": "Amesterdão",
     "area": "Dados",
     "modalidade": "remoto",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Dados Plataforma Engenheiro(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -307,7 +397,10 @@
     "cidade": "Amersfoort",
     "area": "Microbiologia",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Microbiologista de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -317,7 +410,10 @@
     "cidade": "Boxtel",
     "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Interseccao"
+    "perfil": "Interseccao",
+    "cargo_pt": "Analista de Qualidade (QC)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -327,7 +423,10 @@
     "cidade": "Roterdã",
     "area": "Alimentos",
     "modalidade": "hibrido",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Especialista Segurança Alimentar",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -337,7 +436,10 @@
     "cidade": "Eindhoven",
     "area": "Geral",
     "modalidade": "hibrido",
-    "perfil": "Geral"
+    "perfil": "Geral",
+    "cargo_pt": "Scrum Master",
+    "exigencia_formacao": "superior declarado",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -347,7 +449,10 @@
     "cidade": "Dublin",
     "area": "Backend",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Engenheiro(a) de Software",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -357,7 +462,10 @@
     "cidade": "Dublin",
     "area": "Seguranca",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Cybersecurity Analista",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -367,7 +475,10 @@
     "cidade": "Dublin",
     "area": "Frontend",
     "modalidade": "remoto",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Frontend Engenheiro(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -377,7 +488,10 @@
     "cidade": "Kilkenny",
     "area": "Microbiologia",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Microbiologista de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -387,7 +501,10 @@
     "cidade": "Tralee",
     "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Interseccao"
+    "perfil": "Interseccao",
+    "cargo_pt": "Analista de Qualidade (Ingredientes)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -397,7 +514,10 @@
     "cidade": "Mitchelstown",
     "area": "Alimentos",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Engenheiro de Processos de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -407,7 +527,10 @@
     "cidade": "Dublin",
     "area": "Geral",
     "modalidade": "hibrido",
-    "perfil": "Geral"
+    "perfil": "Geral",
+    "cargo_pt": "Operations Analista",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -417,7 +540,10 @@
     "cidade": "Paris",
     "area": "Backend",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Engenheiro(a) de Software",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -427,7 +553,10 @@
     "cidade": "Paris",
     "area": "Seguranca",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "DevSecOps Engenheiro(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -437,7 +566,10 @@
     "cidade": "Paris",
     "area": "IA",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "AI Research Engenheiro(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -447,7 +579,10 @@
     "cidade": "Laval",
     "area": "Microbiologia",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Microbiologista de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -457,7 +592,10 @@
     "cidade": "Villeneuve-d'Ascq",
     "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Interseccao"
+    "perfil": "Interseccao",
+    "cargo_pt": "Analista de Qualidade (Microbiologia)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -467,7 +605,10 @@
     "cidade": "Viroflay",
     "area": "Alimentos",
     "modalidade": "hibrido",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Engenheiro de Processos de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -477,7 +618,10 @@
     "cidade": "Paris",
     "area": "Geral",
     "modalidade": "hibrido",
-    "perfil": "Geral"
+    "perfil": "Geral",
+    "cargo_pt": "Vendas Development Representative",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -487,7 +631,10 @@
     "cidade": "Estocolmo",
     "area": "Backend",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Backend Engenheiro(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -497,7 +644,10 @@
     "cidade": "Upsália",
     "area": "Pesquisa",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Cientista de Pesquisa Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -507,7 +657,10 @@
     "cidade": "Estocolmo",
     "area": "Infraestrutura",
     "modalidade": "remoto",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Confiabilidade de Sites Engenheiro(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -517,7 +670,10 @@
     "cidade": "Landskrona",
     "area": "Alimentos",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Engenheiro de Processos de Alimentos (Bebidas vegetais)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -527,7 +683,10 @@
     "cidade": "Bjuv",
     "area": "Microbiologia",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Microbiologista de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -537,7 +696,10 @@
     "cidade": "Estocolmo",
     "area": "Qualidade",
     "modalidade": "hibrido",
-    "perfil": "Interseccao"
+    "perfil": "Interseccao",
+    "cargo_pt": "Analista de Qualidade (Laticínios)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -547,7 +709,10 @@
     "cidade": "Estocolmo",
     "area": "Geral",
     "modalidade": "remoto",
-    "perfil": "Geral"
+    "perfil": "Geral",
+    "cargo_pt": "Cliente Success Gestor(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -557,7 +722,10 @@
     "cidade": "Copenhague",
     "area": "Backend",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Engenheiro(a) de Software",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -567,7 +735,10 @@
     "cidade": "Viby",
     "area": "Microbiologia",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Microbiologista de Alimentos (Laticínios)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -577,7 +748,10 @@
     "cidade": "Randers",
     "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Interseccao"
+    "perfil": "Interseccao",
+    "cargo_pt": "Analista de Qualidade (Carne)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -587,7 +761,10 @@
     "cidade": "Copenhague",
     "area": "Bioprocessos",
     "modalidade": "hibrido",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Especialista Fermentação (Cervejaria)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -597,7 +774,10 @@
     "cidade": "Copenhague",
     "area": "Geral",
     "modalidade": "remoto",
-    "perfil": "Geral"
+    "perfil": "Geral",
+    "cargo_pt": "Technical Writer",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -607,7 +787,10 @@
     "cidade": "Viena",
     "area": "Backend",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Engenheiro(a) de Software",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -617,7 +800,10 @@
     "cidade": "Linz",
     "area": "Infraestrutura",
     "modalidade": "remoto",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Nuvem Engenheiro(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -627,7 +813,10 @@
     "cidade": "Viena",
     "area": "Laboratorio",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Laboratório Analista (Biotechnology)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -637,7 +826,10 @@
     "cidade": "Tulln",
     "area": "Alimentos",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Engenheiro de Processos de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -647,7 +839,10 @@
     "cidade": "Viena",
     "area": "Microbiologia",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Microbiologista de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -657,7 +852,10 @@
     "cidade": "Attnang-Puchheim",
     "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Interseccao"
+    "perfil": "Interseccao",
+    "cargo_pt": "Analista de Qualidade (Bebidas)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -667,7 +865,10 @@
     "cidade": "Graz",
     "area": "Geral",
     "modalidade": "hibrido",
-    "perfil": "Geral"
+    "perfil": "Geral",
+    "cargo_pt": "Financeiro Analista",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -677,7 +878,10 @@
     "cidade": "Bruxelas",
     "area": "Backend",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "RegTech Desenvolvedor(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -687,7 +891,10 @@
     "cidade": "Gante",
     "area": "Dados",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Engenheiro(a) de Dados",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -697,7 +904,10 @@
     "cidade": "Groot-Bijgaarden",
     "area": "Microbiologia",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Microbiologista de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -707,7 +917,10 @@
     "cidade": "Lembeke",
     "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Interseccao"
+    "perfil": "Interseccao",
+    "cargo_pt": "Analista de Qualidade (Padaria)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -717,7 +930,10 @@
     "cidade": "Aubel",
     "area": "Alimentos",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Engenheiro de Processos de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -727,7 +943,10 @@
     "cidade": "Cortrique",
     "area": "Geral",
     "modalidade": "hibrido",
-    "perfil": "Geral"
+    "perfil": "Geral",
+    "cargo_pt": "Marketing Gestor(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -737,7 +956,10 @@
     "cidade": "Helsínquia",
     "area": "Backend",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Engenheiro(a) de Software",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -747,7 +969,10 @@
     "cidade": "Helsínquia",
     "area": "Microbiologia",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Microbiologista de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -757,7 +982,10 @@
     "cidade": "Vantaa",
     "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Interseccao"
+    "perfil": "Interseccao",
+    "cargo_pt": "Analista de Qualidade (Panificação)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -767,7 +995,10 @@
     "cidade": "Seinäjoki",
     "area": "Alimentos",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Engenheiro de Processos de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -777,7 +1008,10 @@
     "cidade": "Helsínquia",
     "area": "Geral",
     "modalidade": "hibrido",
-    "perfil": "Geral"
+    "perfil": "Geral",
+    "cargo_pt": "HR Negócios Partner",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -787,7 +1021,10 @@
     "cidade": "Milão",
     "area": "Backend",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Full Stack Desenvolvedor(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -797,7 +1034,10 @@
     "cidade": "Roma",
     "area": "Dados",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Dados Analista",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -807,7 +1047,10 @@
     "cidade": "Collecchio",
     "area": "Microbiologia",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Microbiologista de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -817,7 +1060,10 @@
     "cidade": "Parma",
     "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Interseccao"
+    "perfil": "Interseccao",
+    "cargo_pt": "Analista de Qualidade (Massas)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -827,7 +1073,10 @@
     "cidade": "Bolonha",
     "area": "Alimentos",
     "modalidade": "hibrido",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Engenheiro de Processos de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -837,7 +1086,10 @@
     "cidade": "Milão",
     "area": "Geral",
     "modalidade": "hibrido",
-    "perfil": "Geral"
+    "perfil": "Geral",
+    "cargo_pt": "Vendas Development Representative",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -847,7 +1099,10 @@
     "cidade": "Atenas",
     "area": "Backend",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Engenheiro(a) de Software",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -857,7 +1112,10 @@
     "cidade": "Atenas",
     "area": "Microbiologia",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Microbiologista de Alimentos (Iogurte)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -867,7 +1125,10 @@
     "cidade": "Tessalônica",
     "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Interseccao"
+    "perfil": "Interseccao",
+    "cargo_pt": "Analista de Qualidade (Bebidas)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -877,7 +1138,10 @@
     "cidade": "Atenas",
     "area": "Alimentos",
     "modalidade": "hibrido",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Engenheiro de Processos de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -887,7 +1151,10 @@
     "cidade": "Atenas",
     "area": "Geral",
     "modalidade": "hibrido",
-    "perfil": "Geral"
+    "perfil": "Geral",
+    "cargo_pt": "Cliente Success Gestor(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -897,7 +1164,10 @@
     "cidade": "Zagreb",
     "area": "Backend",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Backend Desenvolvedor(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -907,7 +1177,10 @@
     "cidade": "Zagreb",
     "area": "Microbiologia",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Microbiologista de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -917,7 +1190,10 @@
     "cidade": "Koprivnica",
     "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Interseccao"
+    "perfil": "Interseccao",
+    "cargo_pt": "Analista de Qualidade (Conservas)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -927,7 +1203,10 @@
     "cidade": "Zagreb",
     "area": "Alimentos",
     "modalidade": "hibrido",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Engenheiro de Processos de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -937,7 +1216,10 @@
     "cidade": "Zagreb",
     "area": "Geral",
     "modalidade": "hibrido",
-    "perfil": "Geral"
+    "perfil": "Geral",
+    "cargo_pt": "Operations Analista",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -947,7 +1229,10 @@
     "cidade": "Tallinn",
     "area": "Backend",
     "modalidade": "remoto",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Engenheiro(a) de Software",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -957,7 +1242,10 @@
     "cidade": "Tallinn",
     "area": "Infraestrutura",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Nuvem Engenheiro(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -967,7 +1255,10 @@
     "cidade": "Tartu",
     "area": "Microbiologia",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Microbiologista de Alimentos (Laticínios)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -977,7 +1268,10 @@
     "cidade": "Tartu",
     "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Interseccao"
+    "perfil": "Interseccao",
+    "cargo_pt": "Analista de Qualidade (Bebidas)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -987,7 +1281,10 @@
     "cidade": "Tallinn",
     "area": "Geral",
     "modalidade": "remoto",
-    "perfil": "Geral"
+    "perfil": "Geral",
+    "cargo_pt": "Technical Writer",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -997,7 +1294,10 @@
     "cidade": "Riga",
     "area": "Backend",
     "modalidade": "remoto",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Full Stack Desenvolvedor(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1007,7 +1307,10 @@
     "cidade": "Riga",
     "area": "Microbiologia",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Microbiologista de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1017,7 +1320,10 @@
     "cidade": "Riga",
     "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Interseccao"
+    "perfil": "Interseccao",
+    "cargo_pt": "Analista de Qualidade (Sorvete)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1027,7 +1333,10 @@
     "cidade": "Riga",
     "area": "Geral",
     "modalidade": "remoto",
-    "perfil": "Geral"
+    "perfil": "Geral",
+    "cargo_pt": "Cliente Success Gestor(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1037,7 +1346,10 @@
     "cidade": "Vilnius",
     "area": "Dados",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Engenheiro(a) de Dados",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1047,7 +1359,10 @@
     "cidade": "Vilnius",
     "area": "Backend",
     "modalidade": "remoto",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Backend Desenvolvedor(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1057,7 +1372,10 @@
     "cidade": "Rokiškis",
     "area": "Microbiologia",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Microbiologista de Alimentos (Laticínios)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1067,7 +1385,10 @@
     "cidade": "Šiauliai",
     "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Interseccao"
+    "perfil": "Interseccao",
+    "cargo_pt": "Analista de Qualidade (Laticínios)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1077,7 +1398,10 @@
     "cidade": "Vilnius",
     "area": "Geral",
     "modalidade": "hibrido",
-    "perfil": "Geral"
+    "perfil": "Geral",
+    "cargo_pt": "Scrum Master",
+    "exigencia_formacao": "superior declarado",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1087,7 +1411,10 @@
     "cidade": "Londres",
     "area": "Backend",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Engenheiro(a) de Software",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1097,7 +1424,10 @@
     "cidade": "Cambridge",
     "area": "Dados",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Cientista de Dados",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1107,7 +1437,10 @@
     "cidade": "Market Drayton",
     "area": "Microbiologia",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Microbiologista de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1117,7 +1450,10 @@
     "cidade": "Leeds",
     "area": "Qualidade",
     "modalidade": "hibrido",
-    "perfil": "Interseccao"
+    "perfil": "Interseccao",
+    "cargo_pt": "Analista de Qualidade (Laticínios)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1127,7 +1463,10 @@
     "cidade": "Northampton",
     "area": "Alimentos",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Engenheiro de Processos de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1137,7 +1476,10 @@
     "cidade": "Londres",
     "area": "Geral",
     "modalidade": "hibrido",
-    "perfil": "Geral"
+    "perfil": "Geral",
+    "cargo_pt": "Cliente Success Gestor(a)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1147,7 +1489,10 @@
     "cidade": "Zurique",
     "area": "Backend",
     "modalidade": "hibrido",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Engenheiro(a) de Software",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1157,7 +1502,10 @@
     "cidade": "Lucerna",
     "area": "Microbiologia",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Microbiologista de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1167,7 +1515,10 @@
     "cidade": "Lenzburg",
     "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Interseccao"
+    "perfil": "Interseccao",
+    "cargo_pt": "Analista de Qualidade (Biscoitos)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1177,7 +1528,10 @@
     "cidade": "Dübendorf",
     "area": "Alimentos",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Especialista Chocolate e Cacau",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1187,7 +1541,10 @@
     "cidade": "Lausanne",
     "area": "Geral",
     "modalidade": "hibrido",
-    "perfil": "Geral"
+    "perfil": "Geral",
+    "cargo_pt": "Operations Analista",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1197,7 +1554,10 @@
     "cidade": "Luxemburgo",
     "area": "Backend",
     "modalidade": "presencial",
-    "perfil": "Ciencia da Computacao"
+    "perfil": "Ciencia da Computacao",
+    "cargo_pt": "Engenheiro(a) de Software",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1207,7 +1567,10 @@
     "cidade": "Roeser",
     "area": "Microbiologia",
     "modalidade": "presencial",
-    "perfil": "Biotecnologia"
+    "perfil": "Biotecnologia",
+    "cargo_pt": "Microbiologista de Alimentos",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "intermediário ou não especificado"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1217,7 +1580,10 @@
     "cidade": "Bascharage",
     "area": "Qualidade",
     "modalidade": "presencial",
-    "perfil": "Interseccao"
+    "perfil": "Interseccao",
+    "cargo_pt": "Analista de Qualidade (Laticínios)",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   },
   {
     "fonte": "EURES (base de referência)",
@@ -1227,6 +1593,9 @@
     "cidade": "Luxemburgo",
     "area": "Geral",
     "modalidade": "hibrido",
-    "perfil": "Geral"
+    "perfil": "Geral",
+    "cargo_pt": "Financeiro Analista",
+    "exigencia_formacao": "não informado no anúncio",
+    "perfil_cargo": "nível superior"
   }
 ]

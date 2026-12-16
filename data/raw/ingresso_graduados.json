@@ -109,7 +109,8 @@
       "coleta": "online",
       "origem": "online",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Admissão por mudança de universidade ou de estudos (graduação) e mestrados oficiais com fase 0 para títulos estrangeiros"
     },
     {
       "pais": "ES",
@@ -127,7 +128,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Acceso a grado por cambio de estudios e másteres oficiales con acceso por titulación"
     },
     {
       "pais": "UK",
@@ -145,7 +147,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Desenvolvimento de Software (curso de conversão)"
     },
     {
       "pais": "UK",
@@ -163,7 +166,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Ciência da Computação (conversão)"
     },
     {
       "pais": "UK",
@@ -181,7 +185,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Ciência da Computação"
     },
     {
       "pais": "UK",
@@ -199,7 +204,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Ciência da Computação (aulas noturnas)"
     },
     {
       "pais": "UK",
@@ -217,7 +223,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Ciência da Computação"
     },
     {
       "pais": "IE",
@@ -235,7 +242,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Diploma Superior em Ciência da Computação / Diploma Superior em Análise de Dados"
     },
     {
       "pais": "IE",
@@ -253,7 +261,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Diploma Superior em Ciência da Computação"
     },
     {
       "pais": "NL",
@@ -271,7 +280,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Pré-mestrado e mestrados com percurso de compensação"
     },
     {
       "pais": "NL",
@@ -289,7 +299,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Ciência da Computação (com percurso prévio quando necessário)"
     },
     {
       "pais": "DE",
@@ -307,7 +318,8 @@
       "coleta": "online",
       "origem": "online",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Ciência da Computação, Ciência de Dados e Bioinformática com módulos de complementação"
     },
     {
       "pais": "DE",
@@ -325,7 +337,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Ciência de Alimentos e Biotecnologia"
     },
     {
       "pais": "IT",
@@ -343,7 +356,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Laurea magistrale em Informática, Ciência de Dados e Biotecnologia"
     },
     {
       "pais": "FR",
@@ -361,7 +375,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Informática, Master Ciência de Dados e Mestrado em Ciência e Tecnologia dos Alimentos"
     },
     {
       "pais": "PT",
@@ -379,7 +394,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrados em Engenharia Informática, Ciência de Dados e Biotecnologia"
     },
     {
       "pais": "PT",
@@ -397,7 +413,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Ciência e Tecnologia dos Alimentos e Mestrado em Microbiologia Aplicada"
     },
     {
       "pais": "SE",
@@ -415,7 +432,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Ciência da Computação, Ciência de Dados e Food Science"
     },
     {
       "pais": "FI",
@@ -433,7 +451,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Ciência da Computação, Ciência de Dados e Food Science and Nutrition"
     },
     {
       "pais": "DK",
@@ -451,7 +470,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Ciência da Computação, Ciência de Dados e Food Science"
     },
     {
       "pais": "NO",
@@ -469,7 +489,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Ciência da Computação e M.Sc. in Food Science"
     },
     {
       "pais": "AT",
@@ -487,7 +508,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Ciência da Computação, Mestrado em Ciência de Alimentos and Technology"
     },
     {
       "pais": "BE",
@@ -505,7 +527,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Ciência da Computação e Mestrado em Tecnologia de Alimentos"
     },
     {
       "pais": "PL",
@@ -523,7 +546,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Ciência da Computação, Ciência de Dados e Food Science and Technology"
     },
     {
       "pais": "CZ",
@@ -541,7 +565,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Ciência da Computação e Mestrado em Ciência de Alimentos and Technology"
     },
     {
       "pais": "HU",
@@ -559,7 +584,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Ciência da Computação, Ciência de Dados e Food Science and Technology"
     },
     {
       "pais": "SK",
@@ -577,7 +603,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Ciência da Computação e Mestrado em Ciência de Alimentos and Technology"
     },
     {
       "pais": "SI",
@@ -595,7 +622,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Ciência da Computação e Mestrado em Ciência de Alimentos and Technology"
     },
     {
       "pais": "GR",
@@ -613,7 +641,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Ciência da Computação e Mestrado em Ciência de Alimentos and Technology"
     },
     {
       "pais": "RO",
@@ -631,7 +660,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Ciência da Computação e Mestrado em Ciência de Alimentos and Engineering"
     },
     {
       "pais": "BG",
@@ -649,7 +679,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Tecnologia de Alimentos e Mestrado em Ciência da Computação"
     },
     {
       "pais": "HR",
@@ -667,7 +698,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Tecnologia de Alimentos and Biotechnology e Mestrado em Ciência da Computação"
     },
     {
       "pais": "EE",
@@ -685,7 +717,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Ciência da Computação e Mestrado em Ciência de Alimentos and Technology"
     },
     {
       "pais": "LV",
@@ -703,7 +736,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Ciência de Alimentos and Technology"
     },
     {
       "pais": "LT",
@@ -721,7 +755,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Ciência de Alimentos and Technology e Mestrado em Ciência da Computação"
     },
     {
       "pais": "LU",
@@ -739,7 +774,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "M.Sc. in Computer Science"
     },
     {
       "pais": "CH",
@@ -757,7 +793,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Mestrado em Ciência da Computação e M.Sc. in Ciências da Vida Engineering"
     },
     {
       "pais": "NO",
@@ -775,7 +812,8 @@
       "coleta": "referência",
       "origem": "referência",
       "ano_referencia": 2026,
-      "aceita_graduados_deoutras_areas": "Sim"
+      "aceita_graduados_deoutras_areas": "Sim",
+      "programa_pt": "Quota Scheme para estudantes de países em desenvolvimento"
     }
   ],
   "etapas": [

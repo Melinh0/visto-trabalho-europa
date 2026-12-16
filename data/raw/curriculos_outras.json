@@ -22,37 +22,44 @@
             {
               "nome": "BA-INF 011 – Logik und diskrete Strukturen (Lógica e estruturas discretas)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "BA-INF 011 – Logik und diskrete Strukturen (Lógica e estruturas discretas)"
             },
             {
               "nome": "BA-INF 013 – Technische Informatik (Informática técnica)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "BA-INF 013 – Technische Informatik (Informática técnica)"
             },
             {
               "nome": "BA-INF 016 – Algorithmen und Programmierung (Algoritmos e programação)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "BA-INF 016 – Algorithmen und Programmierung (Algoritmos e programação)"
             },
             {
               "nome": "BA-INF 021 – Lineare Algebra (Álgebra linear)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "BA-INF 021 – Lineare Algebra (Álgebra linear)"
             },
             {
               "nome": "BA-INF 022 – Analysis (Análise/Cálculo)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "BA-INF 022 – Analysis (Análise/Cálculo)"
             },
             {
               "nome": "BA-INF 023 – Systemnahe Informatik (Informática de baixo nível/sistemas)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "BA-INF 023 – Systemnahe Informatik (Informática de baixo nível/sistemas)"
             },
             {
               "nome": "BA-INF 025 – Praktikum Objektorientierte Softwareentwicklung (Prática de desenvolvimento de software orientado a objetos)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "BA-INF 025 – Praktikum Objektorientierte Softwareentwicklung (Prática de desenvolvimento de software orientado a objetos)"
             }
           ]
         },
@@ -62,42 +69,50 @@
             {
               "nome": "BA-INF 127 – Angewandte Mathematik: Numerik (Matemática aplicada: métodos numéricos)",
               "ects": 6,
-              "tipo": "obrigatória (alternativa a BA-INF 128)"
+              "tipo": "obrigatória (alternativa a BA-INF 128)",
+              "nome_pt": "BA-INF 127 – Angewandte Mathematik: Numerik (Matemática aplicada: métodos numéricos)"
             },
             {
               "nome": "BA-INF 032 – Algorithmen und Berechnungskomplexität I",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "BA-INF 032 – Algorithmen und Berechnungskomplexität I"
             },
             {
               "nome": "BA-INF 035 – Datenzentrierte Informatik (Informática centrada em dados)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "BA-INF 035 – Datenzentrierte Informatik (Informática centrada em dados)"
             },
             {
               "nome": "BA-INF 036 – Softwaretechnologie (Tecnologia de software)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "BA-INF 036 – Softwaretechnologie (Tecnologia de software)"
             },
             {
               "nome": "BA-INF 128 – Angewandte Mathematik: Stochastik (Matemática aplicada: estocástica)",
               "ects": 6,
-              "tipo": "obrigatória (alternativa a BA-INF 127)"
+              "tipo": "obrigatória (alternativa a BA-INF 127)",
+              "nome_pt": "BA-INF 128 – Angewandte Mathematik: Stochastik (Matemática aplicada: estocástica)"
             },
             {
               "nome": "BA-INF 041 – Algorithmen und Berechnungskomplexität II",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "BA-INF 041 – Algorithmen und Berechnungskomplexität II"
             },
             {
               "nome": "BA-INF 015 – Techniken des wissenschaftlichen Arbeitens (Técnicas de trabalho científico)",
               "ects": 4,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "BA-INF 015 – Techniken des wissenschaftlichen Arbeitens (Técnicas de trabalho científico)"
             },
             {
               "nome": "Wahlpflichtmodule / fachfremde Wahlpflichtmodule (módulos de opção em Informática e em áreas afins)",
               "ects": 27,
-              "tipo": "optativa (Wahlpflicht)"
+              "tipo": "optativa (Wahlpflicht)",
+              "nome_pt": "Wahlpflichtmodule / fachfremde Wahlpflichtmodule (módulos de opção em Informática e em áreas afins)"
             }
           ]
         },
@@ -107,27 +122,32 @@
             {
               "nome": "BA-INF 051 – Projektgruppe (Grupo de projeto)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "BA-INF 051 – Projektgruppe (Grupo de projeto)"
             },
             {
               "nome": "BA-INF 061 – Bachelorarbeit (Tese de bacharelado)",
               "ects": 12,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "BA-INF 061 – Bachelorarbeit (Tese de bacharelado)"
             },
             {
               "nome": "BA-INF 062 – Begleitseminar zur Bachelorarbeit (Seminário de acompanhamento da tese)",
               "ects": 2,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "BA-INF 062 – Begleitseminar zur Bachelorarbeit (Seminário de acompanhamento da tese)"
             },
             {
               "nome": "Wahlpflichtmodule / fachfremde Wahlpflichtmodule",
               "ects": 38,
-              "tipo": "optativa (Wahlpflicht)"
+              "tipo": "optativa (Wahlpflicht)",
+              "nome_pt": "Wahlpflichtmodule / fachfremde Wahlpflichtmodule"
             }
           ]
         }
       ],
-      "lacunas": "A página oficial do curso organiza os módulos por semestre (1.º a 6.º) e não lista os ECTS no HTML; os créditos (LP = Leistungspunkte = ECTS) foram retirados do Modulhandbuch oficial (https://www.informatik.uni-bonn.de/de/studium/pruefungsamt/dokumente/modulhandbuch-20260930-bsc-informatik-2019.pdf, WS 2026/27, status 200). Um dos dois módulos de Matemática Aplicada (Numerik ou Stochastik) é obrigatório. Os Wahlpflichtmodule somam, no programa, ~65 ECTS; a soma exata depende da escolha individual. bootstrap: total = 180 ECTS (9+9+9+9+9+6+6 = 57 no 1.º ano; 6+9+6+6+6+6+4 = 43 + Wahlpflicht obrigatórios do 2.º ano; 9+12+2 = 23 + Wahlpflicht no 3.º ano)."
+      "lacunas": "A página oficial do curso organiza os módulos por semestre (1.º a 6.º) e não lista os ECTS no HTML; os créditos (LP = Leistungspunkte = ECTS) foram retirados do Modulhandbuch oficial (https://www.informatik.uni-bonn.de/de/studium/pruefungsamt/dokumente/modulhandbuch-20260930-bsc-informatik-2019.pdf, WS 2026/27, status 200). Um dos dois módulos de Matemática Aplicada (Numerik ou Stochastik) é obrigatório. Os Wahlpflichtmodule somam, no programa, ~65 ECTS; a soma exata depende da escolha individual. bootstrap: total = 180 ECTS (9+9+9+9+9+6+6 = 57 no 1.º ano; 6+9+6+6+6+6+4 = 43 + Wahlpflicht obrigatórios do 2.º ano; 9+12+2 = 23 + Wahlpflicht no 3.º ano).",
+      "curso_pt": "Bacharelado em Ciência da Computação"
     },
     {
       "pais": "DE",
@@ -149,47 +169,56 @@
             {
               "nome": "INF-25-Ba-Ma1 – Lineare Algebra und Analysis (Álgebra linear e análise)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "INF-25-Ba-Ma1 – Lineare Algebra und Analysis (Álgebra linear e análise)"
             },
             {
               "nome": "INF-25-Ba-GTI – Grundlagen der Technischen Informatik (Fundamentos de informática técnica)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "INF-25-Ba-GTI – Grundlagen der Technischen Informatik (Fundamentos de informática técnica)"
             },
             {
               "nome": "INF-25-Ba-Prg – Programmierung und RoboLab (Programação e laboratório de robótica)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "INF-25-Ba-Prg – Programmierung und RoboLab (Programação e laboratório de robótica)"
             },
             {
               "nome": "INF-25-Ba-MCI – Grundlagen der Mensch-Computer-Interaktion (Fundamentos de interação homem-computador)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "INF-25-Ba-MCI – Grundlagen der Mensch-Computer-Interaktion (Fundamentos de interação homem-computador)"
             },
             {
               "nome": "INF-25-Ba-SK – Schlüsselkompetenzen (Competências-chave; transcorre nos 1.º e 2.º semestres)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "INF-25-Ba-SK – Schlüsselkompetenzen (Competências-chave; transcorre nos 1.º e 2.º semestres)"
             },
             {
               "nome": "INF-25-Ba-Ma2 – Diskrete Strukturen (Estruturas discretas)",
               "ects": 7,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "INF-25-Ba-Ma2 – Diskrete Strukturen (Estruturas discretas)"
             },
             {
               "nome": "INF-25-Ba-AuD – Algorithmen und Datenstrukturen (Algoritmos e estruturas de dados)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "INF-25-Ba-AuD – Algorithmen und Datenstrukturen (Algoritmos e estruturas de dados)"
             },
             {
               "nome": "INF-25-Ba-SWT – Softwaretechnologie (Tecnologia de software)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "INF-25-Ba-SWT – Softwaretechnologie (Tecnologia de software)"
             },
             {
               "nome": "INF-25-Ba-RA – Rechnerarchitektur und Hardwarelabor (Arquitetura de computadores e laboratório de hardware)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "INF-25-Ba-RA – Rechnerarchitektur und Hardwarelabor (Arquitetura de computadores e laboratório de hardware)"
             }
           ]
         },
@@ -199,47 +228,56 @@
             {
               "nome": "INF-25-Ba-Ma3 – Algebra (Álgebra)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "INF-25-Ba-Ma3 – Algebra (Álgebra)"
             },
             {
               "nome": "INF-25-Ba-AuB – Automaten- und Berechenbarkeitstheorie (Teoria de autômatos e computabilidade)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "INF-25-Ba-AuB – Automaten- und Berechenbarkeitstheorie (Teoria de autômatos e computabilidade)"
             },
             {
               "nome": "INF-25-Ba-BS – Betriebssysteme (Sistemas operacionais)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "INF-25-Ba-BS – Betriebssysteme (Sistemas operacionais)"
             },
             {
               "nome": "INF-25-Ba-Si – Sicherheit (Segurança)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "INF-25-Ba-Si – Sicherheit (Segurança)"
             },
             {
               "nome": "INF-25-Ba-Ma4 – Wahrscheinlichkeitstheorie und Statistik (Teoria das probabilidades e estatística)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "INF-25-Ba-Ma4 – Wahrscheinlichkeitstheorie und Statistik (Teoria das probabilidades e estatística)"
             },
             {
               "nome": "INF-25-Ba-LuK – Logik und Komplexität (Lógica e complexidade)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "INF-25-Ba-LuK – Logik und Komplexität (Lógica e complexidade)"
             },
             {
               "nome": "INF-25-Ba-DMF – Data Management Foundations (Fundamentos de gestão de dados)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "INF-25-Ba-DMF – Data Management Foundations (Fundamentos de gestão de dados)"
             },
             {
               "nome": "INF-25-Ba-RN – Rechnernetze (Redes de computadores)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "INF-25-Ba-RN – Rechnernetze (Redes de computadores)"
             },
             {
               "nome": "INF-25-Ba-KI – Künstliche Intelligenz (Inteligência artificial)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "INF-25-Ba-KI – Künstliche Intelligenz (Inteligência artificial)"
             }
           ]
         },
@@ -249,52 +287,62 @@
             {
               "nome": "INF-25-Ba-SWTP – Softwaretechnologie-Projekt (Projeto de tecnologia de software)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "INF-25-Ba-SWTP – Softwaretechnologie-Projekt (Projeto de tecnologia de software)"
             },
             {
               "nome": "INF-25-Ba-WIA – Wissenschaftliches Arbeiten (Trabalho científico)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "INF-25-Ba-WIA – Wissenschaftliches Arbeiten (Trabalho científico)"
             },
             {
               "nome": "INF-25-Ba-IuG – Informatik und Gesellschaft (Informática e sociedade)",
               "ects": 3,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "INF-25-Ba-IuG – Informatik und Gesellschaft (Informática e sociedade)"
             },
             {
               "nome": "INF-25-Ba-BaSe – Bachelorseminar (Seminário de bacharelado)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "INF-25-Ba-BaSe – Bachelorseminar (Seminário de bacharelado)"
             },
             {
               "nome": "Abschlussarbeit (Tese de bacharelado)",
               "ects": 10,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Abschlussarbeit (Tese de bacharelado)"
             },
             {
               "nome": "Kolloquium (Colóquio de defesa)",
               "ects": 1,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Kolloquium (Colóquio de defesa)"
             },
             {
               "nome": "INF-25-Ba-ÜQu – Überfachliche Qualifikationen (Qualificações interdisciplinares; escolha de 1 entre 80 módulos)",
               "ects": 5,
-              "tipo": "optativa (Wahlpflicht)"
+              "tipo": "optativa (Wahlpflicht)",
+              "nome_pt": "INF-25-Ba-ÜQu – Überfachliche Qualifikationen (Qualificações interdisciplinares; escolha de 1 entre 80 módulos)"
             },
             {
               "nome": "Bachelorpraktikum (escolha de 1 entre 6 labs: CPSM, Compilerbau Lab, Data Management Lab, IMMT, HCI Lab, Computer- und robotergestützte Chirurgie Lab, KBS Lab, Distributed and Networked Systems Lab, Systems Programming Lab, Softwaretechnologie Lab, OUTPUT.DD Lab, Kryptographie und Datenschutz Lab, Algorithmen Lab)",
               "ects": 6,
-              "tipo": "optativa (Wahlpflicht)"
+              "tipo": "optativa (Wahlpflicht)",
+              "nome_pt": "Bachelorpraktikum (escolha de 1 entre 6 labs: CPSM, Compilerbau Lab, Data Management Lab, IMMT, HCI Lab, Computer- und robotergestützte Chirurgie Lab, KBS Lab, Distributed and Networked Systems Lab, Systems Programming Lab, Softwaretechnologie Lab, OUTPUT.DD Lab, Kryptographie und Datenschutz Lab, Algorithmen Lab)"
             },
             {
               "nome": "Fachliche Vertiefung (Aprofundamento temático; 24 LP no total, ex.: Digitale Signalverarbeitung, Informations- und Kodierungstheorie, High Performance Computing, Advanced Computer Networks, Foundations of Data Visualisation, Model Checking, Compilerbau)",
               "ects": 24,
-              "tipo": "optativa (Wahlpflicht)"
+              "tipo": "optativa (Wahlpflicht)",
+              "nome_pt": "Fachliche Vertiefung (Aprofundamento temático; 24 LP no total, ex.: Digitale Signalverarbeitung, Informations- und Kodierungstheorie, High Performance Computing, Advanced Computer Networks, Foundations of Data Visualisation, Model Checking, Compilerbau)"
             }
           ]
         }
       ],
-      "lacunas": "A página oficial do curso NÃO lista as disciplinas por ano em HTML; o plano por semestre e os créditos (LP) foram extraídos do Studienablaufplan oficial (PDF) para o WS 2026/27: https://tu-dresden.de/ing/informatik/ressourcen/dateien/studium/studien_und_pruefungsordnungen/2026-2027-WiSe-BA-Informatik-StAP.pdf (status 200). Totais oficiais por semestre no plano: 30/30/30/30/29/31 LP = 180. O módulo Schlüsselkompetenzen (5 LP) transcorre nos 1.º e 2.º semestres. As listagens de módulos das áreas Wahlpflicht (ÜQu 5 LP, Bachelorpraktikum 6 LP, Fachliche Vertiefung 24 LP) foram resumidas."
+      "lacunas": "A página oficial do curso NÃO lista as disciplinas por ano em HTML; o plano por semestre e os créditos (LP) foram extraídos do Studienablaufplan oficial (PDF) para o WS 2026/27: https://tu-dresden.de/ing/informatik/ressourcen/dateien/studium/studien_und_pruefungsordnungen/2026-2027-WiSe-BA-Informatik-StAP.pdf (status 200). Totais oficiais por semestre no plano: 30/30/30/30/29/31 LP = 180. O módulo Schlüsselkompetenzen (5 LP) transcorre nos 1.º e 2.º semestres. As listagens de módulos das áreas Wahlpflicht (ÜQu 5 LP, Bachelorpraktikum 6 LP, Fachliche Vertiefung 24 LP) foram resumidas.",
+      "curso_pt": "Bacharelado em Ciência da Computação"
     },
     {
       "pais": "IT",
@@ -316,37 +364,44 @@
             {
               "nome": "Architettura degli elaboratori (Arquitetura de computadores)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Architettura degli elaboratori (Arquitetura de computadores)"
             },
             {
               "nome": "Idoneità lingua inglese B-2 (Proficiência em língua inglesa B2)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Idoneità lingua inglese B-2 (Proficiência em língua inglesa B2)"
             },
             {
               "nome": "Logica per l'informatica (Lógica para informática)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Logica per l'informatica (Lógica para informática)"
             },
             {
               "nome": "Programmazione (Programação)",
               "ects": 12,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Programmazione (Programação)"
             },
             {
               "nome": "Algebra e geometria (Álgebra e geometria)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Algebra e geometria (Álgebra e geometria)"
             },
             {
               "nome": "Algoritmi e strutture di dati (Algoritmos e estruturas de dados)",
               "ects": 12,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Algoritmi e strutture di dati (Algoritmos e estruturas de dados)"
             },
             {
               "nome": "Analisi matematica (Análise matemática)",
               "ects": 12,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Analisi matematica (Análise matemática)"
             }
           ]
         },
@@ -356,37 +411,44 @@
             {
               "nome": "Metodi numerici per l'analisi dei dati (Métodos numéricos para análise de dados)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Metodi numerici per l'analisi dei dati (Métodos numéricos para análise de dados)"
             },
             {
               "nome": "Tecnologie web (Tecnologias web; 9 CFU)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Tecnologie web (Tecnologias web; 9 CFU)"
             },
             {
               "nome": "Calcolo delle probabilità e statistica (Cálculo de probabilidades e estatística)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Calcolo delle probabilità e statistica (Cálculo de probabilidades e estatística)"
             },
             {
               "nome": "Ottimizzazione combinatoria (Otimização combinatória)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Ottimizzazione combinatoria (Otimização combinatória)"
             },
             {
               "nome": "Linguaggi di programmazione (Linguagens de programação)",
               "ects": 12,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Linguaggi di programmazione (Linguagens de programação)"
             },
             {
               "nome": "Reti di calcolatori (Redes de computadores; 12 CFU)",
               "ects": 12,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Reti di calcolatori (Redes de computadores; 12 CFU)"
             },
             {
               "nome": "Sistemi operativi (Sistemas operacionais)",
               "ects": 12,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Sistemi operativi (Sistemas operacionais)"
             }
           ]
         },
@@ -396,47 +458,56 @@
             {
               "nome": "Basi di dati (Bases de dados; 9 CFU)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Basi di dati (Bases de dados; 9 CFU)"
             },
             {
               "nome": "Ingegneria del software (Engenharia de software)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Ingegneria del software (Engenharia de software)"
             },
             {
               "nome": "Introduzione all'apprendimento automatico (Introdução ao aprendizado automático)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Introduzione all'apprendimento automatico (Introdução ao aprendizado automático)"
             },
             {
               "nome": "Prova finale (Prova final)",
               "ects": 3,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Prova finale (Prova final)"
             },
             {
               "nome": "Tirocinio (Estágio; 6 CFU)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Tirocinio (Estágio; 6 CFU)"
             },
             {
               "nome": "Fondamenti di cybersecurity (Fundamentos de cibersegurança)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Fondamenti di cybersecurity (Fundamentos de cibersegurança)"
             },
             {
               "nome": "Informatica teorica (Informática teórica; 6 CFU)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Informatica teorica (Informática teórica; 6 CFU)"
             },
             {
               "nome": "A scelta dello studente (escolha do estudante, 12 CFU): Progetto di sistemi virtuali, Laboratorio di applicazioni mobili, Laboratorio di making, Storia dell'informatica e dei dispositivi di calcolo, Strategia aziendale",
               "ects": 12,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "A scelta dello studente (escolha do estudante, 12 CFU): Progetto di sistemi virtuali, Laboratorio di applicazioni mobili, Laboratorio di making, Storia dell'informatica e dei dispositivi di calcolo, Strategia aziendale"
             }
           ]
         }
       ],
-      "lacunas": "Soma dos CFU das linhas agregadas = 174; o plano oficial completa 180 CFU com as escolhas do estudante (as opções equivalentes de 6 CFU foram agrupadas em uma única linha de 12 CFU)."
+      "lacunas": "Soma dos CFU das linhas agregadas = 174; o plano oficial completa 180 CFU com as escolhas do estudante (as opções equivalentes de 6 CFU foram agrupadas em uma única linha de 12 CFU).",
+      "curso_pt": "Graduação (3 anos) em Informática"
     },
     {
       "pais": "IT",
@@ -458,42 +529,50 @@
             {
               "nome": "Chimica generale e inorganica (Química geral e inorgânica)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Chimica generale e inorganica (Química geral e inorgânica)"
             },
             {
               "nome": "Chimica organica (Química orgânica)",
               "ects": 8,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Chimica organica (Química orgânica)"
             },
             {
               "nome": "Introduzione alla biologia (Introdução à biologia)",
               "ects": 8,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Introduzione alla biologia (Introdução à biologia)"
             },
             {
               "nome": "Laboratorio di biologia cellulare (Laboratório de biologia celular)",
               "ects": 7,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Laboratorio di biologia cellulare (Laboratório de biologia celular)"
             },
             {
               "nome": "Matematica applicata e statistica (Matemática aplicada e estatística)",
               "ects": 10,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Matematica applicata e statistica (Matemática aplicada e estatística)"
             },
             {
               "nome": "Fisica applicata (Física aplicada)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Fisica applicata (Física aplicada)"
             },
             {
               "nome": "Genetica generale (Genética geral)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Genetica generale (Genética geral)"
             },
             {
               "nome": "Istologia e anatomia (Histologia e anatomia)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Istologia e anatomia (Histologia e anatomia)"
             }
           ]
         },
@@ -503,42 +582,50 @@
             {
               "nome": "Biochimica (Bioquímica)",
               "ects": 8,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Biochimica (Bioquímica)"
             },
             {
               "nome": "Fisiologia cellulare (Fisiologia celular)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Fisiologia cellulare (Fisiologia celular)"
             },
             {
               "nome": "Biotecnologie genetiche vegetali (Biotecnologias genéticas vegetais)",
               "ects": 8,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Biotecnologie genetiche vegetali (Biotecnologias genéticas vegetais)"
             },
             {
               "nome": "Chimica bioanalitica (Química bioanalítica)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Chimica bioanalitica (Química bioanalítica)"
             },
             {
               "nome": "Biotecnologie delle fermentazioni (Biotecnologias das fermentações)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Biotecnologie delle fermentazioni (Biotecnologias das fermentações)"
             },
             {
               "nome": "Microbiologia e virologia (Microbiologia e virologia)",
               "ects": 8,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Microbiologia e virologia (Microbiologia e virologia)"
             },
             {
               "nome": "Biologia molecolare (Biologia molecular)",
               "ects": 13,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Biologia molecolare (Biologia molecular)"
             },
             {
               "nome": "Biotecnologie farmacologiche (Biotecnologias farmacológicas)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Biotecnologie farmacologiche (Biotecnologias farmacológicas)"
             }
           ]
         },
@@ -548,52 +635,62 @@
             {
               "nome": "Biochimica delle proteine (Bioquímica das proteínas)",
               "ects": 8,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Biochimica delle proteine (Bioquímica das proteínas)"
             },
             {
               "nome": "Bioinformatica (Bioinformática)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Bioinformatica (Bioinformática)"
             },
             {
               "nome": "Idoneità lingua inglese B-2 (Proficiência em língua inglesa B2)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Idoneità lingua inglese B-2 (Proficiência em língua inglesa B2)"
             },
             {
               "nome": "Patologia generale e immunologia (Patologia geral e imunologia)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Patologia generale e immunologia (Patologia geral e imunologia)"
             },
             {
               "nome": "Proprietà intellettuale e bioetica (Propriedade intelectual e bioética)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Proprietà intellettuale e bioetica (Propriedade intelectual e bioética)"
             },
             {
               "nome": "Prova finale (Prova final)",
               "ects": 3,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Prova finale (Prova final)"
             },
             {
               "nome": "Tirocinio (Estágio curricular; 9 CFU)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Tirocinio (Estágio curricular; 9 CFU)"
             },
             {
               "nome": "Attività opzionali (1 entre 2, 6 CFU): Biotecnologie e modelli animali; Genetica molecolare",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Attività opzionali (1 entre 2, 6 CFU): Biotecnologie e modelli animali; Genetica molecolare"
             },
             {
               "nome": "Attività formative a scelta dello studente (mín. 12 CFU): Biotecnologie cellulari, Biotecnologie agroambientali e alimentari, Biotecnologie della produzione animale, Biotecnologie vegetali per la produzione di bioenergia, Biotecnologie virali e microbiche, Chimica farmaceutica e tecnologie per la proteomica, Patologia molecolare e diagnostica, Tecniche e metodi di biologia molecolare, Tirocinio a scelta",
               "ects": 12,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Attività formative a scelta dello studente (mín. 12 CFU): Biotecnologie cellulari, Biotecnologie agroambientali e alimentari, Biotecnologie della produzione animale, Biotecnologie vegetali per la produzione di bioenergia, Biotecnologie virali e microbiche, Chimica farmaceutica e tecnologie per la proteomica, Patologia molecolare e diagnostica, Tecniche e metodi di biologia molecolare, Tirocinio a scelta"
             }
           ]
         }
       ],
-      "lacunas": ""
+      "lacunas": "",
+      "curso_pt": "Graduação (3 anos) em Biotecnologia (classe L-2)"
     },
     {
       "pais": "IT",
@@ -615,37 +712,44 @@
             {
               "nome": "Analisi matematica T-1 (Análise matemática)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Analisi matematica T-1 (Análise matemática)"
             },
             {
               "nome": "Fondamenti di informatica T (Fundamentos de informática)",
               "ects": 12,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Fondamenti di informatica T (Fundamentos de informática)"
             },
             {
               "nome": "Geometria e algebra T (Geometria e álgebra)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Geometria e algebra T (Geometria e álgebra)"
             },
             {
               "nome": "Idoneità lingua inglese B-2 (Proficiência em língua inglesa B2)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Idoneità lingua inglese B-2 (Proficiência em língua inglesa B2)"
             },
             {
               "nome": "Analisi matematica T-2",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Analisi matematica T-2"
             },
             {
               "nome": "Reti logiche T (Redes lógicas)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Reti logiche T (Redes lógicas)"
             },
             {
               "nome": "Sistemi software a oggetti T (Sistemas de software orientados a objetos)",
               "ects": 12,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Sistemi software a oggetti T (Sistemas de software orientados a objetos)"
             }
           ]
         },
@@ -655,42 +759,50 @@
             {
               "nome": "Architetture dei calcolatori T (Arquiteturas de computadores)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Architetture dei calcolatori T (Arquiteturas de computadores)"
             },
             {
               "nome": "Basi di dati T (Bases de dados)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Basi di dati T (Bases de dados)"
             },
             {
               "nome": "Fisica generale T (Física geral)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Fisica generale T (Física geral)"
             },
             {
               "nome": "Matematica applicata T (Matemática aplicada)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Matematica applicata T (Matemática aplicada)"
             },
             {
               "nome": "Economia e organizzazione aziendale T (Economia e organização empresarial)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Economia e organizzazione aziendale T (Economia e organização empresarial)"
             },
             {
               "nome": "Elettrotecnica T (Eletrotécnica)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Elettrotecnica T (Eletrotécnica)"
             },
             {
               "nome": "Fondamenti di telecomunicazioni T (Fundamentos de telecomunicações)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Fondamenti di telecomunicazioni T (Fundamentos de telecomunicações)"
             },
             {
               "nome": "Sistemi operativi T (Sistemas operacionais)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Sistemi operativi T (Sistemas operacionais)"
             }
           ]
         },
@@ -700,42 +812,50 @@
             {
               "nome": "Controlli automatici T (Controles automáticos)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Controlli automatici T (Controles automáticos)"
             },
             {
               "nome": "Elettronica T (Eletrônica)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Elettronica T (Eletrônica)"
             },
             {
               "nome": "Reti di calcolatori T (Redes de computadores)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Reti di calcolatori T (Redes de computadores)"
             },
             {
               "nome": "Tecnologie web T (Tecnologias web)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Tecnologie web T (Tecnologias web)"
             },
             {
               "nome": "Ingegneria del software T (Engenharia de software)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Ingegneria del software T (Engenharia de software)"
             },
             {
               "nome": "Prova finale (Prova final)",
               "ects": 3,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Prova finale (Prova final)"
             },
             {
               "nome": "A scelta dello studente (12 CFU, escolha 2 de 6): Laboratorio di intelligenza artificiale e machine learning, Laboratorio di amministrazione di sistemi, Laboratorio di cybersecurity ed ethical hacking, Tirocinio, Affidabilità e controllo della qualità, Diritto dell'informatica, Progettazione di applicazioni web",
               "ects": 12,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "A scelta dello studente (12 CFU, escolha 2 de 6): Laboratorio di intelligenza artificiale e machine learning, Laboratorio di amministrazione di sistemi, Laboratorio di cybersecurity ed ethical hacking, Tirocinio, Affidabilità e controllo della qualità, Diritto dell'informatica, Progettazione di applicazioni web"
             }
           ]
         }
       ],
-      "lacunas": ""
+      "lacunas": "",
+      "curso_pt": "Graduação (3 anos) em Engenharia Informática"
     },
     {
       "pais": "FR",
@@ -757,52 +877,62 @@
             {
               "nome": "Introduction à l'informatique (Introdução à informática)",
               "ects": 5.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Introduction à l'informatique (Introdução à informática)"
             },
             {
               "nome": "Introduction à la programmation (Introdução à programação)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Introduction à la programmation (Introdução à programação)"
             },
             {
               "nome": "Maths 1 – Calculus",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Maths 1 – Calculus"
             },
             {
               "nome": "Maths 2 – Algèbre et géométrie",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Maths 2 – Algèbre et géométrie"
             },
             {
               "nome": "Algorithmique 1",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Algorithmique 1"
             },
             {
               "nome": "Maths 3 – Analyse 1",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Maths 3 – Analyse 1"
             },
             {
               "nome": "Maths 4 – Algèbre linéaire 1",
               "ects": 5.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Maths 4 – Algèbre linéaire 1"
             },
             {
               "nome": "Programmation modulaire (Programação modular)",
               "ects": 5.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Programmation modulaire (Programação modular)"
             },
             {
               "nome": "Introduction à l'apprentissage automatique (Introdução ao aprendizado automático)",
               "ects": 4,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Introduction à l'apprentissage automatique (Introdução ao aprendizado automático)"
             },
             {
               "nome": "UE transverses: 1 UE à choisir au S1 (2,5 ECTS: À la découverte de l'IA, Expression écrite et orale, Informatique graphique, LV2b, Soutien maths, UE libre) + 1 UE à choisir au S2 (1,5 ECTS) + Anglais FSO L1 S2 (2 ECTS, 1 UE entre 6) + SPOC Sens critique (1) + PPEI (1,5 e 2)",
               "ects": 10.5,
-              "tipo": "optativa (transversal)"
+              "tipo": "optativa (transversal)",
+              "nome_pt": "UE transverses: 1 UE à choisir au S1 (2,5 ECTS: À la découverte de l'IA, Expression écrite et orale, Informatique graphique, LV2b, Soutien maths, UE libre) + 1 UE à choisir au S2 (1,5 ECTS) + Anglais FSO L1 S2 (2 ECTS, 1 UE entre 6) + SPOC Sens critique (1) + PPEI (1,5 e 2)"
             }
           ]
         },
@@ -812,67 +942,80 @@
             {
               "nome": "Mathématiques pour l'informatique",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Mathématiques pour l'informatique"
             },
             {
               "nome": "Algorithmique 2",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Algorithmique 2"
             },
             {
               "nome": "Langages formels (Linguagens formais)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Langages formels (Linguagens formais)"
             },
             {
               "nome": "Architecture des ordinateurs",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Architecture des ordinateurs"
             },
             {
               "nome": "Bases de données 1",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Bases de données 1"
             },
             {
               "nome": "Réseaux 1",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Réseaux 1"
             },
             {
               "nome": "Introduction à la programmation objet (Programação orientada a objetos)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Introduction à la programmation objet (Programação orientada a objetos)"
             },
             {
               "nome": "Introduction à la programmation fonctionnelle",
               "ects": 2.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Introduction à la programmation fonctionnelle"
             },
             {
               "nome": "Programmation web",
               "ects": 2.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Programmation web"
             },
             {
               "nome": "Programmation objet et génie logiciel",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Programmation objet et génie logiciel"
             },
             {
               "nome": "Interaction humain-machine",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Interaction humain-machine"
             },
             {
               "nome": "Projet apprentissage automatique",
               "ects": 2.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Projet apprentissage automatique"
             },
             {
               "nome": "Transverse: PPEI Entreprise 360 (1), PPEI L2 Info (1,5), SPOC transition écologique (3), Anglais FSO L2 (2,5, 1 UE entre 6), 1 UE au choix (2,5: Introduction à l'économie, LV2, Programmation compétitive, UE libre)",
               "ects": 10.5,
-              "tipo": "obrigatória/optativa"
+              "tipo": "obrigatória/optativa",
+              "nome_pt": "Transverse: PPEI Entreprise 360 (1), PPEI L2 Info (1,5), SPOC transition écologique (3), Anglais FSO L2 (2,5, 1 UE entre 6), 1 UE au choix (2,5: Introduction à l'économie, LV2, Programmation compétitive, UE libre)"
             }
           ]
         },
@@ -882,67 +1025,80 @@
             {
               "nome": "Algorithmique 3",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Algorithmique 3"
             },
             {
               "nome": "Logique pour l'informatique",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Logique pour l'informatique"
             },
             {
               "nome": "Fondements de l'apprentissage statistique",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Fondements de l'apprentissage statistique"
             },
             {
               "nome": "Langages de programmation et compilation",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Langages de programmation et compilation"
             },
             {
               "nome": "Programmation fonctionnelle avancée",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Programmation fonctionnelle avancée"
             },
             {
               "nome": "Génie logiciel avancé",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Génie logiciel avancé"
             },
             {
               "nome": "Systèmes d'exploitation et programmation concurrente",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Systèmes d'exploitation et programmation concurrente"
             },
             {
               "nome": "Bases de données 2",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Bases de données 2"
             },
             {
               "nome": "Réseaux 2",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Réseaux 2"
             },
             {
               "nome": "2 UE au choix S6 (5 ECTS cada): Analyse informatique de données biologiques, IA symbolique, Fairness en IA, Programmation jeux vidéo 3D, Informatique théorique, Introduction à l'optimisation combinatoire, Interaction centrée sur l'humain, Introduction à la sécurité informatique",
               "ects": 10,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "2 UE au choix S6 (5 ECTS cada): Analyse informatique de données biologiques, IA symbolique, Fairness en IA, Programmation jeux vidéo 3D, Informatique théorique, Introduction à l'optimisation combinatoire, Interaction centrée sur l'humain, Introduction à la sécurité informatique"
             },
             {
               "nome": "Projet",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Projet"
             },
             {
               "nome": "UE libre + Anglais - FSO - L3 S6 (2,5 ECTS, 1 UE entre 6)",
               "ects": 2.5,
-              "tipo": "transversal"
+              "tipo": "transversal",
+              "nome_pt": "UE libre + Anglais - FSO - L3 S6 (2,5 ECTS, 1 UE entre 6)"
             }
           ]
         }
       ],
-      "lacunas": "As informações detalhadas por ano (ECTS, semestre) vêm das 'fiches détaillées' oficiais em PDF da universidade (nós /print/pdf/node/3224 para a menção, 925589 para a L1, 80011 para a L2 e 80014 para a L3; todas com status 200). As UE transverses foram agregadas em uma linha por ano por conterem longas listas de opções equivalentes; a soma agregada (181 ECTS) difere do total oficial de 180 ECTS apenas por esse arredondamento/agregação de opções mutuamente exclusivas."
+      "lacunas": "As informações detalhadas por ano (ECTS, semestre) vêm das 'fiches détaillées' oficiais em PDF da universidade (nós /print/pdf/node/3224 para a menção, 925589 para a L1, 80011 para a L2 e 80014 para a L3; todas com status 200). As UE transverses foram agregadas em uma linha por ano por conterem longas listas de opções equivalentes; a soma agregada (181 ECTS) difere do total oficial de 180 ECTS apenas por esse arredondamento/agregação de opções mutuamente exclusivas.",
+      "curso_pt": "Licenciatura em Informática"
     },
     {
       "pais": "FR",
@@ -964,52 +1120,62 @@
             {
               "nome": "Biologie 1 : Unité, diversité, évolution du vivant",
               "ects": 6.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Biologie 1 : Unité, diversité, évolution du vivant"
             },
             {
               "nome": "Chimie 1 : De l'atome à la matière",
               "ects": 6.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Chimie 1 : De l'atome à la matière"
             },
             {
               "nome": "Système Terre, Climat, Énergies",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Système Terre, Climat, Énergies"
             },
             {
               "nome": "Chimie-Biologie : Aux origines de la vie",
               "ects": 2,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Chimie-Biologie : Aux origines de la vie"
             },
             {
               "nome": "Mathématiques",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Mathématiques"
             },
             {
               "nome": "Biologie 2 : De la molécule à l'organisme",
               "ects": 8,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Biologie 2 : De la molécule à l'organisme"
             },
             {
               "nome": "Chimie 2 : Transformations et propriétés de la matière",
               "ects": 8,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Chimie 2 : Transformations et propriétés de la matière"
             },
             {
               "nome": "Physique",
               "ects": 3,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Physique"
             },
             {
               "nome": "Compétences numériques",
               "ects": 2.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Compétences numériques"
             },
             {
               "nome": "UE transverses/transversais: 1 UE d'ouverture à choisir (2,5: Découverte des Biotechnologies, La biologie dans notre quotidien, Observation microscopique, BIOCAMPUS, etc.), Anglais FSO L1 S2 (2,5, 1 UE entre 6), Méthodologie scientifique (2,5), PPEI (1,5 e 2), UE libre (0)",
               "ects": 13,
-              "tipo": "optativa (transversal)"
+              "tipo": "optativa (transversal)",
+              "nome_pt": "UE transverses/transversais: 1 UE d'ouverture à choisir (2,5: Découverte des Biotechnologies, La biologie dans notre quotidien, Observation microscopique, BIOCAMPUS, etc.), Anglais FSO L1 S2 (2,5, 1 UE entre 6), Méthodologie scientifique (2,5), PPEI (1,5 e 2), UE libre (0)"
             }
           ]
         },
@@ -1019,82 +1185,98 @@
             {
               "nome": "Biochimie",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Biochimie"
             },
             {
               "nome": "Réactivité en chimie organique I",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Réactivité en chimie organique I"
             },
             {
               "nome": "Orbitales atomiques et moléculaires",
               "ects": 3,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Orbitales atomiques et moléculaires"
             },
             {
               "nome": "Génétique et Biologie Moléculaire 1 (GBM1)",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Génétique et Biologie Moléculaire 1 (GBM1)"
             },
             {
               "nome": "Introduction aux techniques de séparation et d'analyse moléculaire",
               "ects": 2.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Introduction aux techniques de séparation et d'analyse moléculaire"
             },
             {
               "nome": "Chimie inorganique : introduction aux complexes de métaux de transition",
               "ects": 2.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Chimie inorganique : introduction aux complexes de métaux de transition"
             },
             {
               "nome": "Réactivité en chimie organique II",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Réactivité en chimie organique II"
             },
             {
               "nome": "Génétique et Biologie Moléculaire 2 (GBM2)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Génétique et Biologie Moléculaire 2 (GBM2)"
             },
             {
               "nome": "Thermochimie et équilibres",
               "ects": 2.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Thermochimie et équilibres"
             },
             {
               "nome": "Biologie cellulaire et développement",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Biologie cellulaire et développement"
             },
             {
               "nome": "Chimie des médicaments",
               "ects": 2,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Chimie des médicaments"
             },
             {
               "nome": "Mathématiques pour la biologie",
               "ects": 2.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Mathématiques pour la biologie"
             },
             {
               "nome": "Les ondes en biologie",
               "ects": 2.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Les ondes en biologie"
             },
             {
               "nome": "Cinétiques chimique et enzymatique",
               "ects": 2.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Cinétiques chimique et enzymatique"
             },
             {
               "nome": "Equilibres chimiques en solutions aqueuses : application aux systèmes biologiques",
               "ects": 3,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Equilibres chimiques en solutions aqueuses : application aux systèmes biologiques"
             },
             {
               "nome": "Transverse: 1 UE S3 au choix (Sciences, Savoirs, Sociétés iBC 2,5 / SPOC transition écologique 3), 1 UE PPEI S4 au choix (3,5), Anglais FSO L2 S4 (2,5, 1 UE entre 6), UE libre",
               "ects": 8.5,
-              "tipo": "transversal/optativa"
+              "tipo": "transversal/optativa",
+              "nome_pt": "Transverse: 1 UE S3 au choix (Sciences, Savoirs, Sociétés iBC 2,5 / SPOC transition écologique 3), 1 UE PPEI S4 au choix (3,5), Anglais FSO L2 S4 (2,5, 1 UE entre 6), UE libre"
             }
           ]
         },
@@ -1104,77 +1286,92 @@
             {
               "nome": "Travaux pratiques de biologie moléculaire et de biochimie",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Travaux pratiques de biologie moléculaire et de biochimie"
             },
             {
               "nome": "Biochimie structurale et fonctionnelle",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Biochimie structurale et fonctionnelle"
             },
             {
               "nome": "Immunologie-Virologie",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Immunologie-Virologie"
             },
             {
               "nome": "Utilisation et applications de la bioinformatique en sciences du vivant",
               "ects": 2,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Utilisation et applications de la bioinformatique en sciences du vivant"
             },
             {
               "nome": "Biologie Moléculaire des Génomes : Organisation, Maintien et Expression",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Biologie Moléculaire des Génomes : Organisation, Maintien et Expression"
             },
             {
               "nome": "Dynamique cellulaire",
               "ects": 4.5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Dynamique cellulaire"
             },
             {
               "nome": "Développement",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Développement"
             },
             {
               "nome": "Génétique / Genetics / Training in Genetics (1 UE en francês ou 2 UE en anglais ao choix)",
               "ects": 7,
-              "tipo": "obrigatória (modalidade escolhida)"
+              "tipo": "obrigatória (modalidade escolhida)",
+              "nome_pt": "Génétique / Genetics / Training in Genetics (1 UE en francês ou 2 UE en anglais ao choix)"
             },
             {
               "nome": "1 UE au choix n°1 (4,5): Physiologie des fonctions cardiorespiratoires, digestives et métabolisme / Métabolisme chez les végétaux / Monde microbien",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "1 UE au choix n°1 (4,5): Physiologie des fonctions cardiorespiratoires, digestives et métabolisme / Métabolisme chez les végétaux / Monde microbien"
             },
             {
               "nome": "1 UE au choix n°2 (4,5): Réponses des plantes aux contraintes de l'environnement / Pathogénie des microorganismes / Physiologie des régulations endocrines et neurosciences",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "1 UE au choix n°2 (4,5): Réponses des plantes aux contraintes de l'environnement / Pathogénie des microorganismes / Physiologie des régulations endocrines et neurosciences"
             },
             {
               "nome": "1 UE en français ou 2 UE en anglais au choix (4,5): Comportement animal / Génétique appliquée / Botanique appliquée aux milieux naturels / Immunologie cellulaire / Biologie des cancers / Reproduction humaine",
               "ects": 4.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "1 UE en français ou 2 UE en anglais au choix (4,5): Comportement animal / Génétique appliquée / Botanique appliquée aux milieux naturels / Immunologie cellulaire / Biologie des cancers / Reproduction humaine"
             },
             {
               "nome": "1 UE de conduite de projet ao choix (4): Data Sciences / Outils omiques / Phage DNA explorer / Projet GATTACA / Conduite de projet en équipe AMCV",
               "ects": 4,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "1 UE de conduite de projet ao choix (4): Data Sciences / Outils omiques / Phage DNA explorer / Projet GATTACA / Conduite de projet en équipe AMCV"
             },
             {
               "nome": "1 UE selon cursus général ou Bio-Concours (2,5): Modèles dynamiques en biologie / Préparation Véto Chimie S5",
               "ects": 2.5,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "1 UE selon cursus général ou Bio-Concours (2,5): Modèles dynamiques en biologie / Préparation Véto Chimie S5"
             },
             {
               "nome": "Transverse: Sciences, Techniques, Imaginaires (4,5) ou Ergonomie, Santé, Travail (4,5), Anglais FSO L3 S5 (2,5, 1 UE entre 6)",
               "ects": 7,
-              "tipo": "transversal/optativa"
+              "tipo": "transversal/optativa",
+              "nome_pt": "Transverse: Sciences, Techniques, Imaginaires (4,5) ou Ergonomie, Santé, Travail (4,5), Anglais FSO L3 S5 (2,5, 1 UE entre 6)"
             }
           ]
         }
       ],
-      "lacunas": "A 'License Sciences de la Vie' da Paris-Saclay é oferecida em múltiplos percursos (BCST, Biologia, iBC, AMCV, BOE, ESVT); foram usados os percursos L1 Portail BCST, L2 Interface Biologie-Chimie e L3 Aspects Moléculaires et Cellulaires du Vivant (páginas oficiais com status 200 e fichas PDF oficiais). O total de 180 ECTS resulta da soma das três licenças anuais (60 + 60 + 60). A soma agregada das linhas (184 ECTS) supera 180 porque as UE 'à choix' equivalentes foram somadas em uma única linha por ano; o estudante escolhe apenas uma UE de cada lista."
+      "lacunas": "A 'License Sciences de la Vie' da Paris-Saclay é oferecida em múltiplos percursos (BCST, Biologia, iBC, AMCV, BOE, ESVT); foram usados os percursos L1 Portail BCST, L2 Interface Biologie-Chimie e L3 Aspects Moléculaires et Cellulaires du Vivant (páginas oficiais com status 200 e fichas PDF oficiais). O total de 180 ECTS resulta da soma das três licenças anuais (60 + 60 + 60). A soma agregada das linhas (184 ECTS) supera 180 porque as UE 'à choix' equivalentes foram somadas em uma única linha por ano; o estudante escolhe apenas uma UE de cada lista.",
+      "curso_pt": "Licenciatura em Ciências da Vida – percurso L1 Portail BCST, L2 Interface Biologie-Chimie, L3 Aspects Moléculaires et Cellulaires du Vivant"
     },
     {
       "pais": "ES",
@@ -1196,52 +1393,62 @@
             {
               "nome": "Cálculo",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Cálculo"
             },
             {
               "nome": "Fundamentos físicos y tecnológicos",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Fundamentos físicos y tecnológicos"
             },
             {
               "nome": "Fundamentos de programación",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Fundamentos de programación"
             },
             {
               "nome": "Fundamentos del software",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Fundamentos del software"
             },
             {
               "nome": "Álgebra lineal y estructuras matemáticas",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Álgebra lineal y estructuras matemáticas"
             },
             {
               "nome": "Estadística",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Estadística"
             },
             {
               "nome": "Ingeniería, empresa y sociedad",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Ingeniería, empresa y sociedad"
             },
             {
               "nome": "Lógica y métodos discretos",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Lógica y métodos discretos"
             },
             {
               "nome": "Metodología de la programación",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Metodología de la programación"
             },
             {
               "nome": "Tecnología y organización de computadores",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Tecnología y organización de computadores"
             }
           ]
         },
@@ -1251,52 +1458,62 @@
             {
               "nome": "Estructura de computadores",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Estructura de computadores"
             },
             {
               "nome": "Estructura de datos",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Estructura de datos"
             },
             {
               "nome": "Programación y diseño orientado a objetos",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Programación y diseño orientado a objetos"
             },
             {
               "nome": "Sistemas concurrentes y distribuidos",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Sistemas concurrentes y distribuidos"
             },
             {
               "nome": "Sistemas operativos",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Sistemas operativos"
             },
             {
               "nome": "Algorítmica",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Algorítmica"
             },
             {
               "nome": "Arquitectura de computadores",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Arquitectura de computadores"
             },
             {
               "nome": "Fundamentos de bases de datos",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Fundamentos de bases de datos"
             },
             {
               "nome": "Fundamentos de ingeniería del software",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Fundamentos de ingeniería del software"
             },
             {
               "nome": "Inteligencia artificial",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Inteligencia artificial"
             }
           ]
         },
@@ -1306,32 +1523,38 @@
             {
               "nome": "Diseño y desarrollo de sistemas de información",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Diseño y desarrollo de sistemas de información"
             },
             {
               "nome": "Fundamentos de redes",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Fundamentos de redes"
             },
             {
               "nome": "Informática gráfica",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Informática gráfica"
             },
             {
               "nome": "Ingeniería de servidores",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Ingeniería de servidores"
             },
             {
               "nome": "Modelos de computación",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Modelos de computación"
             },
             {
               "nome": "Módulos de especialidade do 4.º curso oferecidos como optativos do 3.º/4.º (exemplos, 6 ECTS cada): Aprendizaje automático (Computación y Sistemas Inteligentes), Administración de bases de datos (Sistemas de Información), Arquitectura de sistemas (Ingeniería de Computadores), Desarrollo de software (Ingeniería del Software), Tecnologías web (Tecnologías de la Información), Criptografía y computación, Visión por computador",
               "ects": 30,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Módulos de especialidade do 4.º curso oferecidos como optativos do 3.º/4.º (exemplos, 6 ECTS cada): Aprendizaje automático (Computación y Sistemas Inteligentes), Administración de bases de datos (Sistemas de Información), Arquitectura de sistemas (Ingeniería de Computadores), Desarrollo de software (Ingeniería del Software), Tecnologías web (Tecnologías de la Información), Criptografía y computación, Visión por computador"
             }
           ]
         },
@@ -1341,22 +1564,26 @@
             {
               "nome": "Especialidades/menções à escolha (30 ECTS de disciplinas obrigatórias da menção): Computación y Sistemas Inteligentes; Ingeniería del Software; Ingeniería de Computadores; Sistemas de Información; Tecnologías de la Informação",
               "ects": 30,
-              "tipo": "obrigatória (especialidade escolhida)"
+              "tipo": "obrigatória (especialidade escolhida)",
+              "nome_pt": "Especialidades/menções à escolha (30 ECTS de disciplinas obrigatórias da menção): Computación y Sistemas Inteligentes; Ingeniería del Software; Ingeniería de Computadores; Sistemas de Información; Tecnologías de la Informação"
             },
             {
               "nome": "Optativas (exemplos, 6 ECTS cada): Creación de empresas y gestión emprendedora, Criptografía y computación, Derecho informático, Programación lúdica, Robótica industrial, Ética informática y sociedad de la información, Prácticas de empresa (12 ECTS), Programación técnica y científica, Simulación de sistemas, Teoría de la información y la codificación",
               "ects": 18,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Optativas (exemplos, 6 ECTS cada): Creación de empresas y gestión emprendedora, Criptografía y computación, Derecho informático, Programación lúdica, Robótica industrial, Ética informática y sociedad de la información, Prácticas de empresa (12 ECTS), Programación técnica y científica, Simulación de sistemas, Teoría de la información y la codificación"
             },
             {
               "nome": "Proyecto Fin de Grado (Trabalho de fim de graduação)",
               "ects": 12,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Proyecto Fin de Grado (Trabalho de fim de graduação)"
             }
           ]
         }
       ],
-      "lacunas": "A página oficial do UGR lista as disciplinas por semestre e por especialidade do 4.º ano, mas a soma por ano/semestre não é apresentada; os 240 ECTS totais (30 créditos optativos) vêm da tabela oficial 'Distribución de créditos'. A listagem do 4.º ano está agregada por menção/especialidade porque a página repete listas equivalentes para cada especialidade (os nomes de módulos idênticos em tabelas distintas impedem atribuição exata semestre-a-semestre)."
+      "lacunas": "A página oficial do UGR lista as disciplinas por semestre e por especialidade do 4.º ano, mas a soma por ano/semestre não é apresentada; os 240 ECTS totais (30 créditos optativos) vêm da tabela oficial 'Distribución de créditos'. A listagem do 4.º ano está agregada por menção/especialidade porque a página repete listas equivalentes para cada especialidade (os nomes de módulos idênticos em tabelas distintas impedem atribuição exata semestre-a-semestre).",
+      "curso_pt": "Graduação em Engenharia Informática"
     },
     {
       "pais": "ES",
@@ -1378,52 +1605,62 @@
             {
               "nome": "Análisis matemático",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Análisis matemático"
             },
             {
               "nome": "Fundamentos de informática y bioinformática",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Fundamentos de informática y bioinformática"
             },
             {
               "nome": "Física",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Física"
             },
             {
               "nome": "Operaciones de laboratorio biotecnológico",
               "ects": 3,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Operaciones de laboratorio biotecnológico"
             },
             {
               "nome": "Química",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Química"
             },
             {
               "nome": "Biología celular",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Biología celular"
             },
             {
               "nome": "Estadística",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Estadística"
             },
             {
               "nome": "Química orgánica",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Química orgánica"
             },
             {
               "nome": "Termodinámica y cinética química",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Termodinámica y cinética química"
             },
             {
               "nome": "Técnicas instrumentales aplicadas a la biotecnología",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Técnicas instrumentales aplicadas a la biotecnología"
             }
           ]
         },
@@ -1433,52 +1670,62 @@
             {
               "nome": "Análisis químico de productos biotecnológicos",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Análisis químico de productos biotecnológicos"
             },
             {
               "nome": "Biología tisular",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Biología tisular"
             },
             {
               "nome": "Bioquímica y biología molecular",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Bioquímica y biología molecular"
             },
             {
               "nome": "Estructura de biomacromoléculas",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Estructura de biomacromoléculas"
             },
             {
               "nome": "Procesos biotecnológicos industriales",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Procesos biotecnológicos industriales"
             },
             {
               "nome": "Fisiología animal",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Fisiología animal"
             },
             {
               "nome": "Fisiología vegetal",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Fisiología vegetal"
             },
             {
               "nome": "Fundamentos de ingeniería bioquímica",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Fundamentos de ingeniería bioquímica"
             },
             {
               "nome": "Genética",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Genética"
             },
             {
               "nome": "Microbiología",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Microbiología"
             }
           ]
         },
@@ -1488,62 +1735,74 @@
             {
               "nome": "Biorreactores",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Biorreactores"
             },
             {
               "nome": "Biotecnología animal",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Biotecnología animal"
             },
             {
               "nome": "Biotecnología vegetal",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Biotecnología vegetal"
             },
             {
               "nome": "Ingeniería genética",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Ingeniería genética"
             },
             {
               "nome": "Inmunología",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Inmunología"
             },
             {
               "nome": "Biotecnología microbiana",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Biotecnología microbiana"
             },
             {
               "nome": "Cultivos de células y organismos",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Cultivos de células y organismos"
             },
             {
               "nome": "Genómica y proteómica",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Genómica y proteómica"
             },
             {
               "nome": "Modelización y simulación de procesos",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Modelización y simulación de procesos"
             },
             {
               "nome": "Operaciones básicas industriales",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Operaciones básicas industriales"
             },
             {
               "nome": "Operaciones de separación y purificación",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Operaciones de separación y purificación"
             },
             {
               "nome": "Virología",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Virología"
             }
           ]
         },
@@ -1553,92 +1812,110 @@
             {
               "nome": "Biotecnología parasitaria",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Biotecnología parasitaria"
             },
             {
               "nome": "Control e instrumentación de procesos biotecnológicos",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Control e instrumentación de procesos biotecnológicos"
             },
             {
               "nome": "Desarrollo y formulación de medicamentos biotecnológicos",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Desarrollo y formulación de medicamentos biotecnológicos"
             },
             {
               "nome": "Fitopatología",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Fitopatología"
             },
             {
               "nome": "Implicaciones sociales de la biotecnología",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Implicaciones sociales de la biotecnología"
             },
             {
               "nome": "Ingeniería de proteínas",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Ingeniería de proteínas"
             },
             {
               "nome": "Regulación metabólica",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Regulación metabólica"
             },
             {
               "nome": "Técnicas de bioconjugación",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Técnicas de bioconjugación"
             },
             {
               "nome": "Análisis de biomacromoléculas terapéuticas",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Análisis de biomacromoléculas terapéuticas"
             },
             {
               "nome": "Bionanotecnología",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Bionanotecnología"
             },
             {
               "nome": "Diseño de plantas industriales biotecnológicas",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Diseño de plantas industriales biotecnológicas"
             },
             {
               "nome": "Ingeniería tisular",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Ingeniería tisular"
             },
             {
               "nome": "Patogénesis molecular bacteriana",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Patogénesis molecular bacteriana"
             },
             {
               "nome": "Productos naturales y sus aplicaciones biotecnológicas",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Productos naturales y sus aplicaciones biotecnológicas"
             },
             {
               "nome": "Prácticas externas",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Prácticas externas"
             },
             {
               "nome": "Sensores y biosensores",
               "ects": 6,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Sensores y biosensores"
             },
             {
               "nome": "Trabajo Fin de Grado (Trabalho de fim de graduação)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Trabajo Fin de Grado (Trabalho de fim de graduação)"
             }
           ]
         }
       ],
-      "lacunas": "A página oficial do UGR lista as disciplinas por semestre; os 240 ECTS totais (60 créditos optativos) vêm da tabela oficial 'Distribución de créditos'. A listagem do 4.º ano reúne as optativas oferecidas em vários semestres/situações, pelo que a atribuição semestral exata dentro do 4.º ano não é individualizada na fonte (a soma agregada das linhas, 294 ECTS, supera 240 porque o estudante escolhe apenas 60 ECTS optativos dentro das opções listadas)."
+      "lacunas": "A página oficial do UGR lista as disciplinas por semestre; os 240 ECTS totais (60 créditos optativos) vêm da tabela oficial 'Distribución de créditos'. A listagem do 4.º ano reúne as optativas oferecidas em vários semestres/situações, pelo que a atribuição semestral exata dentro do 4.º ano não é individualizada na fonte (a soma agregada das linhas, 294 ECTS, supera 240 porque o estudante escolhe apenas 60 ECTS optativos dentro das opções listadas).",
+      "curso_pt": "Graduação em Biotecnologia"
     },
     {
       "pais": "DE",
@@ -1661,27 +1938,32 @@
             {
               "nome": "Erfolgreich ins Informatik-Studium starten (Início bem-sucedido do curso de Informática)",
               "ects": 1,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Erfolgreich ins Informatik-Studium starten (Início bem-sucedido do curso de Informática)"
             },
             {
               "nome": "Funktionale und objektorientierte Programmierkonzepte (Conceitos de programação funcional e orientada a objetos)",
               "ects": 10,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Funktionale und objektorientierte Programmierkonzepte (Conceitos de programação funcional e orientada a objetos)"
             },
             {
               "nome": "Digitaltechnik (Tecnologia digital)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Digitaltechnik (Tecnologia digital)"
             },
             {
               "nome": "Mathematik I (für Informatik und Wirtschaftsinformatik) (Matemática I para Informática e Informática de Gestão)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Mathematik I (für Informatik und Wirtschaftsinformatik) (Matemática I para Informática e Informática de Gestão)"
             },
             {
               "nome": "Automaten, formale Sprachen und Entscheidbarkeit (Autômatos, linguagens formais e decidibilidade)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Automaten, formale Sprachen und Entscheidbarkeit (Autômatos, linguagens formais e decidibilidade)"
             }
           ]
         },
@@ -1691,62 +1973,74 @@
             {
               "nome": "Algorithmen und Datenstrukturen (Algoritmos e estruturas de dados)",
               "ects": 10,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Algorithmen und Datenstrukturen (Algoritmos e estruturas de dados)"
             },
             {
               "nome": "Rechnerorganisation (Organização de computadores)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Rechnerorganisation (Organização de computadores)"
             },
             {
               "nome": "Mathematik II (für Informatik und Wirtschaftsinformatik) (Matemática II para Informática e Informática de Gestão)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Mathematik II (für Informatik und Wirtschaftsinformatik) (Matemática II para Informática e Informática de Gestão)"
             },
             {
               "nome": "Aussagen- und Prädikatenlogik (Lógica proposicional e de predicados)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Aussagen- und Prädikatenlogik (Lógica proposicional e de predicados)"
             },
             {
               "nome": "Software Engineering (Engenharia de software)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Software Engineering (Engenharia de software)"
             },
             {
               "nome": "Computersystemsicherheit (Segurança de sistemas computacionais)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Computersystemsicherheit (Segurança de sistemas computacionais)"
             },
             {
               "nome": "Einführung in die Künstliche Intelligenz (Introdução à inteligência artificial)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Einführung in die Künstliche Intelligenz (Introdução à inteligência artificial)"
             },
             {
               "nome": "Probabilistische Methoden der Informatik (Métodos probabilísticos da informática)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Probabilistische Methoden der Informatik (Métodos probabilísticos da informática)"
             },
             {
               "nome": "Modellierung, Spezifikation und Semantik (Modelagem, especificação e semântica)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Modellierung, Spezifikation und Semantik (Modelagem, especificação e semântica)"
             },
             {
               "nome": "Informationsmanagement (Gestão da informação)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Informationsmanagement (Gestão da informação)"
             },
             {
               "nome": "Computernetze und verteilte Systeme (Redes de computadores e sistemas distribuídos)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Computernetze und verteilte Systeme (Redes de computadores e sistemas distribuídos)"
             },
             {
               "nome": "Einführung in wissenschaftliches Arbeiten (Introdução ao trabalho científico)",
               "ects": 3,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Einführung in wissenschaftliches Arbeiten (Introdução ao trabalho científico)"
             }
           ]
         },
@@ -1756,32 +2050,38 @@
             {
               "nome": "Parallele Programmierung (Programação paralela)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Parallele Programmierung (Programação paralela)"
             },
             {
               "nome": "Teamprojekt Softwareentwicklung (Projeto de equipe em desenvolvimento de software)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Teamprojekt Softwareentwicklung (Projeto de equipe em desenvolvimento de software)"
             },
             {
               "nome": "Informatik und Gesellschaft (Informática e sociedade)",
               "ects": 3,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Informatik und Gesellschaft (Informática e sociedade)"
             },
             {
               "nome": "Bachelorarbeit (Tese de bacharelado)",
               "ects": 12,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Bachelorarbeit (Tese de bacharelado)"
             },
             {
               "nome": "Wahlpflichtbereich (catálogo aberto de opções) + Informatik-Wahlbereiche + Studium Generale – 54 CP no total, distribuídos pelos semestres 1-6 (exemplos do catálogo aberto: Betriebssysteme, Einführung in den Compilerbau, Scientific Computing, Formale Methoden im Softwareentwurf, Visual Computing)",
               "ects": 54,
-              "tipo": "optativa (Wahlpflicht)"
+              "tipo": "optativa (Wahlpflicht)",
+              "nome_pt": "Wahlpflichtbereich (catálogo aberto de opções) + Informatik-Wahlbereiche + Studium Generale – 54 CP no total, distribuídos pelos semestres 1-6 (exemplos do catálogo aberto: Betriebssysteme, Einführung in den Compilerbau, Scientific Computing, Formale Methoden im Softwareentwurf, Visual Computing)"
             }
           ]
         }
       ],
-      "lacunas": "Disciplinas e créditos extraídos do Studienplan oficial (PDF, Satzungsbeilage, em vigor desde 01.10.2023): https://www.tu-darmstadt.de/media/daa_responsives_design/02_studium_medien/01_studieninteressierte_medien/02_studienangebot_medien/bachelor_of_science_1/informatik_b__sc__1/studienplan_88/BSc_DE_Informatik.pdf (status 200). O plano oficial distribui os módulos por semestre; os módulos obrigatórios somam 126 CP por semestre-plano (30/29/25/13/17/12) e os 54 CP restantes correspondem ao Wahlpflichtbereich (catálogo aberto) + Informatik-Wahlbereiche + Studium Generale, cuja distribuição semestral exata depende da escolha individual (total oficial do curso: 180 CP = 114 CP de área obrigatória + 54 CP de Wahlpflicht + 12 CP de tese). O valor do Semesterbeitrag (~383 €) é uma aproximação publicada pelo Studierendenwerk Darmstadt (https://studierendenwerkdarmstadt.de/beratung-und-soziales/faqs-zum-leben-und-studieren-in-darmstadt/vorbereitung-finanzierung/, status 200); a TU Darmstadt não publica o valor exato em página própria (é informado pelo Studierendenservice na matrícula)."
+      "lacunas": "Disciplinas e créditos extraídos do Studienplan oficial (PDF, Satzungsbeilage, em vigor desde 01.10.2023): https://www.tu-darmstadt.de/media/daa_responsives_design/02_studium_medien/01_studieninteressierte_medien/02_studienangebot_medien/bachelor_of_science_1/informatik_b__sc__1/studienplan_88/BSc_DE_Informatik.pdf (status 200). O plano oficial distribui os módulos por semestre; os módulos obrigatórios somam 126 CP por semestre-plano (30/29/25/13/17/12) e os 54 CP restantes correspondem ao Wahlpflichtbereich (catálogo aberto) + Informatik-Wahlbereiche + Studium Generale, cuja distribuição semestral exata depende da escolha individual (total oficial do curso: 180 CP = 114 CP de área obrigatória + 54 CP de Wahlpflicht + 12 CP de tese). O valor do Semesterbeitrag (~383 €) é uma aproximação publicada pelo Studierendenwerk Darmstadt (https://studierendenwerkdarmstadt.de/beratung-und-soziales/faqs-zum-leben-und-studieren-in-darmstadt/vorbereitung-finanzierung/, status 200); a TU Darmstadt não publica o valor exato em página própria (é informado pelo Studierendenservice na matrícula).",
+      "curso_pt": "Bacharelado em Ciência da Computação – Studienplan PO 2023 (em vigor desde 01.10.2023)"
     },
     {
       "pais": "DE",
@@ -1804,42 +2104,50 @@
             {
               "nome": "Grundlagen der Cognitive Science (Fundamentos da ciência cognitiva)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Grundlagen der Cognitive Science (Fundamentos da ciência cognitiva)"
             },
             {
               "nome": "Mathematik I für Informatik und Wirtschaftsinformatik (Matemática I para Informática e Informática de Gestão)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Mathematik I für Informatik und Wirtschaftsinformatik (Matemática I para Informática e Informática de Gestão)"
             },
             {
               "nome": "Funktionale und objektorientierte Programmierkonzepte (Conceitos de programação funcional e orientada a objetos)",
               "ects": 10,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Funktionale und objektorientierte Programmierkonzepte (Conceitos de programação funcional e orientada a objetos)"
             },
             {
               "nome": "Einführung in die Linguistik (Introdução à linguística)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Einführung in die Linguistik (Introdução à linguística)"
             },
             {
               "nome": "Cognitive Science I: Wahrnehmen (Ciência cognitiva I: percepção)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Cognitive Science I: Wahrnehmen (Ciência cognitiva I: percepção)"
             },
             {
               "nome": "Mathematik II für Informatik und Wirtschaftsinformatik (Matemática II para Informática e Informática de Gestão)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Mathematik II für Informatik und Wirtschaftsinformatik (Matemática II para Informática e Informática de Gestão)"
             },
             {
               "nome": "Algorithmen und Datenstrukturen (Algoritmos e estruturas de dados)",
               "ects": 10,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Algorithmen und Datenstrukturen (Algoritmos e estruturas de dados)"
             },
             {
               "nome": "Philosophie für Cognitive Science (Filosofia para a ciência cognitiva)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Philosophie für Cognitive Science (Filosofia para a ciência cognitiva)"
             }
           ]
         },
@@ -1849,57 +2157,68 @@
             {
               "nome": "Cognitive Science II: Denken (Ciência cognitiva II: pensamento)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Cognitive Science II: Denken (Ciência cognitiva II: pensamento)"
             },
             {
               "nome": "Statistik I (für Cognitive Science) (Estatística I para a ciência cognitiva)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Statistik I (für Cognitive Science) (Estatística I para a ciência cognitiva)"
             },
             {
               "nome": "Software Engineering (Engenharia de software)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Software Engineering (Engenharia de software)"
             },
             {
               "nome": "Einführung in die Künstliche Intelligenz (Introdução à inteligência artificial)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Einführung in die Künstliche Intelligenz (Introdução à inteligência artificial)"
             },
             {
               "nome": "Grundlagen der Zellbiologie (Fundamentos de biologia celular)",
               "ects": 3,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Grundlagen der Zellbiologie (Fundamentos de biologia celular)"
             },
             {
               "nome": "30 Stunden als Versuchsperson (30 horas como sujeito experimental)",
               "ects": 1,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "30 Stunden als Versuchsperson (30 horas como sujeito experimental)"
             },
             {
               "nome": "Cognitive Science III: Handeln (Ciência cognitiva III: ação)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Cognitive Science III: Handeln (Ciência cognitiva III: ação)"
             },
             {
               "nome": "Statistische Modellierung für Cognitive Science (Modelagem estatística para a ciência cognitiva)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Statistische Modellierung für Cognitive Science (Modelagem estatística para a ciência cognitiva)"
             },
             {
               "nome": "Neurobiologie (Neurobiologia)",
               "ects": 3,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Neurobiologie (Neurobiologia)"
             },
             {
               "nome": "Grundlagen der Bewegungswissenschaften (Fundamentos das ciências do movimento)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Grundlagen der Bewegungswissenschaften (Fundamentos das ciências do movimento)"
             },
             {
               "nome": "Psychologisches Experimentalpraktikum (Prática experimental em psicologia)",
               "ects": 8,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Psychologisches Experimentalpraktikum (Prática experimental em psicologia)"
             }
           ]
         },
@@ -1909,37 +2228,44 @@
             {
               "nome": "Bachelorpraktikum und Projektbegleitung (Prática de bacharelado e acompanhamento de projeto)",
               "ects": 9,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Bachelorpraktikum und Projektbegleitung (Prática de bacharelado e acompanhamento de projeto)"
             },
             {
               "nome": "Künstliche Intelligenz (Inteligência artificial)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Künstliche Intelligenz (Inteligência artificial)"
             },
             {
               "nome": "Psychologie (Psicologia; 6-8 CP, conforme a variante escolhida)",
               "ects": 7,
-              "tipo": "obrigatória (valor dentro da faixa oficial 6-8 CP)"
+              "tipo": "obrigatória (valor dentro da faixa oficial 6-8 CP)",
+              "nome_pt": "Psychologie (Psicologia; 6-8 CP, conforme a variante escolhida)"
             },
             {
               "nome": "Interdisziplinäre Vertiefung mit Bezug zur Cognitive Science (Aprofundamento interdisciplinar ligado à ciência cognitiva; 16-18 CP)",
               "ects": 17,
-              "tipo": "obrigatória (valor dentro da faixa oficial 16-18 CP)"
+              "tipo": "obrigatória (valor dentro da faixa oficial 16-18 CP)",
+              "nome_pt": "Interdisziplinäre Vertiefung mit Bezug zur Cognitive Science (Aprofundamento interdisciplinar ligado à ciência cognitiva; 16-18 CP)"
             },
             {
               "nome": "Überfachlicher Wahlbereich – catálogo geral da TU Darmstadt (Área de opção interdisciplinar; 14 CP)",
               "ects": 14,
-              "tipo": "optativa (überfachlicher Wahlbereich)"
+              "tipo": "optativa (überfachlicher Wahlbereich)",
+              "nome_pt": "Überfachlicher Wahlbereich – catálogo geral da TU Darmstadt (Área de opção interdisciplinar; 14 CP)"
             },
             {
               "nome": "Bachelor-Thesis und Disputation (Tese de bacharelado e defesa)",
               "ects": 12,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Bachelor-Thesis und Disputation (Tese de bacharelado e defesa)"
             }
           ]
         }
       ],
-      "lacunas": "Disciplinas e créditos extraídos do Studienplan oficial (PDF, Satzungsbeilage 2019_II, Stand 21.05.2025): https://www.tu-darmstadt.de/media/daa_responsives_design/02_studium_medien/01_studieninteressierte_medien/02_studienangebot_medien/bachelor_of_science_1/cognitive_science_b__sc__1/studienplan_3/BSc_DE_Cognitive_Science.pdf (status 200). O plano oficial indica faixas de créditos para alguns módulos (Psicologia 6-8 CP; Interdisziplinäre Vertiefung 16-18 CP) e um total oficial de 180 CP = 124 CP de área obrigatória (dos quais 17 CP de práticas) + 30 CP de Wahlpflichtbereich + 14 CP de überfachlicher Wahlpflichtbereich + 12 CP de tese; a atribuição exata de semestres dentro dos anos segue o plano exemplo, e a soma das linhas agregadas pode desviar-se alguns CP do total oficial por causa dessas faixas."
+      "lacunas": "Disciplinas e créditos extraídos do Studienplan oficial (PDF, Satzungsbeilage 2019_II, Stand 21.05.2025): https://www.tu-darmstadt.de/media/daa_responsives_design/02_studium_medien/01_studieninteressierte_medien/02_studienangebot_medien/bachelor_of_science_1/cognitive_science_b__sc__1/studienplan_3/BSc_DE_Cognitive_Science.pdf (status 200). O plano oficial indica faixas de créditos para alguns módulos (Psicologia 6-8 CP; Interdisziplinäre Vertiefung 16-18 CP) e um total oficial de 180 CP = 124 CP de área obrigatória (dos quais 17 CP de práticas) + 30 CP de Wahlpflichtbereich + 14 CP de überfachlicher Wahlpflichtbereich + 12 CP de tese; a atribuição exata de semestres dentro dos anos segue o plano exemplo, e a soma das linhas agregadas pode desviar-se alguns CP do total oficial por causa dessas faixas.",
+      "curso_pt": "Bacharelado em Ciências Cognitivas (Bachelor of Science em Ciência Cognitiva) – Satzungsbeilage 2019_II (plano atualizado em 21.05.2025)"
     },
     {
       "pais": "DE",
@@ -1962,32 +2288,38 @@
             {
               "nome": "Programming Concepts (Conceitos de programação; Practical Computer Science)",
               "ects": 8,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Programming Concepts (Conceitos de programação; Practical Computer Science)"
             },
             {
               "nome": "Introduction to Technical Computer Science (Introdução à informática técnica)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Introduction to Technical Computer Science (Introdução à informática técnica)"
             },
             {
               "nome": "Discrete Structures (Estruturas discretas; Mathematics)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Discrete Structures (Estruturas discretas; Mathematics)"
             },
             {
               "nome": "Analysis for Computer Scientists (Análise para cientistas da computação)",
               "ects": 8,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Analysis for Computer Scientists (Análise para cientistas da computação)"
             },
             {
               "nome": "Nicht-technisches Wahlfach (disciplina eletiva não técnica, p. ex. cursos de línguas; sem 1-2)",
               "ects": 4,
-              "tipo": "optativa (NTW)"
+              "tipo": "optativa (NTW)",
+              "nome_pt": "Nicht-technisches Wahlfach (disciplina eletiva não técnica, p. ex. cursos de línguas; sem 1-2)"
             },
             {
               "nome": "Mentoring (Other courses; pode ser cursado como parte do Nicht-technisches Wahlfach)",
               "ects": 1,
-              "tipo": "optativa"
+              "tipo": "optativa",
+              "nome_pt": "Mentoring (Other courses; pode ser cursado como parte do Nicht-technisches Wahlfach)"
             }
           ]
         },
@@ -1997,57 +2329,68 @@
             {
               "nome": "Datenstrukturen und Algorithmen (Estruturas de dados e algoritmos)",
               "ects": 7,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Datenstrukturen und Algorithmen (Estruturas de dados e algoritmos)"
             },
             {
               "nome": "Einführung in die Softwaretechnik (Introdução à tecnologia de software)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Einführung in die Softwaretechnik (Introdução à tecnologia de software)"
             },
             {
               "nome": "Operating Systems and System Software (Sistemas operacionais e software de sistema)",
               "ects": 7,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Operating Systems and System Software (Sistemas operacionais e software de sistema)"
             },
             {
               "nome": "Linear Algebra (Álgebra linear)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Linear Algebra (Álgebra linear)"
             },
             {
               "nome": "Introduction to Applied Stochastics (Introdução à estocástica aplicada)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Introduction to Applied Stochastics (Introdução à estocástica aplicada)"
             },
             {
               "nome": "Formal Systems, Automata, Processes (Sistemas formais, autômatos, processos; Theoretical Computer Science)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Formal Systems, Automata, Processes (Sistemas formais, autômatos, processos; Theoretical Computer Science)"
             },
             {
               "nome": "System Programming Lab (Laboratório de programação de sistemas; 3.º ou 4.º semestre)",
               "ects": 8,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "System Programming Lab (Laboratório de programação de sistemas; 3.º ou 4.º semestre)"
             },
             {
               "nome": "Datenkommunikation (Comunicação de dados; 3.º ou 4.º semestre)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Datenkommunikation (Comunicação de dados; 3.º ou 4.º semestre)"
             },
             {
               "nome": "Datenbanken und Informationssysteme (Bases de dados e sistemas de informação)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Datenbanken und Informationssysteme (Bases de dados e sistemas de informação)"
             },
             {
               "nome": "Computability and Complexity (Computabilidade e complexidade)",
               "ects": 7,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Computability and Complexity (Computabilidade e complexidade)"
             },
             {
               "nome": "Mathematische Logik (Lógica matemática)",
               "ects": 7,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Mathematische Logik (Lógica matemática)"
             }
           ]
         },
@@ -2057,42 +2400,50 @@
             {
               "nome": "Elements of Machine Learning and Data Science (Elementos de aprendizagem automática e ciência de dados)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Elements of Machine Learning and Data Science (Elementos de aprendizagem automática e ciência de dados)"
             },
             {
               "nome": "IT-Security (Segurança informática)",
               "ects": 4,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "IT-Security (Segurança informática)"
             },
             {
               "nome": "Technical Computer Science (Informática técnica)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Technical Computer Science (Informática técnica)"
             },
             {
               "nome": "Einführung in das wissenschaftliche Arbeiten (Proseminar Informatik) (Introdução ao trabalho científico; alternativa ao 'Seminar Computer Science', 4 CP)",
               "ects": 4,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Einführung in das wissenschaftliche Arbeiten (Proseminar Informatik) (Introdução ao trabalho científico; alternativa ao 'Seminar Computer Science', 4 CP)"
             },
             {
               "nome": "Software-Projektpraktikum (Prática de projeto de software; a partir do 3.º semestre)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Software-Projektpraktikum (Prática de projeto de software; a partir do 3.º semestre)"
             },
             {
               "nome": "Bachelor Thesis and Colloquium (Tese de bacharelado e colóquio; a partir do 6.º semestre)",
               "ects": 15,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Bachelor Thesis and Colloquium (Tese de bacharelado e colóquio; a partir do 6.º semestre)"
             },
             {
               "nome": "Module(s) from the Elective/Application Area (Módulos da área eletiva/de aplicação; 3-4 módulos de 18-24 CP da área eletiva + 12-18 CP da área de aplicação; a partir do 3.º semestre)",
               "ects": 36,
-              "tipo": "optativa (Wahlpflicht/Anwendungsbereich)"
+              "tipo": "optativa (Wahlpflicht/Anwendungsbereich)",
+              "nome_pt": "Module(s) from the Elective/Application Area (Módulos da área eletiva/de aplicação; 3-4 módulos de 18-24 CP da área eletiva + 12-18 CP da área de aplicação; a partir do 3.º semestre)"
             }
           ]
         }
       ],
-      "lacunas": "Disciplinas e créditos extraídos da página oficial 'Aufbau und Ablauf – Bachelor PO 2022' do Studiencenter Informatik (https://sc.informatik.rwth-aachen.de/en/studium/bachelor/informatik/aufbau-und-ablauf/, status 200), que lista cada módulo com CP e semestre recomendado; a página declara que o plano de estudos apresentado é exemplar ('The following course of study is a good example'). A soma das linhas listadas (181 CP) difere em 1 CP do total oficial de 180 CP porque alguns módulos são alternativas mutuamente exclusivas: 'Einführung in das wissenschaftliche Arbeiten (Proseminar, 4 CP)' ou 'Seminar Computer Science (4 CP)'; além disso 'Mentoring' (1 CP) pode ser cursado como parte do Nicht-technisches Wahlfach (4 CP). O valor exato do Semesterbeitrag não é publicado em página pública da RWTH: a página oficial 'Kosten und Finanzierung' (https://www.rwth-aachen.de/cms/root/studium/Vor-dem-Studium/~cgfzv/Kosten-und-Finanzierung/, status 200) confirma que apenas o Studierendenschafts- und Sozialbeitrag (' Semesterbeitrag') é devido, sendo o valor exibido em RWTHonline durante a matrícula."
+      "lacunas": "Disciplinas e créditos extraídos da página oficial 'Aufbau und Ablauf – Bachelor PO 2022' do Studiencenter Informatik (https://sc.informatik.rwth-aachen.de/en/studium/bachelor/informatik/aufbau-und-ablauf/, status 200), que lista cada módulo com CP e semestre recomendado; a página declara que o plano de estudos apresentado é exemplar ('The following course of study is a good example'). A soma das linhas listadas (181 CP) difere em 1 CP do total oficial de 180 CP porque alguns módulos são alternativas mutuamente exclusivas: 'Einführung in das wissenschaftliche Arbeiten (Proseminar, 4 CP)' ou 'Seminar Computer Science (4 CP)'; além disso 'Mentoring' (1 CP) pode ser cursado como parte do Nicht-technisches Wahlfach (4 CP). O valor exato do Semesterbeitrag não é publicado em página pública da RWTH: a página oficial 'Kosten und Finanzierung' (https://www.rwth-aachen.de/cms/root/studium/Vor-dem-Studium/~cgfzv/Kosten-und-Finanzierung/, status 200) confirma que apenas o Studierendenschafts- und Sozialbeitrag (' Semesterbeitrag') é devido, sendo o valor exibido em RWTHonline durante a matrícula.",
+      "curso_pt": "Bacharelado em Ciência da Computação – regulamento PO 2022"
     },
     {
       "pais": "DE",
@@ -2115,52 +2466,62 @@
             {
               "nome": "Grundlegende Programmiertechniken (Técnicas básicas de programação; b-m-gpt)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Grundlegende Programmiertechniken (Técnicas básicas de programação; b-m-gpt)"
             },
             {
               "nome": "Logik (Lógica; b-m-log)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Logik (Lógica; b-m-log)"
             },
             {
               "nome": "Modellierung (Modelagem; b-m-mdl)",
               "ects": 4,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Modellierung (Modelagem; b-m-mdl)"
             },
             {
               "nome": "Grundlagen der technischen Informatik (Fundamentos de informática técnica; b-m-gti)",
               "ects": 4,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Grundlagen der technischen Informatik (Fundamentos de informática técnica; b-m-gti)"
             },
             {
               "nome": "Grundlagen der technischen Informatik – Praktikum (Prática de fundamentos de informática técnica; b-m-gtip)",
               "ects": 1,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Grundlagen der technischen Informatik – Praktikum (Prática de fundamentos de informática técnica; b-m-gtip)"
             },
             {
               "nome": "Grundlagen der Algebra und linearen Algebra (Fundamentos de álgebra e álgebra linear; b-gal)",
               "ects": 7,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Grundlagen der Algebra und linearen Algebra (Fundamentos de álgebra e álgebra linear; b-gal)"
             },
             {
               "nome": "Fortgeschrittene Programmiertechniken (Técnicas avançadas de programação; b-m-fpt)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Fortgeschrittene Programmiertechniken (Técnicas avançadas de programação; b-m-fpt)"
             },
             {
               "nome": "Datenstrukturen und Algorithmen (Estruturas de dados e algoritmos; b-m-dsa)",
               "ects": 8,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Datenstrukturen und Algorithmen (Estruturas de dados e algoritmos; b-m-dsa)"
             },
             {
               "nome": "Automaten und formale Sprachen (Autômatos e linguagens formais; b-m-afs)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Automaten und formale Sprachen (Autômatos e linguagens formais; b-m-afs)"
             },
             {
               "nome": "Analysis 1 für Informatik (Análise 1 para informática; b-a1i)",
               "ects": 8,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Analysis 1 für Informatik (Análise 1 para informática; b-a1i)"
             }
           ]
         },
@@ -2170,32 +2531,38 @@
             {
               "nome": "Rechnernetze und Kommunikationssysteme (Redes de computadores e sistemas de comunicação; b-m-rnk)",
               "ects": 4,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Rechnernetze und Kommunikationssysteme (Redes de computadores e sistemas de comunicação; b-m-rnk)"
             },
             {
               "nome": "Berechenbarkeit und Komplexität (Computabilidade e complexidade; b-m-buk)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Berechenbarkeit und Komplexität (Computabilidade e complexidade; b-m-buk)"
             },
             {
               "nome": "Rechnerarchitektur (Arquitetura de computadores; b-m-rar)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Rechnerarchitektur (Arquitetura de computadores; b-m-rar)"
             },
             {
               "nome": "Wahrscheinlichkeitstheorie und Statistik (Teoria das probabilidades e estatística; b-m-wst)",
               "ects": 4,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Wahrscheinlichkeitstheorie und Statistik (Teoria das probabilidades e estatística; b-m-wst)"
             },
             {
               "nome": "Sicherheit in Kommunikationsnetzen (Segurança em redes de comunicação; b-m-sik)",
               "ects": 4,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Sicherheit in Kommunikationsnetzen (Segurança em redes de comunicação; b-m-sik)"
             },
             {
               "nome": "Programmierparadigmen (Paradigmas de programação; b-m-ppg)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Programmierparadigmen (Paradigmas de programação; b-m-ppg)"
             }
           ]
         },
@@ -2205,37 +2572,44 @@
             {
               "nome": "Betriebssysteme (Sistemas operacionais; b-m-bts)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Betriebssysteme (Sistemas operacionais; b-m-bts)"
             },
             {
               "nome": "Datenbanken (Bases de dados; b-m-dbn)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Datenbanken (Bases de dados; b-m-dbn)"
             },
             {
               "nome": "Software-zentriertes Praxisprojekt (Projeto prático centrado em software; b-m-prp)",
               "ects": 8,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Software-zentriertes Praxisprojekt (Projeto prático centrado em software; b-m-prp)"
             },
             {
               "nome": "Bachelor-Arbeit (Tese de bacharelado; b-m-bab)",
               "ects": 12,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Bachelor-Arbeit (Tese de bacharelado; b-m-bab)"
             },
             {
               "nome": "Kolloquium zur Bachelor-Arbeit (Colóquio de defesa; b-m-kzb)",
               "ects": 2,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Kolloquium zur Bachelor-Arbeit (Colóquio de defesa; b-m-kzb)"
             },
             {
               "nome": "Vertiefung Mathematik/Informatik (Wahlpflicht) + Ergänzungsbereiche B-E1/B-E2/B-E3 – 60 LP no total (exemplos de módulos do catálogo: Application Management, Business Intelligence, Computer Graphics, Requirements Engineering, Software-Architekturen, Systems Programming, Analysis 2 für Informatik, Physik für Informatiker, Technische Mechanik 1)",
               "ects": 60,
-              "tipo": "optativa (Wahlpflicht/Ergänzungsbereich)"
+              "tipo": "optativa (Wahlpflicht/Ergänzungsbereich)",
+              "nome_pt": "Vertiefung Mathematik/Informatik (Wahlpflicht) + Ergänzungsbereiche B-E1/B-E2/B-E3 – 60 LP no total (exemplos de módulos do catálogo: Application Management, Business Intelligence, Computer Graphics, Requirements Engineering, Software-Architekturen, Systems Programming, Analysis 2 für Informatik, Physik für Informatiker, Technische Mechanik 1)"
             }
           ]
         }
       ],
-      "lacunas": "Disciplinas obrigatórias e créditos extraídos do Modulhandbuch oficial (PO 2019/2025, Stand 06.10.2026): https://www.uni-due.de/imperia/md/content/bmai/2026-10-06-modulhandbuch-bai.pdf (status 200); a atribuição a semestres segue o Studienverlaufsplan oficial (início no semestre de inverno): https://www.uni-due.de/imperia/md/content/bmai/2024-07-12-verlaufsplaene-bsc19-wise.pdf (status 200). Os módulos obrigatórios somam 120 LP; os restantes 60 LP correspondem às áreas de Vertiefung Mathematik (b-k-vma), Vertiefung Informatik (b-k-vin) e Ergänzungsbereich (b-k-egb), cuja soma exata depende da escolha individual e cuja distribuição semestral não consta de forma agregada no plano publicado. O valor do Sozial- und Studierendenschaftsbeitrag (367,80 €, WS 2026/27) provém da página oficial do Studierendensekretariats: https://www.uni-due.de/studierendensekretariat/sozial_studierendenschaftsbeitrag.shtml (status 200)."
+      "lacunas": "Disciplinas obrigatórias e créditos extraídos do Modulhandbuch oficial (PO 2019/2025, Stand 06.10.2026): https://www.uni-due.de/imperia/md/content/bmai/2026-10-06-modulhandbuch-bai.pdf (status 200); a atribuição a semestres segue o Studienverlaufsplan oficial (início no semestre de inverno): https://www.uni-due.de/imperia/md/content/bmai/2024-07-12-verlaufsplaene-bsc19-wise.pdf (status 200). Os módulos obrigatórios somam 120 LP; os restantes 60 LP correspondem às áreas de Vertiefung Mathematik (b-k-vma), Vertiefung Informatik (b-k-vin) e Ergänzungsbereich (b-k-egb), cuja soma exata depende da escolha individual e cuja distribuição semestral não consta de forma agregada no plano publicado. O valor do Sozial- und Studierendenschaftsbeitrag (367,80 €, WS 2026/27) provém da página oficial do Studierendensekretariats: https://www.uni-due.de/studierendensekretariat/sozial_studierendenschaftsbeitrag.shtml (status 200).",
+      "curso_pt": "B.Sc. Angewandte) Informatik (Bachelor of Science em Informática – PO 2019/2025 (Stand 18.03.2026, com 8.ª ordem de alteração)"
     },
     {
       "pais": "DE",
@@ -2258,37 +2632,44 @@
             {
               "nome": "Einführung in die Informatik (Introdução à informática; infEInf-02a)",
               "ects": 10,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Einführung in die Informatik (Introdução à informática; infEInf-02a)"
             },
             {
               "nome": "Computersysteme (Sistemas computacionais; Inf-CompSys)",
               "ects": 8,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Computersysteme (Sistemas computacionais; Inf-CompSys)"
             },
             {
               "nome": "Mathematik für die Informatik A (Matemática para informática A; Inf-Math-A)",
               "ects": 8,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Mathematik für die Informatik A (Matemática para informática A; Inf-Math-A)"
             },
             {
               "nome": "Einführung in die Algorithmik (Introdução à algorítmica; infEAlg-01a)",
               "ects": 7,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Einführung in die Algorithmik (Introdução à algorítmica; infEAlg-01a)"
             },
             {
               "nome": "Computer Networks (Redes de computadores; infCN-01a)",
               "ects": 7,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Computer Networks (Redes de computadores; infCN-01a)"
             },
             {
               "nome": "Objektorientierte Programmierung (Programação orientada a objetos; infProgOO-01a)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Objektorientierte Programmierung (Programação orientada a objetos; infProgOO-01a)"
             },
             {
               "nome": "Mathematik für die Informatik B (Matemática para informática B; Inf-Math-B)",
               "ects": 8,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Mathematik für die Informatik B (Matemática para informática B; Inf-Math-B)"
             }
           ]
         },
@@ -2298,52 +2679,62 @@
             {
               "nome": "Deklarative Programmierung (Programação declarativa; infDP-01a)",
               "ects": 7,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Deklarative Programmierung (Programação declarativa; infDP-01a)"
             },
             {
               "nome": "Operating Systems (Sistemas operacionais; infOS-01a)",
               "ects": 7,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Operating Systems (Sistemas operacionais; infOS-01a)"
             },
             {
               "nome": "Berechnungen und Logik (Computação e lógica; infBL-01a)",
               "ects": 8,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Berechnungen und Logik (Computação e lógica; infBL-01a)"
             },
             {
               "nome": "Mathematik für die Informatik C (Matemática para informática C; Inf-Math-C)",
               "ects": 8,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Mathematik für die Informatik C (Matemática para informática C; Inf-Math-C)"
             },
             {
               "nome": "Softwaretechnik (Tecnologia de software; infST-01a)",
               "ects": 7,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Softwaretechnik (Tecnologia de software; infST-01a)"
             },
             {
               "nome": "Database Systems (Sistemas de bases de dados; infDB-01a)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Database Systems (Sistemas de bases de dados; infDB-01a)"
             },
             {
               "nome": "Analyse von Algorithmen und Komplexität (Análise de algoritmos e complexidade; infAAK-01a)",
               "ects": 8,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Analyse von Algorithmen und Komplexität (Análise de algoritmos e complexidade; infAAK-01a)"
             },
             {
               "nome": "Bachelorseminar, Teil: wissenschaftliches Arbeiten (Seminário de bacharelado, parte: trabalho científico)",
               "ects": 2,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Bachelorseminar, Teil: wissenschaftliches Arbeiten (Seminário de bacharelado, parte: trabalho científico)"
             },
             {
               "nome": "Ethik in der Informatik (Ética na informática; infEthik-01a)",
               "ects": 2,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Ethik in der Informatik (Ética na informática; infEthik-01a)"
             },
             {
               "nome": "Softwareprojekt (Projeto de software; alternativa a um Wahlpflichtmodul do 4.º semestre)",
               "ects": 6,
-              "tipo": "optativa (Wahlpflicht)"
+              "tipo": "optativa (Wahlpflicht)",
+              "nome_pt": "Softwareprojekt (Projeto de software; alternativa a um Wahlpflichtmodul do 4.º semestre)"
             }
           ]
         },
@@ -2353,32 +2744,38 @@
             {
               "nome": "Data Science (Ciência de dados; infDaSci-01a)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Data Science (Ciência de dados; infDaSci-01a)"
             },
             {
               "nome": "Data Science Projekt (Projeto de ciência de dados; alternativa a um WP-Modul Informatik do 5.º semestre)",
               "ects": 6,
-              "tipo": "optativa (Wahlpflicht)"
+              "tipo": "optativa (Wahlpflicht)",
+              "nome_pt": "Data Science Projekt (Projeto de ciência de dados; alternativa a um WP-Modul Informatik do 5.º semestre)"
             },
             {
               "nome": "Bachelorseminar, 2. Teil (Seminário de bacharelado, 2.ª parte)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Bachelorseminar, 2. Teil (Seminário de bacharelado, 2.ª parte)"
             },
             {
               "nome": "Bachelorarbeit, individuell oder Projekt (Tese de bacharelado, individual ou em projeto)",
               "ects": 12,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Bachelorarbeit, individuell oder Projekt (Tese de bacharelado, individual ou em projeto)"
             },
             {
               "nome": "Nebenfachmodule (sem 1-6) + Weitere Wahlpflichtmodule Informatik (sem 5-6) – 44 LP no total, conforme nota oficial da FPO ('im Nebenfach und im Wahlpflichtbereich zusammen 44 LP')",
               "ects": 44,
-              "tipo": "optativa (Nebenfach/Wahlpflicht)"
+              "tipo": "optativa (Nebenfach/Wahlpflicht)",
+              "nome_pt": "Nebenfachmodule (sem 1-6) + Weitere Wahlpflichtmodule Informatik (sem 5-6) – 44 LP no total, conforme nota oficial da FPO ('im Nebenfach und im Wahlpflichtbereich zusammen 44 LP')"
             }
           ]
         }
       ],
-      "lacunas": "Disciplinas e créditos extraídos da Fachprüfungsordnung oficial (FPO Informatik 1-Fach B.Sc. 2025, Stand 17.04.2025), Anlage 2 'Studienverlaufsplan, Nebenfach nicht Mathematik': https://www.studservice.uni-kiel.de/sta/fachpruefungsordnung-informatik-bachelor-1-fach-b.sc..pdf (status 200). Os módulos obrigatórios somam 136 LP; os 44 LP restantes (Nebenfach, sem 1-6, e demais módulos de Wahlpflicht Informatik, sem 5-6) dependem da escolha do segundo campo e constam apenas como valor agregado na nota oficial ('Damit insgesamt 180 LP ... müssen im Nebenfach und im Wahlpflichtbereich zusammen 44 LP erreicht werden'); o plano lista valores variáveis (15/20/18 LP) para o Nebenfach conforme a opção escolhida. O 5.º semestre pode ser usado como 'Mobilitätsfenster'. O valor do Semesterbeitrag (403,00 €, SS 2027) provém da página oficial https://www.studium.uni-kiel.de/de/studium-organisieren/studienangelegenheiten/semesterbeitrag (status 200), que informa que o valor é reajustado a cada semestre."
+      "lacunas": "Disciplinas e créditos extraídos da Fachprüfungsordnung oficial (FPO Informatik 1-Fach B.Sc. 2025, Stand 17.04.2025), Anlage 2 'Studienverlaufsplan, Nebenfach nicht Mathematik': https://www.studservice.uni-kiel.de/sta/fachpruefungsordnung-informatik-bachelor-1-fach-b.sc..pdf (status 200). Os módulos obrigatórios somam 136 LP; os 44 LP restantes (Nebenfach, sem 1-6, e demais módulos de Wahlpflicht Informatik, sem 5-6) dependem da escolha do segundo campo e constam apenas como valor agregado na nota oficial ('Damit insgesamt 180 LP ... müssen im Nebenfach und im Wahlpflichtbereich zusammen 44 LP erreicht werden'); o plano lista valores variáveis (15/20/18 LP) para o Nebenfach conforme a opção escolhida. O 5.º semestre pode ser usado como 'Mobilitätsfenster'. O valor do Semesterbeitrag (403,00 €, SS 2027) provém da página oficial https://www.studium.uni-kiel.de/de/studium-organisieren/studienangelegenheiten/semesterbeitrag (status 200), que informa que o valor é reajustado a cada semestre.",
+      "curso_pt": "Bacharelado em Ciência da Computação (Ein-Fach-Bachelorstudiengang; Bacharelado em Ciência da Computação) – FPO 2025 (Stand 17.04.2025)"
     },
     {
       "pais": "DE",
@@ -2401,27 +2798,32 @@
             {
               "nome": "Einführung in die Informatik mit Projekt (Introdução à informática com projeto; DScEInf-01a)",
               "ects": 10,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Einführung in die Informatik mit Projekt (Introdução à informática com projeto; DScEInf-01a)"
             },
             {
               "nome": "Einführung in Grundbegriffe der Mathematik für Data Science (Introdução aos conceitos básicos de matemática para ciência de dados; DScGMathDS-01a)",
               "ects": 8,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Einführung in Grundbegriffe der Mathematik für Data Science (Introdução aos conceitos básicos de matemática para ciência de dados; DScGMathDS-01a)"
             },
             {
               "nome": "Einführung in die Algorithmik für Data Science (Introdução à algorítmica para ciência de dados; DScAlgo-01a)",
               "ects": 7,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Einführung in die Algorithmik für Data Science (Introdução à algorítmica para ciência de dados; DScAlgo-01a)"
             },
             {
               "nome": "Methodenlehre der Statistik I (Metodologia da estatística I; VWLstat1DS-01a)",
               "ects": 8,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Methodenlehre der Statistik I (Metodologia da estatística I; VWLstat1DS-01a)"
             },
             {
               "nome": "Einführung in Mathematische Grundlagen für Data Science (Introdução aos fundamentos matemáticos para ciência de dados; DScEMathG-01a)",
               "ects": 8,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Einführung in Mathematische Grundlagen für Data Science (Introdução aos fundamentos matemáticos para ciência de dados; DScEMathG-01a)"
             }
           ]
         },
@@ -2431,27 +2833,32 @@
             {
               "nome": "Introduction to Data Science Methods (Introdução aos métodos de ciência de dados; DScDaSci-01a)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Introduction to Data Science Methods (Introdução aos métodos de ciência de dados; DScDaSci-01a)"
             },
             {
               "nome": "Praktische Mathematische Grundlagen für Data Science mit Projekt (Fundamentos matemáticos práticos para ciência de dados com projeto; DScMathG-01a)",
               "ects": 10,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Praktische Mathematische Grundlagen für Data Science mit Projekt (Fundamentos matemáticos práticos para ciência de dados com projeto; DScMathG-01a)"
             },
             {
               "nome": "Ethik in der Informatik (Ética na informática; infEthik-01a)",
               "ects": 2,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Ethik in der Informatik (Ética na informática; infEthik-01a)"
             },
             {
               "nome": "Database Systems (Sistemas de bases de dados; DScDB-01a)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Database Systems (Sistemas de bases de dados; DScDB-01a)"
             },
             {
               "nome": "Wissenschaftliches Arbeiten (Teil des Data Science Seminar) (Trabalho científico, parte do seminário)",
               "ects": 2,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Wissenschaftliches Arbeiten (Teil des Data Science Seminar) (Trabalho científico, parte do seminário)"
             }
           ]
         },
@@ -2461,22 +2868,26 @@
             {
               "nome": "Data Science Seminar (Seminário de ciência de dados; DScSeminar-01a)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Data Science Seminar (Seminário de ciência de dados; DScSeminar-01a)"
             },
             {
               "nome": "Bachelorarbeit (falls gewählt) (Tese de bacharelado, caso escolhida)",
               "ects": 10,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Bachelorarbeit (falls gewählt) (Tese de bacharelado, caso escolhida)"
             },
             {
               "nome": "Segundo campo do Zwei-Fächer-Bachelor + Schlüsselkompetenzen (completam os 180 LP do B.Sc.; módulos não fazem parte desta FPO, que regula apenas o campo Data Science de 70 LP)",
               "ects": 110,
-              "tipo": "obrigatória (segundo campo/Schlüsselkompetenzen)"
+              "tipo": "obrigatória (segundo campo/Schlüsselkompetenzen)",
+              "nome_pt": "Segundo campo do Zwei-Fächer-Bachelor + Schlüsselkompetenzen (completam os 180 LP do B.Sc.; módulos não fazem parte desta FPO, que regula apenas o campo Data Science de 70 LP)"
             }
           ]
         }
       ],
-      "lacunas": "A FPO oficial (FPO Data Science Ba 2-Fächer 2026, Stand 17.04.2026) regula apenas o campo 'Data Science', avaliado em 70 LP ('Das Fach Data Science wird im Umfang von 70 Leistungspunkten ... gewichtet'); os módulos e créditos do plano por semestre foram extraídos da Anlage dessa FPO: https://www.studservice.uni-kiel.de/sta/fachpruefungsordnung-data-science-bachelor-2-faecher-profil-applied-data-science.pdf (status 200). O B.Sc. completo (dois campos + Schlüsselkompetenzen) totaliza 180 LP; a soma das linhas do terceiro ano (110 LP) é uma agregação do restante (segundo campo + Schlüsselkompetenzen) que NÃO consta desta FPO – os módulos específicos dependem do segundo campo escolhido. O valor do Semesterbeitrag (403,00 €, SS 2027) provém da página oficial https://www.studium.uni-kiel.de/de/studium-organisieren/studienangelegenheiten/semesterbeitrag (status 200)."
+      "lacunas": "A FPO oficial (FPO Data Science Ba 2-Fächer 2026, Stand 17.04.2026) regula apenas o campo 'Data Science', avaliado em 70 LP ('Das Fach Data Science wird im Umfang von 70 Leistungspunkten ... gewichtet'); os módulos e créditos do plano por semestre foram extraídos da Anlage dessa FPO: https://www.studservice.uni-kiel.de/sta/fachpruefungsordnung-data-science-bachelor-2-faecher-profil-applied-data-science.pdf (status 200). O B.Sc. completo (dois campos + Schlüsselkompetenzen) totaliza 180 LP; a soma das linhas do terceiro ano (110 LP) é uma agregação do restante (segundo campo + Schlüsselkompetenzen) que NÃO consta desta FPO – os módulos específicos dependem do segundo campo escolhido. O valor do Semesterbeitrag (403,00 €, SS 2027) provém da página oficial https://www.studium.uni-kiel.de/de/studium-organisieren/studienangelegenheiten/semesterbeitrag (status 200).",
+      "curso_pt": "Bacharelado em Ciência de Dados (Zwei-Fächer-Bachelorstudiengang, Profil Applied Data Science; Bacharelado em Ciência de Dados) – FPO 2026 (Stand 17.04.2026)"
     },
     {
       "pais": "DE",
@@ -2499,52 +2910,62 @@
             {
               "nome": "Chemie für Studierende der Agrarwissenschaften und Ökotrophologie (Química para estudantes de ciências agrárias e nutrição; chem0001-02a)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Chemie für Studierende der Agrarwissenschaften und Ökotrophologie (Química para estudantes de ciências agrárias e nutrição; chem0001-02a)"
             },
             {
               "nome": "Biologie der Pflanzen (Biologia das plantas; biol502)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Biologie der Pflanzen (Biologia das plantas; biol502)"
             },
             {
               "nome": "Anatomie und Physiologie des Menschen (Anatomia e fisiologia do ser humano; biol506)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Anatomie und Physiologie des Menschen (Anatomia e fisiologia do ser humano; biol506)"
             },
             {
               "nome": "Einführung in die Volkswirtschaftslehre (Introdução à economia; VWL-EVWL)",
               "ects": 10,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Einführung in die Volkswirtschaftslehre (Introdução à economia; VWL-EVWL)"
             },
             {
               "nome": "Einführung in Statistik und Informationsverarbeitung (Introdução à estatística e processamento de informação; ökAEF001-01a)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Einführung in Statistik und Informationsverarbeitung (Introdução à estatística e processamento de informação; ökAEF001-01a)"
             },
             {
               "nome": "Physik (Física; MNF-phys-Agrar)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Physik (Física; MNF-phys-Agrar)"
             },
             {
               "nome": "Grundlagen der Stoffwechselphysiologie (Fundamentos da fisiologia do metabolismo; AEF-ök002)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Grundlagen der Stoffwechselphysiologie (Fundamentos da fisiologia do metabolismo; AEF-ök002)"
             },
             {
               "nome": "Grundlagen der Lebensmitteltechnologie (Fundamentos da tecnologia de alimentos; ökAEF003-01a)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Grundlagen der Lebensmitteltechnologie (Fundamentos da tecnologia de alimentos; ökAEF003-01a)"
             },
             {
               "nome": "Grundlagen der Erzeugung von Nahrungsmitteln (Fundamentos da produção de alimentos; ökAEF004-01a)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Grundlagen der Erzeugung von Nahrungsmitteln (Fundamentos da produção de alimentos; ökAEF004-01a)"
             },
             {
               "nome": "Grundlagen der Konsumökonomie, Investitions- & Kostenrechnung (Fundamentos da economia do consumo, investimento e cálculo de custos; ökAEF005-01a)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Grundlagen der Konsumökonomie, Investitions- & Kostenrechnung (Fundamentos da economia do consumo, investimento e cálculo de custos; ökAEF005-01a)"
             }
           ]
         },
@@ -2554,52 +2975,62 @@
             {
               "nome": "Grundlagen der Mikrobiologie und Hygiene (Fundamentos de microbiologia e higiene; ökAEF006-01a)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Grundlagen der Mikrobiologie und Hygiene (Fundamentos de microbiologia e higiene; ökAEF006-01a)"
             },
             {
               "nome": "Grundlagen der Regulation des Stoffwechsels (Fundamentos da regulação do metabolismo; AEF-ök007)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Grundlagen der Regulation des Stoffwechsels (Fundamentos da regulação do metabolismo; AEF-ök007)"
             },
             {
               "nome": "Grundlagen der Lebensmittellehre (Fundamentos da ciência dos alimentos; ökAEF008-01a)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Grundlagen der Lebensmittellehre (Fundamentos da ciência dos alimentos; ökAEF008-01a)"
             },
             {
               "nome": "Grundlagen der BWL & Preistheorie (Fundamentos de administração e teoria de preços; ökAEF009-01a)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Grundlagen der BWL & Preistheorie (Fundamentos de administração e teoria de preços; ökAEF009-01a)"
             },
             {
               "nome": "Grundlagen der Mikro- und Makronährstoffe in der Ernährung (Fundamentos de micro e macronutrientes na alimentação; ökAEF010-01a)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Grundlagen der Mikro- und Makronährstoffe in der Ernährung (Fundamentos de micro e macronutrientes na alimentação; ökAEF010-01a)"
             },
             {
               "nome": "Warenkunde Lebensmittel pflanzlicher und tierischer Herkunft (Conhecimento de mercadorias: alimentos de origem vegetal e animal; AEF-ök011)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Warenkunde Lebensmittel pflanzlicher und tierischer Herkunft (Conhecimento de mercadorias: alimentos de origem vegetal e animal; AEF-ök011)"
             },
             {
               "nome": "Einführung in die Ernährungsmedizin (Introdução à medicina nutricional; ökAEF012-01a)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Einführung in die Ernährungsmedizin (Introdução à medicina nutricional; ökAEF012-01a)"
             },
             {
               "nome": "Einführung in die Molekulare Ernährung (Introdução à nutrição molecular; AEF-ök013)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Einführung in die Molekulare Ernährung (Introdução à nutrição molecular; AEF-ök013)"
             },
             {
               "nome": "Wahlpflichtmodul aus der Fachrichtung Ernährungs- und Gesundheitsökonomie (Módulo de opção obrigatória da direção de economia da nutrição e da saúde)",
               "ects": 6,
-              "tipo": "optativa (Wahlpflicht)"
+              "tipo": "optativa (Wahlpflicht)",
+              "nome_pt": "Wahlpflichtmodul aus der Fachrichtung Ernährungs- und Gesundheitsökonomie (Módulo de opção obrigatória da direção de economia da nutrição e da saúde)"
             },
             {
               "nome": "Fachrichtungsübergreifendes Wahlpflichtmodul (Módulo de opção obrigatória interdisciplinar)",
               "ects": 6,
-              "tipo": "optativa (Wahlpflicht)"
+              "tipo": "optativa (Wahlpflicht)",
+              "nome_pt": "Fachrichtungsübergreifendes Wahlpflichtmodul (Módulo de opção obrigatória interdisciplinar)"
             }
           ]
         },
@@ -2609,42 +3040,50 @@
             {
               "nome": "Grundlagen der experimentellen Methoden der Ernährungs- und Lebensmittelwissenschaften (Fundamentos dos métodos experimentais em nutrição e ciência de alimentos; ökAEF023-01a)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Grundlagen der experimentellen Methoden der Ernährungs- und Lebensmittelwissenschaften (Fundamentos dos métodos experimentais em nutrição e ciência de alimentos; ökAEF023-01a)"
             },
             {
               "nome": "Lebensmittelhygiene und -sicherheit (Higiene e segurança alimentar; ökAEF015-01a)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Lebensmittelhygiene und -sicherheit (Higiene e segurança alimentar; ökAEF015-01a)"
             },
             {
               "nome": "Biotechnologie (Biotecnologia; ökAEF016-01a)",
               "ects": 6,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Biotechnologie (Biotecnologia; ökAEF016-01a)"
             },
             {
               "nome": "Wahlpflichtmodul aus der Fachrichtung Ernährungs- und Gesundheitsökonomie (Módulo de opção obrigatória da direção de economia da nutrição e da saúde)",
               "ects": 6,
-              "tipo": "optativa (Wahlpflicht)"
+              "tipo": "optativa (Wahlpflicht)",
+              "nome_pt": "Wahlpflichtmodul aus der Fachrichtung Ernährungs- und Gesundheitsökonomie (Módulo de opção obrigatória da direção de economia da nutrição e da saúde)"
             },
             {
               "nome": "Fachrichtungsübergreifende Wahlpflichtmodule (Módulos de opção obrigatória interdisciplinares; 5.º e 6.º semestres)",
               "ects": 12,
-              "tipo": "optativa (Wahlpflicht)"
+              "tipo": "optativa (Wahlpflicht)",
+              "nome_pt": "Fachrichtungsübergreifende Wahlpflichtmodule (Módulos de opção obrigatória interdisciplinares; 5.º e 6.º semestres)"
             },
             {
               "nome": "Fachpraktikum (Estágio prático; 12 semanas; AEF-ök400)",
               "ects": 12,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Fachpraktikum (Estágio prático; 12 semanas; AEF-ök400)"
             },
             {
               "nome": "Bachelorarbeit (Tese de bacharelado; ökAEF399-01a)",
               "ects": 12,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Bachelorarbeit (Tese de bacharelado; ökAEF399-01a)"
             }
           ]
         }
       ],
-      "lacunas": "Disciplinas e créditos extraídos da Fachprüfungsordnung oficial (FPO Ökotrophologie B.Sc. 2021, planos Stand 21.06.2024), Anlage 1 e planos por semestre: http://www.studservice.uni-kiel.de/sta/fachpruefungsordnung-oekotrophologie-bachelor-1-fach.pdf (status 200). A FPO prevê, a partir do 4.º semestre, duas direções ('Ernährungs- und Lebensmittelwissenschaften' e 'Ernährungs- und Gesundheitsökonomie'); foi usada a direção Ernährungs- und Lebensmittelwissenschaften (coerente com a faculdade de Ciências Agrárias e Nutrição indicada na página oficial do curso). Os totais semestrais oficiais são 31/29/30/30/30/30 = 180 LP. Os módulos de Wahlpflicht das duas direções são intercambiáveis (6 LP cada), razão pela qual sua denominação foi mantida em alemão. O valor do Semesterbeitrag (403,00 €, SS 2027) provém da página oficial https://www.studium.uni-kiel.de/de/studium-organisieren/studienangelegenheiten/semesterbeitrag (status 200)."
+      "lacunas": "Disciplinas e créditos extraídos da Fachprüfungsordnung oficial (FPO Ökotrophologie B.Sc. 2021, planos Stand 21.06.2024), Anlage 1 e planos por semestre: http://www.studservice.uni-kiel.de/sta/fachpruefungsordnung-oekotrophologie-bachelor-1-fach.pdf (status 200). A FPO prevê, a partir do 4.º semestre, duas direções ('Ernährungs- und Lebensmittelwissenschaften' e 'Ernährungs- und Gesundheitsökonomie'); foi usada a direção Ernährungs- und Lebensmittelwissenschaften (coerente com a faculdade de Ciências Agrárias e Nutrição indicada na página oficial do curso). Os totais semestrais oficiais são 31/29/30/30/30/30 = 180 LP. Os módulos de Wahlpflicht das duas direções são intercambiáveis (6 LP cada), razão pela qual sua denominação foi mantida em alemão. O valor do Semesterbeitrag (403,00 €, SS 2027) provém da página oficial https://www.studium.uni-kiel.de/de/studium-organisieren/studienangelegenheiten/semesterbeitrag (status 200).",
+      "curso_pt": "Bacharelado em Nutrição e Ciências Alimentares, direção Ernährungs- und Lebensmittelwissenschaften (Bachelor of Science em Nutrição – Ciência e Tecnologia de Alimentos) – FPO 2021 (planos Stand 21.06.2024)"
     },
     {
       "pais": "DE",
@@ -2667,42 +3106,50 @@
             {
               "nome": "Objektorientierte Programmierung (Programação orientada a objetos)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Objektorientierte Programmierung (Programação orientada a objetos)"
             },
             {
               "nome": "Grundlagen der Bioinformatik (Fundamentos de bioinformática; sem 1-2)",
               "ects": 15,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Grundlagen der Bioinformatik (Fundamentos de bioinformática; sem 1-2)"
             },
             {
               "nome": "Mathematik B (Matemática B; sem 1-2)",
               "ects": 15,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Mathematik B (Matemática B; sem 1-2)"
             },
             {
               "nome": "Zellbiologie (Biologia celular)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Zellbiologie (Biologia celular)"
             },
             {
               "nome": "Ökologie/Geobotanik (Ecologia/geobotânica)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Ökologie/Geobotanik (Ecologia/geobotânica)"
             },
             {
               "nome": "Wahlobligatorisch: Zoologie für Bioinformatiker oder Botanik für Bioinformatiker (Obrigatório a escolher: zoologia ou botânica para bioinformáticos)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Wahlobligatorisch: Zoologie für Bioinformatiker oder Botanik für Bioinformatiker (Obrigatório a escolher: zoologia ou botânica para bioinformáticos)"
             },
             {
               "nome": "Organische Chemie im Nebenfach (OC-N) (Química orgica como disciplina secundária)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Organische Chemie im Nebenfach (OC-N) (Química orgica como disciplina secundária)"
             },
             {
               "nome": "Physikalische Chemie für die Bioinformatik (PC-N VI) (Química física para a bioinformática)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Physikalische Chemie für die Bioinformatik (PC-N VI) (Química física para a bioinformática)"
             }
           ]
         },
@@ -2712,47 +3159,56 @@
             {
               "nome": "Datenstrukturen und Effiziente Algorithmen (Estruturas de dados e algoritmos eficientes)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Datenstrukturen und Effiziente Algorithmen (Estruturas de dados e algoritmos eficientes)"
             },
             {
               "nome": "Bioinformatikpraktikum (Prática de bioinformática)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Bioinformatikpraktikum (Prática de bioinformática)"
             },
             {
               "nome": "Einführung in Data Science (Introdução à ciência de dados)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Einführung in Data Science (Introdução à ciência de dados)"
             },
             {
               "nome": "Genetik für Bioinformatiker (Genética para bioinformáticos)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Genetik für Bioinformatiker (Genética para bioinformáticos)"
             },
             {
               "nome": "Allgemeine Biochemie für Bioinformatiker (Bioquímica geral para bioinformáticos)",
               "ects": 10,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Allgemeine Biochemie für Bioinformatiker (Bioquímica geral para bioinformáticos)"
             },
             {
               "nome": "Algorithmen auf Sequenzen I (Algoritmos sobre sequências I)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Algorithmen auf Sequenzen I (Algoritmos sobre sequências I)"
             },
             {
               "nome": "Angewandte Bioinformatik (Bioinformática aplicada)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Angewandte Bioinformatik (Bioinformática aplicada)"
             },
             {
               "nome": "Mikrobiologie für Bioinformatiker (Microbiologia para bioinformáticos)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Mikrobiologie für Bioinformatiker (Microbiologia para bioinformáticos)"
             },
             {
               "nome": "ASQ und Wahlpflichtmodule (15 LP no 4.º semestre)",
               "ects": 15,
-              "tipo": "optativa (ASQ/Wahlpflicht)"
+              "tipo": "optativa (ASQ/Wahlpflicht)",
+              "nome_pt": "ASQ und Wahlpflichtmodule (15 LP no 4.º semestre)"
             }
           ]
         },
@@ -2762,32 +3218,38 @@
             {
               "nome": "Gestaltung und Durchführung von Fachvorträgen in der Bioinformatik (Preparação e apresentação de palestras técnicas em bioinformática)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Gestaltung und Durchführung von Fachvorträgen in der Bioinformatik (Preparação e apresentação de palestras técnicas em bioinformática)"
             },
             {
               "nome": "Einführung in Datenbanken (Introdução a bases de dados)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Einführung in Datenbanken (Introdução a bases de dados)"
             },
             {
               "nome": "Softwaretechnik (Tecnologia de software)",
               "ects": 5,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Softwaretechnik (Tecnologia de software)"
             },
             {
               "nome": "ASQ und Wahlpflichtmodule (15 LP no 5.º e 15 LP no 6.º semestre)",
               "ects": 30,
-              "tipo": "optativa (ASQ/Wahlpflicht)"
+              "tipo": "optativa (ASQ/Wahlpflicht)",
+              "nome_pt": "ASQ und Wahlpflichtmodule (15 LP no 5.º e 15 LP no 6.º semestre)"
             },
             {
               "nome": "Abschlussmodul (Módulo de conclusão; 6.º semestre)",
               "ects": 15,
-              "tipo": "obrigatória"
+              "tipo": "obrigatória",
+              "nome_pt": "Abschlussmodul (Módulo de conclusão; 6.º semestre)"
             }
           ]
         }
       ],
-      "lacunas": "Disciplinas e créditos extraídos do Regelstudienplan oficial (PDF, Anlage 3 à PO 2023): http://www2.informatik.uni-halle.de/wcms/dokumente/studium/Bachelor_Bioinformatik_Regelstudienplan-PO2023-WS2023.pdf (status 200). O plano distribui os módulos por semestre (30 LP cada; total 180 LP); na listagem acima os módulos que abrangem dois semestres (Grundlagen der Bioinformatik, Mathematik B) foram reagrupados no respetivo ano; a área ASQ/Wahlpflicht só se inicia no 4.º semestre, pelo que não surge no 1.º ano. Nota oficial do plano: dos 45 LP de ASQ/Wahlpflichtmodule (15 LP em cada um dos semestres 4-6), 35 LP são Wahlpflichtmodule, dos quais pelo menos 10 LP da área biociências e pelo menos 10 LP da área informática. O valor do Semesterbeitrag resulta das Beitragsordnungen oficiais (PDFs de 2025, ambos com status 200): Studentenwerk Halle (90,00 €) https://www.verwaltung.uni-halle.de/KANZLER/ZGST/ABL/2025/25_04_10.pdf e Studierendenschaft (16,50 € a partir do SS 2026) https://www.verwaltung.uni-halle.de/KANZLER/ZGST/ABL/2025/25_04_11.pdf; a contribuição do bilhete semestral (208,80 €) consta da primeira dessas ordens. A página de confirmação da gratuidade do estudo ('Grundsätzlich ist das Studium kostenfrei und es werden nur in Ausnahmefällen Studiengebühren erhoben') é https://immaamt.verwaltung.uni-halle.de/studium/rueckmeldung/."
+      "lacunas": "Disciplinas e créditos extraídos do Regelstudienplan oficial (PDF, Anlage 3 à PO 2023): http://www2.informatik.uni-halle.de/wcms/dokumente/studium/Bachelor_Bioinformatik_Regelstudienplan-PO2023-WS2023.pdf (status 200). O plano distribui os módulos por semestre (30 LP cada; total 180 LP); na listagem acima os módulos que abrangem dois semestres (Grundlagen der Bioinformatik, Mathematik B) foram reagrupados no respetivo ano; a área ASQ/Wahlpflicht só se inicia no 4.º semestre, pelo que não surge no 1.º ano. Nota oficial do plano: dos 45 LP de ASQ/Wahlpflichtmodule (15 LP em cada um dos semestres 4-6), 35 LP são Wahlpflichtmodule, dos quais pelo menos 10 LP da área biociências e pelo menos 10 LP da área informática. O valor do Semesterbeitrag resulta das Beitragsordnungen oficiais (PDFs de 2025, ambos com status 200): Studentenwerk Halle (90,00 €) https://www.verwaltung.uni-halle.de/KANZLER/ZGST/ABL/2025/25_04_10.pdf e Studierendenschaft (16,50 € a partir do SS 2026) https://www.verwaltung.uni-halle.de/KANZLER/ZGST/ABL/2025/25_04_11.pdf; a contribuição do bilhete semestral (208,80 €) consta da primeira dessas ordens. A página de confirmação da gratuidade do estudo ('Grundsätzlich ist das Studium kostenfrei und es werden nur in Ausnahmefällen Studiengebühren erhoben') é https://immaamt.verwaltung.uni-halle.de/studium/rueckmeldung/.",
+      "curso_pt": "B.Sc. Bioinformática (Bachelor of Science em Bioinformática) – Regelstudienplan PO 2023 (WS 2023/24)"
     }
   ]
 }

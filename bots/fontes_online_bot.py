@@ -127,7 +127,7 @@ def _inferir_pais(texto: str, padrao: str = "Remoto") -> str:
     return padrao
 
 
-def _coletar_arbetsformedlingen(termos: list, limite_por_termo: int = 15) -> list:
+def _coletar_arbetsformedlingen(termos: list, limite_por_termo: int = 20) -> list:
     vagas = []
     vistas = set()
     for termo in termos:
@@ -178,6 +178,7 @@ def _coletar_arbetsformedlingen(termos: list, limite_por_termo: int = 15) -> lis
                     "modalidade": (h.get("scope_of_work") or {}).get("label", ""),
                     "perfil": _classificar(texto_base),
                     "area": _classificar(texto_base),
+                    "resumo": re.sub(r"\s+", " ", descricao)[:800],
                     "origem": "online",
                 }
             )
@@ -232,7 +233,12 @@ def _coletar_remoteok(limite: int = 120) -> list:
     return vagas
 
 
-TERMOS_AF = ["utvecklare", "mjukvaruutvecklare", "data engineer", "devops", "biolog", "laboratorieingenjör", "bioinformatiker", "företagsläkare"]
+TERMOS_AF = [
+    "utvecklare", "mjukvaruutvecklare", "data engineer", "devops", "systemutvecklare",
+    "biolog", "laboratorieingenjör", "bioinformatiker", "företagsläkare",
+    "laboratorieassistent", "laboratorietekniker", "mikrobiolog", "kvalitetssäkring",
+    "slaktaretekniker", "livsmedelstekniker", "kemiingenjör", "provtagare",
+]
 
 
 def _limpar_html(texto: str) -> str:

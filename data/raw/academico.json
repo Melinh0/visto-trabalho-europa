@@ -7,7 +7,8 @@
       "mensalidade_anual_eur": "propina para não-UE desde 2024/25 (≈€2.000 por semestre) mais taxa semestral de ~€150",
       "idioma": "Inglês",
       "fonte": "tum.de",
-      "ano": 2026
+      "ano": 2026,
+      "programa_pt": "Mestrado em Informática"
     },
     {
       "pais": "DE",
@@ -16,7 +17,8 @@
       "mensalidade_anual_eur": "0 (pública; taxa semestre ~€320)",
       "idioma": "Inglês",
       "fonte": "rwth-aachen.de",
-      "ano": 2026
+      "ano": 2026,
+      "programa_pt": "Mestrado em Ciência de Dados"
     },
     {
       "pais": "DE",
@@ -25,7 +27,8 @@
       "mensalidade_anual_eur": "0 (pública; taxa semestre ~€190)",
       "idioma": "Inglês",
       "fonte": "uni-hohenheim.de",
-      "ano": 2026
+      "ano": 2026,
+      "programa_pt": "Mestrado em Ciência de Alimentos e Biotecnologia"
     },
     {
       "pais": "NL",
@@ -34,7 +37,8 @@
       "mensalidade_anual_eur": "~€22.000/ano (não-UE)",
       "idioma": "Inglês",
       "fonte": "tudelft.nl",
-      "ano": 2026
+      "ano": 2026,
+      "programa_pt": "Mestrado em Ciência da Computação"
     },
     {
       "pais": "NL",
@@ -43,7 +47,8 @@
       "mensalidade_anual_eur": "~€19.000/ano (não-UE)",
       "idioma": "Inglês",
       "fonte": "wur.nl",
-      "ano": 2026
+      "ano": 2026,
+      "programa_pt": "Mestrado em Tecnologia de Alimentos / Food Safety"
     },
     {
       "pais": "PT",
@@ -52,7 +57,8 @@
       "mensalidade_anual_eur": "~€3.000 a €7.000/ano (internacional)",
       "idioma": "Português/Inglês",
       "fonte": "tecnico.ulisboa.pt",
-      "ano": 2026
+      "ano": 2026,
+      "programa_pt": "Mestrado em Engenharia Informática e Computação"
     },
     {
       "pais": "PT",
@@ -61,7 +67,8 @@
       "mensalidade_anual_eur": "~€4.000 a €6.000/ano",
       "idioma": "Português/Inglês",
       "fonte": "esb.ucp.pt",
-      "ano": 2026
+      "ano": 2026,
+      "programa_pt": "Mestrado em Microbiologia Aplicada / Ciência e Tecnologia dos Alimentos"
     },
     {
       "pais": "SE",
@@ -70,7 +77,8 @@
       "mensalidade_anual_eur": "~SEK 190.000/ano (~€16.500, não-UE)",
       "idioma": "Inglês",
       "fonte": "kth.se",
-      "ano": 2026
+      "ano": 2026,
+      "programa_pt": "Mestrado em Aprendizado de Máquina"
     },
     {
       "pais": "SE",
@@ -79,7 +87,8 @@
       "mensalidade_anual_eur": "~SEK 270.000/ano (~€23.500, não-UE)",
       "idioma": "Inglês",
       "fonte": "slu.se",
-      "ano": 2026
+      "ano": 2026,
+      "programa_pt": "Mestrado em Ciência de Alimentos"
     },
     {
       "pais": "IE",
@@ -88,7 +97,8 @@
       "mensalidade_anual_eur": "~€20.000 a €28.000/ano (não-UE)",
       "idioma": "Inglês",
       "fonte": "tcd.ie / ucd.ie",
-      "ano": 2026
+      "ano": 2026,
+      "programa_pt": "Mestrado em Ciência da Computação"
     },
     {
       "pais": "IE",
@@ -97,7 +107,8 @@
       "mensalidade_anual_eur": "~€16.000 a €22.000/ano (não-UE)",
       "idioma": "Inglês",
       "fonte": "ucc.ie",
-      "ano": 2026
+      "ano": 2026,
+      "programa_pt": "M.Sc. Microbiologia de Alimentos"
     },
     {
       "pais": "FR",
@@ -106,7 +117,8 @@
       "mensalidade_anual_eur": "~€243 (taxa nacional) + CVEC ~€100; alguns mestrados €3.000+",
       "idioma": "Inglês/Francês",
       "fonte": "universite-paris-saclay.fr",
-      "ano": 2026
+      "ano": 2026,
+      "programa_pt": "Mestrado em Informática"
     },
     {
       "pais": "FR",
@@ -115,7 +127,8 @@
       "mensalidade_anual_eur": "~€243 (taxa nacional) + CVEC € 100",
       "idioma": "Inglês/Francês",
       "fonte": "agrocampus-ouest.fr",
-      "ano": 2026
+      "ano": 2026,
+      "programa_pt": "Mestrado em Ciência de Alimentos"
     },
     {
       "pais": "ES",
@@ -124,7 +137,8 @@
       "mensalidade_anual_eur": "~€2.700 a €5.000/ano (pública catalã)",
       "idioma": "Espanhol/Inglês",
       "fonte": "udl.cat",
-      "ano": 2026
+      "ano": 2026,
+      "programa_pt": "Mestrado em Ciência e Tecnologia dos Alimentos"
     },
     {
       "pais": "BE",
@@ -133,7 +147,8 @@
       "mensalidade_anual_eur": "~€6.000/ano (não-UE)",
       "idioma": "Inglês",
       "fonte": "kul.be",
-      "ano": 2026
+      "ano": 2026,
+      "programa_pt": "Mestrado em Ciência da Computação"
     },
     {
       "pais": "BE",
@@ -142,7 +157,8 @@
       "mensalidade_anual_eur": "~€6.000/ano (não-UE)",
       "idioma": "Inglês",
       "fonte": "ugent.be",
-      "ano": 2026
+      "ano": 2026,
+      "programa_pt": "Mestrado em Tecnologia de Alimentos"
     },
     {
       "pais": "AT",
@@ -151,7 +167,8 @@
       "mensalidade_anual_eur": "~€1.500/ano (não-UE) + taxa semestre",
       "idioma": "Inglês/Alemão",
       "fonte": "tuwien.at",
-      "ano": 2026
+      "ano": 2026,
+      "programa_pt": "Mestrado em Ciência da Computação / Médico Informatics"
     },
     {
       "pais": "AT",
@@ -160,7 +177,8 @@
       "mensalidade_anual_eur": "~€1.500/ano (não-UE) + taxa semestre",
       "idioma": "Inglês",
       "fonte": "boku.ac.at",
-      "ano": 2026
+      "ano": 2026,
+      "programa_pt": "Mestrado em Ciência de Alimentos and Technology"
     },
     {
       "pais": "FI",
@@ -169,7 +187,8 @@
       "mensalidade_anual_eur": "~€12.000 a €15.000/ano (não-UE)",
       "idioma": "Inglês",
       "fonte": "aalto.fi",
-      "ano": 2026
+      "ano": 2026,
+      "programa_pt": "Mestrado em Ciência da Computação"
     },
     {
       "pais": "UK",
@@ -178,7 +197,8 @@
       "mensalidade_anual_eur": "~£12.000 a £28.000/ano (não-UE)",
       "idioma": "Inglês",
       "fonte": "reading.ac.uk",
-      "ano": 2026
+      "ano": 2026,
+      "programa_pt": "Mestrado em Ciência de Alimentos"
     }
   ],
   "bolsas": [
