@@ -17,6 +17,7 @@ import plataformas_bot
 import portais_html_bot
 import processo_visto_bot
 import salarios_bot
+import trabalho_remoto_bot
 import transferencia_bot
 import traduzir_bot
 import universidades_publicas_bot
@@ -131,12 +132,18 @@ def executar() -> None:
         print(f"   [aviso] falha no cursos_stem_bot: {e}")
 
     print("\n[19/23] Coletando universidades publicas e calendario de editais...")
-    print("\n[20/23] Lendo anuncios das vagas e classificando exigencia de formacao...")
+    print("\n[20/24] Mapeando plataformas de trabalho remoto e freelance (microtarefas, textos, TI e ciencias)...")
+    try:
+        trabalho_remoto_bot.executar()
+    except Exception as e:
+        print(f"   [aviso] falha no trabalho_remoto_bot: {e}")
+
+    print("\n[20/24] Lendo anuncios das vagas e classificando exigencia de formacao...")
     try:
         detalhes_vagas_bot.executar()
     except Exception as e:
         print(f"   [aviso] falha no detalhes_vagas_bot: {e}")
-    print("\n[21/23] Traduzindo nomes de cursos, programas e cargos para portugues...")
+    print("\n[21/24] Traduzindo nomes de cursos, programas e cargos para portugues...")
     try:
         traduzir_bot.executar()
     except Exception as e:
@@ -149,13 +156,13 @@ def executar() -> None:
 
     time.sleep(1)
 
-    print("\n[22/23] Verificando todos os links do relatorio (apenas HTTP 200 permanece)...")
+    print("\n[22/24] Verificando todos os links do relatorio (apenas HTTP 200 permanece)...")
     try:
         verificar_links_bot.coletar_verificacao()
     except Exception as e:
         print(f"   [aviso] falha no verificar_links_bot: {e}")
 
-    print("\n[23/23] Gerando relatorio (Markdown + DOCX)...")
+    print("\n[23/24] Gerando relatorio (Markdown + DOCX)...")
     resultado = gerar_com_paginacao()
 
     print("\n" + "=" * 68)

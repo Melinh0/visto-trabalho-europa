@@ -29,6 +29,7 @@ TITULOS_CAPITULOS = {
     18: "18. SEGURANÇA: GOLPES E RED FLAGS",
     19: "19. PLANO DE AÇÃO",
     20: "20. REFERÊNCIAS",
+    21: "21. TRABALHO REMOTO: MICROTAREFAS E FREELANCE EM EURO, LIBRA E DÓLAR",
 }
 
 TITULOS_SUBSECOES = {
@@ -69,6 +70,11 @@ TITULOS_SUBSECOES = {
     "14.3": "14.3 Base de referência: vagas de referência por país",
     "14.4": "14.4 Vagas coletadas em portais de emprego (cargo original e em português)",
     "14.5": "14.5 Vagas de perfil técnico e vocacional nas duas áreas",
+    "21.1": "21.1 Microtarefas e tarefas de pesquisa: revisão, análise, tradução e classificação",
+    "21.2": "21.2 Tradução, transcrição e revisão de textos",
+    "21.3": "21.3 Freelance de tecnologia da informação em euro, libra e dólar",
+    "21.4": "21.4 Freelance para biotecnologia, alimentos e ciências",
+    "21.5": "21.5 Como escolher a plataforma e cuidados",
 }
 
 
@@ -1869,6 +1875,13 @@ Rotas de conversão para quem já tem diploma em outra área e quer ingressar em
 {bloco_portais}"""
 
 
+def _ficha_curso(campos: list, titulo: str) -> str:
+    linhas = [[rotulo, valor] for rotulo, valor in campos if valor]
+    if not linhas:
+        return f"**{titulo}**"
+    return f"**{titulo}**\n\n" + _tabela(["Item", "Detalhe"], linhas)
+
+
 def _tabela_ano_grade(ano: dict) -> str:
     disciplinas = [
         d
@@ -1925,7 +1938,22 @@ def _secao_grade_upv(curriculos: dict, num_capitulo: int = 12) -> str:
 
     blocos = []
     for c in cursos:
-        blocos.append(f"**{c.get('curso', '')} ({c.get('sigla', '')}), {c.get('carga_total_ects', '')} ECTS, {c.get('centro', '')}**\n\n" + _bloco_grade_por_curso(c.get("anos", [])))
+        ficha = _ficha_curso(
+            [
+                ("Curso em português", c.get("curso_pt", "")),
+                ("Curso original", c.get("curso", "")),
+                ("Sigla", c.get("sigla", "")),
+                ("Área", c.get("area", "")),
+                ("Centro", c.get("centro", "")),
+                ("Duração", c.get("duracao", "")),
+                ("Carga total", f"{c.get('carga_total_ects', '')} ECTS" if c.get("carga_total_ects") else ""),
+                ("Itinerários e menções", c.get("mencao_ou_itinerarios", "")),
+                ("Idioma de instrução", c.get("idioma", "")),
+                ("Fonte oficial", _link_fonte("Página oficial do plano", c.get("url", ""))),
+            ],
+            f"Curso {c.get('sigla', '')}",
+        )
+        blocos.append(ficha + "\n\n" + _bloco_grade_por_curso(c.get("anos", [])))
     if cursos and cursos[0].get("lacunas"):
         blocos.append("**Lacunas declaradas:** " + "; ".join(f"{c.get('sigla', '')}: {c.get('lacunas', '')}" for c in cursos if c.get("lacunas")))
 
@@ -1966,10 +1994,23 @@ def _secao_grade_outras(curriculos: dict, num_capitulo: int = 12) -> str:
 
     blocos = []
     for c in cursos:
-        blocos.append(
-            f"**{c.get('universidade', '')} ({c.get('pais', '')}): {c.get('curso', '')}, {c.get('carga_total', '')} {c.get('sistema_creditos', 'ECTS')}, {c.get('propina', '')}**\n\n"
-            + _bloco_grade_por_curso(c.get("anos", []))
+        ficha = _ficha_curso(
+            [
+                ("Curso em português", c.get("curso_pt", "")),
+                ("Curso original", c.get("curso", "")),
+                ("Universidade", f"{c.get('universidade', '')}, {c.get('cidade', '')}, {c.get('pais', '')}".strip(", ") if c.get("cidade") else c.get("universidade", "")),
+                ("Nível e duração", f"{c.get('nivel', '')}, {c.get('duracao', '')}".strip(", ")),
+                ("Carga total", f"{c.get('carga_total', '')} {c.get('sistema_creditos', 'ECTS')}" if c.get("carga_total") else ""),
+                ("Área", c.get("area", "")),
+                ("Propina e taxa", c.get("propina", "")),
+                ("Classificação da taxa", c.get("classificacao_taxa", "")),
+                ("Idioma", c.get("idioma", "")),
+                ("Fonte oficial", _link_fonte("Página oficial do plano", c.get("url", ""))),
+                ("Lacunas da fonte", c.get("lacunas", "")),
+            ],
+            f"{c.get('universidade', '')}: {c.get('curso_pt', '') or c.get('curso', '')}",
         )
+        blocos.append(ficha + "\n\n" + _bloco_grade_por_curso(c.get("anos", [])))
 
     return f"""### {t6}
 
@@ -2036,6 +2077,68 @@ O mesmo tratamento dado à UPV no {_li('9.1')} aplicado a outras universidades p
 """ + "\n\n".join(blocos) + "\n"
 
 
+def _secao_trabalho_remoto(dados: dict, num_capitulo: int = 21) -> str:
+    n = num_capitulo
+    categorias = dados.get("categorias", {}) if isinstance(dados, dict) else {}
+    plataformas = dados.get("plataformas", []) if isinstance(dados, dict) else {}
+    plataformas = dados.get("plataformas", []) if isinstance(dados, dict) else []
+    cuidados = dados.get("cuidados", []) if isinstance(dados, dict) else []
+    if not plataformas:
+        return ""
+
+    t1 = TITULOS_SUBSECOES.get(f"{n}.1", f"{n}.1 Microtarefas e tarefas de pesquisa: revisão, análise, tradução e classificação")
+    t2 = TITULOS_SUBSECOES.get(f"{n}.2", f"{n}.2 Tradução, transcrição e revisão de textos")
+    t3 = TITULOS_SUBSECOES.get(f"{n}.3", f"{n}.3 Freelance de tecnologia da informação em euro, libra e dólar")
+    t4 = TITULOS_SUBSECOES.get(f"{n}.4", f"{n}.4 Freelance para biotecnologia, alimentos e ciências")
+    t5 = TITULOS_SUBSECOES.get(f"{n}.5", f"{n}.5 Como escolher a plataforma e cuidados")
+
+    def _tabela_categoria(categoria: str) -> str:
+        itens = [p for p in plataformas if p.get("categoria") == categoria]
+        if not itens:
+            return "_Nenhuma plataforma mapeada nesta edição._"
+        linhas = [
+            [
+                p.get("plataforma", ""),
+                f"{p.get('pais', '')} ({p.get('sede', '')})" if p.get("sede") else p.get("pais", ""),
+                p.get("tarefas", ""),
+                p.get("moeda", ""),
+                p.get("pagamento", ""),
+                p.get("requisitos", ""),
+                _link_fonte("Página oficial", p.get("url", "")),
+            ]
+            for p in itens
+        ]
+        return _tabela(
+            [
+                "Plataforma", "País e sede", "Tarefas oferecidas", "Moeda",
+                "Forma e periodicidade do pagamento", "Requisitos de entrada", "Fonte",
+            ],
+            linhas,
+        )
+
+    descricao = {
+        "microtarefas": "Tarefas curtas e pagas de pesquisa, classificação, análise e tradução, acessíveis sem diploma superior e com cadastro gratuito. São a porta de entrada mais rápida para gerar renda em EUR, GBP ou USD enquanto a rota principal (estudo ou trabalho) se consolida.",
+        "textos": "Plataformas de tradução, transcrição e revisão, em que a remuneração acompanha o volume produzido e a qualificação em testes da própria plataforma. Textos técnicos e científicos têm boa demanda.",
+        "ti": "Projetos e vagas remotas de tecnologia, com pagamento em euro, libra ou dólar. O idioma e a comprovação de portfólio contam mais que o diploma na maioria dos anúncios.",
+        "ciencias": "Plataformas dedicadas a consultoria e projetos científicos, incluindo biotecnologia, dispositivos médicos, saúde e alimentos, em que a formação acadêmica é o diferencial de entrada.",
+    }
+
+    blocos = []
+    for chave, titulo in (("microtarefas", t1), ("textos", t2), ("ti", t3), ("ciencias", t4)):
+        if not any(p.get("categoria") == chave for p in plataformas):
+            continue
+        blocos.append(f"### {titulo}\n\n{descricao.get(chave, '')}\n\n{_tabela_categoria(chave)}")
+
+    linhas_cuidados = "\n".join(f"- {c}" for c in cuidados) if cuidados else ""
+    if linhas_cuidados:
+        blocos.append(f"### {t5}\n\n{linhas_cuidados}")
+
+    if not blocos:
+        return ""
+
+    return "\n\n".join(blocos) + "\n"
+
+
 def _secao_plataformas(plataformas, palavras) -> str:
     linhas = [
         [
@@ -2094,6 +2197,7 @@ def gerar_markdown() -> str:
     ingresso = carregar_json("ingresso_graduados.json") or {}
     carga = carregar_json("carga_horaria.json") or {}
     cursos = carregar_json("cursos_stem.json") or {}
+    trabalho_remoto = carregar_json("trabalho_remoto.json") or {}
     univ = carregar_json("universidades_publicas.json") or {}
     curriculos_upv = carregar_json("upv_curriculos.json") or {}
     curriculos_outras = carregar_json("curriculos_outras.json") or {}
@@ -2395,6 +2499,7 @@ Empresas e instituições de referência para busca direta de vagas por setor, o
 
 ## {H[20]}
 
+
 EUROSTAT. **Monthly minimum wages - bi-annual data** (`earn_mw_cur`). União Europeia. Disponível em: [https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur](https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur). Acesso em: {DATA_DOC}.
 
 EUROSTAT. **Tax rate on labour** (`earn_nt_taxrate`). União Europeia. Disponível em: [https://ec.europa.eu/eurostat/databrowser/view/earn_nt_taxrate](https://ec.europa.eu/eurostat/databrowser/view/earn_nt_taxrate). Acesso em: {DATA_DOC}.
@@ -2428,6 +2533,12 @@ UNIVERSITAT POLITÈCNICA DE VALÈNCIA. **Catálogo de grados y másteres**. Disp
 ---
 
 *As fontes de cada dado estão declaradas nas tabelas, no {_lc(2)} (procedência) e no {_lc(20)} (referências).*
+
+## {H[21]}
+
+Enquanto a rota principal (estudo ou trabalho presencial na Europa) se consolida, existe renda imediata pelo trabalho remoto: microtarefas de revisão, análise, tradução e classificação, além de projetos de freelance nas duas áreas. Todas as plataformas abaixo foram verificadas nesta edição e pagam em euro, libra ou dólar, conforme a moeda declarada na página oficial.
+
+{_secao_trabalho_remoto(trabalho_remoto)}
 """
     corpo = corpo.replace("—", ":").replace("–", "-")
     corpo = "\n".join(l for l in corpo.split("\n") if l.strip() != "---")

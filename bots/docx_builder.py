@@ -490,6 +490,7 @@ def converter_md_para_docx(md_texto: str, caminho: str) -> None:
     secao_atual = "retrato"
     pagina_com_conteudo = False
     na_capa = False
+    linhas_capa = 0
 
     blocos = _blocos_md(md_texto.split("\n"))
 
@@ -498,7 +499,7 @@ def converter_md_para_docx(md_texto: str, caminho: str) -> None:
     pendente = []
 
     def _emitir(bloco):
-        nonlocal secao_atual, pagina_com_conteudo, na_capa, id_marcador
+        nonlocal secao_atual, pagina_com_conteudo, na_capa, linhas_capa, id_marcador
 
         tipo = bloco[0]
         bloco_anterior = _ultimo_emitido[0] if _ultimo_emitido[0] else None
@@ -514,6 +515,10 @@ def converter_md_para_docx(md_texto: str, caminho: str) -> None:
             par.paragraph_format.keep_with_next = True
             par.paragraph_format.space_before = Pt(14 if nivel > 1 else 20)
             par.paragraph_format.space_after = Pt(6)
+            if nivel == 0:
+                par.paragraph_format.space_before = Pt(0)
+                par.paragraph_format.space_after = Pt(40)
+                par.paragraph_format.line_spacing = 1.5
             if quebrar_antes:
                 par.paragraph_format.page_break_before = True
             if nivel == 0:
@@ -579,11 +584,22 @@ def converter_md_para_docx(md_texto: str, caminho: str) -> None:
             _adicionar_formatado(par, bloco[1])
             if na_capa:
                 par.alignment = WD_ALIGN_PARAGRAPH.CENTER
+                linhas_capa += 1
+                par.paragraph_format.space_before = Pt(30 if linhas_capa == 1 else 12)
+                par.paragraph_format.space_after = Pt(12)
+                par.paragraph_format.line_spacing = 1.5
+                if linhas_capa == 1:
+                    for run in par.runs:
+                        run.bold = True
+                        run.font.size = Pt(16)
+                else:
+                    for run in par.runs:
+                        run.font.size = Pt(13)
             else:
                 par.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
-            par.paragraph_format.space_before = Pt(4)
-            par.paragraph_format.space_after = Pt(8)
-            par.paragraph_format.line_spacing = 1.15
+                par.paragraph_format.space_before = Pt(4)
+                par.paragraph_format.space_after = Pt(8)
+                par.paragraph_format.line_spacing = 1.15
             pagina_com_conteudo = True
 
         _ultimo_emitido[0] = tipo

@@ -74,21 +74,27 @@ Classificação: Documento técnico de apoio à decisão
 12.3 Rotas de conversão de graduação para esses cursos .......... 103
 12.4 Requisitos, prazos e custos de admissão .......... 105
 12.5 Grade curricular dos graus da UPV (Ciência da Computação e Biotecnologia) .......... 107
-12.6 Grade curricular em outras universidades sem propina .......... 121
-13. TRIBUTAÇÃO COMPARADA .......... 140
-14. MERCADO DE TRABALHO: VAGAS COLETADAS .......... 141
-14.1 Distribuição por país .......... 141
-14.2 Vagas coletadas online (com fonte, data de publicação e link) .......... 142
-14.3 Base de referência: vagas de referência por país .......... 261
-14.4 Vagas coletadas em portais de emprego (cargo original e em português) .......... 265
-14.5 Vagas de perfil técnico e vocacional nas duas áreas .......... 345
-15. SALÁRIOS E REFERÊNCIAS DE MERCADO .......... 354
-15.1 Faixas salariais por cargo e área .......... 354
-16. EMPRESAS E INSTITUIÇÕES-ALVO .......... 355
-17. PLATAFORMAS DE BUSCA E PALAVRAS-CHAVE .......... 356
-18. SEGURANÇA: GOLPES E RED FLAGS .......... 357
-19. PLANO DE AÇÃO .......... 359
-20. REFERÊNCIAS .......... 363
+12.6 Grade curricular em outras universidades sem propina .......... 122
+13. TRIBUTAÇÃO COMPARADA .......... 146
+14. MERCADO DE TRABALHO: VAGAS COLETADAS .......... 147
+14.1 Distribuição por país .......... 147
+14.2 Vagas coletadas online (com fonte, data de publicação e link) .......... 148
+14.3 Base de referência: vagas de referência por país .......... 267
+14.4 Vagas coletadas em portais de emprego (cargo original e em português) .......... 271
+14.5 Vagas de perfil técnico e vocacional nas duas áreas .......... 351
+15. SALÁRIOS E REFERÊNCIAS DE MERCADO .......... 360
+15.1 Faixas salariais por cargo e área .......... 360
+16. EMPRESAS E INSTITUIÇÕES-ALVO .......... 361
+17. PLATAFORMAS DE BUSCA E PALAVRAS-CHAVE .......... 362
+18. SEGURANÇA: GOLPES E RED FLAGS .......... 363
+19. PLANO DE AÇÃO .......... 365
+20. REFERÊNCIAS .......... 369
+21. TRABALHO REMOTO: MICROTAREFAS E FREELANCE EM EURO, LIBRA E DÓLAR .......... 370
+21.1 Microtarefas e tarefas de pesquisa: revisão, análise, tradução e classificação .......... 371
+21.2 Tradução, transcrição e revisão de textos .......... 372
+21.3 Freelance de tecnologia da informação em euro, libra e dólar .......... 373
+21.4 Freelance para biotecnologia, alimentos e ciências .......... 374
+21.5 Como escolher a plataforma e cuidados .......... 375
 
 ## 1. INTRODUÇÃO
 
@@ -1597,7 +1603,20 @@ Grades curriculares oficiais dos graus da Universitat Politècnica de Valência 
 | GIIROB | Grado en Informática Industrial y Robótica | Graduação em Informática Industrial e Robótica | Informática Industrial e Robótica | ETSINF (Valência) e EPSA (Alcoy) | 240 ECTS | 4 anos | 79 | espanhol (castellano) | [Página oficial](https://www.upv.es/titulaciones/GIIROB/indexc.html) |
 | GIOI | Grado en Ingeniería de Organización Industrial | Graduação em Engenharia de Organização Industrial | Engenharia de Organização Industrial | ETSII | 240 ECTS | 4 anos | 110 | espanhol (castellano) | [Página oficial](https://www.upv.es/titulaciones/GIOI/indexc.html) |
 
-**Grado en Biotecnología (GB), 240 ECTS, ETSIAMN**
+**Curso GB**
+
+| Item | Detalhe |
+|---|---|
+| Curso em português | Graduação em Biotecnologia |
+| Curso original | Grado en Biotecnología |
+| Sigla | GB |
+| Área | Biotecnologia |
+| Centro | ETSIAMN |
+| Duração | 4 anos |
+| Carga total | 240 ECTS |
+| Itinerários e menções | Intensificações (optativas de especialização): "Biotecnología Animal y Humana" (Biologia molecular do câncer; Biotecnologia criminal e forense; Biotecnologia da reprodução; Cultivos de células e tecidos animais; Desenvolvimento e ação de fármacos; Introdução à biomedicina - 28,5 ECTS ofertados) e "Biotecnología Vegetal y Agroalimentaria" (Bioquímica e Biologia Molecular de Plantas; Biotecnologia agroalimentar; Cultivo in vitro e transformação genética de plantas; Melhoramento genético vegetal - 19,5 ECTS ofertados). A optatividade total do grau é de 34,5 ECTS, com máximo de 6 ECTS de práticas externas curriculares. |
+| Idioma de instrução | espanhol (castellano) |
+| Fonte oficial | [Página oficial do plano](https://www.upv.es/titulaciones/GB/indexc.html) |
 
 **1º ano**
 
@@ -1691,7 +1710,20 @@ Grades curriculares oficiais dos graus da Universitat Politècnica de Valência 
 | Trabajo Fin de Grado (Trabalho de fim de graduação) | 12 | obrigatória |
 | Total do 4º ano | 36 | ECTS |
 
-**Grado en Ciencia de Datos (GCD), 240 ECTS, ETSINF**
+**Curso GCD**
+
+| Item | Detalhe |
+|---|---|
+| Curso em português | Graduação em Ciência de Dados |
+| Curso original | Grado en Ciencia de Datos |
+| Sigla | GCD |
+| Área | Ciência de Dados |
+| Centro | ETSINF |
+| Duração | 4 anos |
+| Carga total | 240 ECTS |
+| Itinerários e menções | Sem menções nem itinerários curriculares publicados no plano oficial de 2026-2027. |
+| Idioma de instrução | espanhol (castellano); a página oficial indica que algumas disciplinas obrigatórias e optativas são ministradas em inglês |
+| Fonte oficial | [Página oficial do plano](https://www.upv.es/titulaciones/GCD/indexc.html) |
 
 **1º ano**
 
@@ -1788,7 +1820,20 @@ Grades curriculares oficiais dos graus da Universitat Politècnica de Valência 
 | Web Data Analytics (Análise de dados web) | 4.5 | optativa |
 | Total do 4º ano | 51 | ECTS |
 
-**Grado en Ciencia y Tecnología de los Alimentos (GCTA), 240 ECTS, ETSIAMN**
+**Curso GCTA**
+
+| Item | Detalhe |
+|---|---|
+| Curso em português | Graduação em Ciência e Tecnologia de Alimentos |
+| Curso original | Grado en Ciencia y Tecnología de los Alimentos |
+| Sigla | GCTA |
+| Área | Ciência e Tecnologia de Alimentos |
+| Centro | ETSIAMN |
+| Duração | 4 anos |
+| Carga total | 240 ECTS |
+| Itinerários e menções | Sem menções nem itinerários curriculares publicados no plano oficial de 2026-2027. |
+| Idioma de instrução | espanhol (castellano) |
+| Fonte oficial | [Página oficial do plano](https://www.upv.es/titulaciones/GCTA/indexc.html) |
 
 **1º ano**
 
@@ -1871,7 +1916,20 @@ Grades curriculares oficiais dos graus da Universitat Politècnica de Valência 
 | Trabajo final de grado (Trabalho de fim de graduação) | 12 | obrigatória |
 | Total do 4º ano | 96 | ECTS |
 
-**Grado en Ingeniería Informática (GII), 240 ECTS, ETSINF (Valência) e EPSA (Alcoy)**
+**Curso GII**
+
+| Item | Detalhe |
+|---|---|
+| Curso em português | Graduação em Engenharia Informática |
+| Curso original | Grado en Ingeniería Informática |
+| Sigla | GII |
+| Área | Engenharia Informática |
+| Centro | ETSINF (Valência) e EPSA (Alcoy) |
+| Duração | 4 anos |
+| Carga total | 240 ECTS |
+| Itinerários e menções | 5 menções, cada uma com a sua lista de optativas: Ingeniería del Software (48 ECTS ofertados), Ingeniería de Computadores (52,5 ECTS ofertados), Computación (48 ECTS), Sistemas de Información (48 ECTS) e Tecnologías de la Información (48 ECTS). A optatividade total do grau é de 75 ECTS. Título com selo EURO-INF e integrado num percurso académico sucessivo (PARS) com o MUIINF. |
+| Idioma de instrução | espanhol (castellano) |
+| Fonte oficial | [Página oficial do plano](https://www.upv.es/titulaciones/GII/indexc.html) |
 
 **1º ano**
 
@@ -2029,7 +2087,20 @@ Grades curriculares oficiais dos graus da Universitat Politècnica de Valência 
 | Valencià tècnic - C2 (Valenciano técnico C2) | 4.5 | optativa |
 | Total do 4º ano | 84 | ECTS |
 
-**Grado en Inteligencia Artificial (GIAR), 240 ECTS, ETSINF (Valência) e EPSA (Alcoy)**
+**Curso GIAR**
+
+| Item | Detalhe |
+|---|---|
+| Curso em português | Graduação em Inteligência Artificial |
+| Curso original | Grado en Inteligencia Artificial |
+| Sigla | GIAR |
+| Área | Inteligência Artificial |
+| Centro | ETSINF (Valência) e EPSA (Alcoy) |
+| Duração | 4 anos |
+| Carga total | 240 ECTS |
+| Itinerários e menções | Sem menções. O grau é oferecido em dois itinerários de campus (não curriculares): ETSINF - Campus de Vera (Valência) e EPSA - Campus de Alcoy. |
+| Idioma de instrução | espanhol (castellano) |
+| Fonte oficial | [Página oficial do plano](https://www.upv.es/titulaciones/GIAR/indexc.html) |
 
 **1º ano**
 
@@ -2091,7 +2162,20 @@ Grades curriculares oficiais dos graus da Universitat Politècnica de Valência 
 | Trabajo Fin de Grado (Trabalho de fim de graduação) | 12 | obrigatória |
 | Total do 4º ano | 42 | ECTS |
 
-**Grado en Informática Industrial y Robótica (GIIROB), 240 ECTS, ETSINF (Valência) e EPSA (Alcoy)**
+**Curso GIIROB**
+
+| Item | Detalhe |
+|---|---|
+| Curso em português | Graduação em Informática Industrial e Robótica |
+| Curso original | Grado en Informática Industrial y Robótica |
+| Sigla | GIIROB |
+| Área | Informática Industrial e Robótica |
+| Centro | ETSINF (Valência) e EPSA (Alcoy) |
+| Duração | 4 anos |
+| Carga total | 240 ECTS |
+| Itinerários e menções | Sem menções publicadas. O grau é oferecido em dois itinerários de campus (não curriculares): ETSINF - Campus de Vera (Valência) e EPSA - Campus de Alcoy. |
+| Idioma de instrução | espanhol (castellano) |
+| Fonte oficial | [Página oficial do plano](https://www.upv.es/titulaciones/GIIROB/indexc.html) |
 
 **1º ano**
 
@@ -2196,7 +2280,20 @@ Grades curriculares oficiais dos graus da Universitat Politècnica de Valência 
 | Web Data Analytics (Análise de dados web) | 4.5 | optativa |
 | Total do 4º ano | 51 | ECTS |
 
-**Grado en Ingeniería de Organización Industrial (GIOI), 240 ECTS, ETSII**
+**Curso GIOI**
+
+| Item | Detalhe |
+|---|---|
+| Curso em português | Graduação em Engenharia de Organização Industrial |
+| Curso original | Grado en Ingeniería de Organización Industrial |
+| Sigla | GIOI |
+| Área | Engenharia de Organização Industrial |
+| Centro | ETSII |
+| Duração | 4 anos |
+| Carga total | 240 ECTS |
+| Itinerários e menções | Sem menções nem itinerários curriculares publicados no plano oficial de 2026-2027. Título com selo EUR-ACE. |
+| Idioma de instrução | espanhol (castellano) |
+| Fonte oficial | [Página oficial do plano](https://www.upv.es/titulaciones/GIOI/indexc.html) |
 
 **1º ano**
 
@@ -2359,7 +2456,21 @@ Grades curriculares de cursos correlatos (ciência de dados, informática, intel
 | Alemanha | Christian-Albrechts-Universität zu Kiel (CAU Kiel) | B.Sc. Ökotrophologie, direção Ernährungs- und Lebensmittelwissenschaften (Bachelor of Science em Nutrição - Ciência e Tecnologia de Alimentos) - FPO 2021 (planos Stand 21.06.2024) | Bacharelado em Nutrição e Ciências Alimentares, direção Ernährungs- und Lebensmittelwissenschaften (Bachelor of Science em Nutrição - Ciência e Tecnologia de Alimentos) - FPO 2021 (planos Stand 21.06.2024) | Ciência e Tecnologia de Alimentos / Nutrição | 3 anos (6 semestres; 180 LP) | 180 | sem propina (universidade pública de Schleswig-Holstein); Semesterbeitrag de 403,00 € no Sommersemester 2027 (pago ao Studentenwerk Schleswig-Holstein; inclui bilhete semestral; valor reajustado a cada semestre) | alemão (língua de instrução) | [Página oficial](https://www.studium.uni-kiel.de/de/studienangebot/studienfaecher/oekotrophologie-ba) |
 | Alemanha | Martin-Luther-Universität Halle-Wittenberg (MLU Halle) | B.Sc. Bioinformatik (Bachelor of Science em Bioinformática) - Regelstudienplan PO 2023 (WS 2023/24) | B.Sc. Bioinformática (Bachelor of Science em Bioinformática) - Regelstudienplan PO 2023 (WS 2023/24) | Bioinformática / Biotecnologia (ciências da vida + informática) | 3 anos (6 semestres; 180 LP) | 180 | sem propina (universidade pública da Saxônia-Anhalt); Semesterbeitrag de 315,30 € por semestre, composto por: 90,00 € de contribuição ao Studentenwerk + 208,80 € de bilhete semestral da Alemanha + 16,50 € de contribuição da associação estudantil (valores das Beitragsordnungen oficiais de 2025; a contribuição estudantil de 16,50 € aplica-se a partir do semestre de verão de 2026) | alemão (língua de instrução) | [Página oficial](https://www.informatik.uni-halle.de/studium/studiengaenge/bachelor_bioinformatik/) |
 
-**Rheinische Friedrich-Wilhelms-Universität Bonn (Universität Bonn) (DE): B.Sc. Informatik (Bachelor of Science em Ciência da Computação), 180 ECTS, sem propina (universidade pública); Beitrag Sozial (contribuição semestral estudantil) de 363,07 € no WS 2026/27 (inclui bilhete semestral da Alemanha)**
+**Rheinische Friedrich-Wilhelms-Universität Bonn (Universität Bonn): Bacharelado em Ciência da Computação**
+
+| Item | Detalhe |
+|---|---|
+| Curso em português | Bacharelado em Ciência da Computação |
+| Curso original | B.Sc. Informatik (Bachelor of Science em Ciência da Computação) |
+| Universidade | Rheinische Friedrich-Wilhelms-Universität Bonn (Universität Bonn) |
+| Nível e duração | Graduação (B.Sc.), 3 anos (6 semestres; 180 ECTS) |
+| Carga total | 180 ECTS |
+| Área | Ciência da Computação / Informática |
+| Propina e taxa | sem propina (universidade pública); Beitrag Sozial (contribuição semestral estudantil) de 363,07 € no WS 2026/27 (inclui bilhete semestral da Alemanha) |
+| Classificação da taxa | gratuita (sem propina; taxa semestral 363,07 €) |
+| Idioma | alemão (língua de instrução) |
+| Fonte oficial | [Página oficial do plano](https://www.informatik.uni-bonn.de/de/studium/bachelor/informatik-bsc/informatik-bachelor) |
+| Lacunas da fonte | A página oficial do curso organiza os módulos por semestre (1.º a 6.º) e não lista os ECTS no HTML; os créditos (LP = Leistungspunkte = ECTS) foram retirados do Modulhandbuch oficial (https://www.informatik.uni-bonn.de/de/studium/pruefungsamt/dokumente/modulhandbuch-20260930-bsc-informatik-2019.pdf, WS 2026/27, status 200). Um dos dois módulos de Matemática Aplicada (Numerik ou Stochastik) é obrigatório. Os Wahlpflichtmodule somam, no programa, ~65 ECTS; a soma exata depende da escolha individual. bootstrap: total = 180 ECTS (9+9+9+9+9+6+6 = 57 no 1.º ano; 6+9+6+6+6+6+4 = 43 + Wahlpflicht obrigatórios do 2.º ano; 9+12+2 = 23 + Wahlpflicht no 3.º ano). |
 
 **1º ano**
 
@@ -2398,7 +2509,21 @@ Grades curriculares de cursos correlatos (ciência de dados, informática, intel
 | Wahlpflichtmodule / fachfremde Wahlpflichtmodule | 38 | optativa (Wahlpflicht) |
 | Total do 3º ano | 61 | ECTS |
 
-**Technische Universität Dresden (TU Dresden) (DE): B.Sc. Informatik (Bachelor of Science em Ciência da Computação - regulamento PO 2025), 180 ECTS (LP - Leistungspunkte), sem propina (universidade pública); Semesterbeitrag (contribuição semestral) de 361,00 € no WS 2026/27 (inclui bilhete semestral)**
+**Technische Universität Dresden (TU Dresden): Bacharelado em Ciência da Computação**
+
+| Item | Detalhe |
+|---|---|
+| Curso em português | Bacharelado em Ciência da Computação |
+| Curso original | B.Sc. Informatik (Bachelor of Science em Ciência da Computação - regulamento PO 2025) |
+| Universidade | Technische Universität Dresden (TU Dresden) |
+| Nível e duração | Graduação (B.Sc.), 3 anos (6 semestres; 180 LP/ECTS) |
+| Carga total | 180 ECTS (LP - Leistungspunkte) |
+| Área | Ciência da Computação / Informática |
+| Propina e taxa | sem propina (universidade pública); Semesterbeitrag (contribuição semestral) de 361,00 € no WS 2026/27 (inclui bilhete semestral) |
+| Classificação da taxa | gratuita (sem propina; taxa semestral 361,00 €) |
+| Idioma | alemão (língua de instrução) |
+| Fonte oficial | [Página oficial do plano](https://tu-dresden.de/ing/informatik/studium/studienangebot/bachelor-studiengaenge/informatik-po-2025) |
+| Lacunas da fonte | A página oficial do curso NÃO lista as disciplinas por ano em HTML; o plano por semestre e os créditos (LP) foram extraídos do Studienablaufplan oficial (PDF) para o WS 2026/27: https://tu-dresden.de/ing/informatik/ressourcen/dateien/studium/studien_und_pruefungsordnungen/2026-2027-WiSe-BA-Informatik-StAP.pdf (status 200). Totais oficiais por semestre no plano: 30/30/30/30/29/31 LP = 180. O módulo Schlüsselkompetenzen (5 LP) transcorre nos 1.º e 2.º semestres. As listagens de módulos das áreas Wahlpflicht (ÜQu 5 LP, Bachelorpraktikum 6 LP, Fachliche Vertiefung 24 LP) foram resumidas. |
 
 **1º ano**
 
@@ -2445,7 +2570,21 @@ Grades curriculares de cursos correlatos (ciência de dados, informática, intel
 | Fachliche Vertiefung (Aprofundamento temático; 24 LP no total, ex.: Digitale Signalverarbeitung, Informations- und Kodierungstheorie, High Performance Computing, Advanced Computer Networks, Foundations of Data Visualisation, Model Checking, Compilerbau) | 24 | optativa (Wahlpflicht) |
 | Total do 3º ano | 65 | ECTS |
 
-**Alma Mater Studiorum - Università di Bologna (IT): Corso di Laurea (Triennale) in Informatica, 180 CFU (crediti formativi universitari = ECTS), sem mensalidade, mas há contribuição anual: quota fixa de 157,04 €/ano + parte variável calculada sobre o ISEE; isenção total da parte variável com ISEE ≤ 27.000 €; máximo definido por curso (ver lista de importos)**
+**Alma Mater Studiorum - Università di Bologna: Graduação (3 anos) em Informática**
+
+| Item | Detalhe |
+|---|---|
+| Curso em português | Graduação (3 anos) em Informática |
+| Curso original | Corso di Laurea (Triennale) in Informatica |
+| Universidade | Alma Mater Studiorum - Università di Bologna |
+| Nível e duração | Graduação (1º ciclo, Laurea), 3 anos (180 CFU) |
+| Carga total | 180 CFU (crediti formativi universitari = ECTS) |
+| Área | Ciência da Computação / Informática |
+| Propina e taxa | sem mensalidade, mas há contribuição anual: quota fixa de 157,04 €/ano + parte variável calculada sobre o ISEE; isenção total da parte variável com ISEE ≤ 27.000 €; máximo definido por curso (ver lista de importos) |
+| Classificação da taxa | taxa anual única (mínimo 157,04 €/ano; variável por ISEE, isenta até ISEE 27.000 €) |
+| Idioma | italiano |
+| Fonte oficial | [Página oficial do plano](https://corsi.unibo.it/laurea/informatica/insegnamenti/piano/2026/6640/000/000/2026) |
+| Lacunas da fonte | Soma dos CFU das linhas agregadas = 174; o plano oficial completa 180 CFU com as escolhas do estudante (as opções equivalentes de 6 CFU foram agrupadas em uma única linha de 12 CFU). |
 
 **1º ano**
 
@@ -2487,7 +2626,20 @@ Grades curriculares de cursos correlatos (ciência de dados, informática, intel
 | A scelta dello studente (escolha do estudante, 12 CFU): Progetto di sistemi virtuali, Laboratorio di applicazioni mobili, Laboratorio di making, Storia dell'informatica e dei dispositivi di calcolo, Strategia aziendale | 12 | optativa |
 | Total do 3º ano | 57 | ECTS |
 
-**Alma Mater Studiorum - Università di Bologna (IT): Corso di Laurea (Triennale) in Biotecnologie (classe L-2), 180 CFU (crediti formativi universitari = ECTS), sem mensalidade, mas há contribuição anual: quota fixa de 157,04 €/ano + parte variável calculada sobre o ISEE; isenção total da parte variável com ISEE ≤ 27.000 €; máximo definido por curso (ver lista de importos)**
+**Alma Mater Studiorum - Università di Bologna: Graduação (3 anos) em Biotecnologia (classe L-2)**
+
+| Item | Detalhe |
+|---|---|
+| Curso em português | Graduação (3 anos) em Biotecnologia (classe L-2) |
+| Curso original | Corso di Laurea (Triennale) in Biotecnologie (classe L-2) |
+| Universidade | Alma Mater Studiorum - Università di Bologna |
+| Nível e duração | Graduação (1º ciclo, Laurea), 3 anos (180 CFU) |
+| Carga total | 180 CFU (crediti formativi universitari = ECTS) |
+| Área | Biotecnologia / Ciências da Vida |
+| Propina e taxa | sem mensalidade, mas há contribuição anual: quota fixa de 157,04 €/ano + parte variável calculada sobre o ISEE; isenção total da parte variável com ISEE ≤ 27.000 €; máximo definido por curso (ver lista de importos) |
+| Classificação da taxa | taxa anual única (mínimo 157,04 €/ano; variável por ISEE, isenta até ISEE 27.000 €) |
+| Idioma | italiano |
+| Fonte oficial | [Página oficial do plano](https://corsi.unibo.it/laurea/Biotecnologie/insegnamenti/piano/2026/6337/000/000/2026) |
 
 **1º ano**
 
@@ -2532,7 +2684,20 @@ Grades curriculares de cursos correlatos (ciência de dados, informática, intel
 | Attività formative a scelta dello studente (mín. 12 CFU): Biotecnologie cellulari, Biotecnologie agroambientali e alimentari, Biotecnologie della produzione animale, Biotecnologie vegetali per la produzione di bioenergia, Biotecnologie virali e microbiche, Chimica farmaceutica e tecnologie per la proteomica, Patologia molecolare e diagnostica, Tecniche e metodi di biologia molecolare, Tirocinio a scelta | 12 | optativa |
 | Total do 3º ano | 62 | ECTS |
 
-**Alma Mater Studiorum - Università di Bologna (IT): Corso di Laurea (Triennale) in Ingegneria Informatica, 180 CFU (crediti formativi universitari = ECTS), sem mensalidade, mas há contribuição anual: quota fixa de 157,04 €/ano + parte variável calculada sobre o ISEE; isenção total da parte variável com ISEE ≤ 27.000 €; máximo definido por curso (ver lista de importos)**
+**Alma Mater Studiorum - Università di Bologna: Graduação (3 anos) em Engenharia Informática**
+
+| Item | Detalhe |
+|---|---|
+| Curso em português | Graduação (3 anos) em Engenharia Informática |
+| Curso original | Corso di Laurea (Triennale) in Ingegneria Informatica |
+| Universidade | Alma Mater Studiorum - Università di Bologna |
+| Nível e duração | Graduação (1º ciclo, Laurea), 3 anos (180 CFU) |
+| Carga total | 180 CFU (crediti formativi universitari = ECTS) |
+| Área | Engenharia Informática (Ciência da Computação aplicada) |
+| Propina e taxa | sem mensalidade, mas há contribuição anual: quota fixa de 157,04 €/ano + parte variável calculada sobre o ISEE; isenção total da parte variável com ISEE ≤ 27.000 €; máximo definido por curso (ver lista de importos) |
+| Classificação da taxa | taxa anual única (mínimo 157,04 €/ano; variável por ISEE, isenta até ISEE 27.000 €) |
+| Idioma | italiano |
+| Fonte oficial | [Página oficial do plano](https://corsi.unibo.it/laurea/IngegneriaInformatica/insegnamenti/piano/2026/6668/000/000/2026) |
 
 **1º ano**
 
@@ -2574,7 +2739,21 @@ Grades curriculares de cursos correlatos (ciência de dados, informática, intel
 | A scelta dello studente (12 CFU, escolha 2 de 6): Laboratorio di intelligenza artificiale e machine learning, Laboratorio di amministrazione di sistemi, Laboratorio di cybersecurity ed ethical hacking, Tirocinio, Affidabilità e controllo della qualità, Diritto dell'informatica, Progettazione di applicazioni web | 12 | optativa |
 | Total do 3º ano | 57 | ECTS |
 
-**Université Paris-Saclay (université publique) (FR): Licence Informatique (L1 Portail Mathématiques-Informatique, L2 Informatique, L3 Informatique), 180 ECTS, direitos de inscrição nacionais 2026/27: 178 €/ano (cursus Licence) para estudantes da UE/EEE/Suíça; direitos diferenciados para extracomunitários: 2.902 €/ano no 1.º ciclo (licence); isenções possíveis (bolsas, recursos, acordos)**
+**Université Paris-Saclay (université publique): Licenciatura em Informática**
+
+| Item | Detalhe |
+|---|---|
+| Curso em português | Licenciatura em Informática |
+| Curso original | Licence Informatique (L1 Portail Mathématiques-Informatique, L2 Informatique, L3 Informatique) |
+| Universidade | Université Paris-Saclay (université publique) |
+| Nível e duração | Graduação (1º ciclo, Licence), 3 anos (180 ECTS) |
+| Carga total | 180 ECTS |
+| Área | Ciência da Computação / Informática |
+| Propina e taxa | direitos de inscrição nacionais 2026/27: 178 €/ano (cursus Licence) para estudantes da UE/EEE/Suíça; direitos diferenciados para extracomunitários: 2.902 €/ano no 1.º ciclo (licence); isenções possíveis (bolsas, recursos, acordos) |
+| Classificação da taxa | taxa anual única (178 €/ano taxa nacional; 2.902 €/ano direitos diferenciados não-UE, com possibilidade de isenção) |
+| Idioma | francês |
+| Fonte oficial | [Página oficial do plano](https://www.universite-paris-saclay.fr/formation/licence/informatique) |
+| Lacunas da fonte | As informações detalhadas por ano (ECTS, semestre) vêm das 'fiches détaillées' oficiais em PDF da universidade (nós /print/pdf/node/3224 para a menção, 925589 para a L1, 80011 para a L2 e 80014 para a L3; todas com status 200). As UE transverses foram agregadas em uma linha por ano por conterem longas listas de opções equivalentes; a soma agregada (181 ECTS) difere do total oficial de 180 ECTS apenas por esse arredondamento/agregação de opções mutuamente exclusivas. |
 
 **1º ano**
 
@@ -2629,7 +2808,21 @@ Grades curriculares de cursos correlatos (ciência de dados, informática, intel
 | UE libre + Anglais - FSO - L3 S6 (2,5 ECTS, 1 UE entre 6) | 2.5 | transversal |
 | Total do 3º ano | 60 | ECTS |
 
-**Université Paris-Saclay (université publique) (FR): Licence Sciences de la Vie - percurso L1 Portail BCST, L2 Interface Biologie-Chimie, L3 Aspects Moléculaires et Cellulaires du Vivant, 180 ECTS, direitos de inscrição nacionais 2026/27: 178 €/ano (cursus Licence) para estudantes da UE/EEE/Suíça; direitos diferenciados para extracomunitários: 2.902 €/ano no 1.º ciclo (licence); isenções possíveis (bolsas, recursos, acordos)**
+**Université Paris-Saclay (université publique): Licenciatura em Ciências da Vida - percurso L1 Portail BCST, L2 Interface Biologie-Chimie, L3 Aspects Moléculaires et Cellulaires du Vivant**
+
+| Item | Detalhe |
+|---|---|
+| Curso em português | Licenciatura em Ciências da Vida - percurso L1 Portail BCST, L2 Interface Biologie-Chimie, L3 Aspects Moléculaires et Cellulaires du Vivant |
+| Curso original | Licence Sciences de la Vie - percurso L1 Portail BCST, L2 Interface Biologie-Chimie, L3 Aspects Moléculaires et Cellulaires du Vivant |
+| Universidade | Université Paris-Saclay (université publique) |
+| Nível e duração | Graduação (1º ciclo, Licence), 3 anos (180 ECTS) |
+| Carga total | 180 ECTS |
+| Área | Biotecnologia / Ciências da Vida |
+| Propina e taxa | direitos de inscrição nacionais 2026/27: 178 €/ano (cursus Licence) para estudantes da UE/EEE/Suíça; direitos diferenciados para extracomunitários: 2.902 €/ano no 1.º ciclo (licence); isenções possíveis (bolsas, recursos, acordos) |
+| Classificação da taxa | taxa anual única (178 €/ano taxa nacional; 2.902 €/ano direitos diferenciados não-UE, com possibilidade de isenção) |
+| Idioma | francês |
+| Fonte oficial | [Página oficial do plano](https://www.universite-paris-saclay.fr/formation/licence/sciences-de-la-vie) |
+| Lacunas da fonte | A 'License Sciences de la Vie' da Paris-Saclay é oferecida em múltiplos percursos (BCST, Biologia, iBC, AMCV, BOE, ESVT); foram usados os percursos L1 Portail BCST, L2 Interface Biologie-Chimie e L3 Aspects Moléculaires et Cellulaires du Vivant (páginas oficiais com status 200 e fichas PDF oficiais). O total de 180 ECTS resulta da soma das três licenças anuais (60 + 60 + 60). A soma agregada das linhas (184 ECTS) supera 180 porque as UE 'à choix' equivalentes foram somadas em uma única linha por ano; o estudante escolhe apenas uma UE de cada lista. |
 
 **1º ano**
 
@@ -2689,7 +2882,21 @@ Grades curriculares de cursos correlatos (ciência de dados, informática, intel
 | Transverse: Sciences, Techniques, Imaginaires (4,5) ou Ergonomie, Santé, Travail (4,5), Anglais FSO L3 S5 (2,5, 1 UE entre 6) | 7 | transversal/optativa |
 | Total do 3º ano | 35 | ECTS |
 
-**Universidad de Granada (universidade pública) (ES): Grado en Ingeniería Informática, 240 ECTS (créditos), não há propina mensal; aplicam-se preços públicos por crédito ECTS definidos por decreto da Junta de Andaluzia para as universidades públicas andaluzas (pagamento por ECTS matriculados)**
+**Universidad de Granada (universidade pública): Graduação em Engenharia Informática**
+
+| Item | Detalhe |
+|---|---|
+| Curso em português | Graduação em Engenharia Informática |
+| Curso original | Grado en Ingeniería Informática |
+| Universidade | Universidad de Granada (universidade pública) |
+| Nível e duração | Graduação (Grado, 1º ciclo), 4 anos (240 ECTS) |
+| Carga total | 240 ECTS (créditos) |
+| Área | Ciência da Computação / Engenharia Informática |
+| Propina e taxa | não há propina mensal; aplicam-se preços públicos por crédito ECTS definidos por decreto da Junta de Andaluzia para as universidades públicas andaluzas (pagamento por ECTS matriculados) |
+| Classificação da taxa | taxa anual única (preço público por crédito ECTS fixado por decreto andaluz; valor exato por decreto anual) |
+| Idioma | espanhol |
+| Fonte oficial | [Página oficial do plano](https://grados.ugr.es/informatica/docencia/plan-estudios) |
+| Lacunas da fonte | A página oficial do UGR lista as disciplinas por semestre e por especialidade do 4.º ano, mas a soma por ano/semestre não é apresentada; os 240 ECTS totais (30 créditos optativos) vêm da tabela oficial 'Distribución de créditos'. A listagem do 4.º ano está agregada por menção/especialidade porque a página repete listas equivalentes para cada especialidade (os nomes de módulos idênticos em tabelas distintas impedem atribuição exata semestre-a-semestre). |
 
 **1º ano**
 
@@ -2744,7 +2951,21 @@ Grades curriculares de cursos correlatos (ciência de dados, informática, intel
 | Proyecto Fin de Grado (Trabalho de fim de graduação) | 12 | obrigatória |
 | Total do 4º ano | 60 | ECTS |
 
-**Universidad de Granada (universidade pública) (ES): Grado en Biotecnología, 240 ECTS (créditos), não há propina mensal; aplicam-se preços públicos por crédito ECTS definidos por decreto da Junta de Andaluzia para as universidades públicas andaluzas (pagamento por ECTS matriculados)**
+**Universidad de Granada (universidade pública): Graduação em Biotecnologia**
+
+| Item | Detalhe |
+|---|---|
+| Curso em português | Graduação em Biotecnologia |
+| Curso original | Grado en Biotecnología |
+| Universidade | Universidad de Granada (universidade pública) |
+| Nível e duração | Graduação (Grado, 1º ciclo), 4 anos (240 ECTS) |
+| Carga total | 240 ECTS (créditos) |
+| Área | Biotecnologia / Ciências da Vida |
+| Propina e taxa | não há propina mensal; aplicam-se preços públicos por crédito ECTS definidos por decreto da Junta de Andaluzia para as universidades públicas andaluzas (pagamento por ECTS matriculados) |
+| Classificação da taxa | taxa anual única (preço público por crédito ECTS fixado por decreto andaluz; valor exato por decreto anual) |
+| Idioma | espanhol |
+| Fonte oficial | [Página oficial do plano](https://grados.ugr.es/biotecnologia/docencia/plan-estudios) |
+| Lacunas da fonte | A página oficial do UGR lista as disciplinas por semestre; os 240 ECTS totais (60 créditos optativos) vêm da tabela oficial 'Distribución de créditos'. A listagem do 4.º ano reúne as optativas oferecidas em vários semestres/situações, pelo que a atribuição semestral exata dentro do 4.º ano não é individualizada na fonte (a soma agregada das linhas, 294 ECTS, supera 240 porque o estudante escolhe apenas 60 ECTS optativos dentro das opções listadas). |
 
 **1º ano**
 
@@ -2819,7 +3040,21 @@ Grades curriculares de cursos correlatos (ciência de dados, informática, intel
 | Trabajo Fin de Grado (Trabalho de fim de graduação) | 6 | obrigatória |
 | Total do 4º ano | 102 | ECTS |
 
-**Technische Universität Darmstadt (TU Darmstadt) (DE): B.Sc. Informatik (Bachelor of Science em Ciência da Computação) - Studienplan PO 2023 (em vigor desde 01.10.2023), 180 ECTS (CP - Credit Points), sem propina (universidade pública de Hessen); contribuição semestral (Semesterbeitrag) de aprox. 383 € por semestre, que inclui o bilhete semestral da Alemanha (valor aproximado publicado pelo Studierendenwerk Darmstadt)**
+**Technische Universität Darmstadt (TU Darmstadt): Bacharelado em Ciência da Computação - Studienplan PO 2023 (em vigor desde 01.10.2023)**
+
+| Item | Detalhe |
+|---|---|
+| Curso em português | Bacharelado em Ciência da Computação - Studienplan PO 2023 (em vigor desde 01.10.2023) |
+| Curso original | B.Sc. Informatik (Bachelor of Science em Ciência da Computação) - Studienplan PO 2023 (em vigor desde 01.10.2023) |
+| Universidade | Technische Universität Darmstadt (TU Darmstadt), Darmstadt (Hessen), DE |
+| Nível e duração | Graduação (B.Sc.), 3 anos (6 semestres; 180 CP) |
+| Carga total | 180 ECTS (CP - Credit Points) |
+| Área | Ciência da Computação / Informática |
+| Propina e taxa | sem propina (universidade pública de Hessen); contribuição semestral (Semesterbeitrag) de aprox. 383 € por semestre, que inclui o bilhete semestral da Alemanha (valor aproximado publicado pelo Studierendenwerk Darmstadt) |
+| Classificação da taxa | gratuita (sem propina; contribuição semestral de aprox. 383 €) |
+| Idioma | alemão (língua de instrução) |
+| Fonte oficial | [Página oficial do plano](https://www.tu-darmstadt.de/studieren/abschluesse/bachelor/informatik-bsc.de.jsp) |
+| Lacunas da fonte | Disciplinas e créditos extraídos do Studienplan oficial (PDF, Satzungsbeilage, em vigor desde 01.10.2023): https://www.tu-darmstadt.de/media/daa_responsives_design/02_studium_medien/01_studieninteressierte_medien/02_studienangebot_medien/bachelor_of_science_1/informatik_b__sc__1/studienplan_88/BSc_DE_Informatik.pdf (status 200). O plano oficial distribui os módulos por semestre; os módulos obrigatórios somam 126 CP por semestre-plano (30/29/25/13/17/12) e os 54 CP restantes correspondem ao Wahlpflichtbereich (catálogo aberto) + Informatik-Wahlbereiche + Studium Generale, cuja distribuição semestral exata depende da escolha individual (total oficial do curso: 180 CP = 114 CP de área obrigatória + 54 CP de Wahlpflicht + 12 CP de tese). O valor do Semesterbeitrag (~383 €) é uma aproximação publicada pelo Studierendenwerk Darmstadt (https://studierendenwerkdarmstadt.de/beratung-und-soziales/faqs-zum-leben-und-studieren-in-darmstadt/vorbereitung-finanzierung/, status 200); a TU Darmstadt não publica o valor exato em página própria (é informado pelo Studierendenservice na matrícula). |
 
 **1º ano**
 
@@ -2861,7 +3096,21 @@ Grades curriculares de cursos correlatos (ciência de dados, informática, intel
 | Wahlpflichtbereich (catálogo aberto de opções) + Informatik-Wahlbereiche + Studium Generale - 54 CP no total, distribuídos pelos semestres 1-6 (exemplos do catálogo aberto: Betriebssysteme, Einführung in den Compilerbau, Scientific Computing, Formale Methoden im Softwareentwurf, Visual Computing) | 54 | optativa (Wahlpflicht) |
 | Total do 3º ano | 83 | ECTS |
 
-**Technische Universität Darmstadt (TU Darmstadt) (DE): B.Sc. Cognitive Science (Bachelor of Science em Ciência Cognitiva) - Satzungsbeilage 2019_II (plano atualizado em 21.05.2025), 180 ECTS (CP - Credit Points), sem propina (universidade pública de Hessen); contribuição semestral (Semesterbeitrag) de aprox. 383 € por semestre, que inclui o bilhete semestral da Alemanha (valor aproximado publicado pelo Studierendenwerk Darmstadt)**
+**Technische Universität Darmstadt (TU Darmstadt): Bacharelado em Ciências Cognitivas (Bachelor of Science em Ciência Cognitiva) - Satzungsbeilage 2019_II (plano atualizado em 21.05.2025)**
+
+| Item | Detalhe |
+|---|---|
+| Curso em português | Bacharelado em Ciências Cognitivas (Bachelor of Science em Ciência Cognitiva) - Satzungsbeilage 2019_II (plano atualizado em 21.05.2025) |
+| Curso original | B.Sc. Cognitive Science (Bachelor of Science em Ciência Cognitiva) - Satzungsbeilage 2019_II (plano atualizado em 21.05.2025) |
+| Universidade | Technische Universität Darmstadt (TU Darmstadt), Darmstadt (Hessen), DE |
+| Nível e duração | Graduação (B.Sc.), 3 anos (6 semestres; 180 CP) |
+| Carga total | 180 ECTS (CP - Credit Points) |
+| Área | Ciência Cognitiva / Inteligência Artificial (área correlata) |
+| Propina e taxa | sem propina (universidade pública de Hessen); contribuição semestral (Semesterbeitrag) de aprox. 383 € por semestre, que inclui o bilhete semestral da Alemanha (valor aproximado publicado pelo Studierendenwerk Darmstadt) |
+| Classificação da taxa | gratuita (sem propina; contribuição semestral de aprox. 383 €) |
+| Idioma | alemão (língua de instrução) |
+| Fonte oficial | [Página oficial do plano](https://www.tu-darmstadt.de/studieren/abschluesse/bachelor/cognitivesciencebsc.de.jsp) |
+| Lacunas da fonte | Disciplinas e créditos extraídos do Studienplan oficial (PDF, Satzungsbeilage 2019_II, Stand 21.05.2025): https://www.tu-darmstadt.de/media/daa_responsives_design/02_studium_medien/01_studieninteressierte_medien/02_studienangebot_medien/bachelor_of_science_1/cognitive_science_b__sc__1/studienplan_3/BSc_DE_Cognitive_Science.pdf (status 200). O plano oficial indica faixas de créditos para alguns módulos (Psicologia 6-8 CP; Interdisziplinäre Vertiefung 16-18 CP) e um total oficial de 180 CP = 124 CP de área obrigatória (dos quais 17 CP de práticas) + 30 CP de Wahlpflichtbereich + 14 CP de überfachlicher Wahlpflichtbereich + 12 CP de tese; a atribuição exata de semestres dentro dos anos segue o plano exemplo, e a soma das linhas agregadas pode desviar-se alguns CP do total oficial por causa dessas faixas. |
 
 **1º ano**
 
@@ -2906,7 +3155,21 @@ Grades curriculares de cursos correlatos (ciência de dados, informática, intel
 | Bachelor-Thesis und Disputation (Tese de bacharelado e defesa) | 12 | obrigatória |
 | Total do 3º ano | 65 | ECTS |
 
-**Rheinisch-Westfälische Technische Hochschule Aachen (RWTH Aachen University) (DE): B.Sc. Informatik (Bachelor of Science em Ciência da Computação) - regulamento PO 2022, 180 ECTS (CP - Credit Points), sem propina (universidade pública da Renânia do Norte-Vestfália); contribuição semestral obrigatória (Studierendenschafts- und Sozialbeitrag, 'Semesterbeitrag', que inclui o bilhete semestral) - valor exato comunicado apenas no sistema RWTHonline no momento da matrícula (não publicado em página pública)**
+**Rheinisch-Westfälische Technische Hochschule Aachen (RWTH Aachen University): Bacharelado em Ciência da Computação - regulamento PO 2022**
+
+| Item | Detalhe |
+|---|---|
+| Curso em português | Bacharelado em Ciência da Computação - regulamento PO 2022 |
+| Curso original | B.Sc. Informatik (Bachelor of Science em Ciência da Computação) - regulamento PO 2022 |
+| Universidade | Rheinisch-Westfälische Technische Hochschule Aachen (RWTH Aachen University), Aachen (Renânia do Norte-Vestfália), DE |
+| Nível e duração | Graduação (B.Sc.), 3 anos (6 semestres; 180 CP) |
+| Carga total | 180 ECTS (CP - Credit Points) |
+| Área | Ciência da Computação / Informática |
+| Propina e taxa | sem propina (universidade pública da Renânia do Norte-Vestfália); contribuição semestral obrigatória (Studierendenschafts- und Sozialbeitrag, 'Semesterbeitrag', que inclui o bilhete semestral) - valor exato comunicado apenas no sistema RWTHonline no momento da matrícula (não publicado em página pública) |
+| Classificação da taxa | gratuita (sem propina; contribuição semestral obrigatória, valor divulgado em RWTHonline) |
+| Idioma | alemão (língua de instrução) |
+| Fonte oficial | [Página oficial do plano](https://sc.informatik.rwth-aachen.de/en/studium/bachelor/informatik/aufbau-und-ablauf/) |
+| Lacunas da fonte | Disciplinas e créditos extraídos da página oficial 'Aufbau und Ablauf - Bachelor PO 2022' do Studiencenter Informatik (https://sc.informatik.rwth-aachen.de/en/studium/bachelor/informatik/aufbau-und-ablauf/, status 200), que lista cada módulo com CP e semestre recomendado; a página declara que o plano de estudos apresentado é exemplar ('The following course of study is a good example'). A soma das linhas listadas (181 CP) difere em 1 CP do total oficial de 180 CP porque alguns módulos são alternativas mutuamente exclusivas: 'Einführung in das wissenschaftliche Arbeiten (Proseminar, 4 CP)' ou 'Seminar Computer Science (4 CP)'; além disso 'Mentoring' (1 CP) pode ser cursado como parte do Nicht-technisches Wahlfach (4 CP). O valor exato do Semesterbeitrag não é publicado em página pública da RWTH: a página oficial 'Kosten und Finanzierung' (https://www.rwth-aachen.de/cms/root/studium/Vor-dem-Studium/~cgfzv/Kosten-und-Finanzierung/, status 200) confirma que apenas o Studierendenschafts- und Sozialbeitrag (' Semesterbeitrag') é devido, sendo o valor exibido em RWTHonline durante a matrícula. |
 
 **1º ano**
 
@@ -2950,7 +3213,21 @@ Grades curriculares de cursos correlatos (ciência de dados, informática, intel
 | Module(s) from the Elective/Application Area (Módulos da área eletiva/de aplicação; 3-4 módulos de 18-24 CP da área eletiva + 12-18 CP da área de aplicação; a partir do 3.º semestre) | 36 | optativa (Wahlpflicht/Anwendungsbereich) |
 | Total do 3º ano | 77 | ECTS |
 
-**Universität Duisburg-Essen (UDE) (DE): B.Sc. (Angewandte) Informatik (Bachelor of Science em Informática) - PO 2019/2025 (Stand 18.03.2026, com 8.ª ordem de alteração), 180 ECTS (LP - Leistungspunkte), sem propina (universidade pública da Renânia do Norte-Vestfália); Sozial- und Studierendenschaftsbeitrag (contribuição semestral) de 367,80 € no WS 2026/27, composto por: 226,80 € de bilhete semestral da Alemanha + 125,00 € de contribuição ao Studierendenwerk + 16,00 € de contribuição da associação estudantil**
+**Universität Duisburg-Essen (UDE): B.Sc. Angewandte) Informatik (Bachelor of Science em Informática - PO 2019/2025 (Stand 18.03.2026, com 8.ª ordem de alteração)**
+
+| Item | Detalhe |
+|---|---|
+| Curso em português | B.Sc. Angewandte) Informatik (Bachelor of Science em Informática - PO 2019/2025 (Stand 18.03.2026, com 8.ª ordem de alteração) |
+| Curso original | B.Sc. (Angewandte) Informatik (Bachelor of Science em Informática) - PO 2019/2025 (Stand 18.03.2026, com 8.ª ordem de alteração) |
+| Universidade | Universität Duisburg-Essen (UDE), Duisburg (Renânia do Norte-Vestfália), DE |
+| Nível e duração | Graduação (B.Sc.), 3 anos (6 semestres; 180 LP) |
+| Carga total | 180 ECTS (LP - Leistungspunkte) |
+| Área | Ciência da Computação / Informática |
+| Propina e taxa | sem propina (universidade pública da Renânia do Norte-Vestfália); Sozial- und Studierendenschaftsbeitrag (contribuição semestral) de 367,80 € no WS 2026/27, composto por: 226,80 € de bilhete semestral da Alemanha + 125,00 € de contribuição ao Studierendenwerk + 16,00 € de contribuição da associação estudantil |
+| Classificação da taxa | gratuita (sem propina; contribuição semestral de 367,80 € no WS 2026/27) |
+| Idioma | alemão (língua de instrução) |
+| Fonte oficial | [Página oficial do plano](https://www.uni-due.de/bmai/) |
+| Lacunas da fonte | Disciplinas obrigatórias e créditos extraídos do Modulhandbuch oficial (PO 2019/2025, Stand 06.10.2026): https://www.uni-due.de/imperia/md/content/bmai/2026-10-06-modulhandbuch-bai.pdf (status 200); a atribuição a semestres segue o Studienverlaufsplan oficial (início no semestre de inverno): https://www.uni-due.de/imperia/md/content/bmai/2024-07-12-verlaufsplaene-bsc19-wise.pdf (status 200). Os módulos obrigatórios somam 120 LP; os restantes 60 LP correspondem às áreas de Vertiefung Mathematik (b-k-vma), Vertiefung Informatik (b-k-vin) e Ergänzungsbereich (b-k-egb), cuja soma exata depende da escolha individual e cuja distribuição semestral não consta de forma agregada no plano publicado. O valor do Sozial- und Studierendenschaftsbeitrag (367,80 €, WS 2026/27) provém da página oficial do Studierendensekretariats: https://www.uni-due.de/studierendensekretariat/sozial_studierendenschaftsbeitrag.shtml (status 200). |
 
 **1º ano**
 
@@ -2992,7 +3269,21 @@ Grades curriculares de cursos correlatos (ciência de dados, informática, intel
 | Vertiefung Mathematik/Informatik (Wahlpflicht) + Ergänzungsbereiche B-E1/B-E2/B-E3 - 60 LP no total (exemplos de módulos do catálogo: Application Management, Business Intelligence, Computer Graphics, Requirements Engineering, Software-Architekturen, Systems Programming, Analysis 2 für Informatik, Physik für Informatiker, Technische Mechanik 1) | 60 | optativa (Wahlpflicht/Ergänzungsbereich) |
 | Total do 3º ano | 94 | ECTS |
 
-**Christian-Albrechts-Universität zu Kiel (CAU Kiel) (DE): B.Sc. Informatik (Ein-Fach-Bachelorstudiengang; Bachelor of Science em Ciência da Computação) - FPO 2025 (Stand 17.04.2025), 180 ECTS (LP - Leistungspunkte), sem propina (universidade pública de Schleswig-Holstein); Semesterbeitrag de 403,00 € no Sommersemester 2027 (pago ao Studentenwerk Schleswig-Holstein; inclui bilhete semestral; valor reajustado a cada semestre)**
+**Christian-Albrechts-Universität zu Kiel (CAU Kiel): Bacharelado em Ciência da Computação (Ein-Fach-Bachelorstudiengang; Bacharelado em Ciência da Computação) - FPO 2025 (Stand 17.04.2025)**
+
+| Item | Detalhe |
+|---|---|
+| Curso em português | Bacharelado em Ciência da Computação (Ein-Fach-Bachelorstudiengang; Bacharelado em Ciência da Computação) - FPO 2025 (Stand 17.04.2025) |
+| Curso original | B.Sc. Informatik (Ein-Fach-Bachelorstudiengang; Bachelor of Science em Ciência da Computação) - FPO 2025 (Stand 17.04.2025) |
+| Universidade | Christian-Albrechts-Universität zu Kiel (CAU Kiel), Kiel (Schleswig-Holstein), DE |
+| Nível e duração | Graduação (B.Sc.), 3 anos (6 semestres; 180 LP) |
+| Carga total | 180 ECTS (LP - Leistungspunkte) |
+| Área | Ciência da Computação / Informática |
+| Propina e taxa | sem propina (universidade pública de Schleswig-Holstein); Semesterbeitrag de 403,00 € no Sommersemester 2027 (pago ao Studentenwerk Schleswig-Holstein; inclui bilhete semestral; valor reajustado a cada semestre) |
+| Classificação da taxa | gratuita (sem propina; contribuição semestral de 403,00 € no SS 2027) |
+| Idioma | alemão (língua de instrução) |
+| Fonte oficial | [Página oficial do plano](https://www.studium.uni-kiel.de/de/studienangebot/studienfaecher/informatik-ba) |
+| Lacunas da fonte | Disciplinas e créditos extraídos da Fachprüfungsordnung oficial (FPO Informatik 1-Fach B.Sc. 2025, Stand 17.04.2025), Anlage 2 'Studienverlaufsplan, Nebenfach nicht Mathematik': https://www.studservice.uni-kiel.de/sta/fachpruefungsordnung-informatik-bachelor-1-fach-b.sc..pdf (status 200). Os módulos obrigatórios somam 136 LP; os 44 LP restantes (Nebenfach, sem 1-6, e demais módulos de Wahlpflicht Informatik, sem 5-6) dependem da escolha do segundo campo e constam apenas como valor agregado na nota oficial ('Damit insgesamt 180 LP ... müssen im Nebenfach und im Wahlpflichtbereich zusammen 44 LP erreicht werden'); o plano lista valores variáveis (15/20/18 LP) para o Nebenfach conforme a opção escolhida. O 5.º semestre pode ser usado como 'Mobilitätsfenster'. O valor do Semesterbeitrag (403,00 €, SS 2027) provém da página oficial https://www.studium.uni-kiel.de/de/studium-organisieren/studienangelegenheiten/semesterbeitrag (status 200), que informa que o valor é reajustado a cada semestre. |
 
 **1º ano**
 
@@ -3034,7 +3325,21 @@ Grades curriculares de cursos correlatos (ciência de dados, informática, intel
 | Nebenfachmodule (sem 1-6) + Weitere Wahlpflichtmodule Informatik (sem 5-6) - 44 LP no total, conforme nota oficial da FPO ('im Nebenfach und im Wahlpflichtbereich zusammen 44 LP') | 44 | optativa (Nebenfach/Wahlpflicht) |
 | Total do 3º ano | 72 | ECTS |
 
-**Christian-Albrechts-Universität zu Kiel (CAU Kiel) (DE): B.Sc. Data Science (Zwei-Fächer-Bachelorstudiengang, Profil Applied Data Science; Bacharelado em Ciência de Dados) - FPO 2026 (Stand 17.04.2026), 180 ECTS (LP - Leistungspunkte), sem propina (universidade pública de Schleswig-Holstein); Semesterbeitrag de 403,00 € no Sommersemester 2027 (pago ao Studentenwerk Schleswig-Holstein; inclui bilhete semestral; valor reajustado a cada semestre)**
+**Christian-Albrechts-Universität zu Kiel (CAU Kiel): Bacharelado em Ciência de Dados (Zwei-Fächer-Bachelorstudiengang, Profil Applied Data Science; Bacharelado em Ciência de Dados) - FPO 2026 (Stand 17.04.2026)**
+
+| Item | Detalhe |
+|---|---|
+| Curso em português | Bacharelado em Ciência de Dados (Zwei-Fächer-Bachelorstudiengang, Profil Applied Data Science; Bacharelado em Ciência de Dados) - FPO 2026 (Stand 17.04.2026) |
+| Curso original | B.Sc. Data Science (Zwei-Fächer-Bachelorstudiengang, Profil Applied Data Science; Bacharelado em Ciência de Dados) - FPO 2026 (Stand 17.04.2026) |
+| Universidade | Christian-Albrechts-Universität zu Kiel (CAU Kiel), Kiel (Schleswig-Holstein), DE |
+| Nível e duração | Graduação (B.Sc.), 3 anos (6 semestres; 180 LP no B.Sc. completo, dos quais 70 LP no componente Data Science) |
+| Carga total | 180 ECTS (LP - Leistungspunkte) |
+| Área | Ciência de Dados |
+| Propina e taxa | sem propina (universidade pública de Schleswig-Holstein); Semesterbeitrag de 403,00 € no Sommersemester 2027 (pago ao Studentenwerk Schleswig-Holstein; inclui bilhete semestral; valor reajustado a cada semestre) |
+| Classificação da taxa | gratuita (sem propina; contribuição semestral de 403,00 € no SS 2027) |
+| Idioma | alemão (língua de instrução) |
+| Fonte oficial | [Página oficial do plano](https://www.studium.uni-kiel.de/de/studienangebot/studienfaecher/data-science-ba-profil-applied-data-science) |
+| Lacunas da fonte | A FPO oficial (FPO Data Science Ba 2-Fächer 2026, Stand 17.04.2026) regula apenas o campo 'Data Science', avaliado em 70 LP ('Das Fach Data Science wird im Umfang von 70 Leistungspunkten ... gewichtet'); os módulos e créditos do plano por semestre foram extraídos da Anlage dessa FPO: https://www.studservice.uni-kiel.de/sta/fachpruefungsordnung-data-science-bachelor-2-faecher-profil-applied-data-science.pdf (status 200). O B.Sc. completo (dois campos + Schlüsselkompetenzen) totaliza 180 LP; a soma das linhas do terceiro ano (110 LP) é uma agregação do restante (segundo campo + Schlüsselkompetenzen) que NÃO consta desta FPO - os módulos específicos dependem do segundo campo escolhido. O valor do Semesterbeitrag (403,00 €, SS 2027) provém da página oficial https://www.studium.uni-kiel.de/de/studium-organisieren/studienangelegenheiten/semesterbeitrag (status 200). |
 
 **1º ano**
 
@@ -3067,7 +3372,21 @@ Grades curriculares de cursos correlatos (ciência de dados, informática, intel
 | Segundo campo do Zwei-Fächer-Bachelor + Schlüsselkompetenzen (completam os 180 LP do B.Sc.; módulos não fazem parte desta FPO, que regula apenas o campo Data Science de 70 LP) | 110 | obrigatória (segundo campo/Schlüsselkompetenzen) |
 | Total do 3º ano | 125 | ECTS |
 
-**Christian-Albrechts-Universität zu Kiel (CAU Kiel) (DE): B.Sc. Ökotrophologie, direção Ernährungs- und Lebensmittelwissenschaften (Bachelor of Science em Nutrição - Ciência e Tecnologia de Alimentos) - FPO 2021 (planos Stand 21.06.2024), 180 ECTS (LP - Leistungspunkte), sem propina (universidade pública de Schleswig-Holstein); Semesterbeitrag de 403,00 € no Sommersemester 2027 (pago ao Studentenwerk Schleswig-Holstein; inclui bilhete semestral; valor reajustado a cada semestre)**
+**Christian-Albrechts-Universität zu Kiel (CAU Kiel): Bacharelado em Nutrição e Ciências Alimentares, direção Ernährungs- und Lebensmittelwissenschaften (Bachelor of Science em Nutrição - Ciência e Tecnologia de Alimentos) - FPO 2021 (planos Stand 21.06.2024)**
+
+| Item | Detalhe |
+|---|---|
+| Curso em português | Bacharelado em Nutrição e Ciências Alimentares, direção Ernährungs- und Lebensmittelwissenschaften (Bachelor of Science em Nutrição - Ciência e Tecnologia de Alimentos) - FPO 2021 (planos Stand 21.06.2024) |
+| Curso original | B.Sc. Ökotrophologie, direção Ernährungs- und Lebensmittelwissenschaften (Bachelor of Science em Nutrição - Ciência e Tecnologia de Alimentos) - FPO 2021 (planos Stand 21.06.2024) |
+| Universidade | Christian-Albrechts-Universität zu Kiel (CAU Kiel), Kiel (Schleswig-Holstein), DE |
+| Nível e duração | Graduação (B.Sc.), 3 anos (6 semestres; 180 LP) |
+| Carga total | 180 ECTS (LP - Leistungspunkte) |
+| Área | Ciência e Tecnologia de Alimentos / Nutrição |
+| Propina e taxa | sem propina (universidade pública de Schleswig-Holstein); Semesterbeitrag de 403,00 € no Sommersemester 2027 (pago ao Studentenwerk Schleswig-Holstein; inclui bilhete semestral; valor reajustado a cada semestre) |
+| Classificação da taxa | gratuita (sem propina; contribuição semestral de 403,00 € no SS 2027) |
+| Idioma | alemão (língua de instrução) |
+| Fonte oficial | [Página oficial do plano](https://www.studium.uni-kiel.de/de/studienangebot/studienfaecher/oekotrophologie-ba) |
+| Lacunas da fonte | Disciplinas e créditos extraídos da Fachprüfungsordnung oficial (FPO Ökotrophologie B.Sc. 2021, planos Stand 21.06.2024), Anlage 1 e planos por semestre: http://www.studservice.uni-kiel.de/sta/fachpruefungsordnung-oekotrophologie-bachelor-1-fach.pdf (status 200). A FPO prevê, a partir do 4.º semestre, duas direções ('Ernährungs- und Lebensmittelwissenschaften' e 'Ernährungs- und Gesundheitsökonomie'); foi usada a direção Ernährungs- und Lebensmittelwissenschaften (coerente com a faculdade de Ciências Agrárias e Nutrição indicada na página oficial do curso). Os totais semestrais oficiais são 31/29/30/30/30/30 = 180 LP. Os módulos de Wahlpflicht das duas direções são intercambiáveis (6 LP cada), razão pela qual sua denominação foi mantida em alemão. O valor do Semesterbeitrag (403,00 €, SS 2027) provém da página oficial https://www.studium.uni-kiel.de/de/studium-organisieren/studienangelegenheiten/semesterbeitrag (status 200). |
 
 **1º ano**
 
@@ -3114,7 +3433,21 @@ Grades curriculares de cursos correlatos (ciência de dados, informática, intel
 | Bachelorarbeit (Tese de bacharelado; ökAEF399-01a) | 12 | obrigatória |
 | Total do 3º ano | 60 | ECTS |
 
-**Martin-Luther-Universität Halle-Wittenberg (MLU Halle) (DE): B.Sc. Bioinformatik (Bachelor of Science em Bioinformática) - Regelstudienplan PO 2023 (WS 2023/24), 180 ECTS (LP - Leistungspunkte), sem propina (universidade pública da Saxônia-Anhalt); Semesterbeitrag de 315,30 € por semestre, composto por: 90,00 € de contribuição ao Studentenwerk + 208,80 € de bilhete semestral da Alemanha + 16,50 € de contribuição da associação estudantil (valores das Beitragsordnungen oficiais de 2025; a contribuição estudantil de 16,50 € aplica-se a partir do semestre de verão de 2026)**
+**Martin-Luther-Universität Halle-Wittenberg (MLU Halle): B.Sc. Bioinformática (Bachelor of Science em Bioinformática) - Regelstudienplan PO 2023 (WS 2023/24)**
+
+| Item | Detalhe |
+|---|---|
+| Curso em português | B.Sc. Bioinformática (Bachelor of Science em Bioinformática) - Regelstudienplan PO 2023 (WS 2023/24) |
+| Curso original | B.Sc. Bioinformatik (Bachelor of Science em Bioinformática) - Regelstudienplan PO 2023 (WS 2023/24) |
+| Universidade | Martin-Luther-Universität Halle-Wittenberg (MLU Halle), Halle (Saale) (Saxônia-Anhalt), DE |
+| Nível e duração | Graduação (B.Sc.), 3 anos (6 semestres; 180 LP) |
+| Carga total | 180 ECTS (LP - Leistungspunkte) |
+| Área | Bioinformática / Biotecnologia (ciências da vida + informática) |
+| Propina e taxa | sem propina (universidade pública da Saxônia-Anhalt); Semesterbeitrag de 315,30 € por semestre, composto por: 90,00 € de contribuição ao Studentenwerk + 208,80 € de bilhete semestral da Alemanha + 16,50 € de contribuição da associação estudantil (valores das Beitragsordnungen oficiais de 2025; a contribuição estudantil de 16,50 € aplica-se a partir do semestre de verão de 2026) |
+| Classificação da taxa | gratuita (sem propina; contribuição semestral com componentes oficiais de 90,00 € + 208,80 € + 16,50 €) |
+| Idioma | alemão (língua de instrução) |
+| Fonte oficial | [Página oficial do plano](https://www.informatik.uni-halle.de/studium/studiengaenge/bachelor_bioinformatik/) |
+| Lacunas da fonte | Disciplinas e créditos extraídos do Regelstudienplan oficial (PDF, Anlage 3 à PO 2023): http://www2.informatik.uni-halle.de/wcms/dokumente/studium/Bachelor_Bioinformatik_Regelstudienplan-PO2023-WS2023.pdf (status 200). O plano distribui os módulos por semestre (30 LP cada; total 180 LP); na listagem acima os módulos que abrangem dois semestres (Grundlagen der Bioinformatik, Mathematik B) foram reagrupados no respetivo ano; a área ASQ/Wahlpflicht só se inicia no 4.º semestre, pelo que não surge no 1.º ano. Nota oficial do plano: dos 45 LP de ASQ/Wahlpflichtmodule (15 LP em cada um dos semestres 4-6), 35 LP são Wahlpflichtmodule, dos quais pelo menos 10 LP da área biociências e pelo menos 10 LP da área informática. O valor do Semesterbeitrag resulta das Beitragsordnungen oficiais (PDFs de 2025, ambos com status 200): Studentenwerk Halle (90,00 €) https://www.verwaltung.uni-halle.de/KANZLER/ZGST/ABL/2025/25_04_10.pdf e Studierendenschaft (16,50 € a partir do SS 2026) https://www.verwaltung.uni-halle.de/KANZLER/ZGST/ABL/2025/25_04_11.pdf; a contribuição do bilhete semestral (208,80 €) consta da primeira dessas ordens. A página de confirmação da gratuidade do estudo ('Grundsätzlich ist das Studium kostenfrei und es werden nur in Ausnahmefällen Studiengebühren erhoben') é https://immaamt.verwaltung.uni-halle.de/studium/rueckmeldung/. |
 
 **1º ano**
 
@@ -5749,6 +6082,7 @@ Empresas e instituições de referência para busca direta de vagas por setor, o
 
 ## 20. REFERÊNCIAS
 
+
 EUROSTAT. **Monthly minimum wages - bi-annual data** (`earn_mw_cur`). União Europeia. Disponível em: [https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur](https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur). Acesso em: 2026.
 
 EUROSTAT. **Tax rate on labour** (`earn_nt_taxrate`). União Europeia. Disponível em: [https://ec.europa.eu/eurostat/databrowser/view/earn_nt_taxrate](https://ec.europa.eu/eurostat/databrowser/view/earn_nt_taxrate). Acesso em: 2026.
@@ -5781,3 +6115,63 @@ UNIVERSITAT POLITÈCNICA DE VALÈNCIA. **Catálogo de grados y másteres**. Disp
 
 
 *As fontes de cada dado estão declaradas nas tabelas, no [Capítulo 2](#2-procedência-dos-dados) (procedência) e no [Capítulo 20](#20-referências) (referências).*
+
+## 21. TRABALHO REMOTO: MICROTAREFAS E FREELANCE EM EURO, LIBRA E DÓLAR
+
+Enquanto a rota principal (estudo ou trabalho presencial na Europa) se consolida, existe renda imediata pelo trabalho remoto: microtarefas de revisão, análise, tradução e classificação, além de projetos de freelance nas duas áreas. Todas as plataformas abaixo foram verificadas nesta edição e pagam em euro, libra ou dólar, conforme a moeda declarada na página oficial.
+
+### 21.1 Microtarefas e tarefas de pesquisa: revisão, análise, tradução e classificação
+
+Tarefas curtas e pagas de pesquisa, classificação, análise e tradução, acessíveis sem diploma superior e com cadastro gratuito. São a porta de entrada mais rápida para gerar renda em EUR, GBP ou USD enquanto a rota principal (estudo ou trabalho) se consolida.
+
+| Plataforma | País e sede | Tarefas oferecidas | Moeda | Forma e periodicidade do pagamento | Requisitos de entrada | Fonte |
+|---|---|---|---|---|---|---|
+| Prolific | Reino Unido (Oxford, Reino Unido) | Estudos e pesquisas remuneradas de universidades e empresas, com duração e valor informados antes de começar | GBP ou USD conforme o estudo | PayPal, em dinheiro real, com piso declarado de 8 dólares ou 6 libras por hora | Cadastro, aprovação do perfil e verificações opcionais de habilidade (saúde, direito, finanças e programação) que liberam estudos especializados de maior valor | Página oficial |
+| Clickworker | Alemanha (Essen, Alemanha, e Nova York, Estados Unidos) | Microtarefas variadas: criação e correção de textos, categorização, pesquisa, testes e upload de fotos | EUR, USD ou GBP conforme a configuração da conta | PayPal e Payoneer, com pagamentos semanais após aprovação do trabalho pelo cliente | Cadastro e aprovação do perfil; exames de qualificação por tipo de tarefa | Página oficial |
+| Mindrift (antiga Toloka) | Estados Unidos (plataforma de tarefas para inteligência artificial) | Anotação, revisão, classificação e criação de conteúdo para treino de modelos de inteligência artificial | USD | Payoneer ou Tipalti (PayPal), duas vezes por mês, pelos ciclos de 1 a 15 e de 16 a fim de mês | Cadastro gratuito e aprovação por projeto | Página oficial |
+| Amazon Mechanical Turk | Estados Unidos (Amazon, Estados Unidos) | HITs: pequenas tarefas de classificação, transcrição, pesquisa e validação de dados | USD | créditos na conta Amazon ou transferência para conta bancária dos Estados Unidos | conta Amazon e aprovação do solicitante | Página oficial |
+| Appen | Austrália (Sydney, Austrália, e Bellevue, Estados Unidos) | coleta e anotação de dados para inteligência artificial, avaliação de resultados de busca e transcrições | USD | conforme o projeto, por hora ou por tarefa | cadastro e aprovação por projeto, com testes de qualificação | Página oficial |
+
+### 21.2 Tradução, transcrição e revisão de textos
+
+Plataformas de tradução, transcrição e revisão, em que a remuneração acompanha o volume produzido e a qualificação em testes da própria plataforma. Textos técnicos e científicos têm boa demanda.
+
+| Plataforma | País e sede | Tarefas oferecidas | Moeda | Forma e periodicidade do pagamento | Requisitos de entrada | Fonte |
+|---|---|---|---|---|---|---|
+| Gengo | Japão (Tóquio, Japão, com equipe nos Estados Unidos) | Tradução profissional de textos, documentos e sites, em projetos de tamanhos variados | USD | valores creditados automaticamente na conta do tradutor, sem emissão de fatura | conta gratuita e aprovação em teste de duas partes; o teste Pro libera projetos maiores e de maior valor | Página oficial |
+| Smartcat | Estados Unidos (Boston, Estados Unidos) | Tradução, revisão e gerenciamento de projetos de línguas, com ferramentas de tradução assistida | conforme o cliente e o contrato | pela própria plataforma, com acordos de pagamento por projeto | cadastro como tradutor ou agência e aprovação | Página oficial |
+| TextMaster | França (Paris, França) | Tradução, revisão e redação de conteúdo para empresas, com gestão de prazos | EUR | por projeto, conforme a tabela de preços do serviço | cadastro como tradutor e aprovação | Página oficial |
+| Unbabel | Portugal (Lisboa, Portugal, e Cambridge, Estados Unidos) | Tradução e revisão assistida por máquina em operações de linguagem para empresas | conforme o contrato do tradutor | pela plataforma, por produção revisada | cadastro no Editor's Hub e aprovação | Página oficial |
+| Rev | Estados Unidos (São Francisco, Estados Unidos) | Transcrição, legendagem e tradução de áudio e vídeo para clientes e criadores | USD | por projeto, conforme a tabela de preços do serviço | cadastro, aprovação e testes de habilidade por serviço | Página oficial |
+| Scribendi | Canadá (Chatham-Kent, Canadá) | Revisão e edição de textos acadêmicos, teses, artigos e documentos para autores e instituições | USD | por projeto, conforme a tabela de preços do serviço | cadastro como editor e aprovação | Página oficial |
+
+### 21.3 Freelance de tecnologia da informação em euro, libra e dólar
+
+Projetos e vagas remotas de tecnologia, com pagamento em euro, libra ou dólar. O idioma e a comprovação de portfólio contam mais que o diploma na maioria dos anúncios.
+
+| Plataforma | País e sede | Tarefas oferecidas | Moeda | Forma e periodicidade do pagamento | Requisitos de entrada | Fonte |
+|---|---|---|---|---|---|---|
+| Freelancermap | Alemanha (Alemanha) | Projetos de tecnologia da informação para freelancers, com filtro de trabalho remoto e faixa de valor por hora | EUR | acordo direto com o cliente, com valor por hora declarado no projeto | cadastro e envio de perfil profissional | Página oficial |
+| Freelancer.com | Austrália (Sydney, Austrália) | Projetos de tecnologia, dados, engenharia e ciências, com pagamento por projeto ou por hora | USD | pela plataforma, com marcos de pagamento por projeto | cadastro e aprovação do perfil | Página oficial |
+| Arc.dev | Estados Unidos (São Francisco, Estados Unidos) | Vagas remotas de desenvolvimento e projetos para programadores, com triagem da plataforma | USD | acordo com o cliente, com valores divulgados por vaga | cadastro e avaliação de habilidades | Página oficial |
+| Twago | Alemanha (Berlim, Alemanha) | Projetos de tecnologia, design e redação para freelancers em toda a Europa | EUR | acordo direto com o cliente | cadastro e envio de propostas | Página oficial |
+| PeoplePerHour | Reino Unido (Londres, Reino Unido) | Projetos de tecnologia, design, redação e marketing, com trabalho remoto | GBP, EUR ou USD conforme a oferta | pela plataforma, com liberação por marco do projeto | cadastro e aprovação do perfil | Página oficial |
+
+### 21.4 Freelance para biotecnologia, alimentos e ciências
+
+Plataformas dedicadas a consultoria e projetos científicos, incluindo biotecnologia, dispositivos médicos, saúde e alimentos, em que a formação acadêmica é o diferencial de entrada.
+
+| Plataforma | País e sede | Tarefas oferecidas | Moeda | Forma e periodicidade do pagamento | Requisitos de entrada | Fonte |
+|---|---|---|---|---|---|---|
+| Kolabtree | Reino Unido (Londres, Reino Unido (Cactus Communications)) | Projetos de consultoria científica para empresas: análise de dados, redação científica, desenho experimental e revisão por pares | USD, GBP ou EUR conforme o projeto | pela plataforma, com parceiros de pagamento próprios | cadastro como especialista com formação e currículo acadêmico | Página oficial |
+| Experfy | Estados Unidos (Boston, Estados Unidos (Harvard Innovation Lab)) | Projetos e consultoria em inteligência artificial, aprendizagem de máquina, ciência de dados, nuvem e segurança, em TalentClouds por habilidade | USD | pela plataforma, conforme o projeto | cadastro como especialista e aprovação | Página oficial |
+
+### 21.5 Como escolher a plataforma e cuidados
+
+- Confira sempre a URL oficial da plataforma antes de cadastrar currículo e documentos; golpes de emprego remoto usam nomes parecidos.
+- Nenhuma plataforma séria cobra taxa para o profissional começar a trabalhar; cobrança antecipada é sinal de alerta.
+- Guarde comprovantes de cada pagamento e registre os valores recebidos, porque a renda de trabalho remoto do exterior continua sujeita às regras fiscais brasileiras.
+- Pagamentos recebidos em EUR, GBP ou USD exigem atenção à conversão e ao Imposto de Renda na declaração anual.
+- Prefira inicialmente projetos curtos e de valor baixo para testar a plataforma antes de assumir compromissos longos.
+- Confirme a exigência de idioma e de fuso de trabalho combinados em cada projeto antes de aceitar.
+
