@@ -32,6 +32,7 @@ visto-trabalho-europa/
 │   ├── detalhes_vagas_bot.py       # Lê os anúncios e classifica a exigência de formação (diploma, técnica, estágio)
 │   ├── traduzir_bot.py             # Traduz nomes de cursos, programas e cargos para português
 │   ├── trabalho_remoto_bot.py      # Plataformas de microtarefas e freelance remoto (EUR, GBP, USD)
+│   ├── baixo_orcamento_bot.py       # Comprovação de meios, custos fixos, moradia e rotas sem dinheiro
 │   ├── golpes_bot.py              # Red flags e verificação de URLs
 │   ├── docx_builder.py            # Conversor Markdown -> DOCX (paginação, tabelas, links, preto)
 │   ├── gerar_relatorio.py         # Sintetiza os dados em Markdown e DOCX
@@ -65,7 +66,7 @@ O `pyproject.toml` fica na raiz e o projeto é marcado como não instalável
 (`[tool.uv] package = false`), então `uv sync` apenas cria o ambiente virtual
 com as dependências do pipeline.
 
-O pipeline executa 24 etapas e ao final escreve:
+O pipeline executa 25 etapas e ao final escreve:
 
 - `reports/relatorio.md`
 - `reports/relatorio.docx`
@@ -93,7 +94,7 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 - **EURES** — API retorna HTTP 404 (sem endpoint alternativo acessível)
 - **Indeed, Adzuna, Jooble, NationaleVacaturebank, Monsterboard** — bloqueiam requisições automatizadas (HTTP 401/403)
 
-## 🤖 Os 25 Bots
+## 🤖 Os 26 Bots
 
 | Bot | Arquivo | O que coleta |
 |---|---|---|
@@ -121,6 +122,7 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 | Leitura de anúncios | `detalhes_vagas_bot.py` | Abre os anúncios de vagas das duas áreas e classifica a exigência de formação: diploma superior declarado, sem diploma declarado, requisitos sem citar diploma, técnica ou estágio |
 | Tradução | `traduzir_bot.py` | Dicionário único do projeto (`bots/traducao.py`) que traduz cursos, programas e cargos de qualquer idioma para português e marca o perfil do cargo (técnico/vocacional, nível superior ou intermediário) |
 | Trabalho remoto | `trabalho_remoto_bot.py` | 18 plataformas de microtarefas (revisão, análise, tradução e classificação), tradução e transcrição, freelance de TI e freelance para biotecnologia e ciências, todas com endereço oficial verificado e moeda de pagamento |
+| Baixo orçamento | `baixo_orcamento_bot.py` | Comprovação de meios do visto de estudante (992 €/mês na Alemanha) e suas alternativas mais baratas, custos fixos de estudante, moradia e alimentação baratas, rotas que remuneram desde o início (Ausbildung, au pair, voluntariado, sazonal) e plano de contingência |
 | Golpes | `golpes_bot.py` | Sinais de fraude e verificações recomendadas |
 | Gerador | `gerar_relatorio.py` | Consolida tudo nos dois formatos de relatório |
 
@@ -147,6 +149,7 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 19. Plano de ação
 20. Referências
 21. **Trabalho remoto: microtarefas e freelance** (21.1 microtarefas de revisão, análise, tradução e classificação; 21.2 tradução, transcrição e revisão; 21.3 freelance de TI em euro, libra e dólar; 21.4 freelance para biotecnologia, alimentos e ciências; 21.5 como escolher a plataforma e cuidados)
+22. **Chegar e se manter com quase nenhum dinheiro** (22.1 quanto dinheiro o consulado exige; 22.2 comprovar meios sem ter o dinheiro; 22.3 custos fixos que sobram mesmo sem propina; 22.4 moradia, alimentação e transporte baratos; 22.5 rotas de entrada que não exigem dinheiro e chegam a remunerar; 22.6 economia no dia a dia; 22.7 plano de contingência)
 
 ### Formatação do DOCX (`docx_builder.py`)
 

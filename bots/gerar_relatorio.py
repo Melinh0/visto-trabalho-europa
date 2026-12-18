@@ -8,6 +8,21 @@ from utils import carregar_json, salvar_json
 VERSAO = "3.0"
 DATA_DOC = "2026"
 
+MESES_PT = {
+    1: "janeiro", 2: "fevereiro", 3: "março", 4: "abril", 5: "maio", 6: "junho",
+    7: "julho", 8: "agosto", 9: "setembro", 10: "outubro", 11: "novembro", 12: "dezembro",
+}
+
+
+def _data_completa() -> str:
+    from datetime import date
+
+    hoje = date.today()
+    return f"{hoje.day} de {MESES_PT[hoje.month]} de {hoje.year}"
+
+
+DATA_COMPLETA = _data_completa()
+
 TITULOS_CAPITULOS = {
     1: "1. INTRODUÇÃO",
     2: "2. PROCEDÊNCIA DOS DADOS",
@@ -30,6 +45,7 @@ TITULOS_CAPITULOS = {
     19: "19. PLANO DE AÇÃO",
     20: "20. REFERÊNCIAS",
     21: "21. TRABALHO REMOTO: MICROTAREFAS E FREELANCE EM EURO, LIBRA E DÓLAR",
+    22: "22. CHEGAR E SE MANTER COM QUASE NENHUM DINHEIRO",
 }
 
 TITULOS_SUBSECOES = {
@@ -75,6 +91,13 @@ TITULOS_SUBSECOES = {
     "21.3": "21.3 Freelance de tecnologia da informação em euro, libra e dólar",
     "21.4": "21.4 Freelance para biotecnologia, alimentos e ciências",
     "21.5": "21.5 Como escolher a plataforma e cuidados",
+    "22.1": "22.1 Quanto dinheiro o consulado exige para o visto de estudante",
+    "22.2": "22.2 Comprovar meios sem ter o dinheiro: alternativas aceitas",
+    "22.3": "22.3 Custos fixos que sobram mesmo em universidade sem propina",
+    "22.4": "22.4 Moradia, alimentação e transporte baratos",
+    "22.5": "22.5 Rotas de entrada que não exigem dinheiro e chegam a remunerar",
+    "22.6": "22.6 Economia no dia a dia",
+    "22.7": "22.7 Plano de contingência: o que fazer se o dinheiro acabar",
 }
 
 
@@ -2139,6 +2162,108 @@ def _secao_trabalho_remoto(dados: dict, num_capitulo: int = 21) -> str:
     return "\n\n".join(blocos) + "\n"
 
 
+def _secao_baixo_orcamento(dados: dict, num_capitulo: int = 22) -> str:
+    n = num_capitulo
+    if not isinstance(dados, dict) or not dados:
+        return ""
+    verificacao = dados.get("verificacao_meios", [])
+    alternativas = dados.get("meios_alternativos", [])
+    custos = dados.get("custos_fixos", [])
+    vida = dados.get("custo_vida", [])
+    moradia = dados.get("moradia_alimentacao", [])
+    rotas = dados.get("rotas_sem_dinheiro", [])
+    economia = dados.get("economia_dia_a_dia", [])
+    contingencia = dados.get("contingencia", [])
+
+    t1 = TITULOS_SUBSECOES.get(f"{n}.1", f"{n}.1 Quanto dinheiro o consulado exige para o visto de estudante")
+    t2 = TITULOS_SUBSECOES.get(f"{n}.2", f"{n}.2 Comprovar meios sem ter o dinheiro: alternativas aceitas")
+    t3 = TITULOS_SUBSECOES.get(f"{n}.3", f"{n}.3 Custos fixos que sobra mesmo em universidade sem propina")
+    t4 = TITULOS_SUBSECOES.get(f"{n}.4", f"{n}.4 Moradia, alimentação e transporte baratos")
+    t5 = TITULOS_SUBSECOES.get(f"{n}.5", f"{n}.5 Rotas de entrada que não exigem dinheiro e chegam a remunerar")
+    t6 = TITULOS_SUBSECOES.get(f"{n}.6", f"{n}.6 Economia no dia a dia")
+    t7 = TITULOS_SUBSECOES.get(f"{n}.7", f"{n}.7 Plano de contingência: o que fazer se o dinheiro acabar")
+
+    def _tabela_meios(itens: list, chave_valor: str, rotulo_valor: str) -> str:
+        linhas = [
+            [
+                i.get("pais", ""),
+                i.get("item", i.get("opcao", "")),
+                i.get(chave_valor, ""),
+                i.get("observacao", i.get("como_funciona", "")),
+                _link_fonte(i.get("fonte", ""), i.get("url", "")),
+            ]
+            for i in itens
+        ]
+        return _tabela(["País", "Item", rotulo_valor, "Observação", "Fonte"], linhas)
+
+    blocos = []
+
+    if verificacao:
+        linhas = [
+            [
+                v.get("pais", ""),
+                v.get("regra", ""),
+                v.get("detalhe", ""),
+                _link_fonte(v.get("fonte", ""), v.get("url", "")),
+            ]
+            for v in verificacao
+        ]
+        blocos.append(f"### {t1}\n\nA única regra quantificada localizada em página oficial nesta edição é a da Alemanha. Para os demais países, a exigência aparece no edital do curso e na página do consulado, e o valor deve ser conferido no momento da candidatura.\n\n" + _tabela(["País", "Regra oficial", "Quando é exigida", "Fonte"], linhas))
+
+    if alternativas:
+        linhas = [
+            [
+                a.get("opcao", ""),
+                a.get("como_funciona", ""),
+                a.get("custo_proprio", ""),
+                _link_fonte(a.get("fonte", ""), a.get("url", "")),
+            ]
+            for a in alternativas
+        ]
+        blocos.append(f"### {t2}\n\nA página oficial da Universidade de Bonn lista cinco formas de comprovação de meios aceitas. A conta bloqueada é a mais conhecida, mas a garantia bancária e a carta de bolsa exigem muito menos dinheiro próprio.\n\n" + _tabela(["Forma de comprovação", "Como funciona", "Quanto do próprio dinheiro exige", "Fonte"], linhas))
+
+    if custos:
+        blocos.append(f"### {t3}\n\nUniversidade sem propina não significa custo zero. Estes são os valores oficiais publicados pelas instituições mapeadas nesta edição.\n\n" + _tabela_meios(custos, "valor", "Valor oficial"))
+
+    if vida or moradia:
+        linhas_vida = [
+            [v.get("pais", ""), v.get("cidade", ""), v.get("valor", ""), _link_fonte(v.get("fonte", ""), v.get("url", ""))]
+            for v in vida
+        ]
+        linhas_moradia = [
+            [m.get("pais", ""), m.get("opcao", ""), m.get("detalhe", ""), _link_fonte("Página oficial", m.get("url", ""))]
+            for m in moradia
+        ]
+        blocos.append(
+            f"### {t4}\n\nReferência oficial de custo de vida localizada nesta edição e as reduções publicadas pelas universidades para alojamento, alimentação e transporte.\n\n"
+            + _tabela(["País", "Cidade", "Custo de vida oficial", "Fonte"], linhas_vida)
+            + "\n\n" + _tabela(["País", "Benefício publicado", "O que a página oficial informa", "Fonte"], linhas_moradia)
+        )
+
+    if rotas:
+        linhas_rotas = [
+            [
+                r.get("rota", ""),
+                r.get("como_funciona", ""),
+                r.get("exigencia", ""),
+                r.get("remuneracao", ""),
+                _link_fonte(r.get("fonte", ""), r.get("url", "")),
+            ]
+            for r in rotas
+        ]
+        blocos.append(f"### {t5}\n\nRotas que resolvem o problema do dinheiro pela própria lógica: a formação profissionalizante alemã remunera desde o início, o au pair troca trabalho por moradia e mesada, o voluntariado europeu cobre despesas básicas e as microtarefas geram renda antes mesmo da partida.\n\n" + _tabela(["Rota", "Como funciona", "Exigência típica", "Remuneração", "Fonte"], linhas_rotas))
+
+    if economia:
+        blocos.append(f"### {t6}\n\n" + "\n".join(f"- {e}" for e in economia))
+
+    if contingencia:
+        blocos.append(f"### {t7}\n\n" + "\n".join(f"- {c}" for c in contingencia))
+
+    if not blocos:
+        return ""
+    return "\n\n".join(blocos) + "\n"
+
+
 def _secao_plataformas(plataformas, palavras) -> str:
     linhas = [
         [
@@ -2198,6 +2323,7 @@ def gerar_markdown() -> str:
     carga = carregar_json("carga_horaria.json") or {}
     cursos = carregar_json("cursos_stem.json") or {}
     trabalho_remoto = carregar_json("trabalho_remoto.json") or {}
+    baixo_orcamento = carregar_json("baixo_orcamento.json") or {}
     univ = carregar_json("universidades_publicas.json") or {}
     curriculos_upv = carregar_json("upv_curriculos.json") or {}
     curriculos_outras = carregar_json("curriculos_outras.json") or {}
@@ -2469,9 +2595,16 @@ Empresas e instituições de referência para busca direta de vagas por setor, o
 
 ## {H[19]}
 
+### Fase 0 — Chegar com quase nenhum dinheiro
+
+1. Conferir no {_lc(22)} a comprovação de meios aceita, os custos fixos e as rotas que remuneram desde o início.
+2. Escolher a forma mais barata de comprovar meios (garantia bancária ou carta de bolsa em vez de conta bloqueada integral, quando aceita).
+3. Começar a render com microtarefas e freelance do {_lc(21)} antes de viajar.
+4. Reservar um mês de custo de vida como fundo de emergência e usar as rotas que incluem moradia e alimentação.
+
 ### Fase 1 — Preparação (0 a 30 dias)
 
-1. Definir o país-alvo com base nos salários oficiais do {_lc(3)} e no ranking de vagas do {_lc(14)}.
+1. Definir o país-alvo com base nos salários oficiais do {_lc(3)}, no ranking de vagas do {_lc(14)} e no custo de vida do {_lc(22)}.
 2. Atualizar o currículo para o padrão europeu, em inglês.
 3. Solicitar o reconhecimento ENIC-NARIC dos diplomas.
 4. Criar/atualizar perfis no LinkedIn e GitHub (ou ResearchGate para o perfil científico).
@@ -2536,10 +2669,18 @@ UNIVERSITAT POLITÈCNICA DE VALÈNCIA. **Catálogo de grados y másteres**. Disp
 
 ## {H[21]}
 
+
+
 Enquanto a rota principal (estudo ou trabalho presencial na Europa) se consolida, existe renda imediata pelo trabalho remoto: microtarefas de revisão, análise, tradução e classificação, além de projetos de freelance nas duas áreas. Todas as plataformas abaixo foram verificadas nesta edição e pagam em euro, libra ou dólar, conforme a moeda declarada na página oficial.
 
 {_secao_trabalho_remoto(trabalho_remoto)}
-"""
+
+## {H[22]}
+
+Quase nenhum dinheiro no bolso não impede a rota, mas exige escolher o caminho certo: universidade pública sem propina em cidade de custo médio, comprovação de meios pela forma mais barata aceita, trabalho paralelo dentro do limite legal e uma rota de entrada que remunere desde o início. Este capítulo reúne o que foi verificado em fontes oficiais nesta edição.
+
+{_secao_baixo_orcamento(baixo_orcamento)}"""
+
     corpo = corpo.replace("—", ":").replace("–", "-")
     corpo = "\n".join(l for l in corpo.split("\n") if l.strip() != "---")
     corpo = re.sub(
@@ -2556,8 +2697,7 @@ Enquanto a rota principal (estudo ou trabalho presencial na Europa) se consolida
 
 Yago Melo da Costa
 
-Data: {DATA_DOC}
-Versão: {VERSAO}
+Data: {DATA_COMPLETA}
 Classificação: Documento técnico de apoio à decisão
 
 {_bloco_sumario(titulos)}

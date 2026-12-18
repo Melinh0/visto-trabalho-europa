@@ -1,6 +1,7 @@
 import time
 
 import academico_bot
+import baixo_orcamento_bot
 import bolsas_pos_bot
 import carga_horaria_bot
 import cursos_stem_bot
@@ -133,6 +134,12 @@ def executar() -> None:
 
     print("\n[19/23] Coletando universidades publicas e calendario de editais...")
     print("\n[20/24] Mapeando plataformas de trabalho remoto e freelance (microtarefas, textos, TI e ciencias)...")
+    print("\n[21/25] Levantando custos, comprovacao de meios e rotas de baixo orcamento...")
+    try:
+        baixo_orcamento_bot.executar()
+    except Exception as e:
+        print(f"   [aviso] falha no baixo_orcamento_bot: {e}")
+
     try:
         trabalho_remoto_bot.executar()
     except Exception as e:
@@ -143,7 +150,7 @@ def executar() -> None:
         detalhes_vagas_bot.executar()
     except Exception as e:
         print(f"   [aviso] falha no detalhes_vagas_bot: {e}")
-    print("\n[21/24] Traduzindo nomes de cursos, programas e cargos para portugues...")
+    print("\n[21/25] Traduzindo nomes de cursos, programas e cargos para portugues...")
     try:
         traduzir_bot.executar()
     except Exception as e:
@@ -156,13 +163,13 @@ def executar() -> None:
 
     time.sleep(1)
 
-    print("\n[22/24] Verificando todos os links do relatorio (apenas HTTP 200 permanece)...")
+    print("\n[22/25] Verificando todos os links do relatorio (apenas HTTP 200 permanece)...")
     try:
         verificar_links_bot.coletar_verificacao()
     except Exception as e:
         print(f"   [aviso] falha no verificar_links_bot: {e}")
 
-    print("\n[23/24] Gerando relatorio (Markdown + DOCX)...")
+    print("\n[23/25] Gerando relatorio (Markdown + DOCX)...")
     resultado = gerar_com_paginacao()
 
     print("\n" + "=" * 68)
