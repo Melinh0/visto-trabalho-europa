@@ -2865,7 +2865,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Full Stack Desenvolvedor(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "intermediário ou não especificado"
+    "perfil_cargo": "intermediário ou não especificado",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -2883,7 +2884,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Sênior Fullstack Entwickler:in Azure",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "intermediário ou não especificado"
+    "perfil_cargo": "intermediário ou não especificado",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -2901,7 +2903,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Fullstack Desenvolvedor(a)",
     "exigencia_formacao": "técnica ou experiência profissional",
-    "perfil_cargo": "intermediário ou não especificado"
+    "perfil_cargo": "intermediário ou não especificado",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -2919,7 +2922,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Sênior Fullstack Desenvolvedor(a) Schwerpunkt Skalierung & KI",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "intermediário ou não especificado"
+    "perfil_cargo": "intermediário ou não especificado",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -2937,7 +2941,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Full Stack Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -2955,7 +2960,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Engenheiro(a) de Software Fullstack (.NET / Vue.js) Perspektive Arquiteto(a) de Software",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -2973,7 +2979,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Fullstack Desenvolvedor(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "intermediário ou não especificado"
+    "perfil_cargo": "intermediário ou não especificado",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -2991,7 +2998,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Full Stack Engenheiro(a) – Frontend & APIs",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3009,7 +3017,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Fullstack-Entwickler:in SAP (ABAP SAPUI5)",
     "exigencia_formacao": "técnica ou experiência profissional",
-    "perfil_cargo": "intermediário ou não especificado"
+    "perfil_cargo": "intermediário ou não especificado",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3027,7 +3036,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Sênior Aprendizado de Máquina Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3045,7 +3055,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Applied AI Engenheiro(a) / Aprendizado de Máquina Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3063,7 +3074,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Sênior Aprendizado de Máquina Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3081,7 +3093,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Cientista de Dados/Aprendizado de Máquina Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3099,7 +3112,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Engenheiro(a) de Dados* / Aprendizado de Máquina Engineer*",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3117,7 +3131,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Sênior Aprendizado de Máquina Engenheiro(a) / Cientista de Dados",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3135,7 +3150,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Aprendizado de Máquina Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3153,7 +3169,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Análise de Dados Engenheiro(a) - Aprendizado de Máquina / Ciência de Dados / SQL",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3171,7 +3188,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Sênior AI / ML Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3189,7 +3207,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "AI-/ML-Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3207,7 +3226,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "AI Engenheiro(a) / Cientista de Dados (mwd) – Aprendizado de Máquina & Generative AI",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3243,7 +3263,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Sênior Cientista de Dados – Aprendizado de Máquina & Optimization",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3261,7 +3282,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Expert Robotics AI",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "intermediário ou não especificado"
+    "perfil_cargo": "intermediário ou não especificado",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3279,7 +3301,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Sênior ML Engenheiro(a) / Cientista de Dados Cliente Dados",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3297,7 +3320,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Sênior Dados-Scientist",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3315,7 +3339,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "AI Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3333,7 +3358,8 @@
     "area": "Interseccao",
     "cargo_pt": "AI Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3351,7 +3377,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Júnior Interno Consultor(a) / Engenheiro(a) de Projetos AI",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3369,7 +3396,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Sênior Cientista de Dados",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3387,7 +3415,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Sênior Cientista de Dados",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3405,7 +3434,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "AI Architect",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3423,7 +3453,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "AI Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3441,7 +3472,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Cientista de Dados",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3459,7 +3491,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "AI Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3477,7 +3510,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "AI Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3513,7 +3547,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Consultor(a) / Equipe Líder",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "intermediário ou não especificado"
+    "perfil_cargo": "intermediário ou não especificado",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3549,7 +3584,8 @@
     "area": "Interseccao",
     "cargo_pt": "AI Engenheiro(a) – KI-Enablement & Soluções",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3567,7 +3603,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "AI Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3585,7 +3622,8 @@
     "area": "Interseccao",
     "cargo_pt": "Cientista de Dados",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3603,7 +3641,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "KI Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3621,7 +3660,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Aprendizado de Máquina Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3639,7 +3679,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Sênior Ciência de Dados Especialista – Virtual Sensor",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "intermediário ou não especificado"
+    "perfil_cargo": "intermediário ou não especificado",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3657,7 +3698,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Sênior ML Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3675,7 +3717,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "AI Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3693,7 +3736,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Júnior Software & AI Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3729,7 +3773,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Sênior Cientista de Dados - Pricing",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3747,7 +3792,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "KI-Desenvolvimento",
     "exigencia_formacao": "superior declarado",
-    "perfil_cargo": "intermediário ou não especificado"
+    "perfil_cargo": "intermediário ou não especificado",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3765,7 +3811,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Sênior KI Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3783,7 +3830,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Aprendizado de Máquina Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3801,7 +3849,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Expert Artificial Intelligence",
     "exigencia_formacao": "técnica ou experiência profissional",
-    "perfil_cargo": "intermediário ou não especificado"
+    "perfil_cargo": "intermediário ou não especificado",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3819,7 +3868,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Big Dados- & KI-Plataforma-Architekt",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "intermediário ou não especificado"
+    "perfil_cargo": "intermediário ou não especificado",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3855,7 +3905,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Cientista de Dados",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3873,7 +3924,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Azure Nuvem Engenheiro(a)/ SRE",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3891,7 +3943,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Nuvem Engenheiro(a) (w|m|d) - Dein Stack: Beratung, Plattformdenken, Automatisierung",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3909,7 +3962,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Nuvem Engenheiro(a) Anwendungsbetrieb",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3927,7 +3981,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Nuvem Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3945,7 +4000,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Nuvem Plataforma Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3963,7 +4019,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Nuvem Infraestrutura Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3981,7 +4038,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Sênior Nuvem Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -3999,7 +4057,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Nuvem Database Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4017,7 +4076,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Nuvem Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4035,7 +4095,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Nuvem Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4053,7 +4114,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Nuvem Engenheiro(a) Azure",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4071,7 +4133,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Nuvem Engenheiro(a) Azure",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4089,7 +4152,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Azure Nuvem Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4107,7 +4171,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Private Nuvem Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4125,7 +4190,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Azure Nuvem Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4143,7 +4209,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Nuvem Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4161,7 +4228,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "AI & Nuvem Plataforma Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4179,7 +4247,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Azure Nuvem Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4197,7 +4266,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Nuvem Plataforma Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4215,7 +4285,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Nuvem Engenheiro(a) de Software",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4233,7 +4304,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Nuvem Operations Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4251,7 +4323,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Equipe Plataforma Engenheiro(a) - Nuvem Plataforma",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4269,7 +4342,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Nuvem & Aplicação Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4287,7 +4361,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Nuvem & Systems Engineer*",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4305,7 +4380,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Sênior Nuvem Engenheiro(a) / Linux-Especialista",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4323,7 +4399,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Nuvem Redes Engenheiro(a) - STACKIT Access",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4341,7 +4418,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Sênior Nuvem Plataforma Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4359,7 +4437,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Microsoft Nuvem & Infraestrutura Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4395,7 +4474,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Público Nuvem Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4413,7 +4493,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Nuvem Engenheiro(a) Azure - Schwerpunkt Governance",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4431,7 +4512,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Líder Nuvem Engenheiro(a) / Nuvem Architect / Engineering Líder (German Speaking) | bis 130.000 € Gesamtpaket",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4449,7 +4531,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Nuvem Plataforma Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4467,7 +4550,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Sênior AWS Nuvem Engenheiro(a) / IT Administrator",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4485,7 +4569,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Nuvem Plataforma / Kubernetes Engineer*",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4503,7 +4588,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Sênior Nuvem Native Engenheiro(a) de Software – Go & Kubernetes",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4521,7 +4607,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Equipe Líder Nuvem Plataforma & Redes Engineering",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4539,7 +4626,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Nuvem Operation Engenheiro(a) - Sovereign Workspace - STACKIT",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4557,7 +4645,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Nuvem Infraestrutura Engenheiro(a)",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",
@@ -4575,7 +4664,8 @@
     "area": "Ciencia da Computacao",
     "cargo_pt": "Sênior Especialista",
     "exigencia_formacao": "não informado no anúncio",
-    "perfil_cargo": "nível superior"
+    "perfil_cargo": "nível superior",
+    "detalhe_lido": true
   },
   {
     "fonte": "StepStone (stepstone.de)",

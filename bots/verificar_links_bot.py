@@ -32,6 +32,7 @@ ARQUIVOS_DADOS = [
     "curriculos_outras.json",
     "transferencia_universidades.json",
     "upv_curriculos.json",
+    "cursos_gratuitos.json",
 ]
 
 CAMPOS_URL = ("url", "link", "fonte_url", "url_formulario", "url_curso", "vaga_url", "endpoint", "href")

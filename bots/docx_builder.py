@@ -269,18 +269,22 @@ def _quebrar_celulas_texto(celula, texto: str) -> None:
     celula.text = ""
     par = celula.paragraphs[0]
     bruto = str(texto).strip()
-    m = re.fullmatch(r"\[(.+?)\]\((#[^)]+)\)", bruto)
-    if m:
-        _add_internal_hyperlink(par, m.group(2)[1:], m.group(1), FONTE_TABELA_PT)
-        return
-    m = re.fullmatch(r"\[(.+?)\]\((https?://[^)]+)\)", bruto)
-    if m:
-        _add_hyperlink(par, m.group(2), m.group(1), FONTE_TABELA_PT)
-        return
-    run = par.add_run(_quebrar_tokens_longo(bruto))
-    run.font.size = Pt(FONTE_TABELA_PT)
-    run.font.name = "Times New Roman"
-    run.font.color.rgb = PRETO
+    padrao_link = r"\[[^\]]+\]\((?:https?://|#)[^)]+\)"
+    for parte in re.split(r"(" + padrao_link + r")", bruto):
+        if not parte:
+            continue
+        m = re.fullmatch(r"\[(.+?)\]\((#[^)]+)\)", parte)
+        if m:
+            _add_internal_hyperlink(par, m.group(2)[1:], m.group(1), FONTE_TABELA_PT)
+            continue
+        m = re.fullmatch(r"\[(.+?)\]\((https?://[^)]+)\)", parte)
+        if m:
+            _add_hyperlink(par, m.group(2), m.group(1), FONTE_TABELA_PT)
+            continue
+        run = par.add_run(_quebrar_tokens_longo(parte))
+        run.font.size = Pt(FONTE_TABELA_PT)
+        run.font.name = "Times New Roman"
+        run.font.color.rgb = PRETO
 
 
 def _criar_tabela(doc, secao_atual: str, dados: list):

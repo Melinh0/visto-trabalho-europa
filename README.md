@@ -10,7 +10,7 @@ visto-trabalho-europa/
 │   ├── config.py                  # Caminhos, fontes e lista de países-alvo
 │   ├── utils.py                   # Helpers de I/O, HTTP e logging
 │   ├── eurostat_bot.py            # DADOS OFICIAIS: salários mínimos, taxas e setoriais
-│   ├── fontes_online_bot.py       # VAGAS REAIS: Arbetsförmedlingen, Remote OK, Jobicy, Remotive
+│   ├── fontes_online_bot.py       # VAGAS REAIS: Arbetsförmedlingen, Remote OK, Jobicy, Remotive, Himalayas, Arbeitnow, We Work Remotely
 │   ├── vagas_bot.py               # Base de referência de vagas (fallback por país)
 │   ├── vistos_bot.py              # Rotas de visto e requisitos por país
 │   ├── salarios_bot.py            # Salários de referência e faixas setoriais
@@ -33,6 +33,7 @@ visto-trabalho-europa/
 │   ├── traduzir_bot.py             # Traduz nomes de cursos, programas e cargos para português
 │   ├── trabalho_remoto_bot.py      # Plataformas de microtarefas e freelance remoto (EUR, GBP, USD)
 │   ├── baixo_orcamento_bot.py       # Comprovação de meios, custos fixos, moradia e rotas sem dinheiro
+│   ├── cursos_gratuitos_bot.py      # Cursos gratuitos e de baixo custo para os dois perfis
 │   ├── golpes_bot.py              # Red flags e verificação de URLs
 │   ├── docx_builder.py            # Conversor Markdown -> DOCX (paginação, tabelas, links, preto)
 │   ├── gerar_relatorio.py         # Sintetiza os dados em Markdown e DOCX
@@ -66,7 +67,7 @@ O `pyproject.toml` fica na raiz e o projeto é marcado como não instalável
 (`[tool.uv] package = false`), então `uv sync` apenas cria o ambiente virtual
 com as dependências do pipeline.
 
-O pipeline executa 25 etapas e ao final escreve:
+O pipeline executa 26 etapas e ao final escreve:
 
 - `reports/relatorio.md`
 - `reports/relatorio.docx`
@@ -86,6 +87,9 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 | **Remote OK** | API JSON | 100 vagas remotas globais com faixa salarial em USD |
 | **Jobicy** | API JSON | Vagas remotas europeias (Alemanha, França, Irlanda) |
 | **Remotive** | API JSON | Vagas remotas globais, incluindo posições elegíveis à Europa |
+| **Himalayas** | API JSON | Vagas remotas com restrição de país (Europa e mundo) |
+| **Arbeitnow** | API JSON | Vagas de tecnologia na Alemanha, com tipo de contrato e cidade |
+| **We Work Remotely** | Feed RSS | Vagas remotas de programação com categoria e região |
 
 **Total: mais de 1.100 vagas reais coletadas por execução, cobrindo 8 países/regiões, mais 127 vagas de base de referência em 20 países.**
 
@@ -94,12 +98,12 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 - **EURES** — API retorna HTTP 404 (sem endpoint alternativo acessível)
 - **Indeed, Adzuna, Jooble, NationaleVacaturebank, Monsterboard** — bloqueiam requisições automatizadas (HTTP 401/403)
 
-## 🤖 Os 26 Bots
+## 🤖 Os 27 Bots
 
 | Bot | Arquivo | O que coleta |
 |---|---|---|
 | Eurostat | `eurostat_bot.py` | Salários mínimos oficiais, taxas efetivas de IR e salários por setor NACE |
-| Vagas APIs | `fontes_online_bot.py` | Vagas reais de Arbetsförmedlingen, Remote OK, Jobicy e Arbeitnow |
+| Vagas APIs | `fontes_online_bot.py` | Vagas reais de Arbetsförmedlingen, Remote OK, Jobicy, Remotive, Himalayas, Arbeitnow e We Work Remotely |
 | **Vagas portais HTML** | **`portais_html_bot.py`** | **~1.000 vagas reais de StepStone DE/BE, ITJobs.pt e Ticjob.es** |
 | Vagas (referência) | `vagas_bot.py` | Base de referência por país e empresa (123 vagas em 20 países, com biotecnologia focada em alimentos, microbiologia e qualidade, mais vagas de TI e vagas gerais sem limite de formação) |
 | Vistos | `vistos_bot.py` | 26 rotas de visto com renda mínima, taxa, prazo e patrocínio |
@@ -123,6 +127,7 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 | Tradução | `traduzir_bot.py` | Dicionário único do projeto (`bots/traducao.py`) que traduz cursos, programas e cargos de qualquer idioma para português e marca o perfil do cargo (técnico/vocacional, nível superior ou intermediário) |
 | Trabalho remoto | `trabalho_remoto_bot.py` | 18 plataformas de microtarefas (revisão, análise, tradução e classificação), tradução e transcrição, freelance de TI e freelance para biotecnologia e ciências, todas com endereço oficial verificado e moeda de pagamento |
 | Baixo orçamento | `baixo_orcamento_bot.py` | Comprovação de meios do visto de estudante (992 €/mês na Alemanha) e suas alternativas mais baratas, custos fixos de estudante, moradia e alimentação baratas, rotas que remuneram desde o início (Ausbildung, au pair, voluntariado, sazonal) e plano de contingência |
+| Cursos gratuitos | `cursos_gratuitos_bot.py` | 20 cursos gratuitos e de baixo custo para os dois perfis (CS50, freeCodeCamp, Microsoft Learn, Cisco, Kaggle, OpenWHO, FAO eLearning, Khan Academy, Coursera, edX etc.), com nome em português, custo, duração, idioma e endereço oficial verificado |
 | Golpes | `golpes_bot.py` | Sinais de fraude e verificações recomendadas |
 | Gerador | `gerar_relatorio.py` | Consolida tudo nos dois formatos de relatório |
 
@@ -150,6 +155,7 @@ Os dados intermediários ficam em `data/raw/*.json` e são a base de todo o rela
 20. Referências
 21. **Trabalho remoto: microtarefas e freelance** (21.1 microtarefas de revisão, análise, tradução e classificação; 21.2 tradução, transcrição e revisão; 21.3 freelance de TI em euro, libra e dólar; 21.4 freelance para biotecnologia, alimentos e ciências; 21.5 como escolher a plataforma e cuidados)
 22. **Chegar e se manter com quase nenhum dinheiro** (22.1 quanto dinheiro o consulado exige; 22.2 comprovar meios sem ter o dinheiro; 22.3 custos fixos que sobram mesmo sem propina; 22.4 moradia, alimentação e transporte baratos; 22.5 rotas de entrada que não exigem dinheiro e chegam a remunerar; 22.6 economia no dia a dia; 22.7 plano de contingência)
+23. **Cursos gratuitos e de baixo custo** (23.1 critérios e como usar; 23.2 cursos gratuitos; 23.3 cursos de baixo custo; 23.4 roteiro de estudo para Ciência da Computação; 23.5 roteiro de estudo para Biotecnologia)
 
 ### Formatação do DOCX (`docx_builder.py`)
 

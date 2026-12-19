@@ -13,6 +13,9 @@ PLATAFORMAS = [
     {"nome": "Arbetsförmedlingen", "url": "https://arbetsformedlingen.se", "tipo": "oficial_se", "areas": ["TI", "Saude"], "filtro_visto": False, "observacao": "Agência pública de emprego da Suécia"},
     {"nome": "Jobicy", "url": "https://jobicy.com", "tipo": "privado_global", "areas": ["TI", "Biotecnologia", "Saude", "Dados"], "filtro_visto": False, "observacao": "Vagas remotas com indicação de contratação internacional"},
     {"nome": "Remotive", "url": "https://remotive.com", "tipo": "privado_global", "areas": ["TI", "Dados"], "filtro_visto": False, "observacao": "Vagas remotas com filtro por categoria e país"},
+    {"nome": "Himalayas", "url": "https://himalayas.app", "tipo": "privado_global", "areas": ["TI", "Dados"], "filtro_visto": False, "observacao": "Vagas remotas com restrição de país; filtre por Europa"},
+    {"nome": "Arbeitnow", "url": "https://www.arbeitnow.com", "tipo": "privado_de", "areas": ["TI"], "filtro_visto": False, "observacao": "Vagas de tecnologia na Alemanha, com tipo de contrato e cidade"},
+    {"nome": "We Work Remotely", "url": "https://weworkremotely.com", "tipo": "privado_global", "areas": ["TI"], "filtro_visto": False, "observacao": "Vagas remotas de programação com categoria e região"},
 ]
 
 PALAVRAS_CHAVE = {

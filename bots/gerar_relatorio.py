@@ -46,6 +46,7 @@ TITULOS_CAPITULOS = {
     20: "20. REFERÊNCIAS",
     21: "21. TRABALHO REMOTO: MICROTAREFAS E FREELANCE EM EURO, LIBRA E DÓLAR",
     22: "22. CHEGAR E SE MANTER COM QUASE NENHUM DINHEIRO",
+    23: "23. CURSOS GRATUITOS E DE BAIXO CUSTO",
 }
 
 TITULOS_SUBSECOES = {
@@ -98,6 +99,11 @@ TITULOS_SUBSECOES = {
     "22.5": "22.5 Rotas de entrada que não exigem dinheiro e chegam a remunerar",
     "22.6": "22.6 Economia no dia a dia",
     "22.7": "22.7 Plano de contingência: o que fazer se o dinheiro acabar",
+    "23.1": "23.1 Critérios e como usar os cursos",
+    "23.2": "23.2 Cursos gratuitos",
+    "23.3": "23.3 Cursos de baixo custo",
+    "23.4": "23.4 Roteiro de estudo: Ciência da Computação",
+    "23.5": "23.5 Roteiro de estudo: Biotecnologia",
 }
 
 
@@ -326,6 +332,29 @@ def _linkificar_itens(texto: str) -> str:
 
     return re.sub(r"item (\d+\.\d+)", _repl, str(texto))
 
+
+def _linkificar_urls(texto: str) -> str:
+    partes = re.split(r"(`[^`]*`)", texto)
+    saida = []
+    for parte in partes:
+        if len(parte) > 1 and parte.startswith("`") and parte.endswith("`"):
+            saida.append(parte)
+            continue
+
+        def _repl(m):
+            url = m.group(0)
+            depois = parte[m.end() : m.end() + 2]
+            if depois == "](":
+                return m.group(0)
+            sobra = ""
+            while url and url[-1] in ".,;:":
+                sobra = url[-1] + sobra
+                url = url[:-1]
+            return f"[{url}]({url}){sobra}"
+
+        saida.append(re.sub(r"(?<!\]\()https?://[^\s)\]]+", _repl, parte))
+    return "".join(saida)
+
 PERFIS_EXIBICAO = {
     "Ciencia da Computacao": "Ciência da Computação",
     "Biotecnologia": "Biotecnologia",
@@ -435,6 +464,9 @@ FONTES_ONLINE = {
     "Remote OK": "API pública — https://remoteok.com",
     "Jobicy": "API pública — https://jobicy.com",
     "Remotive": "API pública — https://remotive.com",
+    "Himalayas": "API pública — https://himalayas.app",
+    "Arbeitnow": "API pública — https://www.arbeitnow.com",
+    "We Work Remotely": "Feed RSS — https://weworkremotely.com",
 }
 
 
@@ -849,7 +881,7 @@ def _secao_procedencia(dados: dict) -> str:
     )
 
 
-def _secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plataformas, perfis, bolsas_pos, upv, transferencia, ingresso, carga, cursos, univ, curriculos_upv, curriculos_outras, transferencia_univ, status) -> str:
+def _secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plataformas, perfis, bolsas_pos, upv, transferencia, ingresso, carga, cursos, univ, curriculos_upv, curriculos_outras, transferencia_univ, status, cursos_gratuitos) -> str:
     paises_vagas = sorted({v.get("pais") for v in vagas_reais if v.get("pais")})
     programas = bolsas_pos.get("programas", []) if isinstance(bolsas_pos, dict) else bolsas_pos
     paises_bolsas = sorted({p.get("pais") for p in programas if p.get("pais")})
@@ -867,6 +899,8 @@ def _secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plat
     processos_univ = transferencia_univ.get("universidades", []) if isinstance(transferencia_univ, dict) else []
     links_ok = status.get("total_ok", 0) if isinstance(status, dict) else 0
     links_total = status.get("total_urls", 0) if isinstance(status, dict) else 0
+    cursos_bc = cursos_gratuitos.get("cursos", []) if isinstance(cursos_gratuitos, dict) else []
+    plataformas_ensino = sorted({c.get("plataforma") for c in cursos_bc if c.get("plataforma")})
     linhas = [
         ["Vagas reais coletadas online", f"{len(vagas_reais)}", "APIs públicas e portais nacionais de emprego"],
         ["Países/regiões com vagas online", f"{len(paises_vagas)} ({', '.join(nome_pais(p) if p in NOMES_PAISES else 'Remoto (global)' for p in paises_vagas)})", "APIs públicas de emprego"],
@@ -887,6 +921,7 @@ def _secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plat
         ["Prazos de edital mapeados", f"{len(calendario)} rotas de candidatura com mês de abertura", "calendários acadêmicos e portais de admissão oficiais"],
         ["Grades curriculares mapeadas", f"{len(grades_upv)} graus da UPV e {len(grades_outras)} cursos em outras universidades", "planos de estudos oficiais das próprias universidades"],
         ["Transferência em outras universidades", f"{len(processos_univ)} processos oficiais com etapas, documentos e prazos", "portais de admissão das universidades"],
+        ["Cursos gratuitos e de baixo custo mapeados", f"{len(cursos_bc)} cursos em {len(plataformas_ensino)} plataformas", "páginas oficiais das plataformas de ensino"],
         ["Endereços verificados com resposta HTTP 200", f"{links_ok} de {links_total} testados", "requisição direta a cada endereço nesta edição"],
     ]
     return _tabela(["Indicador", "Valor coletado", "Origem"], linhas)
@@ -967,6 +1002,13 @@ def _link_vaga(v: dict) -> str:
     return "sem link direto"
 
 
+def _empresa_exibir(v: dict) -> str:
+    empresa = (v.get("empresa") or "").strip()
+    if empresa.lower() in ("não informado", "nao informado", ""):
+        return "não informada"
+    return empresa
+
+
 def _secao_vagas_online(vagas_reais) -> str:
     def _data_ord(v: dict) -> str:
         d = v.get("publicacao", "")
@@ -980,9 +1022,7 @@ def _secao_vagas_online(vagas_reais) -> str:
     ordenadas = sorted(vagas_reais, key=_data_ord, reverse=True)
     linhas = []
     for v in ordenadas:
-        empresa = (v.get("empresa") or "").strip()
-        if empresa.lower() in ("não informado", "nao informado", ""):
-            empresa = "não informada"
+        empresa = _empresa_exibir(v)
         salario = ""
         if v.get("salario_min_usd") and v.get("salario_max_usd"):
             salario = f"US$ {v['salario_min_usd']:,}–{v['salario_max_usd']:,}".replace(",", ".")
@@ -2264,6 +2304,58 @@ def _secao_baixo_orcamento(dados: dict, num_capitulo: int = 22) -> str:
     return "\n\n".join(blocos) + "\n"
 
 
+def _secao_cursos_gratuitos(dados: dict, num_capitulo: int = 23) -> str:
+    n = num_capitulo
+    if not isinstance(dados, dict) or not dados:
+        return ""
+    cursos = dados.get("cursos", [])
+    categorias = dados.get("categorias", {})
+    roteiro_cc = dados.get("roteiro_ciencia_da_computacao", [])
+    roteiro_bio = dados.get("roteiro_biotecnologia", [])
+    if not cursos:
+        return ""
+
+    t1 = TITULOS_SUBSECOES.get(f"{n}.1", f"{n}.1 Critérios e como usar os cursos")
+    t2 = TITULOS_SUBSECOES.get(f"{n}.2", f"{n}.2 Cursos gratuitos")
+    t3 = TITULOS_SUBSECOES.get(f"{n}.3", f"{n}.3 Cursos de baixo custo")
+    t4 = TITULOS_SUBSECOES.get(f"{n}.4", f"{n}.4 Roteiro de estudo: Ciência da Computação")
+    t5 = TITULOS_SUBSECOES.get(f"{n}.5", f"{n}.5 Roteiro de estudo: Biotecnologia")
+
+    def _tabela_categoria(cat: str) -> str:
+        itens = [c for c in cursos if c.get("categoria") == cat]
+        linhas = [
+            [
+                c.get("curso", ""),
+                c.get("curso_pt", ""),
+                c.get("plataforma", ""),
+                c.get("custo", ""),
+                _exibir(c.get("perfil", ""), PERFIS_EXIBICAO),
+                _link_fonte("Página oficial", c.get("url", "")),
+            ]
+            for c in itens
+        ]
+        return _tabela(["Curso", "Curso em português", "Plataforma", "Custo", "Perfil", "Link"], linhas)
+
+    secao_baixo_custo = _li(f"{n}.3")
+    intro = (
+        "Os cursos deste capítulo foram selecionados por três critérios: acesso gratuito ao conteúdo ou certificado de baixo custo, "
+        "relevância direta para os dois perfis do relatório (Ciência da Computação e Biotecnologia) e endereço oficial verificado com "
+        "resposta HTTP 200 nesta edição. A maioria dos cursos está em inglês, com legendas em português; OpenWHO e a FAO eLearning "
+        "Academy também oferecem cursos em francês, espanhol, árabe, chinês e russo. Os certificados gratuitos valem como evidência "
+        "de atualização no currículo e na entrevista, mas não substituem diploma; em vagas que exigem certificação formal, os cursos "
+        f"de baixo custo (seção {secao_baixo_custo}) cobrem essa lacuna por uma fração do valor de uma pós-graduação."
+    )
+
+    blocos = [
+        f"### {t1}\n\n{intro}",
+        f"### {t2}\n\n{categorias.get('gratuito', '')}\n\n{_tabela_categoria('gratuito')}",
+        f"### {t3}\n\n{categorias.get('baixo_custo', '')}\n\n{_tabela_categoria('baixo_custo')}",
+        f"### {t4}\n\n" + "\n".join(f"{i}. {p}" for i, p in enumerate(roteiro_cc, 1)),
+        f"### {t5}\n\n" + "\n".join(f"{i}. {p}" for i, p in enumerate(roteiro_bio, 1)),
+    ]
+    return "\n\n".join(blocos) + "\n"
+
+
 def _secao_plataformas(plataformas, palavras) -> str:
     linhas = [
         [
@@ -2324,6 +2416,7 @@ def gerar_markdown() -> str:
     cursos = carregar_json("cursos_stem.json") or {}
     trabalho_remoto = carregar_json("trabalho_remoto.json") or {}
     baixo_orcamento = carregar_json("baixo_orcamento.json") or {}
+    cursos_gratuitos = carregar_json("cursos_gratuitos.json") or {}
     univ = carregar_json("universidades_publicas.json") or {}
     curriculos_upv = carregar_json("upv_curriculos.json") or {}
     curriculos_outras = carregar_json("curriculos_outras.json") or {}
@@ -2369,6 +2462,7 @@ def gerar_markdown() -> str:
         "Universidades públicas e calendário de editais": (univ.get("universidades_publicas", []) + univ.get("calendario_editais", []) + univ.get("mes_a_mes", [])) if isinstance(univ, dict) else univ,
         "Grades curriculares": (curriculos_upv.get("cursos", []) + curriculos_outras.get("cursos", [])) if isinstance(curriculos_upv, dict) and isinstance(curriculos_outras, dict) else [],
         "Transferência em outras universidades": transferencia_univ.get("universidades", []) if isinstance(transferencia_univ, dict) else transferencia_univ,
+        "Cursos gratuitos e de baixo custo": cursos_gratuitos.get("cursos", []) if isinstance(cursos_gratuitos, dict) else cursos_gratuitos,
         "Empresas-alvo": empresas,
         "Red flags": red_flags,
         "Vagas (base de referência)": vagas_curadas,
@@ -2392,7 +2486,7 @@ O presente relatório analisa os requisitos e as possibilidades de obtenção de
 A análise foi conduzida a partir de dados coletados em **fontes oficiais e APIs públicas**, abrangendo:
 
 - **Eurostat (API oficial da União Europeia)**: salários mínimos nacionais, taxas efetivas de imposto de renda e salários setoriais por atividade econômica;
-- **APIs públicas de emprego**: Arbetsförmedlingen (JobSearch), Remote OK, Jobicy e Remotive;
+- **APIs públicas de emprego**: Arbetsförmedlingen (JobSearch), Remote OK, Jobicy, Remotive, Himalayas, Arbeitnow e We Work Remotely;
 - **Bases de referência com fontes declaradas**: rotas de visto, tributos por país, plataformas, perfis profissionais, processo do visto, novidades de 2026, rota acadêmica, bolsas de pós-graduação e catálogo de fraudes.
 - **Fontes oficiais de universidades e de imigração**: documento de admissão da UPV, catálogos oficiais de cursos, portais de transferência de curso e de trabalho de estudante, utilizados nos capítulos 9 a 12.
 
@@ -2402,7 +2496,7 @@ Todos os endereços citados no relatório foram verificados individualmente nest
 
 ### 1.3 Dados coletados e origem
 
-{_secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plataformas, perfis, bolsas_pos, upv, transferencia, ingresso, carga, cursos, univ, curriculos_upv, curriculos_outras, transferencia_univ, status_links)}
+{_secao_resumo_indicadores(vagas_reais, sal_min, taxas, setores, vistos, plataformas, perfis, bolsas_pos, upv, transferencia, ingresso, carga, cursos, univ, curriculos_upv, curriculos_outras, transferencia_univ, status_links, cursos_gratuitos)}
 
 ### 1.4 Fontes primárias
 
@@ -2411,6 +2505,9 @@ Todos os endereços citados no relatório foram verificados individualmente nest
 - **Remote OK**: Agregador de vagas remotas (API pública). Disponível em: [https://remoteok.com](https://remoteok.com)
 - **Jobicy**: Agregador de vagas remotas (API pública). Disponível em: [https://jobicy.com](https://jobicy.com)
 - **Remotive**: Agregador de vagas remotas globais (API pública). Disponível em: [https://remotive.com](https://remotive.com)
+- **Himalayas**: Agregador de vagas remotas com filtro por país (API pública). Disponível em: [https://himalayas.app](https://himalayas.app)
+- **Arbeitnow**: Vagas de tecnologia na Alemanha (API pública). Disponível em: [https://www.arbeitnow.com](https://www.arbeitnow.com)
+- **We Work Remotely**: Vagas remotas de programação (feed RSS). Disponível em: [https://weworkremotely.com](https://weworkremotely.com)
 - **Comissão Europeia**: Tributação e Alfândega. Disponível em: [https://taxation-customs.ec.europa.eu](https://taxation-customs.ec.europa.eu)
 - **Portais oficiais de bolsas e universidades**: Erasmus Mundus, DAAD, FCT, Campus France, Nuffic e demais listados no {_li('8.6')}
 - **Universitat Politècnica de València**: documento de admissão por mudança de universidade ou de estudos e catálogos oficiais de graus e mestrados. Disponível em: [https://www.upv.es/entidades/SESTU/](https://www.upv.es/entidades/SESTU/). Acesso em: {DATA_DOC}.
@@ -2436,6 +2533,9 @@ A tabela abaixo detalha a origem de cada base utilizada, separando registros **c
 | Remote OK | `https://remoteok.com/api` | {contagem_fontes.get('Remote OK', 0)} |
 | Jobicy | `https://jobicy.com/api/v2/remote-jobs` | {contagem_fontes.get('Jobicy', 0)} |
 | Remotive | `https://remotive.com/api/remote-jobs` | {contagem_fontes.get('Remotive', 0)} |
+| Himalayas | `https://himalayas.app/jobs/api` | {contagem_fontes.get('Himalayas', 0)} |
+| Arbeitnow | `https://www.arbeitnow.com/api/job-board-api` | {contagem_fontes.get('Arbeitnow', 0)} |
+| We Work Remotely | `https://weworkremotely.com/categories/remote-programming-jobs.rss` | {contagem_fontes.get('We Work Remotely', 0)} |
 
 **Total de vagas reais coletadas: {len(vagas_reais)}**
 
@@ -2608,6 +2708,7 @@ Empresas e instituições de referência para busca direta de vagas por setor, o
 2. Atualizar o currículo para o padrão europeu, em inglês.
 3. Solicitar o reconhecimento ENIC-NARIC dos diplomas.
 4. Criar/atualizar perfis no LinkedIn e GitHub (ou ResearchGate para o perfil científico).
+5. Matricular-se em pelo menos um curso gratuito do {_lc(23)} e seguir o roteiro de estudo do seu perfil.
 
 ### Fase 2 — Busca ativa (30 a 90 dias)
 
@@ -2663,6 +2764,22 @@ UNIVERSITAT POLITÈCNICA DE VALÈNCIA. **Admisión por cambio de universidad o d
 
 UNIVERSITAT POLITÈCNICA DE VALÈNCIA. **Catálogo de grados y másteres**. Disponível em: [https://www.upv.es/courses/grados-es.json](https://www.upv.es/courses/grados-es.json) e [https://www.upv.es/courses/masteres-es.json](https://www.upv.es/courses/masteres-es.json). Acesso em: {DATA_DOC}.
 
+HIMALAYAS. **Jobs API**. Disponível em: [https://himalayas.app/jobs/api](https://himalayas.app/jobs/api). Acesso em: {DATA_DOC}.
+
+ARBEITNOW. **Job Board API**. Disponível em: [https://www.arbeitnow.com/api/job-board-api](https://www.arbeitnow.com/api/job-board-api). Acesso em: {DATA_DOC}.
+
+WE WORK REMOTELY. **Remote Programming Jobs RSS**. Disponível em: [https://weworkremotely.com/categories/remote-programming-jobs.rss](https://weworkremotely.com/categories/remote-programming-jobs.rss). Acesso em: {DATA_DOC}.
+
+HARVARD UNIVERSITY. **CS50x: Introduction to Computer Science**. Disponível em: [https://cs50.harvard.edu/x](https://cs50.harvard.edu/x). Acesso em: {DATA_DOC}.
+
+FREECODECAMP. **Certificações gratuitas**. Disponível em: [https://www.freecodecamp.org](https://www.freecodecamp.org). Acesso em: {DATA_DOC}.
+
+MICROSOFT. **Microsoft Learn: trilhas de treinamento**. Disponível em: [https://learn.microsoft.com/en-us/training](https://learn.microsoft.com/en-us/training). Acesso em: {DATA_DOC}.
+
+ORGANIZAÇÃO MUNDIAL DA SAÚDE. **OpenWHO: cursos de saúde pública**. Disponível em: [https://openwho.org](https://openwho.org). Acesso em: {DATA_DOC}.
+
+ORGANIZAÇÃO DAS NAÇÕES UNIDAS PARA A ALIMENTAÇÃO E A AGRICULTURA. **FAO eLearning Academy**. Disponível em: [https://elearning.fao.org](https://elearning.fao.org). Acesso em: {DATA_DOC}.
+
 ---
 
 *As fontes de cada dado estão declaradas nas tabelas, no {_lc(2)} (procedência) e no {_lc(20)} (referências).*
@@ -2679,7 +2796,13 @@ Enquanto a rota principal (estudo ou trabalho presencial na Europa) se consolida
 
 Quase nenhum dinheiro no bolso não impede a rota, mas exige escolher o caminho certo: universidade pública sem propina em cidade de custo médio, comprovação de meios pela forma mais barata aceita, trabalho paralelo dentro do limite legal e uma rota de entrada que remunere desde o início. Este capítulo reúne o que foi verificado em fontes oficiais nesta edição.
 
-{_secao_baixo_orcamento(baixo_orcamento)}"""
+{_secao_baixo_orcamento(baixo_orcamento)}
+
+## {H[23]}
+
+Manter o perfil técnico atualizado é a parte da rota que depende menos de dinheiro: a maior parte dos cursos abaixo é gratuita, com certificado sem custo em vários casos, e os certificados de baixo custo ficam muito abaixo do valor de uma pós-graduação. Este capítulo reúne as plataformas verificadas nesta edição e um roteiro de estudo sugerido para cada perfil.
+
+{_secao_cursos_gratuitos(cursos_gratuitos)}"""
 
     corpo = corpo.replace("—", ":").replace("–", "-")
     corpo = "\n".join(l for l in corpo.split("\n") if l.strip() != "---")
@@ -2688,6 +2811,7 @@ Quase nenhum dinheiro no bolso não impede a rota, mas exige escolher o caminho 
         lambda m: _li(m.group(1)) if m.group(1) in TITULOS_SUBSECOES else m.group(0),
         corpo,
     )
+    corpo = _linkificar_urls(corpo)
 
     titulos = [t for t in re.findall(r"^#{2,3} (.+)$", corpo, re.M) if re.match(r"^\d+(\.\d+)?[.\s]", t)]
     SUMARIO_TITULOS.clear()
@@ -2751,10 +2875,10 @@ def _secao_vagas_portais(vagas_html) -> str:
                 _exibir_cidade(v.get("cidade", "")),
                 cargo,
                 v.get("cargo_pt") or _traduzir_cargo(cargo),
-                v.get("empresa", ""),
+                _empresa_exibir(v),
                 _exibir(v.get("area", ""), AREAS_EXIBICAO),
                 _exibir(v.get("perfil_cargo", ""), {"técnico ou vocacional": "Técnico/vocacional", "nível superior": "Nível superior", "intermediário ou não especificado": "Intermediário ou não especificado"}),
-                _exibir(v.get("exigencia_formacao", ""), {"superior declarado": "Diploma superior declarado", "sem diploma superior declarado": "Sem diploma declarado", "requisitos não citam diploma": "Requisitos sem citar diploma", "técnica ou experiência profissional": "Técnica ou experiência", "estágio": "Estágio", "indisponível na leitura": "Não analisado", "não informado no anúncio": "Não informado"}),
+                _exibir(v.get("exigencia_formacao", ""), {"superior declarado": "Diploma superior declarado", "sem diploma superior declarado": "Sem diploma declarado", "requisitos não citam diploma": "Requisitos sem citar diploma", "técnica ou experiência profissional": "Técnica ou experiência", "estágio": "Estágio", "indisponível na leitura": "Não analisado", "não informado no anúncio": "Não declarada no anúncio"}),
                 v.get("publicacao", "") or "não informada",
                 v.get("fonte", ""),
                 _link_vaga(v),
@@ -2792,9 +2916,9 @@ def _secao_vagas_vocacionais(vagas_todas) -> str:
                 _exibir_cidade(v.get("cidade", "")),
                 cargo,
                 v.get("cargo_pt") or _traduzir_cargo(cargo),
-                v.get("empresa", ""),
+                _empresa_exibir(v),
                 _exibir(v.get("area", ""), AREAS_EXIBICAO),
-                _exibir(v.get("exigencia_formacao", ""), {"superior declarado": "Diploma superior declarado", "sem diploma superior declarado": "Sem diploma declarado", "requisitos não citam diploma": "Requisitos sem citar diploma", "técnica ou experiência profissional": "Técnica ou experiência", "estágio": "Estágio", "indisponível na leitura": "Não analisado", "não informado no anúncio": "Não informado"}),
+                _exibir(v.get("exigencia_formacao", ""), {"superior declarado": "Diploma superior declarado", "sem diploma superior declarado": "Sem diploma declarado", "requisitos não citam diploma": "Requisitos sem citar diploma", "técnica ou experiência profissional": "Técnica ou experiência", "estágio": "Estágio", "indisponível na leitura": "Não analisado", "não informado no anúncio": "Não declarada no anúncio"}),
                 v.get("fonte", ""),
                 _link_vaga(v),
             ]

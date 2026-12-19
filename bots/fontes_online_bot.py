@@ -1,5 +1,6 @@
 import json
 import re
+import xml.etree.ElementTree as ET
 
 import requests
 
@@ -10,11 +11,17 @@ ARBETSFORMEDLINGEN_URL = "https://jobsearch.api.jobtechdev.se/search"
 REMOTEOK_URL = "https://remoteok.com/api"
 JOBICY_URL = "https://jobicy.com/api/v2/remote-jobs"
 REMOTIVE_URL = "https://remotive.com/api/remote-jobs?limit=100"
+HIMALAYAS_URL = "https://himalayas.app/jobs/api"
+ARBEITNOW_URL = "https://www.arbeitnow.com/api/job-board-api"
+WWR_RSS_URL = "https://weworkremotely.com/categories/remote-programming-jobs.rss"
 
 FONTE_AF = "Arbetsförmedlingen (JobSearch API)"
 FONTE_ROK = "Remote OK"
 FONTE_JOBICY = "Jobicy"
 FONTE_AN = "Remotive"
+FONTE_HIMALAIAS = "Himalayas"
+FONTE_ARBEITNOW = "Arbeitnow"
+FONTE_WWR = "We Work Remotely"
 
 GEO_EUROPA = {
     "germany": "DE", "deutschland": "DE", "berlin": "DE", "munich": "DE",
@@ -349,6 +356,160 @@ def _coletar_remotive(limite: int = 100) -> list:
     return vagas
 
 
+def _data_iso(valor) -> str:
+    from datetime import datetime, timezone
+
+    if valor is None:
+        return ""
+    if isinstance(valor, (int, float)):
+        try:
+            return datetime.fromtimestamp(valor, tz=timezone.utc).strftime("%Y-%m-%d")
+        except Exception:
+            return ""
+    return str(valor)[:10]
+
+
+def _coletar_himalayas(limite: int = 200) -> list:
+    vagas = []
+    offset = 0
+    while len(vagas) < limite:
+        try:
+            r = requests.get(
+                HIMALAYAS_URL,
+                params={"limit": 100, "offset": offset},
+                headers=HEADERS_JSON,
+                timeout=30,
+            )
+            if r.status_code != 200:
+                break
+            dados = r.json()
+        except Exception:
+            break
+        jobs = dados.get("jobs", []) if isinstance(dados, dict) else (dados if isinstance(dados, list) else [])
+        if not jobs:
+            break
+        for item in jobs:
+            titulo = (item.get("title") or "").strip()
+            if not titulo:
+                continue
+            restricoes = [str(x) for x in (item.get("locationRestrictions") or [])]
+            texto_loc = " ".join(restricoes)
+            pais = _inferir_pais_por_termo(texto_loc, "Remoto")
+            if restricoes and pais == "Remoto":
+                baixo = texto_loc.lower()
+                if "worldwide" not in baixo and "anywhere" not in baixo and "remote" not in baixo:
+                    continue
+            texto_base = " ".join([titulo] + [str(c) for c in (item.get("categories") or [])])
+            vagas.append(
+                {
+                    "fonte": FONTE_HIMALAIAS,
+                    "fonte_url": "https://himalayas.app",
+                    "vaga_url": item.get("applicationLink", ""),
+                    "pais": pais,
+                    "cidade": texto_loc or "Remoto",
+                    "cargo": titulo,
+                    "empresa": item.get("companyName", "não informado"),
+                    "salario_min": item.get("minSalary"),
+                    "salario_max": item.get("maxSalary"),
+                    "moeda": item.get("currency"),
+                    "tipo_contratacao": item.get("employmentType", ""),
+                    "publicacao": _data_iso(item.get("pubDate")),
+                    "perfil": _classificar(texto_base),
+                    "area": _classificar(texto_base),
+                    "origem": "online",
+                }
+            )
+            if len(vagas) >= limite:
+                break
+        offset += len(jobs)
+        total = dados.get("totalCount") if isinstance(dados, dict) else None
+        if total is not None and offset >= total:
+            break
+        if len(jobs) == 0:
+            break
+    return vagas
+
+
+def _coletar_arbeitnow(limite: int = 300) -> list:
+    vagas = []
+    try:
+        r = requests.get(ARBEITNOW_URL, headers=HEADERS_JSON, timeout=30)
+        if r.status_code != 200:
+            return []
+        dados = r.json()
+    except Exception:
+        return []
+
+    for item in dados.get("data", [])[:limite]:
+        titulo = (item.get("title") or "").strip()
+        if not titulo:
+            continue
+        local = (item.get("location") or "").strip()
+        pais = _inferir_pais(local, "DE")
+        tags = item.get("tags") or []
+        texto_base = " ".join([titulo, local] + [str(t) for t in tags])
+        vagas.append(
+            {
+                "fonte": FONTE_ARBEITNOW,
+                "fonte_url": "https://www.arbeitnow.com",
+                "vaga_url": item.get("url", ""),
+                "pais": pais,
+                "cidade": local or "Remoto",
+                "cargo": titulo,
+                "empresa": item.get("company_name", "não informado"),
+                "remoto": bool(item.get("remote")),
+                "tipo_contratacao": ", ".join(str(t) for t in (item.get("job_types") or [])),
+                "publicacao": _data_iso(item.get("created_at")),
+                "perfil": _classificar(texto_base),
+                "area": _classificar(texto_base),
+                "origem": "online",
+            }
+        )
+    return vagas
+
+
+def _coletar_wwr(limite: int = 100) -> list:
+    vagas = []
+    try:
+        r = requests.get(WWR_RSS_URL, headers=HEADERS_JSON, timeout=30)
+        if r.status_code != 200:
+            return []
+        raiz = ET.fromstring(r.content)
+    except Exception:
+        return []
+
+    for item in raiz.iter("item"):
+        titulo = (item.findtext("title") or "").strip()
+        if not titulo:
+            continue
+        empresa, _, cargo = titulo.partition(":")
+        cargo = (cargo or empresa).strip()
+        empresa = empresa.strip() or "não informado"
+        regiao = (item.findtext("region") or "").strip()
+        pais = _inferir_pais_por_termo(regiao, "Remoto")
+        categoria = (item.findtext("category") or "").strip()
+        link = (item.findtext("link") or item.findtext("guid") or "").strip()
+        vagas.append(
+            {
+                "fonte": FONTE_WWR,
+                "fonte_url": "https://weworkremotely.com",
+                "vaga_url": link,
+                "pais": pais,
+                "cidade": regiao or "Remoto",
+                "cargo": cargo,
+                "empresa": empresa,
+                "categoria_rss": categoria,
+                "publicacao": (item.findtext("pubDate") or "")[:10],
+                "perfil": _classificar(" ".join([titulo, categoria])),
+                "area": _classificar(" ".join([titulo, categoria])),
+                "origem": "online",
+            }
+        )
+        if len(vagas) >= limite:
+            break
+    return vagas
+
+
 def coletar_vagas_online() -> list:
     vagas = []
     fontes_ok = []
@@ -359,6 +520,9 @@ def coletar_vagas_online() -> list:
         (FONTE_ROK, _coletar_remoteok),
         (FONTE_JOBICY, _coletar_jobicy),
         (FONTE_AN, _coletar_remotive),
+        (FONTE_HIMALAIAS, _coletar_himalayas),
+        (FONTE_ARBEITNOW, _coletar_arbeitnow),
+        (FONTE_WWR, _coletar_wwr),
     ]:
         try:
             lote = func()
@@ -392,4 +556,4 @@ def coletar_vagas_online() -> list:
 
 if __name__ == "__main__":
     v = coletar_vagas_online()
-    print(json.dumps(v[:3], indent=2, ensure_ascii=False)[:1500])
+    print(json.dumps(v[:3], indent=2, ensure_ascii=True)[:1500])
